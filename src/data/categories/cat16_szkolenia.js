@@ -23,7 +23,7 @@ export const CAT16_ARTICLES = [
     basicInfo: [
       "W amerykańskiej straży pożarnej kandydat przechodzi przez wymagającą Akademię (Recruit Academy) opartą na normie NFPA 1001 (Standard for Fire Fighter Professional Qualifications), a po jej ukończeniu odbywa okres próbny jako Probationary Firefighter („Probie”) pod nadzorem starszych strażaków.",
       "Na potrzeby FiveM RP Akademia Station 18 została podzielona na praktyczne, zwarte bloki: od kultury organizacyjnej i BHP, przez wyposażenie i łączność, aż po podstawy pożarnictwa, ratownictwa technicznego, medycznego i egzamin praktyczny. Celem nie jest „sztywna szkoła na pamięć”, tylko przygotowanie gracza do bezpiecznego, klimatycznego i spójnego RP.",
-      "Każdy uczestnik otrzymuje opiekuna (Field Training Officer — FTO / Instruktor) oraz jasną kartę postępów z kryteriami zaliczenia. Zaliczenie Akademii otwiera drogę do samodzielnych wyjazdów w składzie Engine, Truck i Ambulance oraz późniejszych specjalizacji (Technical Rescue, HazMat, Wildland).",
+      "Każdy uczestnik otrzymuje opiekuna (Field Training Officer - FTO / Instruktor) oraz jasną kartę postępów z kryteriami zaliczenia. Zaliczenie Akademii otwiera drogę do samodzielnych wyjazdów w składzie Engine, Truck i Ambulance oraz późniejszych specjalizacji (Technical Rescue, HazMat, Wildland).",
     ],
     purpose:
       "Zapewnienie jednolitego, wysokiego poziomu wyszkolenia wszystkich nowych członków SAFD Station 18 oraz wykształcenie bezpiecznych nawyków taktycznych i komunikacyjnych już od pierwszego dnia służby.",
@@ -47,14 +47,14 @@ export const CAT16_ARTICLES = [
         ["Moduł 4", "Organizacja działań, ICS i dowodzenie (16.5, 16.9)", "Tablica + scena na placu", "Briefing Size-Up"],
         ["Moduł 5", "Pożarnictwo, węże, hydranty i wypadki (16.6, 16.7)", "Poligon / scenki RP", "Ocena instruktora"],
         ["Moduł 6", "Podstawy EMS, ABCDE, RKO/AED (16.8)", "Warsztat medyczny", "Egzamin praktyczny"],
-        ["Finał", "Test teoretyczny + egzamin praktyczny + ocena (16.11–16.15)", "Scenariusz kompleksowy", "Decyzja Pass / Retest"],
+        ["Finał", "Test teoretyczny + egzamin praktyczny + ocena (16.11-16.15)", "Scenariusz kompleksowy", "Decyzja Pass / Retest"],
       ],
     },
     flowchart: {
       title: "Ścieżka rekruta w Akademii Station 18",
       nodes: [
         { id: "n1", label: "Przyjęcie do rekrutacji (Rozmowa / OOC & IC)", type: "start", yesTo: "n2" },
-        { id: "n2", label: "Szkolenie podstawowe i moduły 1–6 (teoria + praktyka RP)", type: "process", yesTo: "n3" },
+        { id: "n2", label: "Szkolenie podstawowe i moduły 1-6 (teoria + praktyka RP)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Egzamin teoretyczny (16.11) + Egzamin praktyczny (16.12)", type: "process", yesTo: "n4" },
         { id: "n4", label: "Czy kandydat spełnił wszystkie kryteria bezpieczeństwa i RP?", type: "decision", yesTo: "n6", noTo: "n5" },
         { id: "n5", label: "Dodatkowe zajęcia wyrównawcze (Remediation) z FTO + poprawka", type: "warning", yesTo: "n3" },
@@ -72,25 +72,25 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "3. Indywidualna informacja zwrotna (Feedback)",
-        desc: "Po każdym bloku instruktor wskazuje 2 mocne strony rekruta oraz 1–2 konkretne rzeczy do poprawy przed egzaminem.",
+        desc: "Po każdym bloku instruktor wskazuje 2 mocne strony rekruta oraz 1-2 konkretne rzeczy do poprawy przed egzaminem.",
       },
       {
         title: "4. Okres próbny (Probationary Phase)",
-        desc: "Po zdaniu egzaminu nowy strażak jeździ na akcje pod opieką starszych członków załogi — uczy się realnej pracy zespołowej w zmiennych warunkach.",
+        desc: "Po zdaniu egzaminu nowy strażak jeździ na akcje pod opieką starszych członków załogi - uczy się realnej pracy zespołowej w zmiennych warunkach.",
       },
     ],
     safety: {
       level: "info",
       title: "Zasady kultury szkoleniowej w Akademii",
       items: [
-        "W czasie szkolenia nie ma „głupich pytań” — lepiej zapytać w remizie niż zgadywać przy pożarze.",
+        "W czasie szkolenia nie ma „głupich pytań” - lepiej zapytać w remizie niż zgadywać przy pożarze.",
         "FTO uczy i koryguje z szacunkiem; poniżanie rekrutów („toksyczne musztry”) jest niezgodne z etosem Station 18.",
         "Słowo „SAFETY STOP / PAUSE RP” przerywa ćwiczenie natychmiast, jeśli wystąpi niejasność lub błąd techniczny.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pierwszy dzień rekruta w Station 18",
-      dispatch: "„Training Channel — brak aktywnych wyjazdów alarmowych. Rozpoczynamy dzień 1. Akademii.”",
+      title: "FiveM RP - Pierwszy dzień rekruta w Station 18",
+      dispatch: "„Training Channel - brak aktywnych wyjazdów alarmowych. Rozpoczynamy dzień 1. Akademii.”",
       radio: [
         "Instructor (FTO): „Probie Kowalski, zgłoś się na placu przed garażem 2 w umundurowaniu codziennym (Station Wear). Zaczynamy od sprawdzenia wozu Engine 18 i zapoznania z radiostacją.”",
       ],
@@ -104,7 +104,7 @@ export const CAT16_ARTICLES = [
     commonMistakes: [
       "Przeprowadzanie 3-godzinnego wykładu głosowego bez żadnej praktycznej scenki RP.",
       "Wypuszczanie nieprzeszkolonych rekrutów na samodzielne wyjazdy i dowodzenie akcją.",
-      "Brak jednolitej checklisty — każdy instruktor uczy zupełnie innych nawyków.",
+      "Brak jednolitej checklisty - każdy instruktor uczy zupełnie innych nawyków.",
     ],
     relatedIds: ["cat16-basic-training", "cat16-practical-exams", "cat16-candidate-evaluation"],
     sourceIds: ["nfpa_1001", "nfpa_1500", "usfa", "safd_rp"],
@@ -131,7 +131,7 @@ export const CAT16_ARTICLES = [
     photoId: "fire_crew_briefing",
     basicInfo: [
       "Zanim rekrut wejdzie do pożaru lub dotknie nożyc hydraulicznych, musi rozumieć podstawy funkcjonowania remizy: kto wydaje rozkazy (Chain of Command), gdzie znajduje się sprzęt na wozach oraz jak wygląda rutynowy dzień służby (odprawa zmiany, przegląd pojazdów, utrzymanie gotowości).",
-      "W amerykańskiej kulturze pożarniczej ogromną rolę odgrywa znajomość układu schowków (Compartment Check). W ciemności i dymie strażak nie może szukać narzędzia — musi wiedzieć dokładnie, w której skrytce wozu Engine 18 leży topór Halligan, detektor gazu czy torba medyczna.",
+      "W amerykańskiej kulturze pożarniczej ogromną rolę odgrywa znajomość układu schowków (Compartment Check). W ciemności i dymie strażak nie może szukać narzędzia - musi wiedzieć dokładnie, w której skrytce wozu Engine 18 leży topór Halligan, detektor gazu czy torba medyczna.",
       "W FiveM RP blok podstawowy uczy również poprawnego rozdziału komunikacji IC (w grze) od OOC, używania komend narracyjnych /me i /do oraz spokojnego, zdecydowanego reagowania po usłyszeniu dzwonka alarmowego (Tones).",
     ],
     purpose:
@@ -149,11 +149,11 @@ export const CAT16_ARTICLES = [
       title: "Przebieg rutynowego początku zmiany (Shift Start)",
       nodes: [
         { id: "n1", label: "Stawienie się na służbie i założenie Station Wear", type: "start", yesTo: "n2" },
-        { id: "n2", label: "Odprawa zmiany (Roll Call / Briefing) — przydział wozów i ról", type: "process", yesTo: "n3" },
+        { id: "n2", label: "Odprawa zmiany (Roll Call / Briefing) - przydział wozów i ról", type: "process", yesTo: "n3" },
         { id: "n3", label: "Poranny przegląd sprzętu i pojazdów (Apparatus & PPE Check)", type: "process", yesTo: "n4" },
         { id: "n4", label: "Czy wykryto usterkę lub brakujący sprzęt?", type: "decision", yesTo: "n5", noTo: "n6" },
-        { id: "n5", label: "Zgłoś natychmiast do Officer / Captain — uzupełnij lub oznacz wóz", type: "warning", yesTo: "n6" },
-        { id: "n6", label: "Zgłoszenie gotowości do Dispatch — oczekiwanie na alarm lub ćwiczenia", type: "end" },
+        { id: "n5", label: "Zgłoś natychmiast do Officer / Captain - uzupełnij lub oznacz wóz", type: "warning", yesTo: "n6" },
+        { id: "n6", label: "Zgłoszenie gotowości do Dispatch - oczekiwanie na alarm lub ćwiczenia", type: "end" },
       ],
     },
     steps: [
@@ -179,12 +179,12 @@ export const CAT16_ARTICLES = [
       title: "Bezpieczeństwo w samej remizie",
       items: [
         "W garażu nie biegamy bezmyślnie (ryzyko poślizgnięcia na mokrej posadzce lub uderzenia o otwarty schowek).",
-        "W wozie jedziemy wyłącznie na fotelach z zapiętym pasem — nie stoimy ani nie „ubieramy butów w ruchu” bez zabezpieczenia.",
+        "W wozie jedziemy wyłącznie na fotelach z zapiętym pasem - nie stoimy ani nie „ubieramy butów w ruchu” bez zabezpieczenia.",
         "Przy cofaniu wozu w remizie ZAWSZE wyznaczamy osobę naprowadzającą z tyłu (Backer / Spotter).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Przegląd wozu i rola Backera przy cofaniu",
+      title: "FiveM RP - Przegląd wozu i rola Backera przy cofaniu",
       dispatch: "„Poranna służba w Station 18, brak aktywnych alarmów.”",
       radio: [
         "Recruit: „Captain, Engine 18 sprawdzony: woda i paliwo pełne, światła i syrena sprawne, wszystkie 4 butle SCBA nabite powyżej 4000 PSI, brak ubytków w torbie medycznej.”",
@@ -207,7 +207,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-ppe-training",
     categoryId: "cat-16",
     code: "16.3",
-    title: "Wyposażenie osobiste — szkolenie praktyczne (PPE & SCBA)",
+    title: "Wyposażenie osobiste - szkolenie praktyczne (PPE & SCBA)",
     shortTitle: "Wyposażenie (PPE/SCBA)",
     badge: "Szkolenie • NFPA 1971 / SCBA",
     standardType: "hybrid",
@@ -249,7 +249,7 @@ export const CAT16_ARTICLES = [
         { id: "n3", label: "Założenie maski, test szczelności (zakryj wlot, weź wdech) i naciągnięcie kominiarki", type: "process", yesTo: "n4" },
         { id: "n4", label: "Partner Check (Buddy Check): czy są widoczne jakiekolwiek odsłonięte fragmenty skóry?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n5", label: "Natychmiast popraw kominiarkę, kołnierz, rękawice i pasek hełmu", type: "warning", yesTo: "n4" },
-        { id: "n6", label: "Załóż hełm, pasek podbródkowy i rękawice — gotowy do wejścia (2-In / 2-Out)", type: "end" },
+        { id: "n6", label: "Załóż hełm, pasek podbródkowy i rękawice - gotowy do wejścia (2-In / 2-Out)", type: "end" },
       ],
     },
     steps: [
@@ -274,14 +274,14 @@ export const CAT16_ARTICLES = [
       level: "danger",
       title: "Krytyczne błędy ochrony osobistej",
       items: [
-        "NIGDY nie zdejmuj maski SCBA podczas dogaszania (Overhaul) bez wcześniejszego pomiaru detektorem CO/HCN — właśnie wtedy pochłania się najwięcej toksyn.",
+        "NIGDY nie zdejmuj maski SCBA podczas dogaszania (Overhaul) bez wcześniejszego pomiaru detektorem CO/HCN - właśnie wtedy pochłania się najwięcej toksyn.",
         "Nie wchodź w zadymioną strefę z mokrym, nieosuszonym paskiem lub odsłoniętym uchem/szyją (błyskawiczne oparzenie parą wodną).",
-        "Zawsze zostawiaj rezerwę powietrza na powrót — alarm niskiego ciśnienia (zwykle ok. 33% butli) to sygnał do wyjścia, a nie do „kończenia ostatniego pokoju”!",
+        "Zawsze zostawiaj rezerwę powietrza na powrót - alarm niskiego ciśnienia (zwykle ok. 33% butli) to sygnał do wyjścia, a nie do „kończenia ostatniego pokoju”!",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Test zakładania SCBA i Buddy Check przed ćwiczeniem w dymie",
-      dispatch: "„Ćwiczenie placowe Station 18 — czas gotowości roty przed wejściem do komory dymowej.”",
+      title: "FiveM RP - Test zakładania SCBA i Buddy Check przed ćwiczeniem w dymie",
+      dispatch: "„Ćwiczenie placowe Station 18 - czas gotowości roty przed wejściem do komory dymowej.”",
       radio: [
         "Instructor: „Rota 1, wykonajcie Buddy Check przed drzwiami. Co sprawdzasz, Kowalski?”",
         "Recruit: „Manometr pełny, PASS aktywny, kominiarka przykrywa całą szyję i uszy, brak gołej skóry przy nadgarstkach, pasek hełmu zapięty. Gotowi do wejścia.”",
@@ -305,7 +305,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-comms-training",
     categoryId: "cat-16",
     code: "16.4",
-    title: "Łączność — ćwiczenia radiowe (Radio & MAYDAY Drills)",
+    title: "Łączność - ćwiczenia radiowe (Radio & MAYDAY Drills)",
     shortTitle: "Łączność",
     badge: "Szkolenie • NIMS / Plain Text",
     standardType: "hybrid",
@@ -325,7 +325,7 @@ export const CAT16_ARTICLES = [
     photoId: "fire_radio",
     basicInfo: [
       "Radio jest linią życia strażaka. Najczęstszy błąd nowych graczy w FiveM RP to zbyt długie, nerwowe monologi radiowe, ucinanie pierwszych wyrazów (brak pauzy po naciśnięciu PTT) lub używanie sprzecznych 10-kodów, których nie rozumie druga służba.",
-      "Zasada trzech „C” w łączności: Clear (jasno i wyraźnie), Concise (krótko i na temat), Controlled (bez krzyku i paniki). Przed wciśnięciem PTT w głowie układamy całe zdanie: „KOGO wzywam — KTO mówi — CO chcę przekazać”.",
+      "Zasada trzech „C” w łączności: Clear (jasno i wyraźnie), Concise (krótko i na temat), Controlled (bez krzyku i paniki). Przed wciśnięciem PTT w głowie układamy całe zdanie: „KOGO wzywam - KTO mówi - CO chcę przekazać”.",
       "Kluczowym ćwiczeniem w Akademii jest symulacja MAYDAY (zagrożony, zagubiony lub uwięziony strażak). Rekrut uczy się trzykrotnego wywołania „MAYDAY, MAYDAY, MAYDAY!”, natychmiastowej ciszy wszystkich pozostałych oraz przekazania danych LUNAR (Location, Unit, Name, Assignment/Air, Resources needed).",
     ],
     purpose:
@@ -345,7 +345,7 @@ export const CAT16_ARTICLES = [
         { id: "n2", label: "Ułóż w myślach: Kogo wzywasz + Kto mówi + Zwięzła treść", type: "process", yesTo: "n3" },
         { id: "n3", label: "Wciśnij PTT, odczekaj ok. 0,5 s, mów normalnym tonem (Plain Text)", type: "process", yesTo: "n4" },
         { id: "n4", label: "Czy to krytyczny rozkaz lub zagrożenie życia (np. ewakuacja / MAYDAY)?", type: "decision", yesTo: "n5", noTo: "n6" },
-        { id: "n5", label: "Odbiorca MUSI powtórzyć treść (Echo / Repeat Back) — reszta milczy", type: "warning", yesTo: "n7" },
+        { id: "n5", label: "Odbiorca MUSI powtórzyć treść (Echo / Repeat Back) - reszta milczy", type: "warning", yesTo: "n7" },
         { id: "n6", label: "Odbiorca krótko potwierdza „Copy” lub podaje odpowiedź CAN", type: "process", yesTo: "n7" },
         { id: "n7", label: "Zakończ komunikację i zwolnij kanał dla innych jednostek", type: "end" },
       ],
@@ -369,16 +369,16 @@ export const CAT16_ARTICLES = [
       title: "Zasady bezpieczeństwa w łączności radiowej",
       items: [
         "W chwili MAYDAY absolutnie nikt poza zagrożonym, IC i RIT nie wchodzi na kanał (Radio Silence!).",
-        "Nigdy nie krzycz do mikrofonu — przesterowany krzyk staje się całkowicie niezrozumiały.",
+        "Nigdy nie krzycz do mikrofonu - przesterowany krzyk staje się całkowicie niezrozumiały.",
         "Używaj jasnego języka Plain Text zamiast trudnych do zapamiętania kodów liczbowych.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Próbny MAYDAY podczas ćwiczeń w remizie",
-      dispatch: "„Symulacja radiowa — kanał treningowy.”",
+      title: "FiveM RP - Próbny MAYDAY podczas ćwiczeń w remizie",
+      dispatch: "„Symulacja radiowa - kanał treningowy.”",
       radio: [
         "Recruit: „MAYDAY, MAYDAY, MAYDAY! Command, tu Firefighter Kowalski, Engine 18!”",
-        "Instructor (IC): „All units, hold all traffic — EMERGENCY TRAFFIC! Kowalski, nadaj swój LUNAR.”",
+        "Instructor (IC): „All units, hold all traffic - EMERGENCY TRAFFIC! Kowalski, nadaj swój LUNAR.”",
         "Recruit: „Location: 2. piętro, strona Charlie, za łóżkiem. Unit: Engine 18 Nozzle. Name: Kowalski. Assignment/Air: poszukiwania, spadłem przez dziurę w podłodze, 1800 PSI powietrza, brak poważnych ran. Resources: drabina i zespół RIT od tyłu!”",
       ],
       narrative: [
@@ -399,7 +399,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-operations-org",
     categoryId: "cat-16",
     code: "16.5",
-    title: "Organizacja działań — ćwiczenie ról na wozie i placu",
+    title: "Organizacja działań - ćwiczenie ról na wozie i placu",
     shortTitle: "Organizacja działań",
     badge: "Szkolenie • Crew Roles / ICS",
     standardType: "hybrid",
@@ -417,8 +417,8 @@ export const CAT16_ARTICLES = [
       "Praktyczna nauka podziału zadań w załodze (Officer, Engineer/Driver, Nozzle Firefighter, Backup/Hook Firefighter) oraz podstawowych reguł porządku na miejscu akcji: zasada 2-In / 2-Out, strefowanie (Hot/Warm/Cold), kontrola obecności (Accountability) oraz Staging.",
     photoId: "fire_crew_briefing",
     basicInfo: [
-      "Dobra akcja pożarnicza wygląda jak dobrze wyćwiczony zespół sportowy — każdy z góry wie, za co odpowiada po wyjściu z kabiny. Zanim Engine 18 wjedzie na ulicę, załoga zna swoje fotele: Officer (dowódca załogi i radio), Engineer (pompa, woda, kliny pod koła, ustawienie wozu), Nozzle (prądownik — pierwszy wchodzi na pożar) oraz Backup / Hydrant (zabezpieczenie linii i rozwijanie odcinków).",
-      "Jeśli na serwerze FiveM wóz jedzie tylko w 2 osoby, te same funkcje są elastycznie łączone (np. Driver obsługuje pompę i zostaje jako punkt wsparcia / zabezpieczenie, a druga osoba czeka lub pełni rolę wspólną z kolejnym wozem), ale NIGDY nie wolno naruszać zasady 2-In / 2-Out w przypadku bezpośredniego ataku wewnętrznego (wyjątkiem jest potwierdzone natychmiastowe ratowanie życia — Rescue Mode wg OSHA 29 CFR 1910.134).",
+      "Dobra akcja pożarnicza wygląda jak dobrze wyćwiczony zespół sportowy - każdy z góry wie, za co odpowiada po wyjściu z kabiny. Zanim Engine 18 wjedzie na ulicę, załoga zna swoje fotele: Officer (dowódca załogi i radio), Engineer (pompa, woda, kliny pod koła, ustawienie wozu), Nozzle (prądownik - pierwszy wchodzi na pożar) oraz Backup / Hydrant (zabezpieczenie linii i rozwijanie odcinków).",
+      "Jeśli na serwerze FiveM wóz jedzie tylko w 2 osoby, te same funkcje są elastycznie łączone (np. Driver obsługuje pompę i zostaje jako punkt wsparcia / zabezpieczenie, a druga osoba czeka lub pełni rolę wspólną z kolejnym wozem), ale NIGDY nie wolno naruszać zasady 2-In / 2-Out w przypadku bezpośredniego ataku wewnętrznego (wyjątkiem jest potwierdzone natychmiastowe ratowanie życia - Rescue Mode wg OSHA 29 CFR 1910.134).",
       "Szkolenie uczy także prostego parkowania (First-Due pozostawia miejsce dla drabiny Truck!) oraz zasady „Jedno zadanie dla jednego zespołu” (Unity of Command).",
     ],
     purpose:
@@ -430,12 +430,12 @@ export const CAT16_ARTICLES = [
     equipment: [
       { name: "Wóz Engine 18 (z wyraźnym przydziałem miejsc w kabinie)" },
       { name: "Pachołki lub tabliczka Accountability (Tagi nazwisk)" },
-      { name: "Tablica suchościeralna do rozrysowania pozycji wozów i stron Alpha–Delta" },
+      { name: "Tablica suchościeralna do rozrysowania pozycji wozów i stron Alpha-Delta" },
     ],
     flowchart: {
       title: "Schemat pierwszych 60 sekund po przyjeździe Engine 18",
       nodes: [
-        { id: "n1", label: "Dojazd do zdarzenia — Officer melduje „On Scene” i ocenia dym/budynek", type: "start", yesTo: "n2" },
+        { id: "n1", label: "Dojazd do zdarzenia - Officer melduje „On Scene” i ocenia dym/budynek", type: "start", yesTo: "n2" },
         { id: "n2", label: "Engineer ustawia wóz (nie blokuje miejsca dla Truck!), kliny + pompa", type: "process", yesTo: "n3" },
         { id: "n3", label: "Nozzle + Backup rozwijają linię roboczą i zakładają pełne SCBA", type: "process", yesTo: "n4" },
         { id: "n4", label: "Czy na miejscu jest potwierdzone zagrożenie życia wewnątrz lub aktywne 2-In/2-Out?", type: "decision", yesTo: "n6", noTo: "n5" },
@@ -467,13 +467,13 @@ export const CAT16_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Zgrane wyjście załogi Engine 18 na placu treningowym",
+      title: "FiveM RP - Zgrane wyjście załogi Engine 18 na placu treningowym",
       dispatch: "„Ćwiczenie placowe: pożar parterowego magazynu, brak informacji o osobach w środku.”",
       radio: [
         "Officer: „Engine 18 On Scene. Parterowy magazyn, czarny dym z drzwi Alpha. Przejmuję Warehouse Command. Engineer, zabezpiecz pompę; Nozzle i Backup, ciągniemy linię 1¾ i czekamy na Truck 18 jako nasz 2-Out.”",
       ],
       narrative: [
-        "Każdy rekrut wychodzi z kabiny bez chaosu i bez pytającego wzroku „co mam robić?” — po 40 sekundach wąż leży prosto pod drzwiami, a dowódca robi szybkie obejście 360°.",
+        "Każdy rekrut wychodzi z kabiny bez chaosu i bez pytającego wzroku „co mam robić?” - po 40 sekundach wąż leży prosto pod drzwiami, a dowódca robi szybkie obejście 360°.",
       ],
       rpNote:
         "Jeśli w grze macie mniejszą obsadę, ćwiczcie role dwuosobowe (np. Engine = 2 graczy + Rescue = 2 graczy łączący się w 2-In / 2-Out).",
@@ -490,7 +490,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-firefighting-basics",
     categoryId: "cat-16",
     code: "16.6",
-    title: "Podstawy pożarnictwa — ćwiczenia praktyczne",
+    title: "Podstawy pożarnictwa - ćwiczenia praktyczne",
     shortTitle: "Podstawy pożarnictwa",
     badge: "Szkolenie • Taktyka / NFPA 1001",
     standardType: "hybrid",
@@ -510,7 +510,7 @@ export const CAT16_ARTICLES = [
     photoId: "fire_academy_training",
     basicInfo: [
       "Ten moduł uczy rekruta podstaw zachowania ognia i bezpiecznego użycia wody. Nie chodzi o to, aby bezmyślnie „zalewać dym z daleka”, lecz żeby schłodzić gorące gazy pod sufitem, odciąć dopływ tlenu tam gdzie to konieczne (Door Control) i dotrzeć do zarzewia ognia bez spowodowania poparzenia parowego.",
-      "Rekrut musi umieć rozpoznać znaki ostrzegawcze Backdraft (gęsty żółto-szary dym „pulsujący” ze szpar, gorące klamki, okopcone szyby bez widocznego ognia) oraz Flashover (szybko opadająca warstwa gorącego dymu, promieniowanie żaru, płomienie przeskakujące po suficie — Rollover).",
+      "Rekrut musi umieć rozpoznać znaki ostrzegawcze Backdraft (gęsty żółto-szary dym „pulsujący” ze szpar, gorące klamki, okopcone szyby bez widocznego ognia) oraz Flashover (szybko opadająca warstwa gorącego dymu, promieniowanie żaru, płomienie przeskakujące po suficie - Rollover).",
       "W ćwiczeniach na placu zawsze utrwala się zasady: sprawdzanie drzwi grzbietem rękawicy przed otwarciem, niska pozycja ciała pod dymem (Stay Low), oraz używanie kamery termowizyjnej (TIC) do szukania ukrytych zarzewi w ścianach.",
     ],
     purpose:
@@ -529,7 +529,7 @@ export const CAT16_ARTICLES = [
       nodes: [
         { id: "n1", label: "Zatrzymaj się przed drzwiami do strefy pożaru (niska pozycja, naładowana linia)", type: "start", yesTo: "n2" },
         { id: "n2", label: "Oceń dym, temperaturę drzwi (grzbiet rękawicy) i oznaki Backdraft/Flashover", type: "decision", yesTo: "n3", noTo: "n4" },
-        { id: "n3", label: "Oznaki Backdraft! NIE otwieraj szeroko drzwi — wentylacja / chłodzenie / ostrzeż IC", type: "warning", yesTo: "n5" },
+        { id: "n3", label: "Oznaki Backdraft! NIE otwieraj szeroko drzwi - wentylacja / chłodzenie / ostrzeż IC", type: "warning", yesTo: "n5" },
         { id: "n4", label: "Uchyl drzwi kontrolowanie (Door Control), schłodź sufit krótkimi pulsami (Gas Cooling)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Przesuwaj się nisko w głąb (Search & Attack), kontroluj temperaturę kamerą TIC", type: "process", yesTo: "n6" },
         { id: "n6", label: "Po ugaszeniu: ostrożny Overhaul (w SCBA!) + kontrola ścian pod kątem ukrytych ognisk", type: "end" },
@@ -538,7 +538,7 @@ export const CAT16_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznanie dymu i oznak krytycznych",
-        desc: "Rekrut potrafi opisać 4 cechy dymu (objętość, prędkość, gęstość, kolor — Volume, Velocity, Density, Color) i wyjaśnić, kiedy nie wolno otworzyć drzwi bez przygotowania.",
+        desc: "Rekrut potrafi opisać 4 cechy dymu (objętość, prędkość, gęstość, kolor - Volume, Velocity, Density, Color) i wyjaśnić, kiedy nie wolno otworzyć drzwi bez przygotowania.",
       },
       {
         title: "2. Rozwinięcie węża i zasilanie z hydrantu",
@@ -558,15 +558,15 @@ export const CAT16_ARTICLES = [
       title: "Czego unikać podczas nauki gaszenia",
       items: [
         "Wchodzenie na stojąco w zadymione pomieszczenie (pod sufitem temperatura jest wielokrotnie wyższa!).",
-        "Niekontrolowane rozbicie okien po stronie przeciwnej (tworzy ciąg powietrzny kierujący płomień prosto na rotę — Flow Path!).",
+        "Niekontrolowane rozbicie okien po stronie przeciwnej (tworzy ciąg powietrzny kierujący płomień prosto na rotę - Flow Path!).",
         "Stałe, długie lanie prądem mgłowym do wnętrza (tworzy ogromną ilość pary parzącej samych ratowników).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Symulacja oceny drzwi i Flow Path na placu Station 18",
-      dispatch: "„Ćwiczenie poligonowe — dym wydobywa się z drzwi pokoju.”",
+      title: "FiveM RP - Symulacja oceny drzwi i Flow Path na placu Station 18",
+      dispatch: "„Ćwiczenie poligonowe - dym wydobywa się z drzwi pokoju.”",
       radio: [
-        "Recruit (Nozzle): „Engine 18 Command, na wejściu gęsty, ciemny, pulsujący dym przy górnej krawędzi drzwi. Szyba okopcona — możliwe ryzyko Backdraft! Wstrzymuję wejście, czekam na decyzję wentylacji.”",
+        "Recruit (Nozzle): „Engine 18 Command, na wejściu gęsty, ciemny, pulsujący dym przy górnej krawędzi drzwi. Szyba okopcona - możliwe ryzyko Backdraft! Wstrzymuję wejście, czekam na decyzję wentylacji.”",
       ],
       narrative: [
         "Instruktor zmienia opis /do z „lekki biały dym” na „czarny, szybki dym i gorąca klamka”, aby sprawdzić, czy rekrut nie wejdzie na ślepo.",
@@ -587,7 +587,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-tech-rescue-training",
     categoryId: "cat-16",
     code: "16.7",
-    title: "Ratownictwo techniczne — szkolenie wprowadzające",
+    title: "Ratownictwo techniczne - szkolenie wprowadzające",
     shortTitle: "Ratownictwo techniczne",
     badge: "Szkolenie • Extrication / Awareness",
     standardType: "hybrid",
@@ -606,7 +606,7 @@ export const CAT16_ARTICLES = [
       "Blok praktyczny wprowadzający rekrutów do bezpiecznego ratownictwa drogowego (Auto Extrication) oraz poziomu Awareness w dziedzinach specjalistycznych (liny, woda, wykop, przestrzeń zamknięta). Uczy kolejności: zabezpieczenie → stabilizacja → dostęp → ewakuacja.",
     photoId: "veh_heavy_rescue",
     basicInfo: [
-      "W Akademii podstawowej rekrut uczy się przede wszystkim bezpiecznego postępowania przy wypadkach samochodowych (najczęstszy typ ratownictwa technicznego na serwerze FiveM) oraz poznaje wyraźne granice swoich kompetencji (poziom Awareness wg NFPA 1670/2500 — kiedy bezwzględnie wezwać specjalistów od lin, wody, wykopów czy HazMat).",
+      "W Akademii podstawowej rekrut uczy się przede wszystkim bezpiecznego postępowania przy wypadkach samochodowych (najczęstszy typ ratownictwa technicznego na serwerze FiveM) oraz poznaje wyraźne granice swoich kompetencji (poziom Awareness wg NFPA 1670/2500 - kiedy bezwzględnie wezwać specjalistów od lin, wody, wykopów czy HazMat).",
       "Złota reguła cięcia pojazdu: „Nie zaczynaj ciąć drzwi, dopóki wrak nie jest ustabilizowany i odłączony od zasilania (lub sprawdzony pod kątem poduszek powietrznych i baterii EV)!”. Drgający samochód może pogorszyć uraz kręgosłupa pacjenta.",
       "W ćwiczeniach RP kładzie się nacisk na komunikację z poszkodowanym w środku („Usiądź spokojnie, zaraz zakryjemy Cię kocem, będzie głośny dźwięk szkła”) oraz ochronę oczu i dłoni przed odłamkami.",
     ],
@@ -622,7 +622,7 @@ export const CAT16_ARTICLES = [
       { name: "Wybitak do szyb (Window Punch), osłona na ostre krawędzie i twarda płachta (Patient Shield)" },
     ],
     flowchart: {
-      title: "Kolejność działań — Wypadek drogowy (Extrication)",
+      title: "Kolejność działań - Wypadek drogowy (Extrication)",
       nodes: [
         { id: "n1", label: "Zdarzenie drogowe z uwięzionym poszkodowanym", type: "start", yesTo: "n2" },
         { id: "n2", label: "Zabezpiecz ruch (Blocking + kamizelka ANSI) i przygotuj gaśnicę/linię ochronną", type: "process", yesTo: "n3" },
@@ -636,7 +636,7 @@ export const CAT16_ARTICLES = [
     steps: [
       {
         title: "1. „Try Before You Pry”",
-        desc: "Zawsze najpierw spróbuj otworzyć wszystkie cztery drzwi normalną klamką (od wewnątrz lub zewnątrz) — często oszczędza to 10 minut pracy hydrauliką.",
+        desc: "Zawsze najpierw spróbuj otworzyć wszystkie cztery drzwi normalną klamką (od wewnątrz lub zewnątrz) - często oszczędza to 10 minut pracy hydrauliką.",
       },
       {
         title: "2. Stabilizacja i identyfikacja EV",
@@ -644,7 +644,7 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "3. Odsłanianie słupków (Peel & Peek)",
-        desc: "Zanim przetniesz słupek nożycami, oderwij plastikową osłonę i sprawdź, czy nie kryje się tam nabój poduszki powietrznej (Airbag Cylinder) — przecięcie go może spowodować wybuch!",
+        desc: "Zanim przetniesz słupek nożycami, oderwij plastikową osłonę i sprawdź, czy nie kryje się tam nabój poduszki powietrznej (Airbag Cylinder) - przecięcie go może spowodować wybuch!",
       },
       {
         title: "4. Granica kompetencji (Awareness)",
@@ -655,16 +655,16 @@ export const CAT16_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo przy wraku i narzędziach hydraulicznych",
       items: [
-        "Pełne PPE do ratownictwa technicznego (gogle, rękawice techniczne, kask — nie zostawiaj gołej skóry przy szkle).",
+        "Pełne PPE do ratownictwa technicznego (gogle, rękawice techniczne, kask - nie zostawiaj gołej skóry przy szkle).",
         "ZAKAZ stawania bezpośrednio przed niewybuchniętą poduszką powietrzną (kierownica/słupek) bez osłony.",
         "Nie tnij pomarańczowych kabli wysokiego napięcia w pojazdach elektrycznych i hybrydowych!",
       ],
     },
     rpExample: {
-      title: "FiveM RP — „Try Before You Pry” i Peel & Peek na szkoleniu",
+      title: "FiveM RP - „Try Before You Pry” i Peel & Peek na szkoleniu",
       dispatch: "„Ćwiczenie placowe: wrak pojazdu oparty o barierkę, jedna osoba w środku.”",
       radio: [
-        "Recruit: „Stabilizacja klinami zakończona, gaśnica w gotowości. Przed cięciem słupka B ściągam plastikową tapicerkę — sprawdzam obecność kurtyny i naboju poduszki powietrznej. Pacjent osłonięty kocem.”",
+        "Recruit: „Stabilizacja klinami zakończona, gaśnica w gotowości. Przed cięciem słupka B ściągam plastikową tapicerkę - sprawdzam obecność kurtyny i naboju poduszki powietrznej. Pacjent osłonięty kocem.”",
       ],
       narrative: [
         "Zamiast napisać jednym zdaniem `/me wycina drzwi nożycami`, rekrut rozbija akcję na realistyczne kroki: stabilizacja, sprawdzenie klamki, osłona pacjenta, sprawdzenie słupka, cięcie i zabezpieczenie krawędzi.",
@@ -684,7 +684,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-ems-training",
     categoryId: "cat-16",
     code: "16.8",
-    title: "Ratownictwo medyczne — podstawy dla strażaków (First Responder / EMT)",
+    title: "Ratownictwo medyczne - podstawy dla strażaków (First Responder / EMT)",
     shortTitle: "Ratownictwo medyczne",
     badge: "Szkolenie • AHA / NHTSA EMS",
     standardType: "hybrid",
@@ -724,11 +724,11 @@ export const CAT16_ARTICLES = [
     flowchart: {
       title: "Schemat oceny pacjenta (First Responder / ABCDE)",
       nodes: [
-        { id: "n1", label: "Scene Safe + rękawiczki (BSI/PPE) — podejście do pacjenta", type: "start", yesTo: "n2" },
+        { id: "n1", label: "Scene Safe + rękawiczki (BSI/PPE) - podejście do pacjenta", type: "start", yesTo: "n2" },
         { id: "n2", label: "Czy jest masywny krwotok tętniczy?", type: "decision", yesTo: "n3", noTo: "n4" },
         { id: "n3", label: "Natychmiastowy ucisk / staza taktyczna (Stop the Bleed) i zanotuj godzinę!", type: "warning", yesTo: "n4" },
         { id: "n4", label: "Sprawdź reakcję i oddech (max. 10 sek.). Czy oddycha prawidłowo?", type: "decision", yesTo: "n6", noTo: "n5" },
-        { id: "n5", label: "Wezwij EMS/Paramedic, rozpocznij RKO (100–120/min) i użyj AED najszybciej jak się da", type: "warning", yesTo: "n7" },
+        { id: "n5", label: "Wezwij EMS/Paramedic, rozpocznij RKO (100-120/min) i użyj AED najszybciej jak się da", type: "warning", yesTo: "n7" },
         { id: "n6", label: "Dokończ ABCDE (drogi oddechowe, oddech, krążenie, świadomość, urazy/koc)", type: "process", yesTo: "n7" },
         { id: "n7", label: "Przygotuj krótki raport MIST i płynnie przekaż pacjenta załodze Ambulance / Paramedic", type: "end" },
       ],
@@ -736,7 +736,7 @@ export const CAT16_ARTICLES = [
     steps: [
       {
         title: "1. Bezpieczeństwo sceny i rękawiczki (BSI)",
-        desc: "Zawsze najpierw sprawdź otoczenie i załóż rękawiczki nitrylowe — w stresie to najłatwiejszy krok do pominięcia.",
+        desc: "Zawsze najpierw sprawdź otoczenie i załóż rękawiczki nitrylowe - w stresie to najłatwiejszy krok do pominięcia.",
       },
       {
         title: "2. Szybka tamowanie krwotoków (Stop the Bleed)",
@@ -744,7 +744,7 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "3. RKO wysokiej jakości i bezpieczne AED (AHA)",
-        desc: "Głębokość 5–6 cm, tempo 100–120/min, pełna relaksacja klatki piersiowej. Podczas analizy rytmu i wyładowania AED głośna komenda „Wszyscy z dala! / Clear!” oraz wzrokowa kontrola, czy nikt nie dotyka pacjenta.",
+        desc: "Głębokość 5-6 cm, tempo 100-120/min, pełna relaksacja klatki piersiowej. Podczas analizy rytmu i wyładowania AED głośna komenda „Wszyscy z dala! / Clear!” oraz wzrokowa kontrola, czy nikt nie dotyka pacjenta.",
       },
       {
         title: "4. Granica kompetencji (EMT vs Paramedic) i raport MIST",
@@ -761,7 +761,7 @@ export const CAT16_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Egzaminacyjny scenariusz RKO/AED z przekazaniem do Paramedic",
+      title: "FiveM RP - Egzaminacyjny scenariusz RKO/AED z przekazaniem do Paramedic",
       dispatch: "„Ćwiczenie medyczne w Station 18: nieprzytomny cywil na parkingu przed sklepem.”",
       radio: [
         "Recruit: „Dispatch, nieprzytomny mężczyzna, brak oddechu. Zaczynam RKO, zakładam AED, proszę o priorytet dla Ambulance / Paramedic.”",
@@ -786,7 +786,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-command-training",
     categoryId: "cat-16",
     code: "16.9",
-    title: "Dowodzenie — warsztaty IC i ICS dla rekrutów i dowódców",
+    title: "Dowodzenie - warsztaty IC i ICS dla rekrutów i dowódców",
     shortTitle: "Dowodzenie",
     badge: "Szkolenie • ICS-100/200 / RP",
     standardType: "hybrid",
@@ -802,11 +802,11 @@ export const CAT16_ARTICLES = [
       "tablica",
     ],
     summary:
-      "Szkolenie podstawowe z amerykańskiego systemu dowodzenia (ICS/NIMS): pierwszy meldunek Size-Up, nazywanie incydentu, zarządzanie maksymalnie 5–7 jednostkami (Span of Control), wyznaczanie Safety Officer oraz płynne przekazywanie dowodzenia (Transfer of Command).",
+      "Szkolenie podstawowe z amerykańskiego systemu dowodzenia (ICS/NIMS): pierwszy meldunek Size-Up, nazywanie incydentu, zarządzanie maksymalnie 5-7 jednostkami (Span of Control), wyznaczanie Safety Officer oraz płynne przekazywanie dowodzenia (Transfer of Command).",
     photoId: "command_post",
     basicInfo: [
       "Nawet młody strażak musi znać podstawy dowodzenia, ponieważ bardzo często pierwszy przyjeżdżający wóz (First-Due Engine) obejmuje chwilowe dowodzenie (Initial Command), zanim dotrze Battalion Chief.",
-      "Podstawowa zasada ICS (FEMA NIMS) to „Span of Control” — jeden dowódca powinien bezpośrednio nadzorować optymalnie 3 do 7 osób lub zespołów (cel: 5). Gdy zdarzenie rośnie, dzieli się je na proste funkcje lub grupy (Operations, Safety, Medical/Triage, Staging).",
+      "Podstawowa zasada ICS (FEMA NIMS) to „Span of Control” - jeden dowódca powinien bezpośrednio nadzorować optymalnie 3 do 7 osób lub zespołów (cel: 5). Gdy zdarzenie rośnie, dzieli się je na proste funkcje lub grupy (Operations, Safety, Medical/Triage, Staging).",
       "Dobry IC NIE chwyta za pierwszą prądownicę, gdy na miejscu działają już inne jednostki. Jego zadaniem jest patrzeć z dystansu (Big Picture), pilnować czasu i bezpieczeństwa ludzi, wzywać wsparcie z wyprzedzeniem i reagować na zmiany.",
     ],
     purpose:
@@ -823,10 +823,10 @@ export const CAT16_ARTICLES = [
     flowchart: {
       title: "Schemat pierwszych decyzji Incident Commandera (IC)",
       nodes: [
-        { id: "n1", label: "First-Due przyjazd — szybki Size-Up (budynek, dym/ogień, ofiary, ryzyko)", type: "start", yesTo: "n2" },
+        { id: "n1", label: "First-Due przyjazd - szybki Size-Up (budynek, dym/ogień, ofiary, ryzyko)", type: "start", yesTo: "n2" },
         { id: "n2", label: "Nazwij dowodzenie (np. „Grove Command”) i wybierz tryb: Atak vs Obrona", type: "process", yesTo: "n3" },
-        { id: "n3", label: "Wykonaj obchód 360° (jeśli bezpieczne) — sprawdź zagrożenia na stronie Charlie!", type: "process", yesTo: "n4" },
-        { id: "n4", label: "Przypisz jasne zadania przybywającym jednostkom (nie przekraczaj 5–7 grup)", type: "process", yesTo: "n5" },
+        { id: "n3", label: "Wykonaj obchód 360° (jeśli bezpieczne) - sprawdź zagrożenia na stronie Charlie!", type: "process", yesTo: "n4" },
+        { id: "n4", label: "Przypisz jasne zadania przybywającym jednostkom (nie przekraczaj 5-7 grup)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Czy na miejsce przybył wyższy dowódca (Battalion Chief)?", type: "decision", yesTo: "n6", noTo: "n7" },
         { id: "n6", label: "Wykonaj briefing CAN i przekaż dowodzenie (Transfer of Command) w radiu", type: "process", yesTo: "n7" },
         { id: "n7", label: "Regularnie kontroluj bezpieczeństwo, wodę, powietrze (PAR) i postępy do „Under Control”", type: "end" },
@@ -835,7 +835,7 @@ export const CAT16_ARTICLES = [
     steps: [
       {
         title: "1. Pierwszy raport z przyjazdu (Radio Size-Up)",
-        desc: "Rekrut ćwiczy prosty szablon: (1) lokalizacja i status, (2) co widać (rodzaj obiektu, kolor/siła dymu), (3) tryb działania (Offensive — ratowanie/atak vs Defensive — z zewnątrz), (4) przejęcie dowodzenia (np. „Alta Command”), (5) natychmiastowe potrzeby.",
+        desc: "Rekrut ćwiczy prosty szablon: (1) lokalizacja i status, (2) co widać (rodzaj obiektu, kolor/siła dymu), (3) tryb działania (Offensive - ratowanie/atak vs Defensive - z zewnątrz), (4) przejęcie dowodzenia (np. „Alta Command”), (5) natychmiastowe potrzeby.",
       },
       {
         title: "2. Wybór strategii (Offensive vs Defensive)",
@@ -843,7 +843,7 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "3. Ćwiczenie „Hands-Off Command”",
-        desc: "Instruktor pilnuje, aby w ćwiczeniu IC został przy samochodzie z notatnikiem i nie uciekał z siekierą w stronę dymu — dowódca w środku budynku traci orientację na całość akcji!",
+        desc: "Instruktor pilnuje, aby w ćwiczeniu IC został przy samochodzie z notatnikiem i nie uciekał z siekierą w stronę dymu - dowódca w środku budynku traci orientację na całość akcji!",
       },
     ],
     safety: {
@@ -851,15 +851,15 @@ export const CAT16_ARTICLES = [
       title: "Zasady zdrowego dowodzenia w Station 18",
       items: [
         "Jeden incydent = jeden jasny IC (lub jedno Unified Command).",
-        "Transfer of Command następuje ZAWSZE jawnie przez radio — nigdy „po cichu”.",
+        "Transfer of Command następuje ZAWSZE jawnie przez radio - nigdy „po cichu”.",
         "Na każdym większym pożarze lub zdarzeniu technicznym wyznacz osobnego Safety Officer.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Ćwiczenie „Stołowy IC” (Tabletop Drill)",
+      title: "FiveM RP - Ćwiczenie „Stołowy IC” (Tabletop Drill)",
       dispatch: "„Symulacja: pożar restauracji w Vespucci, ogień w kuchni wychodzi na dach.”",
       radio: [
-        "Candidate IC: „Vespucci Command ustanowione przy rogu Alpha/Bravo. Engine 18 wchodzi z linią przez front na kuchnię, Truck 18 idzie sprawdzić dach pod kątem wentylacji — najpierw oceńcie nośność! Proszę o LSPD do zamknięcia ulicy i drugą karetkę na Staging.”",
+        "Candidate IC: „Vespucci Command ustanowione przy rogu Alpha/Bravo. Engine 18 wchodzi z linią przez front na kuchnię, Truck 18 idzie sprawdzić dach pod kątem wentylacji - najpierw oceńcie nośność! Proszę o LSPD do zamknięcia ulicy i drugą karetkę na Staging.”",
       ],
       narrative: [
         "Instruktor w trakcie ćwiczenia wrzuca niespodzianki („hydrant nie działa!”, „zaczęła się walić ściana od tyłu!”) i ocenia, czy kandydat spokojnie zmienia strategię z ofensywnej na defensywną i zarządza PAR.",
@@ -879,7 +879,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-safety-training",
     categoryId: "cat-16",
     code: "16.10",
-    title: "Bezpieczeństwo — BHP i prewencja wypadków (Safety Training)",
+    title: "Bezpieczeństwo - BHP i prewencja wypadków (Safety Training)",
     shortTitle: "Bezpieczeństwo",
     badge: "Szkolenie • NFPA 1500 / NIOSH",
     standardType: "real",
@@ -898,7 +898,7 @@ export const CAT16_ARTICLES = [
       "Moduł edukacyjny o bezpieczeństwie fizycznym, chemicznym i psychicznym strażaka, oparty na normie NFPA 1500 i raportach NIOSH. Wyjaśnia profil ryzyka w straży pożarnej, prawo każdego ratownika do przerwania niebezpiecznej akcji (Stop Work Authority), dekontaminację po pożarze oraz wsparcie po traumatycznych zdarzeniach.",
     photoId: "equipment_inspection",
     basicInfo: [
-      "Najczęstszymi przyczynami śmierci strażaków w USA (wg USFA i NIOSH) wcale nie są tylko płomienie — to przede wszystkim nagłe zdarzenia sercowe i przeciążenia, wypadki drogowe/potrącenia w drodze i na autostradzie, zawalenia konstrukcji oraz choroby zawodowe (nowotwory wywołane toksynami dymu).",
+      "Najczęstszymi przyczynami śmierci strażaków w USA (wg USFA i NIOSH) wcale nie są tylko płomienie - to przede wszystkim nagłe zdarzenia sercowe i przeciążenia, wypadki drogowe/potrącenia w drodze i na autostradzie, zawalenia konstrukcji oraz choroby zawodowe (nowotwory wywołane toksynami dymu).",
       "Standard NFPA 1500 wprowadza jasny profil ryzyka (Risk Management Profile): ryzykuj życie ratownika TYLKO tam, gdzie istnieje realna szansa uratowania czyjegoś życia. Gdy nie ma szans na uratowanie ludzi, akcję prowadzimy ostrożnie z zewnątrz (Defensive).",
       "W Station 18 obowiązuje zasada Stop Work Authority: nawet najmłodszy Probationary Firefighter ma obowiązek i prawo głośno zgłosić zagrożenie, które przeoczył dowódca (np. pękający mur, zerwany kabel pod napięciem, nadjeżdżający TIR).",
     ],
@@ -911,28 +911,28 @@ export const CAT16_ARTICLES = [
     equipment: [
       { name: "Kamizelki odblaskowe ANSI, pełne PPE/SCBA i chusteczki do wstępnej dekontaminacji" },
       { name: "Księga / formularz Near Miss do analizy zagrożeń bez karania zgłaszającego" },
-      { name: "Zestaw nawodnienia i chłodzenia (Rehab Cooler — woda, elektrolity)" },
+      { name: "Zestaw nawodnienia i chłodzenia (Rehab Cooler - woda, elektrolity)" },
     ],
     flowchart: {
       title: "Model zarządzania ryzykiem (NFPA 1500)",
       nodes: [
         { id: "n1", label: "Planowany manewr podczas akcji lub ćwiczeń", type: "start", yesTo: "n2" },
         { id: "n2", label: "Czy istnieje potwierdzona szansa na uratowanie życia ludzkiego?", type: "decision", yesTo: "n3", noTo: "n4" },
-        { id: "n3", label: "Można podjąć skalkulowane ryzyko — wyłącznie z pełnym PPE, SCBA, 2-In/2-Out i RIT", type: "process", yesTo: "n6" },
+        { id: "n3", label: "Można podjąć skalkulowane ryzyko - wyłącznie z pełnym PPE, SCBA, 2-In/2-Out i RIT", type: "process", yesTo: "n6" },
         { id: "n4", label: "Czy to ochrona ważnego mienia w bezpiecznych warunkach?", type: "decision", yesTo: "n5", noTo: "n7" },
         { id: "n5", label: "Działaj ostrożnie z ograniczonym ryzykiem (kontrola konstrukcji i dróg odwrotu)", type: "process", yesTo: "n6" },
-        { id: "n7", label: "Strategia DEFENSIVE (z zewnątrz) — zero ryzykowania życia za puste/spalone ściany!", type: "warning", yesTo: "n6" },
+        { id: "n7", label: "Strategia DEFENSIVE (z zewnątrz) - zero ryzykowania życia za puste/spalone ściany!", type: "warning", yesTo: "n6" },
         { id: "n6", label: "Po akcji: Gross Decon, nawodnienie (Rehab) i ewentualny raport Near Miss", type: "end" },
       ],
     },
     steps: [
       {
         title: "1. Bezpieczeństwo w drodze do zdarzenia",
-        desc: "Zawsze zapinaj pasy w wozie, nie przekraczaj bezpiecznej prędkości na mokrej drodze i zatrzymaj się na chwilę przed czerwonym światłem (Intersection Clearing) — wóz na sygnale nie jest nieśmiertelny.",
+        desc: "Zawsze zapinaj pasy w wozie, nie przekraczaj bezpiecznej prędkości na mokrej drodze i zatrzymaj się na chwilę przed czerwonym światłem (Intersection Clearing) - wóz na sygnale nie jest nieśmiertelny.",
       },
       {
         title: "2. Stop Work Authority (Zatrzymaj zagrożenie)",
-        desc: "Jeśli widzisz linię elektryczną na metalowym płocie, pochyloną ścianę albo brak asekuracji — krzycz „STOP! SAFETY HAZARD!”. Nie czekaj z uprzejmości, aż skończy mówić przełożony.",
+        desc: "Jeśli widzisz linię elektryczną na metalowym płocie, pochyloną ścianę albo brak asekuracji - krzycz „STOP! SAFETY HAZARD!”. Nie czekaj z uprzejmości, aż skończy mówić przełożony.",
       },
       {
         title: "3. Higiena po pożarze (Cancer Prevention)",
@@ -940,7 +940,7 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "4. Rehab i higiena psychiczna",
-        desc: "Pij wodę, wymieniaj zmęczone roty po 1–2 butlach SCBA. Po traumatycznym zdarzeniu (np. śmierć dziecka) rozmowa w zespole i wsparcie psychologiczne (Peer Support) to oznaka siły, nie słabości.",
+        desc: "Pij wodę, wymieniaj zmęczone roty po 1-2 butlach SCBA. Po traumatycznym zdarzeniu (np. śmierć dziecka) rozmowa w zespole i wsparcie psychologiczne (Peer Support) to oznaka siły, nie słabości.",
       },
     ],
     safety: {
@@ -954,20 +954,20 @@ export const CAT16_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Zgłoszenie zagrożenia przez najmłodszego rekruta (Stop Work Authority)",
+      title: "FiveM RP - Zgłoszenie zagrożenia przez najmłodszego rekruta (Stop Work Authority)",
       dispatch: "„Ćwiczenie / akcja: nocny pożar opuszczonej stodoły.”",
       radio: [
-        "Probie: „STOP, Captain! Na dachu od strony Bravo zerwana linia energetyczna leży na blaszanym płocie — iskrzy!”",
+        "Probie: „STOP, Captain! Na dachu od strony Bravo zerwana linia energetyczna leży na blaszanym płocie - iskrzy!”",
         "Captain: „Dobre oko, Probie! Wstrzymujemy podejście od Bravo, wyznaczamy strefę wykluczenia i czekamy na odłączenie prądu przez energetyków.”",
       ],
       narrative: [
         "Przełożony dziękuje rekrutowi za głośne zatrzymanie akcji, zamiast karcić go za przerwanie polecenia. To buduje zdrową kulturę bezpieczeństwa.",
       ],
       rpNote:
-        "W FiveM RP również warto dbać o bezpieczeństwo jazdy do zdarzenia (nie taranowanie cywilów na każdym zakręcie) — to ogromnie podnosi poziom całego serwera.",
+        "W FiveM RP również warto dbać o bezpieczeństwo jazdy do zdarzenia (nie taranowanie cywilów na każdym zakręcie) - to ogromnie podnosi poziom całego serwera.",
     },
     commonMistakes: [
-      "„Syndrom bohatera” — wchodzenie w zawalający się pusty budynek, by wyglądać odważnie.",
+      "„Syndrom bohatera” - wchodzenie w zawalający się pusty budynek, by wyglądać odważnie.",
       "Pędzenie wozem gaśniczym na pełnym gazie bez zwalniania na skrzyżowaniach.",
       "Karanie lub wyśmiewanie rekruta za zgłoszenie potencjalnego zagrożenia.",
     ],
@@ -978,7 +978,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-theory-exams",
     categoryId: "cat-16",
     code: "16.11",
-    title: "Egzaminy teoretyczne — struktura i przykładowe pytania",
+    title: "Egzaminy teoretyczne - struktura i przykładowe pytania",
     shortTitle: "Egzaminy teoretyczne",
     badge: "Weryfikacja • Akademia RP",
     standardType: "rp",
@@ -996,8 +996,8 @@ export const CAT16_ARTICLES = [
       "Wytyczne do przeprowadzania krótkich, rzeczowych egzaminów teoretycznych w Akademii SAFD Station 18. Zamiast „pułapek na pamięć” test sprawdza rozumienie kluczowych procedur bezpieczeństwa, łączności, ICS, pożarnictwa, EMS i współpracy ze służbami.",
     photoId: "fire_crew_briefing",
     basicInfo: [
-      "Egzamin teoretyczny w FiveM RP nie powinien przypominać suchego testu na prawo jazdy z podchwytliwymi przecinkami. Powinien trwać 15–25 minut (np. 20–25 pytań jednokrotnego wyboru lub 10–15 pytań sytuacyjnych zadawanych ustnie) i sprawdzać rzeczy, które realnie decydują o jakości i bezpieczeństwie gry.",
-      "Proponowany próg zaliczenia dla Station 18: 80% punktów ogólnych ORAZ 100% poprawności w pytaniach krytycznych dla życia (tzw. Red Line Questions — np. „czy wchodzisz do studzienki bez SCBA i pomiaru?”, „co robisz przy komunikacie MAYDAY?”).",
+      "Egzamin teoretyczny w FiveM RP nie powinien przypominać suchego testu na prawo jazdy z podchwytliwymi przecinkami. Powinien trwać 15-25 minut (np. 20-25 pytań jednokrotnego wyboru lub 10-15 pytań sytuacyjnych zadawanych ustnie) i sprawdzać rzeczy, które realnie decydują o jakości i bezpieczeństwie gry.",
+      "Proponowany próg zaliczenia dla Station 18: 80% punktów ogólnych ORAZ 100% poprawności w pytaniach krytycznych dla życia (tzw. Red Line Questions - np. „czy wchodzisz do studzienki bez SCBA i pomiaru?”, „co robisz przy komunikacie MAYDAY?”).",
       "Jeśli kandydat nie osiągnie progu, otrzymuje jasną informację zwrotną o brakujących tematach i może podejść do poprawki po krótkim powtórzeniu z instruktorem (FTO).",
     ],
     purpose:
@@ -1011,12 +1011,12 @@ export const CAT16_ARTICLES = [
       { name: "Karta klucza odpowiedzi z wyraźnie oznaczonymi pytaniami krytycznymi (Red Line)" },
     ],
     table: {
-      caption: "Proponowany rozkład pytań egzaminu teoretycznego (25 pytań — 20 min)",
+      caption: "Proponowany rozkład pytań egzaminu teoretycznego (25 pytań - 20 min)",
       headers: ["Obszar wiedzy", "Liczba pytań", "Przykładowe zagadnienie", "Pytanie Red Line?"],
       rows: [
         ["BHP, PPE i SCBA", "5", "Kiedy nie wolno zdejmować maski SCBA? (Overhaul!)", "Tak"],
         ["Łączność radiowa i ICS", "5", "Co oznacza skrót LUNAR i CAN? Zasada Plain Text", "Tak (MAYDAY)"],
-        ["Pożarnictwo podstawowe", "5", "Oznaki Backdraft/Flashover, nazewnictwo stron Alpha–Delta", "Tak (Flow Path)"],
+        ["Pożarnictwo podstawowe", "5", "Oznaki Backdraft/Flashover, nazewnictwo stron Alpha-Delta", "Tak (Flow Path)"],
         ["Ratownictwo techniczne i Spec.", "4", "Kolejność przy wypadku; „Reach, Throw, Row, Go”; Confined Space", "Tak (zakaz wejścia)"],
         ["Podstawy EMS", "3", "Granica EMT vs Paramedic, RKO/AED i raport MIST", "Tak (bezpieczeństwo AED)"],
         ["Współpraca ze służbami", "3", "Kiedy SAFD wchodzi na zdarzenie z bronią palną? („Scene Secure”)", "Tak"],
@@ -1025,12 +1025,12 @@ export const CAT16_ARTICLES = [
     flowchart: {
       title: "Przebieg egzaminu teoretycznego i poprawki",
       nodes: [
-        { id: "n1", label: "Kandydat ukończył moduły 1–6 Akademii", type: "start", yesTo: "n2" },
+        { id: "n1", label: "Kandydat ukończył moduły 1-6 Akademii", type: "start", yesTo: "n2" },
         { id: "n2", label: "Rozpoczęcie testu (bez pomocy notatek, jasny limit czasu)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Sprawdzenie wyniku: min. 80% punktów oraz zaliczone pytania Red Line?", type: "decision", yesTo: "n6", noTo: "n4" },
         { id: "n4", label: "Omówienie błędów z FTO + krótka powtórka tematów (Remediation)", type: "warning", yesTo: "n5" },
         { id: "n5", label: "Drugie podejście (inne pytania z tej samej puli po min. 24h)", type: "process", yesTo: "n3" },
-        { id: "n6", label: "Zaliczenie teorii — dopuszczenie do egzaminu praktycznego (16.12)", type: "end" },
+        { id: "n6", label: "Zaliczenie teorii - dopuszczenie do egzaminu praktycznego (16.12)", type: "end" },
       ],
     },
     steps: [
@@ -1040,23 +1040,23 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "2. Nacisk na sytuacje praktyczne",
-        desc: "Zamiast pytać „z którego roku pochodzi norma X?”, zapytaj: „Jesteś przed drzwiami, z których bucha pulsujący ciemnożółty dym — co robisz i co zgłaszasz?”.",
+        desc: "Zamiast pytać „z którego roku pochodzi norma X?”, zapytaj: „Jesteś przed drzwiami, z których bucha pulsujący ciemnożółty dym - co robisz i co zgłaszasz?”.",
       },
       {
         title: "3. Omówienie każdej pomyłki",
-        desc: "Niezależnie od wyniku zawsze przejdź razem po błędnych odpowiedziach — egzamin to także moment nauki.",
+        desc: "Niezależnie od wyniku zawsze przejdź razem po błędnych odpowiedziach - egzamin to także moment nauki.",
       },
     ],
     safety: {
       level: "info",
       title: "Uczciwość i celowość egzaminu",
       items: [
-        "Nie wymagaj uczenia się na pamięć numerów wszystkich norm NFPA — wymagaj zrozumienia zasad bezpieczeństwa i działania.",
-        "Nie dawaj gotowych odpowiedzi przed testem — to obniża wartość odznaki i szkodzi bezpieczeństwu zespołu RP.",
+        "Nie wymagaj uczenia się na pamięć numerów wszystkich norm NFPA - wymagaj zrozumienia zasad bezpieczeństwa i działania.",
+        "Nie dawaj gotowych odpowiedzi przed testem - to obniża wartość odznaki i szkodzi bezpieczeństwu zespołu RP.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Przykładowe pytanie sytuacyjne podczas egzaminu ustnego",
+      title: "FiveM RP - Przykładowe pytanie sytuacyjne podczas egzaminu ustnego",
       dispatch: "„Rozmowa egzaminacyjna w sali szkoleniowej Station 18.”",
       radio: [
         "Instruktor: „Pytanie Red Line: przyjeżdżasz jako pierwszy do studzienki kanalizacyjnej. W środku leży nieprzytomny robotnik, kolega krzyczy żebyś wskoczył. Co robisz?”",
@@ -1066,7 +1066,7 @@ export const CAT16_ARTICLES = [
         "Proste pytanie sytuacyjne natychmiast weryfikuje, czy kandydat faktycznie zrozumiał sens szkolenia, a nie tylko przeklikał stronę.",
       ],
       rpNote:
-        "Ustna forma egzaminu (np. 10–15 pytań w 15 minut) świetnie sprawdza się na serwerach FiveM, bo eliminuje bezmyślne kopiowanie z przeglądarki.",
+        "Ustna forma egzaminu (np. 10-15 pytań w 15 minut) świetnie sprawdza się na serwerach FiveM, bo eliminuje bezmyślne kopiowanie z przeglądarki.",
     },
     commonMistakes: [
       "Testowanie wiedzy z mało ważnych liczb lub historii zamiast realnych zachowań na akcji.",
@@ -1080,7 +1080,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-practical-exams",
     categoryId: "cat-16",
     code: "16.12",
-    title: "Egzaminy praktyczne — tor zadań i kryteria zaliczenia",
+    title: "Egzaminy praktyczne - tor zadań i kryteria zaliczenia",
     shortTitle: "Egzaminy praktyczne",
     badge: "Weryfikacja • Hands-On RP",
     standardType: "rp",
@@ -1096,12 +1096,12 @@ export const CAT16_ARTICLES = [
       "zaliczenie",
     ],
     summary:
-      "Standaryzowany opis egzaminu praktycznego w Akademii SAFD Station 18, podzielonego na 4–5 krótkich stacji operacyjnych (PPE/SCBA, łączność/Size-Up, pożar/atak, wypadek drogowy, pierwsza pomoc EMS). Pozwala sprawiedliwie ocenić nawyki gracza w działaniu pod umiarkowanym stresem.",
+      "Standaryzowany opis egzaminu praktycznego w Akademii SAFD Station 18, podzielonego na 4-5 krótkich stacji operacyjnych (PPE/SCBA, łączność/Size-Up, pożar/atak, wypadek drogowy, pierwsza pomoc EMS). Pozwala sprawiedliwie ocenić nawyki gracza w działaniu pod umiarkowanym stresem.",
     photoId: "fire_academy_training",
     basicInfo: [
-      "Teoria pokazuje, co kandydat wie — egzamin praktyczny pokazuje, co naprawdę zrobi, gdy zadzwoni alarm i trzeba działać z radiem, kolegą z roty i nieoczekiwaną zmianą sytuacji.",
-      "Rekomendowany model Station 18 to cztery główne stacje po 5–10 minut: (1) Stacja PPE/SCBA i Buddy Check, (2) Stacja Łączności i Size-Up (w tym krótki MAYDAY), (3) Stacja Taktyki (pożar z kontrolą drzwi albo wypadek drogowy z „Try Before You Pry”), oraz (4) Stacja Medyczna (ABCDE + RKO/AED + MIST).",
-      "Każdą stację ocenia instruktor przy użyciu jednolitej checklisty (16.14). Oceniana jest przede wszystkim metoda, bezpieczeństwo, komunikacja i realizm RP — a nie bezmyślny pośpiech czy klikanie skryptów.",
+      "Teoria pokazuje, co kandydat wie - egzamin praktyczny pokazuje, co naprawdę zrobi, gdy zadzwoni alarm i trzeba działać z radiem, kolegą z roty i nieoczekiwaną zmianą sytuacji.",
+      "Rekomendowany model Station 18 to cztery główne stacje po 5-10 minut: (1) Stacja PPE/SCBA i Buddy Check, (2) Stacja Łączności i Size-Up (w tym krótki MAYDAY), (3) Stacja Taktyki (pożar z kontrolą drzwi albo wypadek drogowy z „Try Before You Pry”), oraz (4) Stacja Medyczna (ABCDE + RKO/AED + MIST).",
+      "Każdą stację ocenia instruktor przy użyciu jednolitej checklisty (16.14). Oceniana jest przede wszystkim metoda, bezpieczeństwo, komunikacja i realizm RP - a nie bezmyślny pośpiech czy klikanie skryptów.",
     ],
     purpose:
       "Obiektywne potwierdzenie gotowości operacyjnej rekruta do bezpiecznego udziału w realnych wyjazdach na służbie.",
@@ -1128,7 +1128,7 @@ export const CAT16_ARTICLES = [
     steps: [
       {
         title: "1. Przygotowanie pozoracji i roli instruktora",
-        desc: "Instruktor nie podpowiada podczas stacji — jedynie opisuje warunki środowiska przez /do (np. „czarny dym rośnie”, „auto buja się na zawieszeniu”, „AED mówi: zalecane wyładowanie”).",
+        desc: "Instruktor nie podpowiada podczas stacji - jedynie opisuje warunki środowiska przez /do (np. „czarny dym rośnie”, „auto buja się na zawieszeniu”, „AED mówi: zalecane wyładowanie”).",
       },
       {
         title: "2. Obserwacja kryteriów bezpieczeństwa (Go / No-Go)",
@@ -1145,11 +1145,11 @@ export const CAT16_ARTICLES = [
       items: [
         "W przypadku realnego wyjazdu alarmowego (lub błędu gry) egzamin zatrzymuje się bezpiecznym hasłem „PAUSE RP”.",
         "Instruktorzy oceniają wszystkich kandydatów tymi samymi kryteriami bez faworyzowania.",
-        "Nie wymagaj perfekcji w pierwszej minucie — szukaj bezpiecznego myślenia, opanowania i znajomości procedur.",
+        "Nie wymagaj perfekcji w pierwszej minucie - szukaj bezpiecznego myślenia, opanowania i znajomości procedur.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wrzutka trudności na Stacji 3 (Wypadek drogowy)",
+      title: "FiveM RP - Wrzutka trudności na Stacji 3 (Wypadek drogowy)",
       dispatch: "„Symulacja: samochód osobowy uderzył w drzewo, kierowca przytomny, skarży się na ból szyi.”",
       radio: [
         "Instruktor (/do): „Podczas podchodzenia słyszysz syczenie i czujesz zapach paliwa pod maską.”",
@@ -1162,7 +1162,7 @@ export const CAT16_ARTICLES = [
         "Najlepsze egzaminy praktyczne to takie, po których kandydat mówi „to było trudne, ale mega fajne i dużo mnie nauczyło!”.",
     },
     commonMistakes: [
-      "Brak ustalonej checklisty — subiektywna ocena „na oko” po sympatii do gracza.",
+      "Brak ustalonej checklisty - subiektywna ocena „na oko” po sympatii do gracza.",
       "Wrzucanie 10 katastrof jednocześnie na jednego rekruta bez jasnej roli.",
       "Brak debriefingu i wyjaśnienia, co było błędem.",
     ],
@@ -1189,11 +1189,11 @@ export const CAT16_ARTICLES = [
       "SAR",
     ],
     summary:
-      "Gotowy bank krótkich, powtarzalnych scenariuszy treningowych (20–40 minut) do przeprowadzania na dyżurach i w Akademii SAFD Station 18. Zawiera scenariusze podstawowe, zaawansowane oraz tzw. „Quick Drills” idealne na spokojniejsze godziny na serwerze.",
+      "Gotowy bank krótkich, powtarzalnych scenariuszy treningowych (20-40 minut) do przeprowadzania na dyżurach i w Akademii SAFD Station 18. Zawiera scenariusze podstawowe, zaawansowane oraz tzw. „Quick Drills” idealne na spokojniejsze godziny na serwerze.",
     photoId: "fire_academy_training",
     basicInfo: [
-      "Dobra jednostka nie czeka z nauką na wielki pożar — ćwiczy krótkie scenki w spokojnych momentach zmiany. Regularne 20-minutowe „Company Drills” utrzymują zgranie załogi, sprawdzają radio i budują pewność siebie u rekrutów.",
-      "Wszystkie poniższe scenariusze zostały zaprojektowane tak, aby nie wymagały tłumów pozorowanych graczy — wystarczą 2–5 osób i odrobina narracji instruktora na /do.",
+      "Dobra jednostka nie czeka z nauką na wielki pożar - ćwiczy krótkie scenki w spokojnych momentach zmiany. Regularne 20-minutowe „Company Drills” utrzymują zgranie załogi, sprawdzają radio i budują pewność siebie u rekrutów.",
+      "Wszystkie poniższe scenariusze zostały zaprojektowane tak, aby nie wymagały tłumów pozorowanych graczy - wystarczą 2-5 osób i odrobina narracji instruktora na /do.",
       "Każde ćwiczenie kończy się 5-minutowym Hot Wash (3 pytania: Co poszło dobrze? Co poszło źle lub wymaga poprawy? Co zmieniamy następnym razem?).",
     ],
     purpose:
@@ -1208,15 +1208,15 @@ export const CAT16_ARTICLES = [
       { name: "Krótka karta celów szkoleniowych + notatnik do Hot Wash" },
     ],
     table: {
-      caption: "Gotowa biblioteka ćwiczeń (Training Drills) — Station 18",
+      caption: "Gotowa biblioteka ćwiczeń (Training Drills) - Station 18",
       headers: ["Nazwa drillu", "Czas", "Min. osób", "Główny cel szkoleniowy"],
       rows: [
-        ["D1: Fast Turnout & Size-Up", "15 min", "2–4", "Szybkie wyjście, role na wozie i 15-sekundowy meldunek On Scene"],
-        ["D2: Smoke & Backdraft Check", "20 min", "2–4", "Ocena 4 cech dymu, Door Control, zakaz tworzenia Flow Path"],
-        ["D3: Single-Vehicle Extrication", "30 min", "3–5", "Blocking, stabilizacja klinami, Try Before You Pry, Peel & Peek"],
-        ["D4: MAYDAY / RIT Drill", "25 min", "3–5", "Meldunek LUNAR, cisza radiowa, wysłanie RIT i PAR"],
-        ["D5: Awareness Stop-Check", "15 min", "2–4", "Studzienka / HazMat / kabel — odmowa wejścia i wezwanie specjalistów"],
-        ["D6: Mass Casualty Mini-Triage", "25 min", "3–6", "Ogłoszenie MCI, wyprowadzenie Zielonych i segregacja START (6 pozoracji)"],
+        ["D1: Fast Turnout & Size-Up", "15 min", "2-4", "Szybkie wyjście, role na wozie i 15-sekundowy meldunek On Scene"],
+        ["D2: Smoke & Backdraft Check", "20 min", "2-4", "Ocena 4 cech dymu, Door Control, zakaz tworzenia Flow Path"],
+        ["D3: Single-Vehicle Extrication", "30 min", "3-5", "Blocking, stabilizacja klinami, Try Before You Pry, Peel & Peek"],
+        ["D4: MAYDAY / RIT Drill", "25 min", "3-5", "Meldunek LUNAR, cisza radiowa, wysłanie RIT i PAR"],
+        ["D5: Awareness Stop-Check", "15 min", "2-4", "Studzienka / HazMat / kabel - odmowa wejścia i wezwanie specjalistów"],
+        ["D6: Mass Casualty Mini-Triage", "25 min", "3-6", "Ogłoszenie MCI, wyprowadzenie Zielonych i segregacja START (6 pozoracji)"],
       ],
     },
     flowchart: {
@@ -1224,7 +1224,7 @@ export const CAT16_ARTICLES = [
       nodes: [
         { id: "n1", label: "Wybierz 1 konkretny cel (np. „Door Control” lub „Meldunek LUNAR”)", type: "start", yesTo: "n2" },
         { id: "n2", label: "5 min odprawy: zasady bezpieczeństwa, kanał radiowy i rola każdego", type: "process", yesTo: "n3" },
-        { id: "n3", label: "15–25 min realnego wykonania scenariusza (z 1–2 utrudnieniami /do)", type: "process", yesTo: "n4" },
+        { id: "n3", label: "15-25 min realnego wykonania scenariusza (z 1-2 utrudnieniami /do)", type: "process", yesTo: "n4" },
         { id: "n4", label: "5 min Hot Wash: Co dobrze? Co do poprawy? Jeden wniosek do służby", type: "process", yesTo: "n5" },
         { id: "n5", label: "Posprzątaj sprzęt, uzupełnij butle/gaśnice i zgłoś pełną gotowość jednostki", type: "end" },
       ],
@@ -1253,8 +1253,8 @@ export const CAT16_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — 20-minutowe ćwiczenie „D5: Awareness Stop-Check”",
-      dispatch: "„TRAINING — symulacja wycieku nieznanej cieczy z przewróconej beczki na parkingu remizy.”",
+      title: "FiveM RP - 20-minutowe ćwiczenie „D5: Awareness Stop-Check”",
+      dispatch: "„TRAINING - symulacja wycieku nieznanej cieczy z przewróconej beczki na parkingu remizy.”",
       radio: [
         "Instructor: „TRAINING, TRAINING: widzisz beczkę z pomarańczowym rombem, kierowca kaszle obok. Co robi Engine 18?”",
         "Crew: „TRAINING: zatrzymujemy się pod wiatr 100 m przed miejscem! Zakładamy lornetkę/zoom, nie dotykamy beczki, wzywamy HazMat i izolujemy teren.”",
@@ -1294,11 +1294,11 @@ export const CAT16_ARTICLES = [
       "akademia",
     ],
     summary:
-      "Kompletny zestaw list kontrolnych dla instruktorów i Field Training Officers (FTO) w SAFD Station 18. Gwarantuje, że każdy rekrut przejdzie dokładnie te same kluczowe punkty kontrolne — bez pomijania zasad bezpieczeństwa czy zapominania o ważnych krokach.",
+      "Kompletny zestaw list kontrolnych dla instruktorów i Field Training Officers (FTO) w SAFD Station 18. Gwarantuje, że każdy rekrut przejdzie dokładnie te same kluczowe punkty kontrolne - bez pomijania zasad bezpieczeństwa czy zapominania o ważnych krokach.",
     photoId: "equipment_inspection",
     basicInfo: [
-      "Checklisty usuwają czynnik „wydawało mi się, że to omawialiśmy”. Instruktor zaznacza pozycje w trakcie szkolenia i egzaminu w prostej skali: Zaliczone (P — Pass), Wymaga Poprawy (NI — Needs Improvement) lub Niezaliczone (F — Fail / Go-No-Go).",
-      "Każda checklista jest krótka i praktyczna — skupia się wyłącznie na obserwowalnych zachowaniach (np. „założył rękawiczki nitrylowe”, „wykonał Buddy Check”, „zgłosił kierunek wiatru”), a nie na ogólnych wrażeniach typu „fajnie gra”.",
+      "Checklisty usuwają czynnik „wydawało mi się, że to omawialiśmy”. Instruktor zaznacza pozycje w trakcie szkolenia i egzaminu w prostej skali: Zaliczone (P - Pass), Wymaga Poprawy (NI - Needs Improvement) lub Niezaliczone (F - Fail / Go-No-Go).",
+      "Każda checklista jest krótka i praktyczna - skupia się wyłącznie na obserwowalnych zachowaniach (np. „założył rękawiczki nitrylowe”, „wykonał Buddy Check”, „zgłosił kierunek wiatru”), a nie na ogólnych wrażeniach typu „fajnie gra”.",
       "W Station 18 każdy FTO podpisuje checklistę kandydata (lub zapisuje w panelu/dokumencie frakcji), aby przełożony mógł jednym rzutem oka sprawdzić gotowość nowego strażaka do służby liniowej.",
     ],
     purpose:
@@ -1312,7 +1312,7 @@ export const CAT16_ARTICLES = [
       { name: "Dostęp do karty kandydata w dokumentacji frakcji" },
     ],
     table: {
-      caption: "Skrócona karta kontrolna instruktora (FTO) — Poziom Podstawowy Station 18",
+      caption: "Skrócona karta kontrolna instruktora (FTO) - Poziom Podstawowy Station 18",
       headers: ["Obszar", "Kryterium obserwowalne (co musi wykonać kandydat)", "Krytyczne (Go/No-Go)?", "Status"],
       rows: [
         ["Remiza / Wóz", "Zna rozkład schowków, sprawdza butle SCBA, używa Backera przy cofaniu", "Nie", "P / NI / F"],
@@ -1355,14 +1355,14 @@ export const CAT16_ARTICLES = [
       title: "Etyka instruktorska",
       items: [
         "Kandydat ma prawo zobaczyć swoją wypełnioną checklistę i zapytać o uzasadnienie każdej uwagi.",
-        "Nie zmieniaj wymagań egzaminu w trakcie jego trwania — bądź przewidywalny i uczciwy.",
+        "Nie zmieniaj wymagań egzaminu w trakcie jego trwania - bądź przewidywalny i uczciwy.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wpis FTO do karty po ćwiczeniu zmiany",
+      title: "FiveM RP - Wpis FTO do karty po ćwiczeniu zmiany",
       dispatch: "„Koniec ćwiczenia placowego w Station 18.”",
       radio: [
-        "FTO (notatka): „Probie Nowak — Stacja Wypadek: [P] Blocking i kamizelka, [P] Stabilizacja klinami, [NI] Zapomniał o sprawdzeniu słupka pod kątem poduszki powietrznej przed cięciem (Peel & Peek). Omówione, powtórka na kolejnej zmianie.”",
+        "FTO (notatka): „Probie Nowak - Stacja Wypadek: [P] Blocking i kamizelka, [P] Stabilizacja klinami, [NI] Zapomniał o sprawdzeniu słupka pod kątem poduszki powietrznej przed cięciem (Peel & Peek). Omówione, powtórka na kolejnej zmianie.”",
       ],
       narrative: [
         "Krótka, rzeczowa notatka pozwala kolejnej zmianie i drugiemu FTO od razu wiedzieć, co warto jeszcze raz przećwiczyć.",
@@ -1382,7 +1382,7 @@ export const CAT16_ARTICLES = [
     id: "cat16-candidate-evaluation",
     categoryId: "cat-16",
     code: "16.15",
-    title: "Ocena kandydata — kryteria końcowe i okres próbny (Probationary Evaluation)",
+    title: "Ocena kandydata - kryteria końcowe i okres próbny (Probationary Evaluation)",
     shortTitle: "Ocena kandydata",
     badge: "Weryfikacja • Decyzja końcowa",
     standardType: "rp",
@@ -1399,15 +1399,15 @@ export const CAT16_ARTICLES = [
       "station 18",
     ],
     summary:
-      "Sprawiedliwy i przejrzysty system końcowej oceny rekruta oraz monitorowania jego postępów w okresie próbnym (Probationary Firefighter — „Probie”). Łączy wyniki teorii, egzaminu praktycznego, dyscypliny bezpieczeństwa oraz postawy w zespole i jakości RolePlay.",
+      "Sprawiedliwy i przejrzysty system końcowej oceny rekruta oraz monitorowania jego postępów w okresie próbnym (Probationary Firefighter - „Probie”). Łączy wyniki teorii, egzaminu praktycznego, dyscypliny bezpieczeństwa oraz postawy w zespole i jakości RolePlay.",
     photoId: "fire_crew_briefing",
     basicInfo: [
-      "Końcowa decyzja o przyjęciu kandydata do pełnoprawnej służby w Station 18 nigdy nie powinna zależeć od jednego pytania ani jednego wrażenia. System oceny łączy cztery filary: (1) Bezpieczeństwo i procedury (kluczowy filtr Go/No-Go), (2) Łączność i praca zespołowa, (3) Wiedza teoretyczna i praktyczna (16.11–16.12) oraz (4) Kultura i jakość RolePlay.",
+      "Końcowa decyzja o przyjęciu kandydata do pełnoprawnej służby w Station 18 nigdy nie powinna zależeć od jednego pytania ani jednego wrażenia. System oceny łączy cztery filary: (1) Bezpieczeństwo i procedury (kluczowy filtr Go/No-Go), (2) Łączność i praca zespołowa, (3) Wiedza teoretyczna i praktyczna (16.11-16.12) oraz (4) Kultura i jakość RolePlay.",
       "Możliwe są trzy jasne werdykty końcowe: PASS (awans na Probationary Firefighter), CONDITIONAL / REMEDIATION (przedłużenie nauki lub konkretny plan poprawy słabszego obszaru + powtórka) oraz NOT RECOMMENDED / FAIL (wyraźny brak postępów lub powtarzające się naruszenia bezpieczeństwa i kultury serwera).",
-      "Nawet po zdaniu Akademii rekrut pozostaje przez pewien czas w okresie próbnym (Probationary Phase). W tym czasie zbiera krótkie oceny z realnych wyjazdów (odpowiednik Daily Observation Report — DOR), co zapewnia płynne i wspierające wdrożenie w życie Station 18.",
+      "Nawet po zdaniu Akademii rekrut pozostaje przez pewien czas w okresie próbnym (Probationary Phase). W tym czasie zbiera krótkie oceny z realnych wyjazdów (odpowiednik Daily Observation Report - DOR), co zapewnia płynne i wspierające wdrożenie w życie Station 18.",
     ],
     purpose:
-      "Zapewnienie obiektywnej, motywującej i bezpiecznej ścieżki oceny rekrutów — chroniącej zespół przed niedoszkoleniem, a jednocześnie dającej każdemu uczciwą szansę rozwoju.",
+      "Zapewnienie obiektywnej, motywującej i bezpiecznej ścieżki oceny rekrutów - chroniącej zespół przed niedoszkoleniem, a jednocześnie dającej każdemu uczciwą szansę rozwoju.",
     whenToUse: [
       "Na podsumowanie Akademii SAFD Station 18.",
       "Na koniec okresu próbnego (Probationary Sign-Off) przed pełnym awansem na Firefighter.",
@@ -1417,7 +1417,7 @@ export const CAT16_ARTICLES = [
       { name: "Krótkie raporty z dyżurów próbnych (DOR / notatki dowódców zmian)" },
     ],
     table: {
-      caption: "Matryca końcowej oceny kandydata — SAFD Station 18",
+      caption: "Matryca końcowej oceny kandydata - SAFD Station 18",
       headers: ["Filar oceny", "Waga / Rola", "Poziom oczekiwany (Pass)", "Sygnał ostrzegawczy (Remediation / Fail)"],
       rows: [
         ["Bezpieczeństwo (Safety)", "Filtr krytyczny (Go/No-Go)", "Przestrzega PPE/SCBA, Stop Work, 2-In/2-Out, granic Awareness", "Lekceważy życie, wchodzi bez SCBA, brawura mimo uwag"],
@@ -1432,10 +1432,10 @@ export const CAT16_ARTICLES = [
         { id: "n1", label: "Zebranie wyników: test (16.11) + tor (16.12) + obserwacja FTO", type: "start", yesTo: "n2" },
         { id: "n2", label: "Czy zaliczone wszystkie filary bezpieczeństwa (Go/No-Go) i min. 80% teorii?", type: "decision", yesTo: "n3", noTo: "n5" },
         { id: "n3", label: "Czy kultura RP, dyscyplina i współpraca w zespole są na dobrym poziomie?", type: "decision", yesTo: "n4", noTo: "n5" },
-        { id: "n4", label: "PASS — uroczyste włączenie do Station 18 (Probationary / pełnoprawny Firefighter)", type: "end" },
+        { id: "n4", label: "PASS - uroczyste włączenie do Station 18 (Probationary / pełnoprawny Firefighter)", type: "end" },
         { id: "n5", label: "Czy błędy są naprawialne krótkim doszkoleniem?", type: "decision", yesTo: "n6", noTo: "n7" },
-        { id: "n6", label: "REMEDIATION — jasny plan poprawy (1–2 cele) + ponowna weryfikacja przez innego FTO", type: "warning", yesTo: "n2" },
-        { id: "n7", label: "FAIL — spokojne, rzeczowe uzasadnienie i ew. zaproszenie na kolejną rekrutację", type: "end" },
+        { id: "n6", label: "REMEDIATION - jasny plan poprawy (1-2 cele) + ponowna weryfikacja przez innego FTO", type: "warning", yesTo: "n2" },
+        { id: "n7", label: "FAIL - spokojne, rzeczowe uzasadnienie i ew. zaproszenie na kolejną rekrutację", type: "end" },
       ],
     },
     steps: [
@@ -1445,7 +1445,7 @@ export const CAT16_ARTICLES = [
       },
       {
         title: "2. Zasada „Brak niespodzianek”",
-        desc: "Rekrut nie może być zaskoczony oceną negatywną — wszelkie poważniejsze uwagi powinny być komunikowane na bieżąco już w trakcie Akademii i okresu próbnego.",
+        desc: "Rekrut nie może być zaskoczony oceną negatywną - wszelkie poważniejsze uwagi powinny być komunikowane na bieżąco już w trakcie Akademii i okresu próbnego.",
       },
       {
         title: "3. Plan naprawczy (Remediation)",
@@ -1466,16 +1466,16 @@ export const CAT16_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Rozmowa końcowa po Akademii Station 18",
-      dispatch: "„Biuro Captaina w Station 18 — koniec Akademii.”",
+      title: "FiveM RP - Rozmowa końcowa po Akademii Station 18",
+      dispatch: "„Biuro Captaina w Station 18 - koniec Akademii.”",
       radio: [
-        "Captain: „Kowalski, teoria 92%, wszystkie pytania Red Line bezbłędne. Na torze praktycznym świetny spokój w radiu i rewelacyjne MIST. Jedna drobna uwaga z okresu próbnego: pamiętaj o głośniejszym sprawdzaniu klamki przed cięciem auta. Gratuluję — witamy jako Probationary Firefighter w Station 18!”",
+        "Captain: „Kowalski, teoria 92%, wszystkie pytania Red Line bezbłędne. Na torze praktycznym świetny spokój w radiu i rewelacyjne MIST. Jedna drobna uwaga z okresu próbnego: pamiętaj o głośniejszym sprawdzaniu klamki przed cięciem auta. Gratuluję - witamy jako Probationary Firefighter w Station 18!”",
       ],
       narrative: [
         "Konkretne docenienie i jedna rzecz do pilnowania w praktyce sprawiają, że rekrut wychodzi ze spotkania zmotywowany i dumny z noszenia munduru.",
       ],
       rpNote:
-        "Zawsze kończ okres Akademii krótkim, klimatycznym momentem w grze (wręczenie odznaki / wpis na listę zmiany) — gracze pamiętają takie chwile miesiącami.",
+        "Zawsze kończ okres Akademii krótkim, klimatycznym momentem w grze (wręczenie odznaki / wpis na listę zmiany) - gracze pamiętają takie chwile miesiącami.",
     },
     commonMistakes: [
       "Ocenianie kandydata dopiero na końcu bez bieżącego feedbacku w trakcie szkolenia.",

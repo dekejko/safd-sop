@@ -6,18 +6,18 @@ export const PROBIE_HANDBOOK = [
     desc: "Pierwsze tygodnie w remizie kształtują nawyki na całą służbę. Jako Probationary Firefighter uczysz się słuchać, obserwować, dbać o sprzęt i wspierać zespół bez zbędnej brawury.",
     points: [
       "Szanuj łańcuch dowodzenia (Chain of Command): problemy operacyjne omawiasz najpierw ze swoim oficerem / Captainem.",
-      "Przychodź na służbę przygotowany — znajomość wozów, skrytek i ulic oszczędza kluczowe sekundy przy alarmie.",
+      "Przychodź na służbę przygotowany - znajomość wozów, skrytek i ulic oszczędza kluczowe sekundy przy alarmie.",
       "W remizie i na akcji obowiązują te same zasady: punktualność, czystość sprzętu, szacunek do kolegów i obywateli.",
-      "Nie bój się zadawać pytań w czasie wolnym od alarmów — gorsze od niewiedzy jest udawanie, że umiesz, w trakcie akcji.",
+      "Nie bój się zadawać pytań w czasie wolnym od alarmów - gorsze od niewiedzy jest udawanie, że umiesz, w trakcie akcji.",
     ],
   },
   {
     title: "ŚOI (Turnout Gear), SCBA i higiena poakcyjna",
     desc: "Twoje ubranie ochronne i aparat powietrzny to jedyna bariera między Tobą a toksycznym dymem i ekstremalnym ciepłem.",
     points: [
-      "Ćwicz szybkie zakładanie PPE i SCBA (cel: pełne przygotowanie w ok. 60–90 sekund bez pośpiechu psującego szczelność).",
+      "Ćwicz szybkie zakładanie PPE i SCBA (cel: pełne przygotowanie w ok. 60-90 sekund bez pośpiechu psującego szczelność).",
       "Wchodząc do strefy IDLH, zawsze otwieraj zawór butli do końca i upewnij się, że alarm PASS jest uzbrojony.",
-      "Pożar to nie tylko ogień — w fazie overhaul (dogaszanie) nadal nosisz SCBA ze względu na CO i cyjanowodór (HCN).",
+      "Pożar to nie tylko ogień - w fazie overhaul (dogaszanie) nadal nosisz SCBA ze względu na CO i cyjanowodór (HCN).",
       "Stosuj zasadę Gross Decon na miejscu akcji: spłucz sadzę, zdejmij brudne PPE przed wejściem do kabiny (Clean Cab) i weź prysznic po powrocie.",
     ],
   },
@@ -25,7 +25,7 @@ export const PROBIE_HANDBOOK = [
     title: "Aparatura i pojazdy SAFD Station 18",
     desc: "Każdy typ pojazdu w amerykańskiej straży pożarnej pełni wyspecjalizowaną funkcję. Poznanie wyposażenia własnej maszyny to podstawa pracy w rocie.",
     points: [
-      "Engine (Pumper): serce gaszenia — zbiornik wody, autopompa, linie szybkiego natarcia (crosslays) i węże zasilające.",
+      "Engine (Pumper): serce gaszenia - zbiornik wody, autopompa, linie szybkiego natarcia (crosslays) i węże zasilające.",
       "Truck / Ladder: drabina mechaniczna, wentylacja (PPV, piły), wejście siłowe (Irons), drabiny przenośne i przeszukanie.",
       "Rescue / Squad: ciężki sprzęt techniczny (nożyce, rozpieraki, poduszki pneumatyczne), wsparcie HazMat i zaawansowany EMS.",
       "Brush & Tender: Brush operuje w terenie i w strefie WUI (pump-and-roll), a Tender (Tanker) dostarcza wodę tam, gdzie brakuje hydrantów.",
@@ -35,10 +35,10 @@ export const PROBIE_HANDBOOK = [
     title: "Łączność radiowa: Plain Text, CAN, LUNAR, MAYDAY",
     desc: "Sprawna komunikacja radiowa ratuje życie. Krótkie, jasne komunikaty sprawiają, że kanał pozostaje otwarty na najważniejsze meldunki.",
     points: [
-      "Używamy Plain Text (zwykłego, jednoznacznego języka) bez mętnych kodów dziesiętnych — szczególnie podczas wspólnych akcji ze służbami LSPD/BCSO.",
+      "Używamy Plain Text (zwykłego, jednoznacznego języka) bez mętnych kodów dziesiętnych - szczególnie podczas wspólnych akcji ze służbami LSPD/BCSO.",
       "Stosuj strukturę CAN (Warunki, Działania, Potrzeby) podczas meldowania z odcinka bojowego.",
       "Przed wciśnięciem PTT przemyśl całe zdanie, naciśnij przycisk, odczekaj sekundę i mów spokojnym tonem.",
-      "MAYDAY służy wyłącznie do zagrożenia życia strażaka — wtedy pamiętaj o schemacie LUNAR (Lokalizacja, Jednostka, Nazwisko, Zadanie/Powietrze, Zasoby).",
+      "MAYDAY służy wyłącznie do zagrożenia życia strażaka - wtedy pamiętaj o schemacie LUNAR (Lokalizacja, Jednostka, Nazwisko, Zadanie/Powietrze, Zasoby).",
     ],
   },
   {
@@ -46,7 +46,7 @@ export const PROBIE_HANDBOOK = [
     desc: "Nawet najlepsza rota przegra z chaosem, jeśli nikt nie wie, kto dowodzi i ilu ludzi znajduje się wewnątrz strefy zagrożenia.",
     points: [
       "Na każdej akcji jest tylko jeden Incident Commander (IC), chyba że powołano Unified Command (UC) z innymi służbami.",
-      "Rozpiętość kierowania (Span of Control) w ICS powinna mieścić się w przedziale 3–7 podwładnych (optymalnie 5).",
+      "Rozpiętość kierowania (Span of Control) w ICS powinna mieścić się w przedziale 3-7 podwładnych (optymalnie 5).",
       "System Accountability wymaga oddania swojej tabliczki/tagu na tablicę pojazdu lub dowódcy przed wejściem do budynku.",
       "Na hasło PAR (Personnel Accountability Report) odpowiadasz szybko liczbą osób w rocie, statusem i aktualnym zadaniem.",
     ],
@@ -68,7 +68,7 @@ export const PROBIE_HANDBOOK = [
       "Badanie pacjenta rozpoczynaj od XABCDE (najpierw tamowanie masywnego krwotoku!) oraz zbierania wywiadu SAMPLE i przekazywania MIST.",
       "Przy MVC najpierw zabezpiecz ruch (blocking apparatus pod kątem) i ustabilizuj pojazd, zanim ktokolwiek zbliży się do poszkodowanego.",
       "W pojazdach EV chroń się przed elementami HV i pamiętaj, że uszkodzona bateria może ulec thermal runaway i zapalić się ponownie.",
-      "Przy podejrzeniu HazMat obowiązuje zasada: Identify – Isolate – Notify (podejdź z wiatrem i pod górkę, odczytaj UN przez lornetkę, otwórz ERG).",
+      "Przy podejrzeniu HazMat obowiązuje zasada: Identify - Isolate - Notify (podejdź z wiatrem i pod górkę, odczytaj UN przez lornetkę, otwórz ERG).",
     ],
   },
   {
@@ -76,7 +76,7 @@ export const PROBIE_HANDBOOK = [
     desc: "Twoim celem w Akademii nie jest zapamiętanie suchych definicji, lecz umiejętność realistycznego, bezpiecznego i zespołowego odgrywania służby.",
     points: [
       "Stawiaj na jakość opisów (/me, /do), konsekwencję w odgrywaniu zmęczenia, masy sprzętu oraz ograniczeń widoczności w dymie.",
-      "Unikaj „one-man army” — jeden strażak nie przeniesie sam ciężkiej linii, nie rozetnie auta i nie przeprowadzi pełnego przeszukania.",
+      "Unikaj „one-man army” - jeden strażak nie przeniesie sam ciężkiej linii, nie rozetnie auta i nie przeprowadzi pełnego przeszukania.",
       "Regularnie powtarzaj fiszki oraz podejdź do egzaminu końcowego (wymagane minimum 80% poprawnych odpowiedzi).",
       "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter.",
     ],
@@ -84,14 +84,14 @@ export const PROBIE_HANDBOOK = [
 ];
 
 export const FLASHCARDS_DATA = [
-  { id: "fc-1", category: "Fizyka pożaru", q: "Czym jest Flashover (rozgorzenie) i przy jakiej temperaturze zwykle następuje?", a: "To nagłe, jednoczesne zapalenie się wszystkich materiałów palnych w pomieszczeniu wywołane promieniowaniem z gorącej warstwy dymu. Zwykle zachodzi przy ok. 500–600°C (900–1100°F)." },
+  { id: "fc-1", category: "Fizyka pożaru", q: "Czym jest Flashover (rozgorzenie) i przy jakiej temperaturze zwykle następuje?", a: "To nagłe, jednoczesne zapalenie się wszystkich materiałów palnych w pomieszczeniu wywołane promieniowaniem z gorącej warstwy dymu. Zwykle zachodzi przy ok. 500-600°C (900-1100°F)." },
   { id: "fc-2", category: "Fizyka pożaru", q: "Jak rozpoznać zbliżający się Backdraft?", a: "Gęsty żółtobrązowy lub szary dym „pulsujący”/zasysany przez szczeliny, bardzo gorące osmalone szyby, świst powietrza oraz brak widocznych płomieni w słabo wentylowanym pomieszczeniu." },
   { id: "fc-3", category: "Fizyka pożaru", q: "Czym różni się Rollover od Flashover?", a: "Rollover to zapalenie się gazów pożarowych w górnej warstwie dymu pod sufitem; poprzedza Flashover, w którym zapala się cała zawartość pomieszczenia." },
-  { id: "fc-4", category: "Fizyka pożaru", q: "Co oznacza skrót IDLH?", a: "Immediately Dangerous to Life or Health — atmosfera natychmiastowo zagrażająca życiu lub zdrowiu (niedobór O2 < 19,5%, toksyczne gazy, dym). Wymaga bezwzględnego użycia SCBA." },
+  { id: "fc-4", category: "Fizyka pożaru", q: "Co oznacza skrót IDLH?", a: "Immediately Dangerous to Life or Health - atmosfera natychmiastowo zagrażająca życiu lub zdrowiu (niedobór O2 < 19,5%, toksyczne gazy, dym). Wymaga bezwzględnego użycia SCBA." },
   { id: "fc-5", category: "Fizyka pożaru", q: "Dlaczego faza Overhaul wymaga noszenia aparatu SCBA?", a: "Mimo braku płomieni w powietrzu nadal występują wysokie stężenia niewidocznego tlenku węgla (CO), cyjanowodoru (HCN) oraz rakotwórczych cząstek stałych." },
 
-  { id: "fc-6", category: "PPE / SCBA", q: "Co oznacza skrót SCBA?", a: "Self-Contained Breathing Apparatus — aparat ochrony dróg oddechowych z niezależnym zapasem sprężonego powietrza." },
-  { id: "fc-7", category: "PPE / SCBA", q: "Do czego służy system PASS?", a: "Personal Alert Safety System — alarm zintegrowany z SCBA, który uruchamia głośny sygnał dźwiękowy i błyski, gdy strażak przestaje się ruszać przez ok. 30 sekund." },
+  { id: "fc-6", category: "PPE / SCBA", q: "Co oznacza skrót SCBA?", a: "Self-Contained Breathing Apparatus - aparat ochrony dróg oddechowych z niezależnym zapasem sprężonego powietrza." },
+  { id: "fc-7", category: "PPE / SCBA", q: "Do czego służy system PASS?", a: "Personal Alert Safety System - alarm zintegrowany z SCBA, który uruchamia głośny sygnał dźwiękowy i błyski, gdy strażak przestaje się ruszać przez ok. 30 sekund." },
   { id: "fc-8", category: "PPE / SCBA", q: "Co to jest minimalny próg ciśnienia butli przy kontroli porannej?", a: "Minimum 90% ciśnienia roboczego (np. co najmniej 4050 psi dla butli 4500 psi)." },
   { id: "fc-9", category: "PPE / SCBA", q: "Co to jest Gross Decon i kiedy go wykonujemy?", a: "Wstępne spłukanie wodą z zewnątrz ubrania bojowego jeszcze na miejscu akcji (przed zdjęciem maski/SCBA), aby zredukować ilość toksycznej sadzy i chemikaliów." },
   { id: "fc-10", category: "PPE / SCBA", q: "Na czym polega idea „Clean Cab”?", a: "Na nieprzewożeniu brudnego po pożarze ubrania bojowego i narzędzi skażonych sadzą wewnątrz kabiny pasażerskiej pojazdu, aby ograniczyć ryzyko chorób nowotworowych." },
@@ -103,7 +103,7 @@ export const FLASHCARDS_DATA = [
   { id: "fc-15", category: "Pojazdy", q: "Jakie narzędzia wchodzą w skład klasycznego zestawu „Irons”?", a: "Drążek Halligana (Halligan bar) oraz siekiera toporowa (flat-head axe) spięte razem jako podstawowy zestaw do forcible entry." },
 
   { id: "fc-16", category: "Łączność", q: "Dlaczego w NIMS/ICS zaleca się Plain Text zamiast kodów 10?", a: "Plain Text eliminuje nieporozumienia między różnymi służbami i jurysdykcjami, które mogą używać odmiennych definicji tych samych kodów liczbowych." },
-  { id: "fc-17", category: "Łączność", q: "Rozwiń akronim CAN.", a: "Conditions (Warunki), Actions (Działania), Needs (Potrzeby) — krótki, uporządkowany meldunek z odcinka bojowego." },
+  { id: "fc-17", category: "Łączność", q: "Rozwiń akronim CAN.", a: "Conditions (Warunki), Actions (Działania), Needs (Potrzeby) - krótki, uporządkowany meldunek z odcinka bojowego." },
   { id: "fc-18", category: "Łączność", q: "Rozwiń akronim LUNAR używany przy MAYDAY.", a: "Location (Lokalizacja), Unit (Jednostka), Name (Nazwisko), Assignment/Air (Zadanie i zapas powietrza), Resources (Potrzebne zasoby)." },
   { id: "fc-19", category: "Łączność", q: "Czym jest PAR (Personnel Accountability Report)?", a: "Potwierdzenie radiowe stanu osobowego i bezpieczeństwa wszystkich strażaków przydzielonych do danej załogi lub odcinka." },
   { id: "fc-20", category: "Łączność", q: "Co powinno nastąpić natychmiast po usłyszeniu hasła MAYDAY na kanale?", a: "Bezwzględne wyciszenie zbędnej komunikacji (Clear the Channel), zebranie danych LUNAR, uruchomienie RIT/RIC oraz przeprowadzenie PAR pozostałych sił." },
@@ -116,19 +116,19 @@ export const FLASHCARDS_DATA = [
   { id: "fc-25", category: "Pożary budynków", q: "Wymień kolejność priorytetów w RECEO-VS.", a: "Rescue (ratowanie), Exposures (ochrona sąsiedztwa), Confinement (ograniczenie), Extinguishment (gaszenie), Overhaul (dogaszanie) + Ventilation i Salvage w miarę potrzeb." },
   { id: "fc-26", category: "Pożary budynków", q: "Co oznacza zasada OSHA 2-In / 2-Out?", a: "Dwie osoby wchodzą do atmosfery IDLH, a minimum dwie pozostają gotowe na zewnątrz do ich ratunku (wyjątek: natychmiastowe znane zagrożenie życia)." },
   { id: "fc-27", category: "Pożary budynków", q: "Jak wyznacza się Collapse Zone (strefę zawalenia)?", a: "Na odległość co najmniej 1,5 × wysokość zagrożonej ściany budynku." },
-  { id: "fc-28", category: "Pożary budynków", q: "Jak oznaczamy strony budynku podczas Size-Up?", a: "Strona A (Alpha) to front z adresem, dalej zgodnie z ruchem wskazówek zegara: B (Bravo — lewa), C (Charlie — tył), D (Delta — prawa)." },
+  { id: "fc-28", category: "Pożary budynków", q: "Jak oznaczamy strony budynku podczas Size-Up?", a: "Strona A (Alpha) to front z adresem, dalej zgodnie z ruchem wskazówek zegara: B (Bravo - lewa), C (Charlie - tył), D (Delta - prawa)." },
   { id: "fc-29", category: "Pożary budynków", q: "Dlaczego wentylację należy skoordynować z natarciem wodnym?", a: "Wcześniejsze otwarcie drzwi lub dachu bez gotowej wody doprowadza świeży tlen i może wywołać gwałtowny rozwój pożaru lub backdraft." },
 
-  { id: "fc-30", category: "EV / MVC", q: "Jak ustawiamy pojazd gaśniczy przy wypadku na drodze (blocking)?", a: "Pod kątem ok. 20–30° jeden pas szerzej od miejsca pracy (fend-off), kołami skręconymi w przeciwną stronę niż strefa ratowników, aby stanowić fizyczną tarczę." },
-  { id: "fc-31", category: "EV / MVC", q: "Jaki jest kolor przewodów wysokiego napięcia (HV) w pojazdach elektrycznych i hybrydowych?", a: "Jaskrawo pomarańczowy — nigdy ich nie tniemy ani nie dotykamy gołymi rękami!" },
+  { id: "fc-30", category: "EV / MVC", q: "Jak ustawiamy pojazd gaśniczy przy wypadku na drodze (blocking)?", a: "Pod kątem ok. 20-30° jeden pas szerzej od miejsca pracy (fend-off), kołami skręconymi w przeciwną stronę niż strefa ratowników, aby stanowić fizyczną tarczę." },
+  { id: "fc-31", category: "EV / MVC", q: "Jaki jest kolor przewodów wysokiego napięcia (HV) w pojazdach elektrycznych i hybrydowych?", a: "Jaskrawo pomarańczowy - nigdy ich nie tniemy ani nie dotykamy gołymi rękami!" },
   { id: "fc-32", category: "EV / MVC", q: "Czym jest Thermal Runaway w baterii litowo-jonowej?", a: "Samonapędzającą się reakcją egzotermiczną ogniw powodującą emisję toksycznych gazów, ekstremalne ciepło i ryzyko ponownego zapłonu po wielu godzinach." },
   { id: "fc-33", category: "EV / MVC", q: "Co oznacza zasada „Try before you pry”?", a: "Zawsze najpierw sprawdź, czy drzwi pojazdu lub budynku nie są po prostu otwarte, zanim użyjesz ciężkich narzędzi do wyważania lub cięcia." },
 
-  { id: "fc-34", category: "EMS", q: "Od czego zaczyna się badanie pacjenta urazowego w schemacie XABCDE?", a: "X — eXsanguinating hemorrhage: natychmiastowe opanowanie masywnego, zagrażającego życiu krwotoku (np. opaska uciskowa / tamponada)." },
-  { id: "fc-35", category: "EMS", q: "Co oznaczają kolory w segregacji masowej START?", a: "Czarny (zmarły/brak oddechu po udrożnieniu), Czerwony (natychmiastowy — zagrożenie życia), Żółty (opóźniony), Zielony (lekko ranny — „chodzący”)." },
+  { id: "fc-34", category: "EMS", q: "Od czego zaczyna się badanie pacjenta urazowego w schemacie XABCDE?", a: "X - eXsanguinating hemorrhage: natychmiastowe opanowanie masywnego, zagrażającego życiu krwotoku (np. opaska uciskowa / tamponada)." },
+  { id: "fc-35", category: "EMS", q: "Co oznaczają kolory w segregacji masowej START?", a: "Czarny (zmarły/brak oddechu po udrożnieniu), Czerwony (natychmiastowy - zagrożenie życia), Żółty (opóźniony), Zielony (lekko ranny - „chodzący”)." },
   { id: "fc-36", category: "EMS", q: "Rozwiń akronim SAMPLE.", a: "Signs/Symptoms (objawy), Allergies (alergie), Medications (leki), Past medical history (choroby), Last oral intake (ostatni posiłek), Events (okoliczności)." },
   { id: "fc-37", category: "EMS", q: "Czym jest schemat MIST?", a: "Struktura szybkiego przekazania pacjenta urazowego: Mechanism (mechanizm urazu), Injuries (obrażenia), Signs (parametry/objawy), Treatments (wykonane procedury)." },
-  { id: "fc-38", category: "EMS", q: "Czym jest SMR w porównaniu do starej rutynowej deski ortopedycznej?", a: "Spinal Motion Restriction — ograniczenie ruchomości kręgosłupa u pacjentów ze wskazaniami klinicznymi (np. kołnierz, stabilizacja) zamiast rutynowego unieruchamiania wszystkich na twardej desce." },
+  { id: "fc-38", category: "EMS", q: "Czym jest SMR w porównaniu do starej rutynowej deski ortopedycznej?", a: "Spinal Motion Restriction - ograniczenie ruchomości kręgosłupa u pacjentów ze wskazaniami klinicznymi (np. kołnierz, stabilizacja) zamiast rutynowego unieruchamiania wszystkich na twardej desce." },
 
   { id: "fc-39", category: "Lasy / WUI & LCES", q: "Rozwiń akronim LCES stosowany w pożarach lasów.", a: "Lookouts (Obserwatorzy), Communications (Łączność), Escape Routes (Drogi ewakuacji), Safety Zones (Strefy bezpieczne)." },
   { id: "fc-40", category: "Lasy / WUI & LCES", q: "Czym jest Anchor Point (punkt zakotwiczenia)?", a: "Bezpieczny punkt na granicy pożaru (np. droga lub wypalona ziemia), od którego zaczyna się budować linię obrony, aby ogień nie zaszedł strażaków od tyłu." },
@@ -147,7 +147,7 @@ export const EXAM_QUESTIONS = [
     question: "Które zjawisko polega na nagłym zapłonie wszystkich materiałów palnych w pomieszczeniu w wyniku promieniowania cieplnego z górnej warstwy dymu?",
     options: ["Backdraft", "Mop-Up", "Cold Trailing", "Flashover (rozgorzenie)"],
     correct: 3,
-    explanation: "Flashover zachodzi zwykle przy 500–600°C i obejmuje jednoczesny zapłon wyposażenia w pomieszczeniu pod wpływem promieniowania cieplnego.",
+    explanation: "Flashover zachodzi zwykle przy 500-600°C i obejmuje jednoczesny zapłon wyposażenia w pomieszczeniu pod wpływem promieniowania cieplnego.",
   },
   {
     id: "eq-2",
@@ -155,7 +155,7 @@ export const EXAM_QUESTIONS = [
     question: "Który objaw najbardziej wskazuje na ryzyko wystąpienia zjawiska Backdraft?",
     options: ["Przezroczysta biała para z dachu", "Czyste otwarte płomienie na zewnątrz", "Gęsty żółtobrązowy dym pulsujący przez szczeliny i gorące osmalone szyby", "Brak zapachu dymu w korytarzu"],
     correct: 2,
-    explanation: "Pulsowanie dymu („oddychanie”), wysoka temperatura szyb i brak otwartych płomieni świadczą o niedotlenieniu — nagły dopływ tlenu wywoła eksplozję gazów.",
+    explanation: "Pulsowanie dymu („oddychanie”), wysoka temperatura szyb i brak otwartych płomieni świadczą o niedotlenieniu - nagły dopływ tlenu wywoła eksplozję gazów.",
   },
   {
     id: "eq-3",
@@ -179,7 +179,7 @@ export const EXAM_QUESTIONS = [
     question: "Kiedy można bezpiecznie zdjąć aparat SCBA w trakcie pożaru budynku?",
     options: ["Gdy zgasną widoczne płomienie", "Natychmiast po otwarciu jednego okna", "Po upewnieniu się (miernikami), że atmosfera poza fazą overhaul nie jest już IDLH", "Zaraz po wejściu na pierwsze piętro"],
     correct: 2,
-    explanation: "Toksyczne gazy (CO, HCN) utrzymują się jeszcze długo w fazie overhaul — SCBA można zdjąć dopiero po wyjściu do strefy czystej lub potwierdzeniu bezpieczeństwa powietrza.",
+    explanation: "Toksyczne gazy (CO, HCN) utrzymują się jeszcze długo w fazie overhaul - SCBA można zdjąć dopiero po wyjściu do strefy czystej lub potwierdzeniu bezpieczeństwa powietrza.",
   },
   {
     id: "eq-6",
@@ -203,7 +203,7 @@ export const EXAM_QUESTIONS = [
     question: "Co oznacza litera „R” w schemacie meldunku LUNAR podczas MAYDAY?",
     options: ["Radio channel", "Resources needed (potrzebne zasoby)", "Rescue boat", "Roof ladder"],
     correct: 1,
-    explanation: "LUNAR = Location, Unit, Name, Assignment/Air, Resources — wskazuje m.in. jakie wsparcie musi zabrać RIT.",
+    explanation: "LUNAR = Location, Unit, Name, Assignment/Air, Resources - wskazuje m.in. jakie wsparcie musi zabrać RIT.",
   },
   {
     id: "eq-9",
@@ -211,13 +211,13 @@ export const EXAM_QUESTIONS = [
     question: "Dlaczego NIMS/ICS nakłada obowiązek używania języka Plain Text zamiast kodów 10?",
     options: ["Ponieważ kody 10 są dłuższe w wypowiedzi", "Ponieważ radia w USA nie obsługują cyfr", "Żeby uniknąć nieporozumień pomiędzy różnymi służbami i jurysdykcjami", "Żeby utajnić treść akcji przed mediami"],
     correct: 2,
-    explanation: "Różne agencje mogą mieć inne znaczenia dla tych samych kodów liczbowych — Plain Text zapewnia pełną jednoznaczność.",
+    explanation: "Różne agencje mogą mieć inne znaczenia dla tych samych kodów liczbowych - Plain Text zapewnia pełną jednoznaczność.",
   },
   {
     id: "eq-10",
     category: "ICS / NIMS",
     question: "Jaka jest zalecana optymalna rozpiętość kierowania (Span of Control) w systemie ICS?",
-    options: ["1–2 podwładnych", "3–7 podwładnych (optymalnie 5)", "8–12 podwładnych", "Nie ma żadnego limitu"],
+    options: ["1-2 podwładnych", "3-7 podwładnych (optymalnie 5)", "8-12 podwładnych", "Nie ma żadnego limitu"],
     correct: 1,
     explanation: "Powyżej 7 bezpośrednio nadzorowanych jednostek lub osób skuteczność dowodzenia gwałtownie spada i należy wprowadzić strukturę pośrednią (np. Division/Group).",
   },
@@ -283,7 +283,7 @@ export const EXAM_QUESTIONS = [
     question: "Jaki kolor izolacji mają przewody wysokiego napięcia (HV) w pojazdach elektrycznych i hybrydowych?",
     options: ["Czarny", "Zielony", "Pomarańczowy", "Szary"],
     correct: 2,
-    explanation: "Jaskrawo pomarańczowa izolacja oznacza niebezpieczne napięcie wysokie (HV) — takich przewodów nie wolno przecinać!",
+    explanation: "Jaskrawo pomarańczowa izolacja oznacza niebezpieczne napięcie wysokie (HV) - takich przewodów nie wolno przecinać!",
   },
   {
     id: "eq-19",
@@ -291,7 +291,7 @@ export const EXAM_QUESTIONS = [
     question: "Co jest największym ryzykiem specyficznym dla pożaru baterii litowo-jonowej w EV po wstępnym ugaszeniu?",
     options: ["Natychmiastowe zamarznięcie wody", "Thermal runaway i ryzyko ponownego zapłonu nawet po wielu godzinach", "Zanikanie zasięgu radia UHF", "Rozpuszczenie opon przez wodę"],
     correct: 1,
-    explanation: "Uszkodzone ogniwa mogą dalej generować ciepło i toksyczne gazy — wymagane jest chłodzenie dużymi ilościami wody oraz monitorowanie kamerą TIC.",
+    explanation: "Uszkodzone ogniwa mogą dalej generować ciepło i toksyczne gazy - wymagane jest chłodzenie dużymi ilościami wody oraz monitorowanie kamerą TIC.",
   },
   {
     id: "eq-20",
@@ -307,7 +307,7 @@ export const EXAM_QUESTIONS = [
     question: "Od której czynności rozpoczyna się badanie pacjenta urazowego w schemacie XABCDE?",
     options: ["Badania temperatury ciała", "Sprawdzenia dokumentu tożsamości", "Natychmiastowego opanowania masywnego krwotoku zagrażającego życiu (X)", "Wywiadu o ostatnim posiłku"],
     correct: 2,
-    explanation: "Litera X oznacza eXsanguinating hemorrhage — ciężki krwotok może doprowadzić do zgonu szybciej niż problem z drogami oddechowymi.",
+    explanation: "Litera X oznacza eXsanguinating hemorrhage - ciężki krwotok może doprowadzić do zgonu szybciej niż problem z drogami oddechowymi.",
   },
   {
     id: "eq-22",
@@ -363,15 +363,15 @@ export const EXAM_QUESTIONS = [
     question: "W której strefie HazMat znajduje się stanowisko dowodzenia (IC), Staging Area i zespoły EMS?",
     options: ["Hot Zone (Exclusion)", "Warm Zone (Decon)", "Cold Zone (Support)", "Wewnątrz obłoku oparów"],
     correct: 2,
-    explanation: "Sztab IC, Staging i zwykłe zespoły EMS zawsze pozostają w strefie czystej — Cold Zone.",
+    explanation: "Sztab IC, Staging i zwykłe zespoły EMS zawsze pozostają w strefie czystej - Cold Zone.",
   },
   {
     id: "eq-29",
     category: "HazMat / NFPA 704",
     question: "Jaka jest właściwa kolejność pierwszej reakcji na nieznany wyciek chemiczny?",
-    options: ["Wejdź, Powąchaj, Spróbuj zebrać", "Identify – Isolate – Notify (Rozpoznaj z bezpiecznej odległości, Odizoluj, Powiadom)", "Polej obficie wodą niezależnie od etykiety", "Otwórz wszystkie okna budynku"],
+    options: ["Wejdź, Powąchaj, Spróbuj zebrać", "Identify - Isolate - Notify (Rozpoznaj z bezpiecznej odległości, Odizoluj, Powiadom)", "Polej obficie wodą niezależnie od etykiety", "Otwórz wszystkie okna budynku"],
     correct: 1,
-    explanation: "Nigdy nie zbliżaj się w zwykłym ubraniu bojowym — podejdź z wiatrem, odczytaj UN/placard z dystansu, sprawdź ERG i wezwij HazMat.",
+    explanation: "Nigdy nie zbliżaj się w zwykłym ubraniu bojowym - podejdź z wiatrem, odczytaj UN/placard z dystansu, sprawdź ERG i wezwij HazMat.",
   },
   {
     id: "eq-30",
@@ -385,23 +385,23 @@ export const EXAM_QUESTIONS = [
 
 export const INSTRUCTOR_CHECKLISTS = [
   {
-    title: "1. Basic Recruit — Rekrut podstawowy",
+    title: "1. Basic Recruit - Rekrut podstawowy",
     criteria: "Kryterium zaliczenia: wszystkie punkty zaliczone na poziomie Pass (bezpiecznie i zgodnie z SOP Station 18).",
     items: [
       "Poprawne odczytanie i przestrzeganie łańcucha dowodzenia (Chain of Command) oraz zasad dyscypliny w remizie.",
       "Przeprowadzenie kompletnej checklisty rozpoczęcia służby i zgłoszenie obsady w systemie CAD.",
       "Rozróżnienie głównych typów pojazdów Station 18 (Engine, Truck, Rescue, Brush, Tender) i ich podstawowych skrytek.",
       "Bezpieczne wykonanie podstawowego rozwinięcia linii gaśniczej (crosslay/preconnect) oraz obsługa prądownicy (prąd zwarty/rozproszony).",
-      "Znajomość priorytetów taktycznych RECEO-VS oraz podstawowej zasady ryzyko–korzyść.",
+      "Znajomość priorytetów taktycznych RECEO-VS oraz podstawowej zasady ryzyko-korzyść.",
       "Prawidłowa kultura komunikacji RP (/me, /do) oraz współpraca w zespole bez zachowań solowych.",
     ],
   },
   {
-    title: "2. SCBA / PPE — Ochrona indywidualna i aparaty",
+    title: "2. SCBA / PPE - Ochrona indywidualna i aparaty",
     criteria: "Kryterium zaliczenia: sprawne założenie PPE + SCBA, test szczelności i poprawne procedury poakcyjne.",
     items: [
       "Kompletna kontrola poranna butli SCBA (≥90% ciśnienia), alarmu Low-Air, PASS oraz stanu maski.",
-      "Założenie pełnego Turnout Gear i SCBA w limicie szkoleniowym (~60–90 s) z zachowaniem szczelności.",
+      "Założenie pełnego Turnout Gear i SCBA w limicie szkoleniowym (~60-90 s) z zachowaniem szczelności.",
       "Poprawne sprawdzenie szczelności podciśnieniowej maski i prawidłowe zapięcie kominiarki (hood) bez odsłoniętej skóry.",
       "Znajomość zasady OSHA 2-In / 2-Out oraz zasad pracy parowej w warunkach ograniczonej widoczności.",
       "Przeprowadzenie symulowanego wyjścia ze strefy IDLH na alarmie niskiego powietrza.",
@@ -409,11 +409,11 @@ export const INSTRUCTOR_CHECKLISTS = [
     ],
   },
   {
-    title: "3. Radio & ICS — Łączność i dowodzenie",
+    title: "3. Radio & ICS - Łączność i dowodzenie",
     criteria: "Kryterium zaliczenia: czytelne, bezbłędne meldunki Plain Text bez zatykania kanału oraz znajomość NIMS/ICS.",
     items: [
       "Poprawne nawiązywanie łączności w standardzie Plain Text (wywołanie, treść, potwierdzenie).",
-      "Nadanie bezbłędnego meldunku Size-Up 360° (strony A–B–C–D, warunki dymu, strategia, potrzeby).",
+      "Nadanie bezbłędnego meldunku Size-Up 360° (strony A-B-C-D, warunki dymu, strategia, potrzeby).",
       "Złożenie zwięzłego raportu CAN (Conditions, Actions, Needs) z odcinka bojowego.",
       "Poprawna odpowiedź na żądanie PAR z zachowaniem systemu Accountability.",
       "Wykonanie symulowanego zgłoszenia MAYDAY ze wszystkimi elementami schematu LUNAR.",
@@ -421,19 +421,19 @@ export const INSTRUCTOR_CHECKLISTS = [
     ],
   },
   {
-    title: "4. Extrication / MVC — Wypadki drogowe i EV",
+    title: "4. Extrication / MVC - Wypadki drogowe i EV",
     criteria: "Kryterium zaliczenia: pełne bezpieczeństwo sceny, stabilizacja pojazdu i świadomość zagrożeń HV/EV.",
     items: [
       "Prawidłowe ustawienie pojazdu osłonowego (fend-off blocking) i wyznaczenie strefy roboczej.",
       "Zastosowanie zasady „Try before you pry” oraz weryfikacja obecności wycieków paliwa i zagrożeń pożarowych.",
       "Poprawna stabilizacja pojazdu (kliny, podpory) przed rozpoczęciem dostępu do poszkodowanego.",
-      "Rozpoznanie pojazdu elektrycznego/hybrydowego (EV) — identyfikacja przewodów pomarańczowych HV i ryzyka thermal runaway.",
+      "Rozpoznanie pojazdu elektrycznego/hybrydowego (EV) - identyfikacja przewodów pomarańczowych HV i ryzyka thermal runaway.",
       "Bezpieczna obsługa narzędzi do dostępu/cięcia (z ochroną poszkodowanego przed odłamkami i strefami poduszek SRS).",
       "Skoordynowanie wydobycia z badaniem XABCDE, zasadami SMR oraz przekazaniem pacjenta wg MIST.",
     ],
   },
   {
-    title: "5. Final Probie Sign-Off — Odbiór końcowy",
+    title: "5. Final Probie Sign-Off - Odbiór końcowy",
     criteria: "Kryterium zaliczenia: zdany egzamin teoretyczny (≥80%), 4 zaliczone arkusze powyżej oraz pozytywna ocena z akcji sprawdzającej.",
     items: [
       "Zdany egzamin teoretyczny Akademii SAFD Station 18 z wynikiem minimum 80%.",

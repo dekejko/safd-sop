@@ -143,7 +143,7 @@ export default function Navbar({
               handleSelect("dashboard");
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
-            aria-label="SAFD Station 18 — Panel główny"
+            aria-label="SAFD Station 18 - Panel główny"
             className="flex items-center gap-2 rounded-full pl-0.5 pr-1 sm:pr-2 py-0.5 cursor-pointer select-none hover:opacity-95"
           >
             <BadgeLogo className="w-8 h-8 sm:w-9 sm:h-9 shrink-0" />

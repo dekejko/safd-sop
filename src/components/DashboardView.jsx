@@ -86,7 +86,7 @@ function FireQuickRefWidget({ isDark, onSelectArticle, onShowToast }) {
                 },
                 {
                   k: "mayday",
-                  label: "MAYDAY — schemat LUNAR",
+                  label: "MAYDAY - schemat LUNAR",
                   text: "MAYDAY, MAYDAY, MAYDAY! Engine 18, strażak [Nazwisko], parter tylna ściana, przygnieciony przez element sufitu, powietrze 1500 PSI, potrzebuję ekipy RIT.",
                 },
               ].map((m) => (
@@ -110,17 +110,17 @@ function FireQuickRefWidget({ isDark, onSelectArticle, onShowToast }) {
 
           {tab === "hazmat" && (
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              <div className="p-3 rounded-xl bg-blue-950/50 border border-blue-400/40"><strong className="text-blue-300 block">Niebieski — Zdrowie</strong>0 minimalne → 4 śmiertelne</div>
-              <div className="p-3 rounded-xl bg-red-950/50 border border-red-400/40"><strong className="text-red-300 block">Czerwony — Palność</strong>0 niepalny → 4 bardzo palny</div>
-              <div className="p-3 rounded-xl bg-amber-950/50 border border-amber-400/40"><strong className="text-amber-300 block">Żółty — Reaktywność</strong>0 stabilny → 4 ryzyko detonacji</div>
-              <div className="p-3 rounded-xl bg-white/10 border border-white/25"><strong className="block">Biały — Specjalne</strong>OX utleniacz • W̶ bez wody • SA duszący</div>
+              <div className="p-3 rounded-xl bg-blue-950/50 border border-blue-400/40"><strong className="text-blue-300 block">Niebieski - Zdrowie</strong>0 minimalne → 4 śmiertelne</div>
+              <div className="p-3 rounded-xl bg-red-950/50 border border-red-400/40"><strong className="text-red-300 block">Czerwony - Palność</strong>0 niepalny → 4 bardzo palny</div>
+              <div className="p-3 rounded-xl bg-amber-950/50 border border-amber-400/40"><strong className="text-amber-300 block">Żółty - Reaktywność</strong>0 stabilny → 4 ryzyko detonacji</div>
+              <div className="p-3 rounded-xl bg-white/10 border border-white/25"><strong className="block">Biały - Specjalne</strong>OX utleniacz • W̶ bez wody • SA duszący</div>
             </div>
           )}
 
           {tab === "safety" && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <div className="safd-glass-callout p-3.5 rounded-2xl">
-                <strong className="text-emerald-400 block mb-1">LCES (Wildland — CAL FIRE / NWCG)</strong>
+                <strong className="text-emerald-400 block mb-1">LCES (Wildland - CAL FIRE / NWCG)</strong>
                 <p className="opacity-90 leading-relaxed"><strong>L</strong>ookouts (obserwatorzy) • <strong>C</strong>ommunications (łączność) • <strong>E</strong>scape Routes (min. 2 drogi odwrotu) • <strong>S</strong>afety Zones (strefa bezpieczeństwa).</p>
               </div>
               <div className="safd-glass-callout p-3.5 rounded-2xl">
@@ -166,7 +166,7 @@ export default function DashboardView({
     { label: "Aparat SCBA", id: "cat03-scba", desc: "Ochrona dróg oddechowych" },
     { label: "Fire Engine", id: "cat04-fire-engine", desc: "Podstawowy wóz gaśniczy" },
     { label: "Incident Command System", id: "cat06-ics", desc: "Struktura ICS / NIMS" },
-    { label: "Pożar budynku — przyjazd", id: "cat07-przyjazd-pierwszej", desc: "Size-Up 360° i dowodzenie" },
+    { label: "Pożar budynku - przyjazd", id: "cat07-przyjazd-pierwszej", desc: "Size-Up 360° i dowodzenie" },
     { label: "RKO i AED (AHA)", id: "cat10-rko-aed", desc: "Zasady BLS i defibrylacji" },
     { label: "System LCES (Wildland)", id: "cat11-lces", desc: "Bezpieczeństwo w lesie" },
     { label: "System NFPA 704", id: "cat12-nfpa-704", desc: "Diament zagrożeń" },
@@ -207,7 +207,7 @@ export default function DashboardView({
                 Standard Operating Procedures (SOP)
               </p>
               <p className="text-xs sm:text-sm opacity-80 mt-2 max-w-2xl leading-relaxed">
-                Kompletne kompendium procedur operacyjnych, wyposażenia, floty pojazdów, łączności radiowej i scenariuszy FiveM RolePlay — opracowane po polsku w oparciu o amerykańskie standardy FEMA, NFPA, OSHA, USFA, CAL FIRE, AHA, NHTSA i DOT.
+                Kompletne kompendium procedur operacyjnych, wyposażenia, floty pojazdów, łączności radiowej i scenariuszy FiveM RolePlay - opracowane po polsku w oparciu o amerykańskie standardy FEMA, NFPA, OSHA, USFA, CAL FIRE, AHA, NHTSA i DOT.
               </p>
             </div>
           </div>

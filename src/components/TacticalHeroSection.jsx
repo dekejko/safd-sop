@@ -38,7 +38,7 @@ export default function TacticalHeroSection({ isDark, theme = "dark", setActiveT
                 <span className={theme === "mono" ? "text-gray-300" : isDark ? "text-[#e5c158]" : "text-red-700"}>(SOP)</span>
               </h1>
               <p className={`text-xs sm:text-[13px] mt-0.5 italic ${isDark ? "text-red-200/85" : "text-slate-600"}`}>
-                „Odwaga, Służba, Ochrona — Gotowi do działania”
+                „Odwaga, Służba, Ochrona - Gotowi do działania”
               </p>
             </div>
           </div>

@@ -12,8 +12,8 @@ export const CAT08_ARTICLES = [
       "Standardowa procedura gaszenia samochodu osobowego z napędem spalinowym (benzyna/diesel). Pomimo pozornej prostoty pożar auta wiąże się z ryzykiem wybuchu opon, wystrzału siłowników gazowych (maska, klapa bagażnika), płonącego paliwa oraz toksycznego dymu z tworzyw sztucznych.",
     photoId: "car_fire",
     basicInfo: [
-      "Pożary aut osobowych to jedne z najczęstszych interwencji strażackich w USA. Najczęściej zaczynają się w komorze silnika (wyciek oleju/paliwa, zwarcie) lub w kabinie pasażerskiej. Przed podejściem sprawdź typ napędu — emblematy hybrydowe lub elektryczne całkowicie zmieniają taktykę!",
-      "Najbezpieczniejszy kierunek natarcia to podejście z wiatrem (Upwind), pod kątem 45° od narożnika pojazdu (nigdy prosto od przodu ani prosto od tyłu — zderzaki z amortyzatorami hydrauliczno-gazowymi oraz wystrzelające siłowniki maski potrafią polecieć na kilkanaście metrów).",
+      "Pożary aut osobowych to jedne z najczęstszych interwencji strażackich w USA. Najczęściej zaczynają się w komorze silnika (wyciek oleju/paliwa, zwarcie) lub w kabinie pasażerskiej. Przed podejściem sprawdź typ napędu - emblematy hybrydowe lub elektryczne całkowicie zmieniają taktykę!",
+      "Najbezpieczniejszy kierunek natarcia to podejście z wiatrem (Upwind), pod kątem 45° od narożnika pojazdu (nigdy prosto od przodu ani prosto od tyłu - zderzaki z amortyzatorami hydrauliczno-gazowymi oraz wystrzelające siłowniki maski potrafią polecieć na kilkanaście metrów).",
       "Wszystkie pożary pojazdów gasimy wyłącznie w pełnym PPE i z założonym aparatem SCBA, ponieważ spalające się fotele, opony, plastikowe zderzaki i przewody wydzielają silnie rakotwórczy dym (cyjanowodór, CO, tlenki azotu)."
     ],
     purpose:
@@ -31,9 +31,9 @@ export const CAT08_ARTICLES = [
     flowchart: {
       title: "Schemat gaszenia samochodu osobowego",
       nodes: [
-        { id: "n1", label: "Zabezpiecz pas ruchu (Blocking) i ustaw wóz pod wiatr", type: "start", detail: "Zachowaj dystans min. 15–30 m od płonącego auta (SOP 8.8)." },
-        { id: "n2", label: "Rozpoznaj napęd (Spalinowy / EV / Hybryda / LPG)", type: "decision", yesTo: "Spalinowy — kontynuuj procedurę 8.1", noTo: "Przejdź do procedury 8.5 (EV) lub 8.6 (Hybryda)!", detail: "Obejrzyj tylne i boczne emblematy, gniazdo ładowania i dźwięki z podwozia." },
-        { id: "n3", label: "Zablokuj koła (Chocking), podejdź pod kątem 45° z wodą", type: "process", detail: "Uważaj na spływające płonące paliwo — nie stawaj poniżej spadku terenu (Downhill)." },
+        { id: "n1", label: "Zabezpiecz pas ruchu (Blocking) i ustaw wóz pod wiatr", type: "start", detail: "Zachowaj dystans min. 15-30 m od płonącego auta (SOP 8.8)." },
+        { id: "n2", label: "Rozpoznaj napęd (Spalinowy / EV / Hybryda / LPG)", type: "decision", yesTo: "Spalinowy - kontynuuj procedurę 8.1", noTo: "Przejdź do procedury 8.5 (EV) lub 8.6 (Hybryda)!", detail: "Obejrzyj tylne i boczne emblematy, gniazdo ładowania i dźwięki z podwozia." },
+        { id: "n3", label: "Zablokuj koła (Chocking), podejdź pod kątem 45° z wodą", type: "process", detail: "Uważaj na spływające płonące paliwo - nie stawaj poniżej spadku terenu (Downhill)." },
         { id: "n4", label: "Zbij ogień, ostudź opony/nadkola, otwórz maskę z boku", type: "process", detail: "Strzel najpierw przez szczelinę/grill, zanim dźwigniesz maskę." },
         { id: "n5", label: "Przelej wnętrze, bagażnik i sprawdź kamerą TIC", type: "end", detail: "Upewnij się, że zbiornik paliwa nie przecieka." }
       ]
@@ -41,7 +41,7 @@ export const CAT08_ARTICLES = [
     steps: [
       {
         title: "Bezpieczne podejście (45-Degree Rule)",
-        desc: "Podejdź od strony nawietrznej pod kątem 45° od narożnika pojazdu. Sprawdź, czy auto nie stacza się (uszkodzony hamulec postojowy przez ogień) — w razie potrzeby podłóż klin pod koło od bezpiecznej strony."
+        desc: "Podejdź od strony nawietrznej pod kątem 45° od narożnika pojazdu. Sprawdź, czy auto nie stacza się (uszkodzony hamulec postojowy przez ogień) - w razie potrzeby podłóż klin pod koło od bezpiecznej strony."
       },
       {
         title: "Gaszenie komory silnika i kabiny",
@@ -58,7 +58,7 @@ export const CAT08_ARTICLES = [
       items: [
         "Siłowniki gazowe maski, tylnej klapy i amortyzatory zderzaków potrafią eksplodować jak pociski.",
         "Nienapompowane lub płonące opony wybuchają z ogromną siłą i odrzutem gorącej gumy.",
-        "W starszych lub przerobionych autach mogą być ukryte butle LPG/CNG w bagażniku — sprawdź wlew i oznaczenia!",
+        "W starszych lub przerobionych autach mogą być ukryte butle LPG/CNG w bagażniku - sprawdź wlew i oznaczenia!",
         "Spływające po jezdni płonące paliwo (Running Fuel Fire) szybko wchodzi pod buty ratowników."
       ]
     },
@@ -93,12 +93,12 @@ export const CAT08_ARTICLES = [
     standardType: "real",
     tags: ["ciężarówka", "tir", "truck", "naczepa", "diesel", "cargo", "tablice", "dot", "piana"],
     summary:
-      "Pożary samochodów ciężarowych i zestawów ciągnik–naczepa (Tractor-Trailer) wiążą się ze znacznie większym obciążeniem ogniowym: dużymi zbiornikami oleju napędowego, przegrzanymi hamulcami/oponami oraz nieznanym ładunkiem wewnątrz naczepy.",
+      "Pożary samochodów ciężarowych i zestawów ciągnik-naczepa (Tractor-Trailer) wiążą się ze znacznie większym obciążeniem ogniowym: dużymi zbiornikami oleju napędowego, przegrzanymi hamulcami/oponami oraz nieznanym ładunkiem wewnątrz naczepy.",
     photoId: "truck_bus_fire",
     basicInfo: [
-      "Typowa amerykańska ciężarówka przewozi 150–300 galonów (ok. 570–1130 l) oleju napędowego w aluminiowych zbiornikach po obu stronach ramy. Dodatkowo w pojeździe znajdują się duże akumulatory rozruchowe, przewody hydrauliczne i ogromne koła ciężarowe o wysokim ciśnieniu.",
-      "Kluczowym krokiem jest jak najszybsze ustalenie, co znajduje się w ładowni (Bill of Lading / Manifest przewozowy od kierowcy) oraz sprawdzenie wszystkich czterech stron naczepy pod kątem tablic ostrzegawczych DOT (HazMat Placards) — ładunek może zawierać baterie, aerozole, paliwa, chemikalia albo żywność.",
-      "W pożarze samych hamulców lub opon naczepy (Brake/Wheel Fire) unikaj podchodzenia z boku koła — rozgrzana opona ciężarówki potrafi wybuchnąć z siłą małego ładunku wybuchowego!"
+      "Typowa amerykańska ciężarówka przewozi 150-300 galonów (ok. 570-1130 l) oleju napędowego w aluminiowych zbiornikach po obu stronach ramy. Dodatkowo w pojeździe znajdują się duże akumulatory rozruchowe, przewody hydrauliczne i ogromne koła ciężarowe o wysokim ciśnieniu.",
+      "Kluczowym krokiem jest jak najszybsze ustalenie, co znajduje się w ładowni (Bill of Lading / Manifest przewozowy od kierowcy) oraz sprawdzenie wszystkich czterech stron naczepy pod kątem tablic ostrzegawczych DOT (HazMat Placards) - ładunek może zawierać baterie, aerozole, paliwa, chemikalia albo żywność.",
+      "W pożarze samych hamulców lub opon naczepy (Brake/Wheel Fire) unikaj podchodzenia z boku koła - rozgrzana opona ciężarówki potrafi wybuchnąć z siłą małego ładunku wybuchowego!"
     ],
     purpose:
       "Zabezpieczenie drogi i ustalenie rodzaju ładunku przed zbliżeniem, ograniczenie ognia między ciągnikiem a naczepą oraz opanowanie wycieków oleju napędowego.",
@@ -115,9 +115,9 @@ export const CAT08_ARTICLES = [
     flowchart: {
       title: "Schemat postępowania przy pożarze ciężarówki",
       nodes: [
-        { id: "n1", label: "Zabezpiecz ruch, stań pod wiatr i odczytaj tablice z lornetki", type: "start", detail: "Jeśli widzisz tablice HazMat / UN — przejdź do procedury 8.7 / Kat. 12!" },
+        { id: "n1", label: "Zabezpiecz ruch, stań pod wiatr i odczytaj tablice z lornetki", type: "start", detail: "Jeśli widzisz tablice HazMat / UN - przejdź do procedury 8.7 / Kat. 12!" },
         { id: "n2", label: "Przesłuchaj kierowcę (Manifest / Bill of Lading)", type: "process", detail: "Czy w naczepie są aerozole, butle, baterie Li-Ion, opony lub chemikalia?" },
-        { id: "n3", label: "Czy ogień dotyczy tylko opon/hamulców czy też całej naczepy?", type: "decision", yesTo: "Chłodź z bezpiecznego kąta (nie od boku opony!)", noTo: "Rozbuduj siły (2nd Engine / Tanker) i zablokuj drogę", detail: "Jeśli ładunek jest nieznany — zachowaj ostrożność przy otwieraniu drzwi naczepy." },
+        { id: "n3", label: "Czy ogień dotyczy tylko opon/hamulców czy też całej naczepy?", type: "decision", yesTo: "Chłodź z bezpiecznego kąta (nie od boku opony!)", noTo: "Rozbuduj siły (2nd Engine / Tanker) i zablokuj drogę", detail: "Jeśli ładunek jest nieznany - zachowaj ostrożność przy otwieraniu drzwi naczepy." },
         { id: "n4", label: "Zbij ogień pianą/wodą, chroń zbiorniki paliwa i odłącz naczepę (jeśli bezpieczne)", type: "process", detail: "Odseparowanie ognia od pełnej naczepy ogranicza straty." },
         { id: "n5", label: "Sprawdź ładunek kamerą TIC i zabezpiecz wyciek diesla", type: "end", detail: "Wyładunek i przeładunek (Overhaul) często trwa długo." }
       ]
@@ -133,23 +133,23 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Ostrożność przy otwieraniu drzwi naczepy",
-        desc: "Zamknięta naczepa z pożarem w środku to mały niedotleniony pokój — nagłe otwarcie obu skrzydeł może wywołać backdraft! Najpierw schładzaj dach i boki, a drzwi otwieraj z boku przy gotowej linii wody."
+        desc: "Zamknięta naczepa z pożarem w środku to mały niedotleniony pokój - nagłe otwarcie obu skrzydeł może wywołać backdraft! Najpierw schładzaj dach i boki, a drzwi otwieraj z boku przy gotowej linii wody."
       }
     ],
     safety: {
       level: "danger",
       title: "Wyjątkowe zagrożenia ciężarówek",
       items: [
-        "Wybuch opony ciężarowej (ciśnienie ~7–8 bar) wyrzuca metalowe pierścienie i strzępy gumy z zabójczą siłą na boki — NIE stój naprzeciw osi!",
-        "Zbiorniki paliwa mogą być ukryte za owiewkami — ogień pali się długo i intensywnie (Running Fuel Fire).",
-        "Przy pożarze na autostradzie brak hydrantów szybko wyczerpuje zbiornik pojedynczego wozu — wcześnie wezwij Water Tender!"
+        "Wybuch opony ciężarowej (ciśnienie ~7-8 bar) wyrzuca metalowe pierścienie i strzępy gumy z zabójczą siłą na boki - NIE stój naprzeciw osi!",
+        "Zbiorniki paliwa mogą być ukryte za owiewkami - ogień pali się długo i intensywnie (Running Fuel Fire).",
+        "Przy pożarze na autostradzie brak hydrantów szybko wyczerpuje zbiornik pojedynczego wozu - wcześnie wezwij Water Tender!"
       ]
     },
     rpExample: {
       title: "Pożar zestawu z nieznanym ładunkiem na Route 68",
       dispatch: "Dispatch: „Engine 18 and Tanker 18, respond to Route 68 eastbound for a semi-truck fire.”",
       radio: [
-        "Route 68 Command (E18): „On scene, tractor fully involved, smoke starting from front corner of box trailer. Stopping 100 feet upwind to check placards with binoculars. Driver states cargo is palletized electronics — no HazMat placards visible. Requesting CHP/SAHP full eastbound closure and second Engine.”",
+        "Route 68 Command (E18): „On scene, tractor fully involved, smoke starting from front corner of box trailer. Stopping 100 feet upwind to check placards with binoculars. Driver states cargo is palletized electronics - no HazMat placards visible. Requesting CHP/SAHP full eastbound closure and second Engine.”",
         "Tanker 18: „Tanker 18 en route, 2 minutes out with 2000 gallons.”"
       ],
       narrative: [
@@ -180,7 +180,7 @@ export const CAT08_ARTICLES = [
     photoId: "truck_bus_fire",
     basicInfo: [
       "Absolutnym priorytetem jest ewakuacja i przeliczenie pasażerów (z kierowcą na czele), szczególnie w przypadku autobusów szkolnych (dzieci) oraz osób starszych lub z ograniczoną mobilnością. Wszystkie osoby wyprowadza się daleko od jezdni i pod wiatr.",
-      "Nowoczesne autobusy miejskie w Kalifornii / San Andreas często napędzane są sprężonym gazem ziemnym (CNG — charakterystyczne duże obudowy na dachu!) lub prądem (Electric Transit Bus — potężne zestawy baterii Li-Ion na dachu i podłodze). Przy pożarze autobusu CNG istnieje ryzyko gwałtownego wyrzutu płomienia z zaworu bezpieczeństwa (PRD) na kilkanaście metrów!",
+      "Nowoczesne autobusy miejskie w Kalifornii / San Andreas często napędzane są sprężonym gazem ziemnym (CNG - charakterystyczne duże obudowy na dachu!) lub prądem (Electric Transit Bus - potężne zestawy baterii Li-Ion na dachu i podłodze). Przy pożarze autobusu CNG istnieje ryzyko gwałtownego wyrzutu płomienia z zaworu bezpieczeństwa (PRD) na kilkanaście metrów!",
       "W przypadku liczby poszkodowanych przekraczającej możliwości jednej karetki (zatrucia dymem, urazy podczas panicznej ewakuacji) dowódca natychmiast aktywuje procedurę MCI (Mass Casualty Incident)."
     ],
     purpose:
@@ -198,7 +198,7 @@ export const CAT08_ARTICLES = [
       title: "Postępowanie podczas pożaru autobusu",
       nodes: [
         { id: "n1", label: "Zabezpiecz pas ruchu i rozpocznij zbiórkę pasażerów pod wiatr", type: "start", detail: "Wypytaj kierowcę: czy wszyscy wysiedli? Ilu było pasażerów?" },
-        { id: "n2", label: "Sprawdź napęd autobusu (Diesel / CNG / EV)", type: "decision", yesTo: "Diesel — standardowe natarcie z chłodzeniem", noTo: "CNG/EV — zwiększ dystans, nie stawaj w linii zaworów PRD/dachu!", detail: "W autobusie CNG zbiorniki na dachu mogą wypuszczać długi strumień płonącego gazu." },
+        { id: "n2", label: "Sprawdź napęd autobusu (Diesel / CNG / EV)", type: "decision", yesTo: "Diesel - standardowe natarcie z chłodzeniem", noTo: "CNG/EV - zwiększ dystans, nie stawaj w linii zaworów PRD/dachu!", detail: "W autobusie CNG zbiorniki na dachu mogą wypuszczać długi strumień płonącego gazu." },
         { id: "n3", label: "Przeszukaj wnętrze (jeśli bezpieczne) pod kątem pozostałych osób", type: "process", detail: "Dzieci lub nieprzytomni pasażerowie mogą leżeć między fotelami." },
         { id: "n4", label: "Czy są poszkodowani wymagający transportu (dym / panika)?", type: "decision", yesTo: "Uruchom triage EMS / ogłoś MCI", noTo: "Zorganizuj transport zastępczy z policją", detail: "Nawet drobne objawy inhalacyjne wymagają oceny EMT." },
         { id: "n5", label: "Dogaś pożar i kontroluj kamerą TIC", type: "end", detail: "W przypadku EV wdróż długotrwałe chłodzenie i nadzór." }
@@ -211,7 +211,7 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Rozpoznanie paliwa (CNG / EV / Diesel)",
-        desc: "Szukaj niebieskiego napisu CNG na tyle i boku autobusu oraz masywnej nadbudówki dachowej. W przypadku CNG: nie gasimy wypływającego z zaworu bezpieczeństwa strumienia płonącego gazu — chłodzimy sąsiednie butle z bezpiecznej odległości, pozwalając gazowi bezpiecznie się wypalić!"
+        desc: "Szukaj niebieskiego napisu CNG na tyle i boku autobusu oraz masywnej nadbudówki dachowej. W przypadku CNG: nie gasimy wypływającego z zaworu bezpieczeństwa strumienia płonącego gazu - chłodzimy sąsiednie butle z bezpiecznej odległości, pozwalając gazowi bezpiecznie się wypalić!"
       },
       {
         title: "Gaszenie i weryfikacja wnętrza",
@@ -222,8 +222,8 @@ export const CAT08_ARTICLES = [
       level: "danger",
       title: "Zagrożenie wybuchem i płomieniem kierunkowym (CNG / Opony)",
       items: [
-        "Zawór PRD na butli CNG przy przegrzaniu uwalnia pionowy lub poziomy jęzor ognia o długości 10–15 m — ustaw ludzi i wozy z dala od potencjalnego kierunku wyrzutu!",
-        "W pełni rozwinięty pożar autobusu osiąga flashover we wnętrzu w zaledwie 2–3 minuty.",
+        "Zawór PRD na butli CNG przy przegrzaniu uwalnia pionowy lub poziomy jęzor ognia o długości 10-15 m - ustaw ludzi i wozy z dala od potencjalnego kierunku wyrzutu!",
+        "W pełni rozwinięty pożar autobusu osiąga flashover we wnętrzu w zaledwie 2-3 minuty.",
         "Uważaj na ewakuowanych pasażerów wychodzących z szoku prosto na sąsiednie pasy czynnej autostrady."
       ]
     },
@@ -231,11 +231,11 @@ export const CAT08_ARTICLES = [
       title: "Ewakuacja autobusu miejskiego z napisem CNG",
       dispatch: "Dispatch: „Engine 18, Rescue 18, Truck 18, respond to Olympic Freeway for a Metro Transit bus on fire with passengers evacuating.”",
       radio: [
-        "Command (E18): „On scene Metro Bus — engine fire at rear, heavy smoke. Confirming CNG powered! Holding perimeter 150 feet upwind. Requesting LSPD to block all lanes and move ~25 passengers off the shoulder onto embankment. Rescue 18, begin screening passengers for smoke inhalation.”",
+        "Command (E18): „On scene Metro Bus - engine fire at rear, heavy smoke. Confirming CNG powered! Holding perimeter 150 feet upwind. Requesting LSPD to block all lanes and move ~25 passengers off the shoulder onto embankment. Rescue 18, begin screening passengers for smoke inhalation.”",
         "Rescue 18: „Copy, triaging passengers now, 2 minor smoke inhalation.”"
       ],
       narrative: [
-        "Kierowca autobusu podaje listę zliczoną po opuszczeniu pojazdu — brakuje nikogo. Z uwagi na niebieski napis CNG załoga nie wchodzi na dach ani przed dysze zaworu, lecz skutecznie chłodzi tylny przedział z bezpiecznego kąta."
+        "Kierowca autobusu podaje listę zliczoną po opuszczeniu pojazdu - brakuje nikogo. Z uwagi na niebieski napis CNG załoga nie wchodzi na dach ani przed dysze zaworu, lecz skutecznie chłodzi tylny przedział z bezpiecznego kąta."
       ],
       rpNote: "Pożar autobusu to kapitalny scenariusz łączący straż, EMS (triage pasażerów) oraz policję (kontrola tłumu i objazdu)."
     },
@@ -261,8 +261,8 @@ export const CAT08_ARTICLES = [
       "Choć pożar motocykla wydaje się błahy, potrafi zaskoczyć nagłym rozlaniem benzyny z pękniętego zbiornika, wybuchającym akumulatorem, palącymi się elementami stopów magnezu (w sportowych maszynach) oraz coraz częstszym napędem elektrycznym (E-Motorcycle / E-Bike).",
     photoId: "car_fire",
     basicInfo: [
-      "Motocykl spalinowy ma mały zbiornik paliwa (10–25 l), jednak jest on nieosłonięty i umieszczony tuż nad gorącym silnikiem. W razie przewrócenia paliwo błyskawicznie wylewa się po asfalcie, tworząc intensywny pożar powierzchniowy.",
-      "W niektórych motocyklach sportowych i wyścigowych stosuje się elementy ze stopów magnezu (obudowy, felgi). Płonący magnez daje oślepiający biały blask i gwałtownie reaguje z małą ilością wody (odpryski i mikroeksplozje) — należy stosować dużą ilość wody z dystansu lub środki klasy D.",
+      "Motocykl spalinowy ma mały zbiornik paliwa (10-25 l), jednak jest on nieosłonięty i umieszczony tuż nad gorącym silnikiem. W razie przewrócenia paliwo błyskawicznie wylewa się po asfalcie, tworząc intensywny pożar powierzchniowy.",
+      "W niektórych motocyklach sportowych i wyścigowych stosuje się elementy ze stopów magnezu (obudowy, felgi). Płonący magnez daje oślepiający biały blask i gwałtownie reaguje z małą ilością wody (odpryski i mikroeksplozje) - należy stosować dużą ilość wody z dystansu lub środki klasy D.",
       "Motocykle i hulajnogi elektryczne (E-Bike / E-Scooter) wyposażone są w baterie litowo-jonowe, które po uszkodzeniu przechodzą w gwałtowną ucieczkę termiczną (Thermal Runaway) z emisją silnie toksycznego dymu!"
     ],
     purpose:
@@ -280,7 +280,7 @@ export const CAT08_ARTICLES = [
       title: "Postępowanie przy pożarze motocykla",
       nodes: [
         { id: "n1", label: "Zabezpiecz miejsce i upewnij się, że kierowca jest bezpieczny", type: "start", detail: "Po wypadku sprawdź stan poszkodowanego i nie zdejmuj kasku bez podstaw EMS!" },
-        { id: "n2", label: "Czy to motocykl/skuter elektryczny (bateria Li-Ion)?", type: "decision", yesTo: "Duża ilość wody chłodzącej + nadzór przeciw ponownemu zapłonowi", noTo: "Spalinowy — uważaj na rozlaną benzynę i stopy magnezu", detail: "Pakiety baterii mogą ponownie zapalić się nawet po ugaszeniu." },
+        { id: "n2", label: "Czy to motocykl/skuter elektryczny (bateria Li-Ion)?", type: "decision", yesTo: "Duża ilość wody chłodzącej + nadzór przeciw ponownemu zapłonowi", noTo: "Spalinowy - uważaj na rozlaną benzynę i stopy magnezu", detail: "Pakiety baterii mogą ponownie zapalić się nawet po ugaszeniu." },
         { id: "n3", label: "Opanuj ogień z nawietrznej (nie dawaj zbyt małego prądu na magnez)", type: "process", detail: "Chroń sąsiednie samochody i trawę/krzaki przed zapaleniem." },
         { id: "n4", label: "Zabezpiecz wyciek paliwa sorbentem i sprawdź TIC", type: "end", detail: "Szczególnie istotne w garażach i na zakrętach dróg." }
       ]
@@ -304,14 +304,14 @@ export const CAT08_ARTICLES = [
       title: "Dlaczego nie lekceważyć pożaru motocykla",
       items: [
         "W garażu podziemnym lub w pobliżu suchej roślinności w Kalifornii (WUI) mały pożar motocykla potrafi w kilka minut wywołać pożar całego budynku lub lasu!",
-        "Unikaj podchodzenia bez SCBA do płonącego skutera lub roweru elektrycznego — emisja HF i wybuchające ogniwa cylindryczne działają jak małe race."
+        "Unikaj podchodzenia bez SCBA do płonącego skutera lub roweru elektrycznego - emisja HF i wybuchające ogniwa cylindryczne działają jak małe race."
       ]
     },
     rpExample: {
       title: "Pożar motocykla po szlifie na kanionowej drodze",
       dispatch: "Dispatch: „Engine 18, Patrol 12, respond to Route 68 curves for a motorcycle crash with active fire.”",
       radio: [
-        "Engine 18: „Engine 18 on scene, downed sport motorcycle leaking fuel and burning on shoulder. Rider self-extricated, seated 30 feet away — EMS evaluating. Applying foam to fuel spill and cooling bike. Watching dry brush exposure.”"
+        "Engine 18: „Engine 18 on scene, downed sport motorcycle leaking fuel and burning on shoulder. Rider self-extricated, seated 30 feet away - EMS evaluating. Applying foam to fuel spill and cooling bike. Watching dry brush exposure.”"
       ],
       narrative: [
         "Strażacy szybko tłumią rozlaną benzynę pianą, chroniąc suchą trawę przy poboczu przed rozprzestrzenieniem w pożar zarośli, a następnie sypią sorbent na asfalt."
@@ -339,19 +339,19 @@ export const CAT08_ARTICLES = [
       "Pożar pojazdu elektrycznego (EV) stanowi zupełnie inne wyzwanie taktyczne niż pożar auta spalinowego: ucieczka termiczna (Thermal Runaway) baterii Li-Ion nie może być szybko zduszona brakiem tlenu, wymaga ogromnych ilości wody chłodzącej i wiąże się z realnym ryzykiem ponownego zapłonu (Reignition) nawet po wielu godzinach!",
     photoId: "ev_fire_hazard",
     basicInfo: [
-      "Akumulator trakcyjny w EV znajduje się zazwyczaj pod całą podłogą kabiny w wytrzymałej, wodoszczelnej obudowie — standardowe prądy wody rzucane z góry często nie docierają do płonących ogniw w środku. Ogniwa Li-Ion wytwarzają własny tlen w reakcji egzotermicznej (Thermal Runaway), dlatego samo odcięcie powietrza (np. kocem gaśniczym bez chłodzenia) nie przerywa procesu.",
-      "Aby schłodzić ogniwa i zatrzymać reakcję łańcuchową, potrzebne są ogromne ilości wody — w realnych działaniach USA i Europy często 3000–10 000+ galonów wody (ok. 11 000–38 000 litrów!), podawanych bezpośrednio od spodu przez dłuższy czas, z zasilaniem z hydrantu lub cystern (Water Tender).",
+      "Akumulator trakcyjny w EV znajduje się zazwyczaj pod całą podłogą kabiny w wytrzymałej, wodoszczelnej obudowie - standardowe prądy wody rzucane z góry często nie docierają do płonących ogniw w środku. Ogniwa Li-Ion wytwarzają własny tlen w reakcji egzotermicznej (Thermal Runaway), dlatego samo odcięcie powietrza (np. kocem gaśniczym bez chłodzenia) nie przerywa procesu.",
+      "Aby schłodzić ogniwa i zatrzymać reakcję łańcuchową, potrzebne są ogromne ilości wody - w realnych działaniach USA i Europy często 3000-10 000+ galonów wody (ok. 11 000-38 000 litrów!), podawanych bezpośrednio od spodu przez dłuższy czas, z zasilaniem z hydrantu lub cystern (Water Tender).",
       "Nawet gdy znikną płomienie, uszkodzona bateria potrafi ponownie gwałtownie zapalić się po godzinach, w drodze na lawecie albo na parkingu policyjnym (Reignition Risk). Z tego powodu wrak EV wymaga stałego monitoringu kamerą TIC, wyznaczenia strefy buforowej (min. 15 m / 50 ft od innych pojazdów i budynków!) oraz niezwłocznego powiadomienia pomocy drogowej."
     ],
     purpose:
       "Bezpieczne opanowanie pożaru EV z ochroną przed porażeniem wysokim napięciem, gazami toksycznymi (w tym fluorowodorem HF) oraz wyeliminowaniem ryzyka ponownego zapłonu.",
     whenToUse: [
-      "Każdy pożar lub dymienie/syczenie spod podwozia samochodu całkowicie elektrycznego (BEV) — również po wypadku lub podczas ładowania.",
+      "Każdy pożar lub dymienie/syczenie spod podwozia samochodu całkowicie elektrycznego (BEV) - również po wypadku lub podczas ładowania.",
       "Sytuacje w garażach podziemnych i przydomowych (natychmiastowa ochrona konstrukcji budynku i ewakuacja mieszkańców!)."
     ],
     equipment: [
       { name: "Pełne PPE + SCBA (bezwzględnie aż do zakończenia działań!)", note: "Gazy z Thermal Runaway zawierają toksyczny i żrący fluorowodór (HF)." },
-      { name: "Ciągłe zasilanie wodne (Hydrant / Tanker) + linie 1¾\"/2½\"", note: "Ogromne zapotrzebowanie na wodę — nie polegaj wyłącznie na zbiorniku wozu!" },
+      { name: "Ciągłe zasilanie wodne (Hydrant / Tanker) + linie 1¾\"/2½\"", note: "Ogromne zapotrzebowanie na wodę - nie polegaj wyłącznie na zbiorniku wozu!" },
       { name: "Kamera termowizyjna (TIC)", note: "Obowiązkowe śledzenie temperatury baterii przed, w trakcie i po ugaszeniu." },
       { name: "Lanca podpodłogowa / koc gaśniczy (opcjonalne wsparcie)", note: "Koc ogranicza rozprzestrzenianie dymu/płomieni, ale wymaga ciągłego chłodzenia lub nadzoru." },
       { name: "Kliny pod koła (Chocks) i pachołki strefy buforowej", note: "Bezpieczeństwo przed nagłym ruszeniem („Silent Drive”) oraz dystans 15 m po zdarzeniu." }
@@ -359,11 +359,11 @@ export const CAT08_ARTICLES = [
     flowchart: {
       title: "Procedura taktyczna przy pożarze EV (Thermal Runaway)",
       nodes: [
-        { id: "n1", label: "Zidentyfikuj EV (emblematy, gniazdo ładowania, brak wydechu)", type: "start", detail: "Jeśli auto jest podpięte do ładowarki — odłącz zasilanie stacji/wyłącznik awaryjny (E-Stop)!" },
-        { id: "n2", label: "Zabezpiecz strefę z wiatrem (min. 15–30 m), załóż SCBA", type: "warning", detail: "Unikaj chmury białego/szarego dymu (może być wybuchowa — para elektrolitu + H2 + CO)!" },
+        { id: "n1", label: "Zidentyfikuj EV (emblematy, gniazdo ładowania, brak wydechu)", type: "start", detail: "Jeśli auto jest podpięte do ładowarki - odłącz zasilanie stacji/wyłącznik awaryjny (E-Stop)!" },
+        { id: "n2", label: "Zabezpiecz strefę z wiatrem (min. 15-30 m), załóż SCBA", type: "warning", detail: "Unikaj chmury białego/szarego dymu (może być wybuchowa - para elektrolitu + H2 + CO)!" },
         { id: "n3", label: "Zbuduj ciągłe zaopatrzenie wodne (hydrant / Water Tender)", type: "process", detail: "Pożar baterii wymaga tysięcy galonów wody chłodzącej." },
         { id: "n4", label: "Chłodź bezpośrednio baterię pod podłogą i obserwuj temperaturę TIC", type: "process", detail: "Alternatywa przy braku wody / w garażu: kontrolowane wypalenie przy ochronie obiektów (Exposures)." },
-        { id: "n5", label: "Czy temperatura baterii ustabilizowała się i ustało syczenie/dymienie?", type: "decision", yesTo: "Przekaż instrukcję lawecie (strefa 15 m na parkingu!)", noTo: "Kontynuuj chłodzenie — ryzyko Thermal Runaway!", detail: "Nigdy nie uznawaj EV za zimny po samym zniknięciu płomieni!" },
+        { id: "n5", label: "Czy temperatura baterii ustabilizowała się i ustało syczenie/dymienie?", type: "decision", yesTo: "Przekaż instrukcję lawecie (strefa 15 m na parkingu!)", noTo: "Kontynuuj chłodzenie - ryzyko Thermal Runaway!", detail: "Nigdy nie uznawaj EV za zimny po samym zniknięciu płomieni!" },
         { id: "n6", label: "Wstępna dekontaminacja załogi (Gross Decon) z osadów HF/sadzy", type: "end", detail: "Spłucz PPE i sprzęt z potencjalnie żrących pozostałości." }
       ]
     },
@@ -382,16 +382,16 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Przekazanie wraku po zdarzeniu (Post-Fire Protocol)",
-        desc: "Powiedz wprost kierowcy lawety, że EV grozi ponownym zapłonem (Reignition) — nie wolno wstawiać go do zamkniętej hali ani blisko innych samochodów! Wymagane jest składowanie pod chmurką w odległości min. 15 m (50 ft) od obiektów i innych pojazdów."
+        desc: "Powiedz wprost kierowcy lawety, że EV grozi ponownym zapłonem (Reignition) - nie wolno wstawiać go do zamkniętej hali ani blisko innych samochodów! Wymagane jest składowanie pod chmurką w odległości min. 15 m (50 ft) od obiektów i innych pojazdów."
       }
     ],
     safety: {
       level: "danger",
       title: "Krytyczne niebezpieczeństwa pojazdów elektrycznych (EV)",
       items: [
-        "Biała/szara gęsta chmura wydobywająca się spod auta przed zapłonem to skrajnie toksyczne i łatwopalne opary elektrolitu (ryzyko nagłego wybuchu — Vapor Cloud Ignition!).",
-        "NIE przecinaj ani nie przekłuwaj pomarańczowych przewodów wysokiego napięcia ani obudowy baterii (śmiertelne napięcie 400–800 V DC!).",
-        "Zagrożenie ponownym zapłonem (Reignition) utrzymuje się nawet 24–72 godziny po akcji — strażacy często eskortują lawetę do otwartej strefy składowania.",
+        "Biała/szara gęsta chmura wydobywająca się spod auta przed zapłonem to skrajnie toksyczne i łatwopalne opary elektrolitu (ryzyko nagłego wybuchu - Vapor Cloud Ignition!).",
+        "NIE przecinaj ani nie przekłuwaj pomarańczowych przewodów wysokiego napięcia ani obudowy baterii (śmiertelne napięcie 400-800 V DC!).",
+        "Zagrożenie ponownym zapłonem (Reignition) utrzymuje się nawet 24-72 godziny po akcji - strażacy często eskortują lawetę do otwartej strefy składowania.",
         "Gdy nie ma wystarczającej wody (np. na autostradzie poza miastem), czasem bezpieczniejszym wyborem jest ochrona sąsiedztwa i kontrolowane wypalenie pod nadzorem."
       ]
     },
@@ -399,12 +399,12 @@ export const CAT08_ARTICLES = [
       title: "Ucieczka termiczna (Thermal Runaway) EV po uderzeniu w krawężnik",
       dispatch: "Dispatch: „Engine 18 and Tanker 18, respond to Del Perro Pier parking lot for a reported smoking electric sedan.”",
       radio: [
-        "Command (E18): „On scene electric sedan, heavy white pressurized vapor venting from underside — possible thermal runaway! Clearing parking lot 150 feet upwind. Engine 18 picking up hydrant on Bay City Avenue for sustained cooling water supply. Requesting HazMat awareness advisory and tow company trained in EV transport.”",
-        "Engine 18 Nozzle: „Command, vapor ignited into jet flames from passenger-side battery pack. Applying heavy cooling stream underneath vehicle. Monitoring with TIC — pack reading over 900 degrees.”",
-        "Command (po 40 min): „Flames extinguished, pack cooled below 150 degrees with continuous monitoring. Preparing escort for flatbed tow to open storage yard — 50-foot clearance advised.”"
+        "Command (E18): „On scene electric sedan, heavy white pressurized vapor venting from underside - possible thermal runaway! Clearing parking lot 150 feet upwind. Engine 18 picking up hydrant on Bay City Avenue for sustained cooling water supply. Requesting HazMat awareness advisory and tow company trained in EV transport.”",
+        "Engine 18 Nozzle: „Command, vapor ignited into jet flames from passenger-side battery pack. Applying heavy cooling stream underneath vehicle. Monitoring with TIC - pack reading over 900 degrees.”",
+        "Command (po 40 min): „Flames extinguished, pack cooled below 150 degrees with continuous monitoring. Preparing escort for flatbed tow to open storage yard - 50-foot clearance advised.”"
       ],
       narrative: [
-        "Kiedy załoga widzi gęstą białą mgłę syczącą spod podłogi, nie podchodzi z gaśnicą — od razu wycofuje gapiów z parkingu i ciągnie zasilanie z hydrantu. Długotrwałe chłodzenie baterii przez niemal godzinę skutecznie przerywa reakcję łańcuchową, a laweta zabiera wrak na otwarty plac."
+        "Kiedy załoga widzi gęstą białą mgłę syczącą spod podłogi, nie podchodzi z gaśnicą - od razu wycofuje gapiów z parkingu i ciągnie zasilanie z hydrantu. Długotrwałe chłodzenie baterii przez niemal godzinę skutecznie przerywa reakcję łańcuchową, a laweta zabiera wrak na otwarty plac."
       ],
       rpNote: "W FiveM RP ten artykuł jest złotem: pokazuje różnicę między zwykłą osobówką (5 minut i po sprawie) a EV (ogrom wody, TIC, biała para, ryzyko ponownego zapłonu i eskorta lawety)."
     },
@@ -430,7 +430,7 @@ export const CAT08_ARTICLES = [
       "Pojazd hybrydowy (HEV/PHEV) łączy oba rodzaje zagrożeń: tradycyjny zbiornik łatwopalnego paliwa (benzyna/diesel) oraz instalację wysokiego napięcia i akumulator trakcyjny. Kluczowe jest jednoczesne gaszenie pożaru paliwa i kontrola termiczna baterii.",
     photoId: "ev_fire_hazard",
     basicInfo: [
-      "W porównaniu do pełnego EV hybryda klasyczna (HEV) ma mniejszą baterię trakcyjną (często umieszczoną pod tylną kanapą lub w bagażniku), lecz nadal wykorzystuje wysokie napięcie (pomarańczowe przewody pod podwoziem i maską). Hybryda typu Plug-In (PHEV) ma już znacznie większy akumulator — bliższy wyzwaniom pełnego elektryka.",
+      "W porównaniu do pełnego EV hybryda klasyczna (HEV) ma mniejszą baterię trakcyjną (często umieszczoną pod tylną kanapą lub w bagażniku), lecz nadal wykorzystuje wysokie napięcie (pomarańczowe przewody pod podwoziem i maską). Hybryda typu Plug-In (PHEV) ma już znacznie większy akumulator - bliższy wyzwaniom pełnego elektryka.",
       "Częstą pułapką przy pożarze hybrydy jest tzw. Silent Mode: nawet nieuszkodzony lub powypadkowy pojazd może wydawać się całkowicie wyłączony, podczas gdy system HV jest aktywny i gotowy do nagłego ruszenia.",
       "Po ugaszeniu pożaru komory silnika (benzyna/olej) zawsze należy przeskanować kamerą TIC tył pojazdu i podwozie, aby upewnić się, że ciepło nie zapoczątkowało ucieczki termicznej w akumulatorze."
     ],
@@ -451,14 +451,14 @@ export const CAT08_ARTICLES = [
         { id: "n1", label: "Rozpoznaj hybrydę (emblematy Hybrid / Plug-In, 2 klapki)", type: "start", detail: "Dwie klapki na nadwoziu (wlew paliwa + port ładowania) = pewne PHEV!" },
         { id: "n2", label: "Zabezpiecz ruch, zaklinuj koła, odłącz ładowarkę (jeśli podpięta)", type: "process" },
         { id: "n3", label: "Zgaś pożar paliwa/silnika (z pianą jeśli wycieka benzyna)", type: "process", detail: "Stosuj klasyczne podejście 45° i SCBA." },
-        { id: "n4", label: "Czy bateria (tylna kanapa / bagażnik / podwozie) jest gorąca lub dymi?", type: "decision", yesTo: "Przejdź do procedury chłodzenia baterii jak dla EV (SOP 8.5)", noTo: "Monitoruj jeszcze TIC i zabezpiecz rozlane paliwo", detail: "Jeśli to tylko mała awaria z przodu, bateria może być nienaruszona — ale zawsze to potwierdź!" },
+        { id: "n4", label: "Czy bateria (tylna kanapa / bagażnik / podwozie) jest gorąca lub dymi?", type: "decision", yesTo: "Przejdź do procedury chłodzenia baterii jak dla EV (SOP 8.5)", noTo: "Monitoruj jeszcze TIC i zabezpiecz rozlane paliwo", detail: "Jeśli to tylko mała awaria z przodu, bateria może być nienaruszona - ale zawsze to potwierdź!" },
         { id: "n5", label: "Zabezpiecz wrak i uprzedź lawetę o układzie HV", type: "end", detail: "Wskaż obecność baterii i ryzyko ponownego zapłonu." }
       ]
     },
     steps: [
       {
         title: "Identyfikacja podwójnego napędu",
-        desc: "Obejrzyj tylną klapę, błotniki oraz deskę rozdzielczą (emblemat Hybrid, e-Power, PHEV). Pamiętaj, że brak napisu (odpadł w wypadku lub został zdjęty) nie wyklucza napędu hybrydowego — wypatruj pomarańczowych przewodów pod maską i podwójnych wlewów."
+        desc: "Obejrzyj tylną klapę, błotniki oraz deskę rozdzielczą (emblemat Hybrid, e-Power, PHEV). Pamiętaj, że brak napisu (odpadł w wypadku lub został zdjęty) nie wyklucza napędu hybrydowego - wypatruj pomarańczowych przewodów pod maską i podwójnych wlewów."
       },
       {
         title: "Stabilizacja i gaszenie",
@@ -473,21 +473,21 @@ export const CAT08_ARTICLES = [
       level: "warning",
       title: "Pułapki hybryd",
       items: [
-        "W jednym pojeździe masz naraz łatwopalną benzynę i 300–600 V napięcia stałego.",
+        "W jednym pojeździe masz naraz łatwopalną benzynę i 300-600 V napięcia stałego.",
         "Pożar PHEV z rozładowaną lub uszkodzoną baterią pod podłogą może wymagać tyle samo wody co mały EV.",
         "Cisza nie oznacza, że silnik hybrydy jest wyłączony (Silent Operation Mode)."
       ]
     },
     rpExample: {
-      title: "Dwie klapki na błotnikach — niespodzianka w garażu",
+      title: "Dwie klapki na błotnikach - niespodzianka w garażu",
       dispatch: "Dispatch: „Engine 18, reported smoking car in residential driveway.”",
       radio: [
-        "Engine 18: „On scene, smoke from under the hood and rear seats of a sedan. Confirming plug-in hybrid — charge port on front fender, fuel cap on rear. Unplugging wall charger via breaker, pulling line for combined fuel and HV hazard.”"
+        "Engine 18: „On scene, smoke from under the hood and rear seats of a sedan. Confirming plug-in hybrid - charge port on front fender, fuel cap on rear. Unplugging wall charger via breaker, pulling line for combined fuel and HV hazard.”"
       ],
       narrative: [
         "Dzięki uważnemu obejściu samochodu strażak zauważa gniazdo ładowania oraz emblemat PHEV. Załoga gasi tlącą się wiązkę z przodu, a następnie dokładnie kontroluje kamerą termowizyjną akumulator w bagażniku i uprzedza lawetę."
       ],
-      rpNote: "Ten typ zdarzeń świetnie sprawdza czujność graczy — trzeba pomyśleć zarówno o paliwie, jak i o baterii wysokonapięciowej."
+      rpNote: "Ten typ zdarzeń świetnie sprawdza czujność graczy - trzeba pomyśleć zarówno o paliwie, jak i o baterii wysokonapięciowej."
     },
     commonMistakes: [
       "Uznanie hybrydy za zwykłą benzynę i przecięcie pomarańczowych kabli podczas odłączania akumulatora.",
@@ -507,17 +507,17 @@ export const CAT08_ARTICLES = [
     standardType: "real",
     tags: ["cysterna", "tanker", "paliwo", "benzyna", "erg", "dot", "1203", "1202", "bleve", "wybuch", "hazmat"],
     summary:
-      "Pożar cysterny paliwowej (np. benzyna UN 1203, diesel UN 1202) to jedno z najgroźniejszych zdarzeń drogowych — zdarzenie o charakterze HazMat. Najważniejsze jest utrzymanie bardzo dużego dystansu początkowego zgodnie z przewodnikiem DOT ERG, natychmiastowa ewakuacja strefy oraz użycie piany gaśniczej (Class B Foam) przez wyszkolone siły.",
+      "Pożar cysterny paliwowej (np. benzyna UN 1203, diesel UN 1202) to jedno z najgroźniejszych zdarzeń drogowych - zdarzenie o charakterze HazMat. Najważniejsze jest utrzymanie bardzo dużego dystansu początkowego zgodnie z przewodnikiem DOT ERG, natychmiastowa ewakuacja strefy oraz użycie piany gaśniczej (Class B Foam) przez wyszkolone siły.",
     photoId: "hazmat_tanker_placard",
     basicInfo: [
-      "Cysterna drogowa (MC-306 / DOT-406) może przewozić nawet 8000–11 000 galonów (ok. 30 000–41 000 litrów!) łatwopalnej cieczy. Każde uderzenie lub nagrzewanie zbiornika grozi gwałtownym rozlaniem (Pool Fire / Running Fire) albo wybuchem par.",
+      "Cysterna drogowa (MC-306 / DOT-406) może przewozić nawet 8000-11 000 galonów (ok. 30 000-41 000 litrów!) łatwopalnej cieczy. Każde uderzenie lub nagrzewanie zbiornika grozi gwałtownym rozlaniem (Pool Fire / Running Fire) albo wybuchem par.",
       "Zgodnie z U.S. DOT Emergency Response Guidebook (ERG 2024, Guide 128 dla łatwopalnych cieczy): przy dużym pożarze cysterny wstępna strefa izolacji i ewakuacji wynosi aż ½ mili (800 m) we wszystkich kierunkach! Pojazdy ratownicze ustawia się daleko pod wiatr (Upwind) i powyżej spadku terenu (Uphill).",
-      "Podstawowa jednostka gaśnicza NIE zbliża się do w pełni płonącego zbiornika z jedną linią wody — zwykła woda nie gasi rozlanej benzyny, tylko ją rozprzestrzenia! Niezbędne są specjalistyczne siły HazMat, wozy pianowe (Foam Tender / ARFF) oraz chłodzenie z bezzałogowych działek wodnych."
+      "Podstawowa jednostka gaśnicza NIE zbliża się do w pełni płonącego zbiornika z jedną linią wody - zwykła woda nie gasi rozlanej benzyny, tylko ją rozprzestrzenia! Niezbędne są specjalistyczne siły HazMat, wozy pianowe (Foam Tender / ARFF) oraz chłodzenie z bezzałogowych działek wodnych."
     ],
     purpose:
       "Natychmiastowa ochrona życia ratowników i cywilów przed katastrofalnym wybuchem lub pożarem rozlewiskowym oraz bezpieczne uruchomienie reakcji HazMat / DOT ERG.",
     whenToUse: [
-      "Pożar, wypadek z rozszczelnieniem lub dymienie cysterny paliwowej, paliwa lotniczego, LPG/propanu (UN 1075 — Guide 115, izolacja nawet 1 mila / 1600 m!) lub niezidentyfikowanego zbiornika z tablicą DOT."
+      "Pożar, wypadek z rozszczelnieniem lub dymienie cysterny paliwowej, paliwa lotniczego, LPG/propanu (UN 1075 - Guide 115, izolacja nawet 1 mila / 1600 m!) lub niezidentyfikowanego zbiornika z tablicą DOT."
     ],
     equipment: [
       { name: "Lornetka + DOT Emergency Response Guidebook (ERG 2024)", note: "Odczyt numeru UN (np. 1203 = benzyna) bez wchodzenia w strefę!" },
@@ -528,18 +528,18 @@ export const CAT08_ARTICLES = [
     flowchart: {
       title: "Reakcja na pożar cysterny paliwowej (DOT ERG)",
       nodes: [
-        { id: "n1", label: "Zatrzymaj się daleko pod wiatr i pod górę (Upwind & Uphill)", type: "start", detail: "Zasada kciuka (Rule of Thumb): jeśli wyciągnięty kciuk nie zasłania całej cysterny — jesteś za blisko!" },
-        { id: "n2", label: "Odczytaj tablicę DOT / numer UN przez lornetkę", type: "process", detail: "Np. UN 1203 (Benzyna), UN 1202 (Diesel), UN 1075 (LPG — jeszcze większa strefa!)." },
+        { id: "n1", label: "Zatrzymaj się daleko pod wiatr i pod górę (Upwind & Uphill)", type: "start", detail: "Zasada kciuka (Rule of Thumb): jeśli wyciągnięty kciuk nie zasłania całej cysterny - jesteś za blisko!" },
+        { id: "n2", label: "Odczytaj tablicę DOT / numer UN przez lornetkę", type: "process", detail: "Np. UN 1203 (Benzyna), UN 1202 (Diesel), UN 1075 (LPG - jeszcze większa strefa!)." },
         { id: "n3", label: "Otwórz DOT ERG (Guide 128 lub 115) i ogłoś strefę ewakuacji", type: "warning", detail: "Guide 128 dla dużego pożaru paliw = ewakuacja 800 m (½ mili)!" },
         { id: "n4", label: "Wezwij HazMat Unit, Foam Tender, PD (zamknięcie autostrady)", type: "process", detail: "Wstrzymaj ruch na obu nitkach i nie dopuszczaj do iskier lub wjazdu aut w pary." },
-        { id: "n5", label: "Czy można bezpiecznie chłodzić zbiornik z dystansu / pianą?", type: "decision", yesTo: "Działania zza osłony działkami + piana B (bez podchodzenia!)", noTo: "Wycofaj personel — kontrolowane wypalenie w strefie izolacji", detail: "Nie wylewaj wody do płonącej benzyny bez piany!" },
+        { id: "n5", label: "Czy można bezpiecznie chłodzić zbiornik z dystansu / pianą?", type: "decision", yesTo: "Działania zza osłony działkami + piana B (bez podchodzenia!)", noTo: "Wycofaj personel - kontrolowane wypalenie w strefie izolacji", detail: "Nie wylewaj wody do płonącej benzyny bez piany!" },
         { id: "n6", label: "Przekaż stabilizację i przeładunek (Offloading) do HazMat / EPA", type: "end", detail: "Kontrola kanalizacji i cieków wodnych." }
       ]
     },
     steps: [
       {
         title: "Bezpieczne zatrzymanie i zasada Upwind / Uphill",
-        desc: "Zawsze ustawiaj pojazdy na wyższym terenie niż cysterna — ciecz i cięższe od powietrza pary paliwa spływają w dół jezdni i do rowów, mogąc zapalić się prosto pod kołami wozu."
+        desc: "Zawsze ustawiaj pojazdy na wyższym terenie niż cysterna - ciecz i cięższe od powietrza pary paliwa spływają w dół jezdni i do rowów, mogąc zapalić się prosto pod kołami wozu."
       },
       {
         title: "Identyfikacja tablicy DOT i ewakuacja",
@@ -547,29 +547,29 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Ograniczenie strat i wycofanie przy oznakach BLEVE",
-        desc: "Jeśli słyszysz narastający pisk/gwizd z zaworu bezpieczeństwa cysterny lub widzisz odbarwienie zbiornika pod wpływem ognia — NATYCHMIAST wycofaj wszystkich na pełną odległość ewakuacji (ryzyko nagłego pęknięcia i kuli ognia BLEVE!)."
+        desc: "Jeśli słyszysz narastający pisk/gwizd z zaworu bezpieczeństwa cysterny lub widzisz odbarwienie zbiornika pod wpływem ognia - NATYCHMIAST wycofaj wszystkich na pełną odległość ewakuacji (ryzyko nagłego pęknięcia i kuli ognia BLEVE!)."
       }
     ],
     safety: {
       level: "danger",
       title: "Żelazna reguła DOT ERG przy cysternach",
       items: [
-        "W przypadku cysterny LPG/propanu (Guide 115) strefa izolacji dla dużego pożaru wynosi 1 milę (1600 m) — NIE wolno podchodzić!",
-        "NIGDY nie używaj flar drogowych (Flares) w pobliżu wycieku lub pożaru cysterny — otwarty ogień podpali opary!",
-        "Nie jedź po rozlanym paliwie ani nie przejeżdżaj przez chmurę oparów — rozgrzany wydech wozu natychmiast ją zapali."
+        "W przypadku cysterny LPG/propanu (Guide 115) strefa izolacji dla dużego pożaru wynosi 1 milę (1600 m) - NIE wolno podchodzić!",
+        "NIGDY nie używaj flar drogowych (Flares) w pobliżu wycieku lub pożaru cysterny - otwarty ogień podpali opary!",
+        "Nie jedź po rozlanym paliwie ani nie przejeżdżaj przez chmurę oparów - rozgrzany wydech wozu natychmiast ją zapali."
       ]
     },
     rpExample: {
       title: "Pożar cysterny UN 1203 (benzyna) na autostradzie Senora",
       dispatch: "Dispatch: „All units, multiple calls for a tanker truck crash and explosion on Senora Freeway near Harmony.”",
       radio: [
-        "Harmony Command (E18): „Engine 18 stopping 1000 feet upwind and uphill. Confirming overturned tanker, placard reads 1203 — Gasoline, Guide 128! Heavy fire and running fuel flowing down west ditch. Initiating 800-meter evacuation zone — NO units drive closer! Requesting HazMat Unit, Foam Tender, Battalion 2, and SAHP full freeway shutdown in both directions.”",
+        "Harmony Command (E18): „Engine 18 stopping 1000 feet upwind and uphill. Confirming overturned tanker, placard reads 1203 - Gasoline, Guide 128! Heavy fire and running fuel flowing down west ditch. Initiating 800-meter evacuation zone - NO units drive closer! Requesting HazMat Unit, Foam Tender, Battalion 2, and SAHP full freeway shutdown in both directions.”",
         "SAHP: „Copy Command, shutting down Senora Freeway north and south, evacuating nearby motel.”"
       ],
       narrative: [
-        "Załoga Engine 18 nie urządza bohaterskiego wjazdu prosto pod płonącą cysternę — zatrzymuje się wysoko z wiatrem, czyta numer UN 1203 przez lornetkę, wstrzymuje obie nitki autostrady i czeka na przyjazd wozu pianowego oraz specjalistów HazMat."
+        "Załoga Engine 18 nie urządza bohaterskiego wjazdu prosto pod płonącą cysternę - zatrzymuje się wysoko z wiatrem, czyta numer UN 1203 przez lornetkę, wstrzymuje obie nitki autostrady i czeka na przyjazd wozu pianowego oraz specjalistów HazMat."
       ],
-      rpNote: "Takie sceny na autostradach Blaine County są absolutnym hitem FiveM RP — kluczowa jest dyscyplina dystansu, wezwanie wszystkich służb i wyraźne odwołanie się do tablicy DOT."
+      rpNote: "Takie sceny na autostradach Blaine County są absolutnym hitem FiveM RP - kluczowa jest dyscyplina dystansu, wezwanie wszystkich służb i wyraźne odwołanie się do tablicy DOT."
     },
     commonMistakes: [
       "Podjechanie wozem gaśniczym na 10 metrów pod płonącą cysternę.",
@@ -594,17 +594,17 @@ export const CAT08_ARTICLES = [
     photoId: "highway_crash_blocking",
     schematicId: "mvc_scene",
     basicInfo: [
-      "Zgodnie z krajową inicjatywą Traffic Incident Management (TIM / FHWA) pierwszy duży wóz (Engine lub Truck) ustawia się przed miejscem zdarzenia od strony nadjeżdżającego ruchu (Upstream) pod kątem ok. 20–30°, tworząc fizyczną tarczę (Blocking Position) i kierując wzrok kierowców poza strefę pracy.",
-      "Odległość buforowa między wozem blokującym a płonącym autem zależy od typu drogi: na spokojnej ulicy 15–20 m, na autostradzie min. 30 m (100 ft — lub znacznie więcej przy cysternie!). Koła przednie wozu blokującego skręca się w stronę przeciwną do strefy pracy ratowników, aby po uderzeniu z tyłu wóz nie wjechał w ludzi.",
-      "W miarę możliwości używa się pasów z wiatrem (Upwind), a strażacy zawsze noszą kamizelki odblaskowe ANSI podczas pracy na drodze poza strefą bezpośredniego ognia (w strefie płomieni priorytetem jest pełne ognioodporne PPE — bez kamizelki z tworzywa łatwopalnego!)."
+      "Zgodnie z krajową inicjatywą Traffic Incident Management (TIM / FHWA) pierwszy duży wóz (Engine lub Truck) ustawia się przed miejscem zdarzenia od strony nadjeżdżającego ruchu (Upstream) pod kątem ok. 20-30°, tworząc fizyczną tarczę (Blocking Position) i kierując wzrok kierowców poza strefę pracy.",
+      "Odległość buforowa między wozem blokującym a płonącym autem zależy od typu drogi: na spokojnej ulicy 15-20 m, na autostradzie min. 30 m (100 ft - lub znacznie więcej przy cysternie!). Koła przednie wozu blokującego skręca się w stronę przeciwną do strefy pracy ratowników, aby po uderzeniu z tyłu wóz nie wjechał w ludzi.",
+      "W miarę możliwości używa się pasów z wiatrem (Upwind), a strażacy zawsze noszą kamizelki odblaskowe ANSI podczas pracy na drodze poza strefą bezpośredniego ognia (w strefie płomieni priorytetem jest pełne ognioodporne PPE - bez kamizelki z tworzywa łatwopalnego!)."
     ],
     purpose:
       "Fizyczna ochrona ratowników, poszkodowanych i sprzętu przed nadjeżdżającym ruchem drogowym (Secondary Crashes) oraz szybkie zorganizowanie korytarza dojazdowego.",
     whenToUse: [
-      "Każdy pożar pojazdu na ulicy miejskiej, drodze krajowej lub autostradzie — nawet gdy auto „stoi na poboczu”."
+      "Każdy pożar pojazdu na ulicy miejskiej, drodze krajowej lub autostradzie - nawet gdy auto „stoi na poboczu”."
     ],
     equipment: [
-      { name: "Wóz blokujący (Blocking Apparatus — Engine/Truck)", note: "Ustawienie ukośne, skręcone koła przednie, zaciągnięty hamulec." },
+      { name: "Wóz blokujący (Blocking Apparatus - Engine/Truck)", note: "Ustawienie ukośne, skręcone koła przednie, zaciągnięty hamulec." },
       { name: "Pachołki drogowe i lampy LED (NIE flary przy paliwie!)", note: "Stopniowe zwężenie pasa (Taper) z daleka." },
       { name: "Kamizelki odblaskowe ANSI (poza strefą ognia)", note: "Widoczność dla kierujących w nocy i mgle." },
       { name: "Wsparcie patrolu LSPD / LSSD / SAHP", note: "Trwałe zamykanie pasów i kierowanie ruchem." }
@@ -613,7 +613,7 @@ export const CAT08_ARTICLES = [
       title: "Schemat bezpiecznego zablokowania drogi (Blocking)",
       nodes: [
         { id: "n1", label: "Zwolnij przed zdarzeniem i oceń prędkość ruchu + wiatr", type: "start" },
-        { id: "n2", label: "Ustaw wóz pod kątem 20–30° przed pożarem (Upstream +1 pas)", type: "process", detail: "Wyłącz nadmiar oślepiających białych świateł z przodu w nocy (Nighttime Visibility)." },
+        { id: "n2", label: "Ustaw wóz pod kątem 20-30° przed pożarem (Upstream +1 pas)", type: "process", detail: "Wyłącz nadmiar oślepiających białych świateł z przodu w nocy (Nighttime Visibility)." },
         { id: "n3", label: "Skręć przednie koła OD strefy pracy ratowników", type: "warning", detail: "W razie uderzenia z tyłu wóz ucieknie w pobocze, nie w załogę!" },
         { id: "n4", label: "Czy to droga szybkiego ruchu / pożar dużego pojazdu lub cysterny?", type: "decision", yesTo: "Wezwij SAHP/LSPD do pełnego zamknięcia nitki (Full Closure)", noTo: "Utrzymuj 1 zablokowany pas buforowy (Blocking + Buffer)", detail: "Pobocze autostrady nigdy nie wystarcza przy akcji gaśniczej!" },
         { id: "n5", label: "Rozstaw pachołki (Taper) i wysiadaj od strony bezpiecznej", type: "end", detail: "Zawsze obserwuj nadjeżdżające pojazdy (Never Turn Your Back on Traffic)." }
@@ -650,9 +650,9 @@ export const CAT08_ARTICLES = [
         "SAHP: „Copy Engine 18, closing all northbound lanes at the off-ramp now.”"
       ],
       narrative: [
-        "Kierowca Engine 18 nie parkuje równo wzdłuż prawego krawężnika za autem — stawia potężny wóz po skosie przez dwa pasy i skręca koła w prawo, tworząc solidną ochronę dla pracujących kolegów i ratowników EMS."
+        "Kierowca Engine 18 nie parkuje równo wzdłuż prawego krawężnika za autem - stawia potężny wóz po skosie przez dwa pasy i skręca koła w prawo, tworząc solidną ochronę dla pracujących kolegów i ratowników EMS."
       ],
-      rpNote: "Nawet w FiveM RP gracze-kierowcy pędzą bez zahamowań — ukośne ustawienie wozu i szybka prośba o patrol SAHP realnie chronią scenę."
+      rpNote: "Nawet w FiveM RP gracze-kierowcy pędzą bez zahamowań - ukośne ustawienie wozu i szybka prośba o patrol SAHP realnie chronią scenę."
     },
     commonMistakes: [
       "Ustawienie wozu za blisko płonącego auta (podmuch ciepła lub ogień uszkodzi wóz).",
@@ -676,14 +676,14 @@ export const CAT08_ARTICLES = [
       "Zanim strażacy podejdą do płonącego pojazdu, muszą w kilkanaście sekund rozpoznać ukryte zagrożenia: rodzaj paliwa i napędu (benzyna, diesel, LPG, CNG, hybryda, EV), ładunek (tablice DOT), obecność poduszek powietrznych i siłowników gazowych oraz sąsiednie obiekty.",
     photoId: "car_fire",
     basicInfo: [
-      "Nowoczesny park samochodowy w Kalifornii / San Andreas zawiera równocześnie auta klasyczne, instalacje LPG/CNG, hybrydy, pojazdy elektryczne (EV), a nawet rzadkie pojazdy wodorowe (FCEV — np. w pobliżu stacji wodorowych!).",
+      "Nowoczesny park samochodowy w Kalifornii / San Andreas zawiera równocześnie auta klasyczne, instalacje LPG/CNG, hybrydy, pojazdy elektryczne (EV), a nawet rzadkie pojazdy wodorowe (FCEV - np. w pobliżu stacji wodorowych!).",
       "Szybkie wskazówki wizualne (360° Walk-Around z bezpiecznego dystansu): kształt i kolor emblematów, obecność rury wydechowej (brak = prawdopodobnie EV!), dwie klapki wlewu/ładowania (PHEV), duże butle lub nadbudówki dachowe (CNG), mały okrągły korek gazu w zderzaku (LPG) oraz pomarańczowe przewody.",
       "Nie zapominaj o zagrożeniach zewnętrznych (Exposures): czy samochód stoi w garażu podziemnym, przy dystrybutorze stacji benzynowej, pod linią energetyczną czy tuż przy suchej roślinności (ryzyko Wildfire w Blaine County!)."
     ],
     purpose:
       "Zapobieżenie zaskoczeniu załogi nieznanym typem napędu, ładunkiem niebezpiecznym lub wtórnym pożarem otoczenia.",
     whenToUse: [
-      "Każdy pożar pojazdu — już podczas dojazdu i w pierwszych 30 sekundach po zatrzymaniu."
+      "Każdy pożar pojazdu - już podczas dojazdu i w pierwszych 30 sekundach po zatrzymaniu."
     ],
     equipment: [
       { name: "Lornetka (ocena tablic i napisów z bezpiecznej odległości)", note: "Pierwszy krok przy ciężarówkach i autobusach." },
@@ -704,7 +704,7 @@ export const CAT08_ARTICLES = [
     steps: [
       {
         title: "Rozpoznanie paliwa i układu zasilania",
-        desc: "Zawsze na głos potwierdzaj rodzaj paliwa w meldunku radiowym — każdy w zespole musi wiedzieć, z czym walczy."
+        desc: "Zawsze na głos potwierdzaj rodzaj paliwa w meldunku radiowym - każdy w zespole musi wiedzieć, z czym walczy."
       },
       {
         title: "Porównanie zagrożeń w różnych pojazdach",
@@ -721,9 +721,9 @@ export const CAT08_ARTICLES = [
       rows: [
         ["Osobowy (benzyna / diesel)", "Zbiornik paliwa, siłowniki gazowe, zderzaki, opony, toksyczny dym.", "Pod wiatr, kąt 45°, ~15 m wstępnie.", "Woda / piana klasy B; uważaj na spływające paliwo."],
         ["Ciężarówka (diesel + ładunek)", "Ogromne zbiorniki paliwa, wybuchowe opony bliźniacze, nieznany ładunek.", "Z dystansu, lornetka, nie stój naprzeciw osi.", "Woda + piana B; sprawdź manifest i tablice DOT."],
-        ["Autobus (Diesel / CNG / EV)", "Duża liczba pasażerów, flashover w 2–3 min, wyrzut ognia z PRD (CNG).", "Min. 50 m przy ewakuacji, poza linią dachu CNG.", "Priorytet ewakuacji/triage + kontrola paliwa CNG/EV."],
+        ["Autobus (Diesel / CNG / EV)", "Duża liczba pasażerów, flashover w 2-3 min, wyrzut ognia z PRD (CNG).", "Min. 50 m przy ewakuacji, poza linią dachu CNG.", "Priorytet ewakuacji/triage + kontrola paliwa CNG/EV."],
         ["Motocykl / E-Bike", "Łatwo rozlana benzyna, stopy magnezu, baterie Li-Ion w E-Bike.", "Pod wiatr, chroń suchą trawę obok.", "Piana/woda; obfite chłodzenie przy ogniwach Li-Ion."],
-        ["Elektryczny (EV / BEV)", "Thermal Runaway, toksyczne gazy (HF), 400–800 V, ponowny zapłon!", "Min. 15–30 m poza białą chmurą oparów.", "Ogrom wody chłodzącej (3000–10000+ gal), TIC, strefa 15 m po akcji."],
+        ["Elektryczny (EV / BEV)", "Thermal Runaway, toksyczne gazy (HF), 400-800 V, ponowny zapłon!", "Min. 15-30 m poza białą chmurą oparów.", "Ogrom wody chłodzącej (3000-10000+ gal), TIC, strefa 15 m po akcji."],
         ["Hybrydowy (HEV / PHEV)", "Podwójne ryzyko: benzyna + instalacja HV / akumulator.", "Kąt 45° + kontrola tylnej części kamerą TIC.", "Gaszenie paliwa + weryfikacja temperatury baterii."],
         ["Cysterna paliwowa (Tanker)", "Pożar rozlewiskowy, wybuch oparów, ryzyko BLEVE.", "Upwind & Uphill, izolacja ½ mili (800 m) dla dużego pożaru!", "Tylko HazMat / piana B z dystansu (Guide 128)."]
       ]
@@ -740,7 +740,7 @@ export const CAT08_ARTICLES = [
       title: "Ukryte butle spawalnicze w furgonetce roboczej",
       dispatch: "Dispatch: „Engine 18, reported utility van fire behind Strip Mall.”",
       radio: [
-        "Engine 18: „On scene, contractor van with smoke from cargo doors. Contacted driver — confirms 2 acetylene cylinders and paint thinner inside! Backing crew out 150 feet and establishing protective perimeter. Evacuating adjacent shops.”"
+        "Engine 18: „On scene, contractor van with smoke from cargo doors. Contacted driver - confirms 2 acetylene cylinders and paint thinner inside! Backing crew out 150 feet and establishing protective perimeter. Evacuating adjacent shops.”"
       ],
       narrative: [
         "Jedno krótkie pytanie do zdenerwowanego kierowcy furgonetki ujawnia niebezpieczny ładunek bez żadnych tablic zewnętrznych. Zamiast otwierać tylne drzwi, załoga ewakuuje pobliskie lokale i chłodzi boki auta zza rogu budynku."
@@ -766,12 +766,12 @@ export const CAT08_ARTICLES = [
     standardType: "real",
     tags: ["ewakuacja", "wyciąganie", "rapid extrication", "pasy", "szyba", "kierowca", "poszkodowany"],
     summary:
-      "Gdy w płonącym lub szybko zadymiającym się pojeździe uwięziony jest człowiek, priorytetem jest błyskawiczna ewakuacja awaryjna (Emergency / Rapid Extrication). Przy bezpośrednim zagrożeniu ogniem ratowanie życia przewyższa standardową ostrożność kręgosłupową — liczą się sekundy!",
+      "Gdy w płonącym lub szybko zadymiającym się pojeździe uwięziony jest człowiek, priorytetem jest błyskawiczna ewakuacja awaryjna (Emergency / Rapid Extrication). Przy bezpośrednim zagrożeniu ogniem ratowanie życia przewyższa standardową ostrożność kręgosłupową - liczą się sekundy!",
     photoId: "car_fire",
     basicInfo: [
       "Zawsze w pierwszej kolejności spróbuj otworzyć drzwi lub poprosić poszkodowanego o samodzielne wyjście. Jeśli drzwi są zablokowane, użyj zbijaka do szyb (Window Punch) i noża do pasów (Seatbelt Cutter), rozbijając szybę najdalej od głowy ofiary.",
       "W przypadku aktywnego pożaru wchodzącego do kabiny stosuje się osłonę wodną: jeden strażak kieruje strumień wody pomiędzy ogień a poszkodowanego (Protecting the Victim), podczas gdy drugi (lub dwaj) wyciąga osobę z pojazdu i natychmiast oddala ją poza strefę dymu.",
-      "Zasada EMS w sytuacji bezpośredniego zagrożenia życia: „Life over Limb / Life over Spine”. Nie czekaj na deskę ortopedyczną i pełny zestaw hydrauliczny, jeśli za 10 sekund kabinę ogarną płomienie — bezpieczne natychmiastowe wyciągnięcie (Emergency Drag / Rautek) ratuje życie."
+      "Zasada EMS w sytuacji bezpośredniego zagrożenia życia: „Life over Limb / Life over Spine”. Nie czekaj na deskę ortopedyczną i pełny zestaw hydrauliczny, jeśli za 10 sekund kabinę ogarną płomienie - bezpieczne natychmiastowe wyciągnięcie (Emergency Drag / Rautek) ratuje życie."
     ],
     purpose:
       "Natychmiastowe wydobycie zagrożonej ogniem lub dymem osoby z wnętrza pojazdu przy zapewnieniu maksymalnej możliwej osłony strażaków.",
@@ -789,9 +789,9 @@ export const CAT08_ARTICLES = [
       title: "Schemat ewakuacji z płonącego pojazdu",
       nodes: [
         { id: "n1", label: "Potwierdź obecność osób w pojeździe", type: "start", detail: "Sprawdź również tylną kanapę i foteliki dziecięce!" },
-        { id: "n2", label: "Czy poszkodowany może wyjść samodzielnie?", type: "decision", yesTo: "Pokieruj go z dala od ognia i drogi do EMS", noTo: "Uruchom Emergency Extrication pod osłoną wody", detail: "Pamiętaj o stresie i szoku — kierowca może stać na środku autostrady." },
+        { id: "n2", label: "Czy poszkodowany może wyjść samodzielnie?", type: "decision", yesTo: "Pokieruj go z dala od ognia i drogi do EMS", noTo: "Uruchom Emergency Extrication pod osłoną wody", detail: "Pamiętaj o stresie i szoku - kierowca może stać na środku autostrady." },
         { id: "n3", label: "Wprowadź strumień wody jako tarczę między ogniem a ofiarą", type: "process", detail: "Jednocześnie drugi ratownik otwiera drzwi lub wybija szybę i przecina pas." },
-        { id: "n4", label: "Wydobądź ofiarę i przenieś min. 15–30 m pod wiatr", type: "process", detail: "Zastosuj Rautek / Emergency Drag, minimalizując szarpanie głowy." },
+        { id: "n4", label: "Wydobądź ofiarę i przenieś min. 15-30 m pod wiatr", type: "process", detail: "Zastosuj Rautek / Emergency Drag, minimalizując szarpanie głowy." },
         { id: "n5", label: "Przekaż do EMS + sprawdź, czy nie ma innych osób w środku", type: "end", detail: "Kontynuuj gaszenie wraku." }
       ]
     },
@@ -802,7 +802,7 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Sprawdzenie tylnej kanapy (szczególnie dzieci)",
-        desc: "Zawsze otwórz i sprawdź tylne drzwi oraz przestrzeń na podłodze za fotelami — w dymie i chaosie zszokowany rodzic nie zawsze zdąży wyraźnie powiedzieć, że dziecko śpi z tyłu."
+        desc: "Zawsze otwórz i sprawdź tylne drzwi oraz przestrzeń na podłodze za fotelami - w dymie i chaosie zszokowany rodzic nie zawsze zdąży wyraźnie powiedzieć, że dziecko śpi z tyłu."
       },
       {
         title: "Bezpieczne przekazanie do EMS",
@@ -813,7 +813,7 @@ export const CAT08_ARTICLES = [
       level: "danger",
       title: "Pułapki ewakuacyjne z pojazdu",
       items: [
-        "Aktywne poduszki powietrzne (niewystrzelone) i napinacze pasów w uszkodzonym aucie mogą odpalić w czasie szamotaniny lub od ciepła — unikaj wkładania głowy między ofiarę a kierownicę.",
+        "Aktywne poduszki powietrzne (niewystrzelone) i napinacze pasów w uszkodzonym aucie mogą odpalić w czasie szamotaniny lub od ciepła - unikaj wkładania głowy między ofiarę a kierownicę.",
         "Upewnij się, że pojazd nie stacza się podczas wyciągania osoby (zablokuj koło lub przytrzymaj).",
         "Przy pożarze EV z intensywnymi płomieniami spod podłogi wyciągaj ofiarę wyłącznie z jak najszybszym odejściem od auta."
       ]
@@ -828,7 +828,7 @@ export const CAT08_ARTICLES = [
       narrative: [
         "Prądownik kładzie stały wachlarz wody przy podszybiu, blokując języki ognia przed kabiną. Partner w rękawicach zbija szybę, przecina pas nożem i płynnie wyciąga kierowcę na pobocze za barierki prosto na nosze."
       ],
-      rpNote: "Świetna, dynamiczna scena FiveM RP — pokazuje priorytet ratowania życia nad powolnym sprzętem hydraulicznym w obliczu ognia."
+      rpNote: "Świetna, dynamiczna scena FiveM RP - pokazuje priorytet ratowania życia nad powolnym sprzętem hydraulicznym w obliczu ognia."
     },
     commonMistakes: [
       "Próba długiego zakładania kołnierza i deski, gdy płomienie już wchodzą do kabiny.",
@@ -854,7 +854,7 @@ export const CAT08_ARTICLES = [
     basicInfo: [
       "Przy prostym pożarze auta osobowego dowodzenie obejmuje oficer pierwszej jednostki (np. Engine 18) i trwa do przekazania terenu. Przy pożarze autobusu (MCI), cysterny (HazMat) lub karambolu na autostradzie dowodzenie szybko przejmuje Battalion Chief i tworzy Unified Command z policją (SAHP/LSPD).",
       "Podstawowy podział załogi pojedynczego Engine (4 osoby w standardzie NFPA 1710): Driver/Engineer (ustawienie Blocking, pompa, woda, obserwacja ruchu), Officer (Size-Up, wywiad z kierowcą, radio, kontrola bezpieczeństwa), Nozzle FF (gaszenie), Backup FF (prowadzenie węża, narzędzie do maski, asekuracja).",
-      "W rozgrywce FiveM RP nawet przy mniejszej obsadzie (2–3 strażaków) jedna osoba zawsze odpowiada za dowodzenie/rozpoznanie i ruch, a druga/trzecia za linię gaśniczą i zabezpieczenie miejsca."
+      "W rozgrywce FiveM RP nawet przy mniejszej obsadzie (2-3 strażaków) jedna osoba zawsze odpowiada za dowodzenie/rozpoznanie i ruch, a druga/trzecia za linię gaśniczą i zabezpieczenie miejsca."
     ],
     purpose:
       "Eliminacja chaosu, dublowania czynności oraz wypadków drogowych i oparzeniowych na ograniczonej przestrzeni jezdni.",
@@ -883,7 +883,7 @@ export const CAT08_ARTICLES = [
       },
       {
         title: "Koordynacja zaopatrzenia wodnego",
-        desc: "Na autostradzie bez hydrantów każdy litr się liczy — dla ciężarówki, autobusu i EV natychmiast dołącz drugi Engine lub Water Tender jako rezerwę wody."
+        desc: "Na autostradzie bez hydrantów każdy litr się liczy - dla ciężarówki, autobusu i EV natychmiast dołącz drugi Engine lub Water Tender jako rezerwę wody."
       },
       {
         title: "Współpraca z lawetą i służbami drogowymi",
@@ -894,7 +894,7 @@ export const CAT08_ARTICLES = [
       level: "info",
       title: "Unikanie przeładowania sceny (Too Many Vehicles)",
       items: [
-        "Nie ustawiaj pięciu wozów na jednym pasie autostrady bez potrzeby — każde dodatkowe auto to kolejna przeszkoda w strefie ruchu.",
+        "Nie ustawiaj pięciu wozów na jednym pasie autostrady bez potrzeby - każde dodatkowe auto to kolejna przeszkoda w strefie ruchu.",
         "Upewnij się, że karetka EMS ma otwartą drogę wyjazdu (Easy Out), gdyby poszkodowany wymagał pilnego transportu do szpitala."
       ]
     },
@@ -931,8 +931,8 @@ export const CAT08_ARTICLES = [
       "Szczegółowy przewodnik po fizykochemii pożaru akumulatorów litowo-jonowych (Li-Ion) stosowanych w autach EV, hybrydach, e-bike’ach i magazynach energii: mechanizm ucieczki termicznej, ryzyko wybuchu oparów (Vapor Cloud), toksyczny fluorowodór (HF) oraz zasady ochrony strażaków.",
     photoId: "ev_fire_hazard",
     basicInfo: [
-      "Thermal Runaway (ucieczka termiczna) to samopodtrzymująca się reakcja egzotermiczna w ogniwie Li-Ion wywołana uszkodzeniem mechanicznym (wypadek), przeładowaniem, zwarciem wewnętrznym lub ciepłem zewnętrznym. Jedno uszkodzone ogniwo ogrzewa sąsiednie — proces przypomina efekt domina i generuje temperatury przekraczające 800–1000°C.",
-      "Przed otwartym zapłonem bateria emituje gęsty biały lub jasnoszary dym (Off-Gassing). Ta mieszanina zawiera wodór (H2), tlenek węgla (CO), metan, opary elektrolitu organicznego oraz silnie toksyczny i żrący fluorowodór (HF — Hydrogen Fluoride). W zamkniętym garażu potrafi błyskawicznie wybuchnąć (Deflagration)!",
+      "Thermal Runaway (ucieczka termiczna) to samopodtrzymująca się reakcja egzotermiczna w ogniwie Li-Ion wywołana uszkodzeniem mechanicznym (wypadek), przeładowaniem, zwarciem wewnętrznym lub ciepłem zewnętrznym. Jedno uszkodzone ogniwo ogrzewa sąsiednie - proces przypomina efekt domina i generuje temperatury przekraczające 800-1000°C.",
+      "Przed otwartym zapłonem bateria emituje gęsty biały lub jasnoszary dym (Off-Gassing). Ta mieszanina zawiera wodór (H2), tlenek węgla (CO), metan, opary elektrolitu organicznego oraz silnie toksyczny i żrący fluorowodór (HF - Hydrogen Fluoride). W zamkniętym garażu potrafi błyskawicznie wybuchnąć (Deflagration)!",
       "Woda pozostaje obecnie głównym i najpraktyczniejszym środkiem do chłodzenia ogniw (odbiera ciepło przez ściany obudowy i przerywa propagację na kolejne moduły). Należy jednak pamiętać o kontakcie skóry z wodą spływającą po płonącej baterii oraz sadzą, które mogą zawierać kwaśne związki fluoru i metale ciężkie."
     ],
     purpose:
@@ -950,21 +950,21 @@ export const CAT08_ARTICLES = [
       title: "Etapy rozwoju ucieczki termicznej (Thermal Runaway)",
       nodes: [
         { id: "n1", label: "Uszkodzenie ogniwa (wypadek / zwarcie / ciepło / przeładowanie)", type: "start" },
-        { id: "n2", label: "Syczy, pachnie słodko-chemicznie, wydziela gęsty biały dym (Off-Gassing)", type: "warning", detail: "SKRAJNE RYZYKO WYBUCHU CHMURY GAZÓW w garażu lub pod autem — nie zbliżaj się bez SCBA!" },
+        { id: "n2", label: "Syczy, pachnie słodko-chemicznie, wydziela gęsty biały dym (Off-Gassing)", type: "warning", detail: "SKRAJNE RYZYKO WYBUCHU CHMURY GAZÓW w garażu lub pod autem - nie zbliżaj się bez SCBA!" },
         { id: "n3", label: "Zapłon strumieniowy (Jet Flames) i przenoszenie na kolejne ogniwa", type: "process", detail: "Płomienie o dużej prędkości i temperaturze >800°C z odpowietrzników pakietu." },
         { id: "n4", label: "Czy jest dostęp do dużego, ciągłego strumienia wody?", type: "decision", yesTo: "Prowadź ciągłe chłodzenie pakietu baterii (monitoruj TIC)", noTo: "Wycofaj się i chroń wyłącznie sąsiednie obiekty (Exposures)", detail: "Samo krótkie polanie małą ilością wody nie zatrzyma reakcji." },
-        { id: "n5", label: "Wyciszenie termiczne — ale UWAGA na ponowny zapłon (Stranded Energy)", type: "process", detail: "Zmagazynowana energia elektryczna w nieuszkodzonych ogniwach może wywołać zapłon po godzinach!" },
+        { id: "n5", label: "Wyciszenie termiczne - ale UWAGA na ponowny zapłon (Stranded Energy)", type: "process", detail: "Zmagazynowana energia elektryczna w nieuszkodzonych ogniwach może wywołać zapłon po godzinach!" },
         { id: "n6", label: "Kwarantanna wraku (min. 15 m na zewnątrz) + Gross Decon załogi", type: "end", detail: "Powiadom lekarza/EMS w razie podrażnienia oczu, gardła lub skóry!" }
       ]
     },
     steps: [
       {
         title: "Rozpoznanie sygnałów ostrzegawczych baterii",
-        desc: "Natychmiast alarmuj zespół, jeśli usłyszysz syczenie/trzaski spod auta, zauważysz biały, gęsty, szybko rosnący obłok dymu albo wskaźnik TIC szybko skacze powyżej 100–200°C mimo braku płomieni."
+        desc: "Natychmiast alarmuj zespół, jeśli usłyszysz syczenie/trzaski spod auta, zauważysz biały, gęsty, szybko rosnący obłok dymu albo wskaźnik TIC szybko skacze powyżej 100-200°C mimo braku płomieni."
       },
       {
         title: "Zachowanie w zamkniętym garażu",
-        desc: "W garażu podziemnym lub przydomowym NIE wchodź w gęstą białą chmurę oparów bez asekuracji i przygotowanej wody — zapłon tej chmury powoduje gwałtowną deflagrację wyrywającą bramy garażowe! Natychmiast przewietrz przestrzeń dopiero po ocenie dowódcy i zabezpiecz kondygnacje mieszkalne powyżej."
+        desc: "W garażu podziemnym lub przydomowym NIE wchodź w gęstą białą chmurę oparów bez asekuracji i przygotowanej wody - zapłon tej chmury powoduje gwałtowną deflagrację wyrywającą bramy garażowe! Natychmiast przewietrz przestrzeń dopiero po ocenie dowódcy i zabezpiecz kondygnacje mieszkalne powyżej."
       },
       {
         title: "Ochrona przed fluorowodorem (HF) i dekontaminacja",
@@ -975,22 +975,22 @@ export const CAT08_ARTICLES = [
       level: "danger",
       title: "Dlaczego HF (fluorowodór) jest tak groźny",
       items: [
-        "Fluorowodór przenika przez skórę i wiąże się z wapniem w organizmie — objawy zatrucia lub głębokich oparzeń chemicznych mogą pojawić się z opóźnieniem (kilka godzin po ekspozycji!).",
-        "NIGDY nie wierz, że „mały” akumulator z hulajnogi lub roweru elektrycznego jest niegroźny — w zamkniętym pokoju potrafi zabić w mniej niż 60 sekund.",
+        "Fluorowodór przenika przez skórę i wiąże się z wapniem w organizmie - objawy zatrucia lub głębokich oparzeń chemicznych mogą pojawić się z opóźnieniem (kilka godzin po ekspozycji!).",
+        "NIGDY nie wierz, że „mały” akumulator z hulajnogi lub roweru elektrycznego jest niegroźny - w zamkniętym pokoju potrafi zabić w mniej niż 60 sekund.",
         "Nie zakłócaj pracy zespołów HazMat przy dużych magazynach energii lub wielostanowiskowych pożarach stacji ładowania."
       ]
     },
     rpExample: {
       title: "Biała chmura z akumulatora w garażu podziemnym",
-      dispatch: "Dispatch: „Engine 18, Truck 18, HazMat 1 — smoke reported from level B1 parking garage under apartment complex.”",
+      dispatch: "Dispatch: „Engine 18, Truck 18, HazMat 1 - smoke reported from level B1 parking garage under apartment complex.”",
       radio: [
-        "Command (E18): „Crew halted at garage ramp — heavy white vapor cloud pushing out near charging bay, popping noises heard. Suspect Li-Ion thermal runaway. DO NOT enter without full SCBA and backup line. Evacuating apartments above B1 and requesting ventilation and HazMat monitoring.”",
+        "Command (E18): „Crew halted at garage ramp - heavy white vapor cloud pushing out near charging bay, popping noises heard. Suspect Li-Ion thermal runaway. DO NOT enter without full SCBA and backup line. Evacuating apartments above B1 and requesting ventilation and HazMat monitoring.”",
         "HazMat 1: „Copy Command, HazMat 1 en route with gas detectors including HF monitoring.”"
       ],
       narrative: [
         "Zamiast biec w białą mgłę bez zrozumienia zagrożenia, załoga natychmiast rozpoznaje objawy Off-Gassing i chroni całe piętra mieszkalne nad garażem przed zatruciem i wybuchem."
       ],
-      rpNote: "To jeden z najbardziej aktualnych tematów we współczesnej straży pożarnej w USA — znajomość terminów Off-Gassing, Thermal Runaway i HF od razu podnosi poziom merytoryczny akcji."
+      rpNote: "To jeden z najbardziej aktualnych tematów we współczesnej straży pożarnej w USA - znajomość terminów Off-Gassing, Thermal Runaway i HF od razu podnosi poziom merytoryczny akcji."
     },
     commonMistakes: [
       "Wchodzenie do garażu wypełnionego białymi oparami z baterii bez SCBA.",
@@ -1014,14 +1014,14 @@ export const CAT08_ARTICLES = [
       "Pożar pojazdu jest oficjalnie zakończony dopiero po dokładnej kontroli kamerą TIC (brak gorących punktów w komorze, wnętrzu, bagażniku i baterii), zabezpieczeniu płynów na jezdni, bezpiecznym przekazaniu wraku lawecie oraz dekontaminacji sprzętu i raportowaniu.",
     photoId: "fire_overhaul",
     basicInfo: [
-      "Najczęstsze przyczyny ponownego wyjazdu do tego samego wraku (Rekindle) to niedogaszone gąbki foteli, wygłuszenie ściany grodziowej, ukryty żar w bagażniku oraz przede wszystkim — niecałkowicie schłodzona bateria EV/hybrydowa.",
+      "Najczęstsze przyczyny ponownego wyjazdu do tego samego wraku (Rekindle) to niedogaszone gąbki foteli, wygłuszenie ściany grodziowej, ukryty żar w bagażniku oraz przede wszystkim - niecałkowicie schłodzona bateria EV/hybrydowa.",
       "Przed odjazdem załoga ma obowiązek poinformować kierowcę pomocy drogowej (Tow Truck Operator) o rodzaju napędu i ukrytych zagrożeniach (np. uszkodzone zawieszenie pneumatyczne, zbiornik LPG/CNG, wysokie napięcie w EV i wymóg 15-metrowej strefy buforowej na otwartym placu!).",
       "Po pożarze pojazdu elektrycznego lub ciężarówki z ładunkiem chemicznym należy pamiętać o wstępnej dekontaminacji (Gross Decon) odzieży bojowej oraz wymianie zanieczyszczonych węży i butli po powrocie do remizy."
     ],
     purpose:
       "Całkowita eliminacja ryzyka ponownego zapłonu, bezpieczne przywrócenie przejezdności drogi i profesjonalne przekazanie pojazdu służbom drogowym i policji.",
     whenToUse: [
-      "Po każdym ugaszonym pożarze pojazdu — przed zwinięciem linii Blocking i otwarciem pasów ruchu."
+      "Po każdym ugaszonym pożarze pojazdu - przed zwinięciem linii Blocking i otwarciem pasów ruchu."
     ],
     equipment: [
       { name: "Kamera termowizyjna (TIC)", note: "Ostatnie sprawdzenie silnika, wnętrza, bagażnika i podwozia/baterii." },
@@ -1042,11 +1042,11 @@ export const CAT08_ARTICLES = [
     steps: [
       {
         title: "Kontrola termiczna i ukryte ogniska",
-        desc: "Sprawdź kamerą TIC komorę silnika, podszybie, przestrzeń pod deską rozdzielczą, siedziska foteli, nadkola oraz zbiornik paliwa lub pakiet baterii pod podłogą. Dla EV odczekaj i powtórz pomiar po kilku minutach — jeśli temperatura znowu rośnie, wznów chłodzenie!"
+        desc: "Sprawdź kamerą TIC komorę silnika, podszybie, przestrzeń pod deską rozdzielczą, siedziska foteli, nadkola oraz zbiornik paliwa lub pakiet baterii pod podłogą. Dla EV odczekaj i powtórz pomiar po kilku minutach - jeśli temperatura znowu rośnie, wznów chłodzenie!"
       },
       {
         title: "Przekazanie kierowcy lawety i policji",
-        desc: "Poinformuj policjanta prowadzącego sprawę oraz kierowcę lawety, czy doszło do wycieku paliwa, czy trzeba usunąć akumulator 12 V (o ile bezpieczne) oraz jakie są zagrożenia związane z ładowaniem na lawetę (dla EV nie ciągnąć po asfalcie bez rolek — używać platformy flatbed!)."
+        desc: "Poinformuj policjanta prowadzącego sprawę oraz kierowcę lawety, czy doszło do wycieku paliwa, czy trzeba usunąć akumulator 12 V (o ile bezpieczne) oraz jakie są zagrożenia związane z ładowaniem na lawetę (dla EV nie ciągnąć po asfalcie bez rolek - używać platformy flatbed!)."
       },
       {
         title: "Higiena załogi i odtworzenie gotowości",
@@ -1057,8 +1057,8 @@ export const CAT08_ARTICLES = [
       level: "warning",
       title: "Dlaczego ostatnie minuty bywają zdradliwe",
       items: [
-        "Wracający po 20 minutach „niegroźny” ruch drogowy bywa groźniejszy od samego pożaru — nie zdejmuj zabezpieczenia Blocking, dopóki wszyscy strażacy nie skończą sprzątać sprzętu!",
-        "W przypadku EV ponowny wzrost temperatury po wyłączeniu wody oznacza, że proces Thermal Runaway nie ustał — natychmiast wznów nadzór i ostrzeż lawetę."
+        "Wracający po 20 minutach „niegroźny” ruch drogowy bywa groźniejszy od samego pożaru - nie zdejmuj zabezpieczenia Blocking, dopóki wszyscy strażacy nie skończą sprzątać sprzętu!",
+        "W przypadku EV ponowny wzrost temperatury po wyłączeniu wody oznacza, że proces Thermal Runaway nie ustał - natychmiast wznów nadzór i ostrzeż lawetę."
       ]
     },
     rpExample: {

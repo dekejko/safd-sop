@@ -261,7 +261,7 @@ function AttachmentsSection({
       <div className="space-y-2.5 pt-1">
         <span className="font-mono text-[10.5px] font-bold text-[#e5c158] uppercase tracking-wider flex items-center gap-1.5">
           <LinkIcon className="w-3.5 h-3.5" />
-          Linki do zdjęć / nagrań (URL) — Imgur, Medal, YouTube, Discord
+          Linki do zdjęć / nagrań (URL) - Imgur, Medal, YouTube, Discord
         </span>
         <div className="grid grid-cols-1 sm:grid-cols-[1fr_190px_auto] gap-2">
           <input
@@ -429,7 +429,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
       onShowToast?.(`Pominięto ${skippedSize} plik(ów) przekraczających 10 MB.`);
     }
     if (files.length > remaining) {
-      onShowToast?.(`Limit ${MAX_PHOTOS} zdjęć — dodano tylko część plików.`);
+      onShowToast?.(`Limit ${MAX_PHOTOS} zdjęć - dodano tylko część plików.`);
     }
   };
 
@@ -475,34 +475,34 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
 
   const buildReportMd = () => {
     const lines = [
-      "**RAPORT ZE ZDARZENIA — SAFD STATION 18**",
-      `• Numer CAD: ${report.incidentNumber || "—"}`,
-      `• Kategoria: ${report.category || "—"}`,
-      `• Typ interwencji: ${report.incidentType || "—"}`,
-      `• Data i godzina: ${report.dateTime || "—"}`,
-      `• Lokalizacja: ${report.location || "—"}`,
-      `• Dowódca (IC): ${report.ic || "—"}`,
-      `• Sporządzający: ${report.author || "—"}`,
-      `• Zadysponowane jednostki: ${report.units || "—"}`,
-      `• Współpracujące służby: ${report.agencies.length ? report.agencies.join(", ") : "—"}`,
+      "**RAPORT ZE ZDARZENIA - SAFD STATION 18**",
+      `• Numer CAD: ${report.incidentNumber || "-"}`,
+      `• Kategoria: ${report.category || "-"}`,
+      `• Typ interwencji: ${report.incidentType || "-"}`,
+      `• Data i godzina: ${report.dateTime || "-"}`,
+      `• Lokalizacja: ${report.location || "-"}`,
+      `• Dowódca (IC): ${report.ic || "-"}`,
+      `• Sporządzający: ${report.author || "-"}`,
+      `• Zadysponowane jednostki: ${report.units || "-"}`,
+      `• Współpracujące służby: ${report.agencies.length ? report.agencies.join(", ") : "-"}`,
       `• Poszkodowani: ${report.patients || "brak"}`,
-      `• Użyty sprzęt / środki: ${report.equipmentUsed || "—"}`,
-      `• Zagrożenia: ${report.hazards || "—"}`,
-      `• Podjęte działania: ${report.actions || "—"}`,
-      `• Świadkowie / uwagi końcowe: ${report.notes || "—"}`,
+      `• Użyty sprzęt / środki: ${report.equipmentUsed || "-"}`,
+      `• Zagrożenia: ${report.hazards || "-"}`,
+      `• Podjęte działania: ${report.actions || "-"}`,
+      `• Świadkowie / uwagi końcowe: ${report.notes || "-"}`,
     ];
     const attach = buildAttachmentsMarkdown(reportPhotos, reportLinks);
-    return `${lines.join("\n")}${attach}\n*(Dokumentacja RP — FiveM)*`;
+    return `${lines.join("\n")}${attach}\n*(Dokumentacja RP - FiveM)*`;
   };
 
   const buildMistMd = () => {
     const lines = [
-      "**PRZEKAZANIE PACJENTA (MIST) — SAFD STATION 18**",
-      `• M (Mechanizm urazu): ${mist.m || "—"}`,
-      `• I (Urazy/objawy): ${mist.i || "—"}`,
-      `• S (Parametry/stan): ${mist.s || "—"}`,
-      `• T (Postępowanie/czas): ${mist.t || "—"}`,
-      `• SAMPLE (alergie, leki, wywiad): ${mist.sample || "—"}`,
+      "**PRZEKAZANIE PACJENTA (MIST) - SAFD STATION 18**",
+      `• M (Mechanizm urazu): ${mist.m || "-"}`,
+      `• I (Urazy/objawy): ${mist.i || "-"}`,
+      `• S (Parametry/stan): ${mist.s || "-"}`,
+      `• T (Postępowanie/czas): ${mist.t || "-"}`,
+      `• SAMPLE (alergie, leki, wywiad): ${mist.sample || "-"}`,
     ];
     const attach = buildAttachmentsMarkdown(mistPhotos, mistLinks);
     return `${lines.join("\n")}${attach}\n*(Uproszczenie na potrzeby FiveM RP)*`;
@@ -534,17 +534,17 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
           ["Zagrożenia na miejscu", report.hazards],
         ]
       : [
-          ["M — Mechanizm zdarzenia", mist.m],
-          ["I — Urazy / dolegliwości", mist.i],
-          ["S — Parametry / stan", mist.s],
-          ["T — Postępowanie i czas", mist.t],
+          ["M - Mechanizm zdarzenia", mist.m],
+          ["I - Urazy / dolegliwości", mist.i],
+          ["S - Parametry / stan", mist.s],
+          ["T - Postępowanie i czas", mist.t],
           ["SAMPLE (alergie, leki, wywiad)", mist.sample],
         ];
 
     const tableRowsHtml = rows
       .map(
         ([label, val]) =>
-          `<tr><th>${escapeHtml(label)}</th><td>${escapeHtml(val || "—")}</td></tr>`
+          `<tr><th>${escapeHtml(label)}</th><td>${escapeHtml(val || "-")}</td></tr>`
       )
       .join("");
 
@@ -584,7 +584,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
     const narrativeHtml = isReport
       ? `<section class="section">
           <h2>Przebieg i podjęte działania</h2>
-          <p class="block-text">${escapeHtml(report.actions || "—").replace(/\n/g, "<br/>")}</p>
+          <p class="block-text">${escapeHtml(report.actions || "-").replace(/\n/g, "<br/>")}</p>
         </section>
         ${
           report.notes
@@ -600,7 +600,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
 <html lang="pl">
 <head>
   <meta charset="UTF-8" />
-  <title>${escapeHtml(title)} — SAFD Station 18</title>
+  <title>${escapeHtml(title)} - SAFD Station 18</title>
   <style>
     * { box-sizing: border-box; }
     body { font-family: Arial, Helvetica, sans-serif; color: #111827; margin: 0; padding: 28px; background: #fff; }
@@ -641,8 +641,8 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
   ${galleryHtml}
   ${linksHtml}
   <div class="signature">
-    <div class="sig-box">Podpis sporządzającego: ${escapeHtml(isReport ? report.author || "—" : "Ratownik SAFD")}</div>
-    <div class="sig-box">Dowódca zmiany / IC: ${escapeHtml(isReport ? report.ic || "—" : "Przejmujący pacjent")}</div>
+    <div class="sig-box">Podpis sporządzającego: ${escapeHtml(isReport ? report.author || "-" : "Ratownik SAFD")}</div>
+    <div class="sig-box">Dowódca zmiany / IC: ${escapeHtml(isReport ? report.ic || "-" : "Przejmujący pacjent")}</div>
   </div>
   <div class="footer">San Andreas Fire Department • Station 18 • Dokument uproszczony na potrzeby FiveM RolePlay</div>
 </body>
@@ -653,7 +653,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
     const html = buildPrintableHtml(mode);
     const win = window.open("", "_blank", "width=960,height=800");
     if (!win) {
-      onShowToast?.("Przeglądarka zablokowała nowe okno — użyj „Pobierz raport (.html)”.");
+      onShowToast?.("Przeglądarka zablokowała nowe okno - użyj „Pobierz raport (.html)”.");
       return;
     }
     win.document.open();
@@ -953,10 +953,10 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
             <>
               <div className="space-y-3">
                 {[
-                  ["m", "M — Mechanizm zdarzenia", "np. Zderzenie boczne 40 mph, poduszki zadziałały"],
-                  ["i", "I — Urazy / dolegliwości", "np. Ból szyi, rozcięcie przedramienia"],
-                  ["s", "S — Parametry życiowe / stan", "np. Przytomny, drogi oddechowe drożne, tętno wyczuwalne"],
-                  ["t", "T — Podjęte działania i czas", "np. Opatrunek uciskowy, kołnierz, tlen (21:10)"],
+                  ["m", "M - Mechanizm zdarzenia", "np. Zderzenie boczne 40 mph, poduszki zadziałały"],
+                  ["i", "I - Urazy / dolegliwości", "np. Ból szyi, rozcięcie przedramienia"],
+                  ["s", "S - Parametry życiowe / stan", "np. Przytomny, drogi oddechowe drożne, tętno wyczuwalne"],
+                  ["t", "T - Podjęte działania i czas", "np. Opatrunek uciskowy, kołnierz, tlen (21:10)"],
                   ["sample", "SAMPLE (Alergie, leki, wywiad)", "np. Brak znanych alergii, nadciśnienie"],
                 ].map(([k, label, ph]) => (
                   <label key={k} className="block space-y-1">
@@ -1021,11 +1021,11 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {[
-                  ["L — Location", "Dokładna lokalizacja (piętro, strona A/B/C/D, pomieszczenie)."],
-                  ["U — Unit", "Znak wywoławczy jednostki (np. Engine 18)."],
-                  ["N — Name", "Imię i nazwisko lub numer ratownika."],
-                  ["A — Assignment & Air", "Wykonywane zadanie oraz pozostałe ciśnienie powietrza SCBA."],
-                  ["R — Resources", "Czego potrzebujesz natychmiast (RIT, narzędzia, wsparcie medyczne)."],
+                  ["L - Location", "Dokładna lokalizacja (piętro, strona A/B/C/D, pomieszczenie)."],
+                  ["U - Unit", "Znak wywoławczy jednostki (np. Engine 18)."],
+                  ["N - Name", "Imię i nazwisko lub numer ratownika."],
+                  ["A - Assignment & Air", "Wykonywane zadanie oraz pozostałe ciśnienie powietrza SCBA."],
+                  ["R - Resources", "Czego potrzebujesz natychmiast (RIT, narzędzia, wsparcie medyczne)."],
                 ].map(([h, d]) => (
                   <div key={h} className="safd-glass-tile p-3 rounded-xl">
                     <strong className="text-[#e5c158] block">{h}</strong>

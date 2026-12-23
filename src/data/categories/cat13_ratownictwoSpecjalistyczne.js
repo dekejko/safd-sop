@@ -27,7 +27,7 @@ export const CAT13_ARTICLES = [
     basicInfo: [
       "W amerykańskiej terminologii pożarniczej działania na wysokości dzielą się na Low-Angle (teren nachylony, ratownik stoi na własnych nogach, lina wspomaga) oraz High-Angle (kąt nachylenia powyżej ok. 60°, pełne obciążenie systemu linowego). Oba wymagają dedykowanego sprzętu i przeszkolonego zespołu Technical Rescue.",
       "Normy NFPA 1670 oraz skonsolidowana norma NFPA 2500 (Operations and Training for Technical Search and Rescue Incidents) dzielą kompetencje na trzy poziomy: Awareness (rozpoznanie i zabezpieczenie), Operations (wsparcie i proste układy linowe) oraz Technician (samodzielne działania w trudnych warunkach). Ten dokument SOP NIE zastępuje szkolenia certyfikowanego i służy wyłącznie jako procedura operacyjna oraz rama edukacyjna dla Station 18.",
-      "Zasada nadrzędna w Rope Rescue to redundancja: każdy obciążony układ składa się z liny roboczej (Main Line) oraz niezależnej liny asekuracyjnej (Belay Line) lub certyfikowanego systemu dwulinowego (Dual-Tensioned Rope System — DTRS). W warunkach FiveM RP załoga bez uprawnień specjalistycznych realizuje poziom Awareness: wyznacza strefę zagrożenia i wzywa zespół Technical Rescue / Heavy Rescue.",
+      "Zasada nadrzędna w Rope Rescue to redundancja: każdy obciążony układ składa się z liny roboczej (Main Line) oraz niezależnej liny asekuracyjnej (Belay Line) lub certyfikowanego systemu dwulinowego (Dual-Tensioned Rope System - DTRS). W warunkach FiveM RP załoga bez uprawnień specjalistycznych realizuje poziom Awareness: wyznacza strefę zagrożenia i wzywa zespół Technical Rescue / Heavy Rescue.",
     ],
     purpose:
       "Zapewnienie bezpiecznej i ustandaryzowanej ewakuacji osób poszkodowanych z wysokości (dachy, żurawie, urwiska, mosty, elewacje) przy jednoczesnym wyeliminowaniu ryzyka upadku ratowników i osób postronnych.",
@@ -46,12 +46,12 @@ export const CAT13_ARTICLES = [
       { name: "Wóz ciężkiego ratownictwa (Heavy Rescue / Squad) jako baza sprzętowa i punkt logistyczny" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Ratownictwo wysokościowe (Rope Rescue)",
+      title: "Schemat decyzji - Ratownictwo wysokościowe (Rope Rescue)",
       nodes: [
         { id: "n1", label: "Zgłoszenie osoby na wysokości / urwisku", type: "start", yesTo: "n2" },
         { id: "n2", label: "Zabezpiecz strefę upadku i sprawdź zagrożenia (prąd, luźne elementy)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Czy na miejscu jest certyfikowany zespół Rope Rescue (Technician)?", type: "decision", yesTo: "n5", noTo: "n4" },
-        { id: "n4", label: "Pozostań na poziomie Awareness — nie wchodź w strefę krawędzi bez asekuracji, wezwij Heavy Rescue", type: "warning", yesTo: "n5" },
+        { id: "n4", label: "Pozostań na poziomie Awareness - nie wchodź w strefę krawędzi bez asekuracji, wezwij Heavy Rescue", type: "warning", yesTo: "n5" },
         { id: "n5", label: "Czy możliwy jest prostszy dostęp (drabina, podnośnik, schody wewnętrzne)?", type: "decision", yesTo: "n6", noTo: "n7" },
         { id: "n6", label: "Użyj najbezpieczniejszej i najszybszej metody dostępu (Truck/Ladder)", type: "process", yesTo: "n9" },
         { id: "n7", label: "Zbuduj system kotwiczący + Main Line + Belay Line; wykonaj Safety Check (Safety Officer)", type: "process", yesTo: "n8" },
@@ -62,7 +62,7 @@ export const CAT13_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznanie i strefowanie krawędzi (Size-Up & Edge Zone)",
-        desc: "Wyznacz strefę zagrożenia wokół krawędzi (zwykle min. 2–3 m od krawędzi jako Hot Zone dla osób przypiętych do liny) oraz strefę upadku przedmiotów pod miejscem zdarzenia.",
+        desc: "Wyznacz strefę zagrożenia wokół krawędzi (zwykle min. 2-3 m od krawędzi jako Hot Zone dla osób przypiętych do liny) oraz strefę upadku przedmiotów pod miejscem zdarzenia.",
         checklist: [
           "Potwierdź brak zagrożeń wtórnych: linie energetyczne, luźne elementy elewacji, wiatr.",
           "Ustaw punkt obserwacji i wyznacz Rope Rescue Group Supervisor.",
@@ -84,7 +84,7 @@ export const CAT13_ARTICLES = [
         checklist: [
           "Zakręcone i zablokowane wszystkie karabinki (Locked).",
           "Uprząż ratownika dopasowana, klamry domknięte, kask zapięty.",
-          "Komenda radiowa „On Belay?” — „Belay On!” — „Going Over”.",
+          "Komenda radiowa „On Belay?” - „Belay On!” - „Going Over”.",
         ],
       },
       {
@@ -100,24 +100,24 @@ export const CAT13_ARTICLES = [
       level: "danger",
       title: "Zasady krytyczne bezpieczeństwa w działaniach wysokościowych",
       items: [
-        "SOP NIE zastępuje certyfikowanego kursu NFPA 1670/2500 — strażak bez kwalifikacji nie wychodzi za krawędź.",
+        "SOP NIE zastępuje certyfikowanego kursu NFPA 1670/2500 - strażak bez kwalifikacji nie wychodzi za krawędź.",
         "NIGDY nie pracuj na jednej linie bez niezależnej asekuracji (Belay) lub certyfikowanego systemu dwulinowego.",
         "Każda lina po poważnym obciążeniu uderzeniowym (Fall Factor) lub kontakcie z chemią musi zostać wycofana z użytku.",
         "Uważaj na efekt wahadła (Pendulum) i przecieranie liny o ostre krawędzie betonu lub stali.",
-        "Minimalizuj liczbę osób przy krawędzi — im mniej ratowników nad przepaścią, tym mniejsze ryzyko strącenia kamieni lub narzędzi.",
+        "Minimalizuj liczbę osób przy krawędzi - im mniej ratowników nad przepaścią, tym mniejsze ryzyko strącenia kamieni lub narzędzi.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Robotnik na gzymsie 4. piętra w centrum Los Santos",
+      title: "FiveM RP - Robotnik na gzymsie 4. piętra w centrum Los Santos",
       dispatch:
-        "„Engine 18, Truck 18, Rescue 18, Battalion 18 — zgłoszenie osoby uwięzionej na rusztowaniu 4. piętra przy budowie w rejonie Pillbox Hill. Poszkodowany przytomny, rusztowanie przechylone.”",
+        "„Engine 18, Truck 18, Rescue 18, Battalion 18 - zgłoszenie osoby uwięzionej na rusztowaniu 4. piętra przy budowie w rejonie Pillbox Hill. Poszkodowany przytomny, rusztowanie przechylone.”",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene Pillbox Hill. Mamy czteropiętrowy budynek w budowie, worker na niestabilnym rusztowaniu ok. 15 m nad ziemią. Przejmuję Pillbox Command, strefa pod budynkiem zabezpieczona. Proszę o Rescue 18 i Squad do Rope Rescue.”",
-        "Rescue 18: „Command, Rescue 18 staging on side Alpha. Zespół Technical Rescue gotowy, budujemy system na dachu — punkt kotwiczący betonowy rdzeń windy, Main i Belay niezależne.”",
-        "Rescue 18 (Belay): „On Belay!” / „Belay On — Going Over. Ratownik przy poszkodowanym, poszkodowany w uprzęży ewakuacyjnej.”",
+        "Rescue 18: „Command, Rescue 18 staging on side Alpha. Zespół Technical Rescue gotowy, budujemy system na dachu - punkt kotwiczący betonowy rdzeń windy, Main i Belay niezależne.”",
+        "Rescue 18 (Belay): „On Belay!” / „Belay On - Going Over. Ratownik przy poszkodowanym, poszkodowany w uprzęży ewakuacyjnej.”",
       ],
       narrative: [
-        "Załoga Engine 18 nie wspina się na niestabilne rusztowanie bez liny — wyznacza taśmą strefę upadku i kieruje ruchem LSPD, aby nikt nie stał pod budynkiem.",
+        "Załoga Engine 18 nie wspina się na niestabilne rusztowanie bez liny - wyznacza taśmą strefę upadku i kieruje ruchem LSPD, aby nikt nie stał pod budynkiem.",
         "Truck 18 ocenia, czy drabina sięga bezpiecznie. Ze względu na przewód energetyczny nad ulicą IC decyduje się na zjazd linowy z dachu przez Rescue 18.",
         "W narracji /me i /do gracze odgrywają sprawdzenie karabinków, podwójnej asekuracji, ochronę krawędzi oraz przekazanie ustabilizowanego robotnika załodze Ambulance 18.",
       ],
@@ -159,9 +159,9 @@ export const CAT13_ARTICLES = [
       "Zasady prowadzenia akcji na akwenach stojących i spokojnych (jeziora, port, kanały, baseny, plaże w rejonie Vespucci i Alamo Sea). Opiera się na bezpiecznej sekwencji „Reach, Throw, Row, Go” oraz bezwzględnym obowiązku stosowania kamizelek asekuracyjnych (PFD) przy krawędzi wody.",
     photoId: "water_swiftwater_rescue",
     basicInfo: [
-      "Ratownictwo wodne na wodach spokojnych i otwartych (Flat Water / Open Water) stwarza pozornie mniejsze zagrożenie niż rzeka górska, ale nadal odpowiada za liczne wypadki śmiertelne ratowników — głównie przez brak kamizelki asekuracyjnej (PFD), zimną wodę (Cold Shock) i ciężkie umundurowanie.",
-      "Standard NFPA 1670/2500 wymaga od strażaków, aby nigdy nie wchodzili do wody w bojowym ubraniu strukturalnym (Turnout Gear) ani butach strażackich — namoknięty strój błyskawicznie ciągnie w dół i uniemożliwia pływanie.",
-      "Podstawową drabiną decyzyjną stosowaną w USA jest „Reach, Throw, Row, Go”: najpierw sięgnij (bosak, gałąź), potem rzuć (rzutka ratownicza, koło), następnie podpłyń jednostką pływającą (łódź, skuter), a wejście ratownika do wody traktuj jako absolutną ostateczność — tylko przez przeszkolonego ratownika w sprzęcie wodnym z asekuracją z brzegu.",
+      "Ratownictwo wodne na wodach spokojnych i otwartych (Flat Water / Open Water) stwarza pozornie mniejsze zagrożenie niż rzeka górska, ale nadal odpowiada za liczne wypadki śmiertelne ratowników - głównie przez brak kamizelki asekuracyjnej (PFD), zimną wodę (Cold Shock) i ciężkie umundurowanie.",
+      "Standard NFPA 1670/2500 wymaga od strażaków, aby nigdy nie wchodzili do wody w bojowym ubraniu strukturalnym (Turnout Gear) ani butach strażackich - namoknięty strój błyskawicznie ciągnie w dół i uniemożliwia pływanie.",
+      "Podstawową drabiną decyzyjną stosowaną w USA jest „Reach, Throw, Row, Go”: najpierw sięgnij (bosak, gałąź), potem rzuć (rzutka ratownicza, koło), następnie podpłyń jednostką pływającą (łódź, skuter), a wejście ratownika do wody traktuj jako absolutną ostateczność - tylko przez przeszkolonego ratownika w sprzęcie wodnym z asekuracją z brzegu.",
     ],
     purpose:
       "Bezpieczne i skuteczne wydobycie osoby zagrożonej utonięciem przy minimalnym narażeniu ratowników na utratę kontroli w środowisku wodnym.",
@@ -173,24 +173,24 @@ export const CAT13_ARTICLES = [
     ],
     equipment: [
       { name: "Kamizelka asekuracyjna (PFD Type III/V) z gwizdkiem i nożem ratowniczym", note: "Obowiązkowa dla każdego w promieniu 3 m (10 ft) od wody" },
-      { name: "Rzutka ratownicza (Throw Bag, lina pływająca 15–25 m)" },
+      { name: "Rzutka ratownicza (Throw Bag, lina pływająca 15-25 m)" },
       { name: "Koło ratunkowe / boja ratownicza (Rescue Can / Tube)" },
       { name: "Kask wodny, skafander neoprenowy lub suchy (Dry Suit) dla zespołu Technician" },
       { name: "Łódź ratownicza / ponton (Rescue Boat / Inflatable) lub deska ratownicza" },
-      { name: "Zestaw EMS do hipotermii (koce termiczne, tlen, AED — uwaga na osuszenie klatki piersiowej!)" },
+      { name: "Zestaw EMS do hipotermii (koce termiczne, tlen, AED - uwaga na osuszenie klatki piersiowej!)" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Reach, Throw, Row, Go",
+      title: "Schemat decyzji - Reach, Throw, Row, Go",
       nodes: [
         { id: "n1", label: "Zgłoszenie osoby w wodzie", type: "start", yesTo: "n2" },
         { id: "n2", label: "Zdejmij ciężki sprzęt strukturalny, załóż PFD, wyznacz obserwatora (Spotter)", type: "process", yesTo: "n3" },
         { id: "n3", label: "REACH: Czy można sięgnąć poszkodowanego z brzegu (drabina, bosak)?", type: "decision", yesTo: "n4", noTo: "n5" },
         { id: "n4", label: "Wyciągnij poszkodowanego zachowując niską pozycję ciała", type: "process", yesTo: "n9" },
-        { id: "n5", label: "THROW: Czy poszkodowany jest przytomny i w zasięgu rzutki (15–25 m)?", type: "decision", yesTo: "n6", noTo: "n7" },
+        { id: "n5", label: "THROW: Czy poszkodowany jest przytomny i w zasięgu rzutki (15-25 m)?", type: "decision", yesTo: "n6", noTo: "n7" },
         { id: "n6", label: "Rzuć Throw Bag za plecy/obok osoby, utrzymuj stały kontakt wzrokowy", type: "process", yesTo: "n9" },
         { id: "n7", label: "ROW: Czy dostępna jest łódź, ponton lub deska ratownicza?", type: "decision", yesTo: "n8", noTo: "n10" },
         { id: "n8", label: "Podpłyń bezpiecznie, zabezpiecz osobę i przetransportuj na brzeg", type: "process", yesTo: "n9" },
-        { id: "n10", label: "GO: Tylko certyfikowany Water Rescue Technician z asekuracją i PFD — inaczej czekaj na wsparcie", type: "warning", yesTo: "n9" },
+        { id: "n10", label: "GO: Tylko certyfikowany Water Rescue Technician z asekuracją i PFD - inaczej czekaj na wsparcie", type: "warning", yesTo: "n9" },
         { id: "n9", label: "Ocena ABCDE, ochrona przed hipotermią, osuszenie klatki przed ew. AED", type: "end" },
       ],
     },
@@ -201,7 +201,7 @@ export const CAT13_ARTICLES = [
         checklist: [
           "Wszyscy w pasie 3 m od krawędzi wody zakładają PFD.",
           "Nikt nie zbliża się do wody w butach bojowych ani ubraniu strukturalnym (Turnout Gear).",
-          "Ustal punkt ostatniego widzenia osoby (Last Seen Point — LSP).",
+          "Ustal punkt ostatniego widzenia osoby (Last Seen Point - LSP).",
         ],
       },
       {
@@ -210,7 +210,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "3. Podjęcie i ewakuacja na brzeg",
-        desc: "Wyciągaj poszkodowanego najlepiej w pozycji poziomej (szczególnie po długim pobycie w zimnej wodzie — unikanie zapaści wywołanej nagłym spadkiem ciśnienia).",
+        desc: "Wyciągaj poszkodowanego najlepiej w pozycji poziomej (szczególnie po długim pobycie w zimnej wodzie - unikanie zapaści wywołanej nagłym spadkiem ciśnienia).",
       },
       {
         title: "4. Postępowanie medyczne po podtopieniu",
@@ -228,12 +228,12 @@ export const CAT13_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wędkarz po wypadnięciu z molo przy Del Perro Pier",
+      title: "FiveM RP - Wędkarz po wypadnięciu z molo przy Del Perro Pier",
       dispatch:
-        "„Engine 18, Rescue 18, Ambulance 18 — mężczyzna wpadł do wody przy końcu molo Del Perro, unosi się na powierzchni, widoczne osłabienie i drgawki.”",
+        "„Engine 18, Rescue 18, Ambulance 18 - mężczyzna wpadł do wody przy końcu molo Del Perro, unosi się na powierzchni, widoczne osłabienie i drgawki.”",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene Del Perro Pier. Poszkodowany ok. 12 metrów od drabinki molo, przytomny. Zespół zakłada PFD, wyznaczony Spotter. Próbujemy metody Throw z rzutką ratowniczą.”",
-        "Engine 18: „Update — rzutka skuteczna, przyciągamy mężczyznę do drabinki. Proszę o Ambulance 18 pod samo molo z kocami termicznymi i tlenem.”",
+        "Engine 18: „Update - rzutka skuteczna, przyciągamy mężczyznę do drabinki. Proszę o Ambulance 18 pod samo molo z kocami termicznymi i tlenem.”",
       ],
       narrative: [
         "Strażacy zdejmują ciężkie kurtki bojowe i zakładają kamizelki PFD zanim podejdą do niskiej barierki molo.",
@@ -245,7 +245,7 @@ export const CAT13_ARTICLES = [
     },
     commonMistakes: [
       "Wchodzenie lub wskakiwanie do wody w ciężkim stroju bojowym (Turnout Gear).",
-      "Brak wyznaczonego obserwatora (Spotter) — utrata punktu ostatniego widzenia poszkodowanego (LSP).",
+      "Brak wyznaczonego obserwatora (Spotter) - utrata punktu ostatniego widzenia poszkodowanego (LSP).",
       "Brak kamizelki PFD u ratowników pracujących na pomoście, śliskich kamieniach lub nabrzeżu.",
       "Przystąpienie do defibrylacji AED bez uprzedniego osuszenia klatki piersiowej pacjenta.",
     ],
@@ -261,7 +261,7 @@ export const CAT13_ARTICLES = [
     badge: "Technical Rescue • NFPA 1670/2500",
     standardType: "hybrid",
     trainingRequired:
-      "Wymagane specjalistyczne szkolenie Swiftwater & Flood Rescue Technician (NFPA 1670/2500). Niniejszy SOP służy wyłącznie jako procedura rozpoznawcza i organizacyjna — NIE zastępuje certyfikowanego kursu w wodzie płynącej.",
+      "Wymagane specjalistyczne szkolenie Swiftwater & Flood Rescue Technician (NFPA 1670/2500). Niniejszy SOP służy wyłącznie jako procedura rozpoznawcza i organizacyjna - NIE zastępuje certyfikowanego kursu w wodzie płynącej.",
     tags: [
       "swiftwater",
       "flood rescue",
@@ -277,7 +277,7 @@ export const CAT13_ARTICLES = [
       "Procedura reagowania na gwałtowne wezbrania, zalane drogi, kanały burzowe (typowe dla Los Santos River / Blaine County po ulewach) oraz silny nurt. Wyjaśnia śmiertelne pułapki hydrologiczne (strainers, low-head dams), zasady bezpieczeństwa z brzegu i rolę zespołów Swiftwater.",
     photoId: "water_swiftwater_rescue",
     basicInfo: [
-      "Swiftwater Rescue to działania w wodzie poruszającej się szybciej niż 1 węzeł (ok. 0,5 m/s). Siła nurtu rośnie kwadratowo wraz z prędkością — już 15 cm szybko płynącej wody potrafi przewrócić dorosłego człowieka, a 30–60 cm unieść i porwać samochód osobowy (zgodnie z kampanią FEMA/NWS „Turn Around, Don’t Drown”).",
+      "Swiftwater Rescue to działania w wodzie poruszającej się szybciej niż 1 węzeł (ok. 0,5 m/s). Siła nurtu rośnie kwadratowo wraz z prędkością - już 15 cm szybko płynącej wody potrafi przewrócić dorosłego człowieka, a 30-60 cm unieść i porwać samochód osobowy (zgodnie z kampanią FEMA/NWS „Turn Around, Don’t Drown”).",
       "W południowej Kalifornii i fikcyjnym San Andreas (betonowe kanały burzowe w Los Santos, koryta rzek pod Mount Chiliad) woda powodziowa szybko przyspiesza po ulewach (Flash Flood). Woda zawiera wtedy błoto, paliwa, ścieki, ostre odłamki i niewidoczne przeszkody.",
       "Standard NFPA 1670/2500 absolutnie zabrania wiązania ratownika sztywną liną w silnym nurcie bez systemu szybkiego wypięcia (Quick-Release Harness). Zawsze wyznacza się posterunki Upstream Spotter (ostrzega przed płynącymi drzewami/autami) i Downstream Safety (zabezpieczenie z rzutkami poniżej miejsca akcji).",
     ],
@@ -297,12 +297,12 @@ export const CAT13_ARTICLES = [
       { name: "Łódź powodziowa (Flood Boat / Jon Boat) lub systemy linowe Highline (Tensioned Diagonal)" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Swiftwater / Flood Rescue",
+      title: "Schemat decyzji - Swiftwater / Flood Rescue",
       nodes: [
         { id: "n1", label: "Zgłoszenie osoby/auta w szybkim nurcie lub powodzi", type: "start", yesTo: "n2" },
         { id: "n2", label: "Wyznacz Upstream Spotter (obserwacja śmieci/fali) i Downstream Safety (rzutki)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Czy na miejscu jest certyfikowany zespół Swiftwater Technician?", type: "decision", yesTo: "n5", noTo: "n4" },
-        { id: "n4", label: "Działania wyłącznie z brzegu (Awareness/Throw) — NIE wchodź do nurtu!", type: "warning", yesTo: "n8" },
+        { id: "n4", label: "Działania wyłącznie z brzegu (Awareness/Throw) - NIE wchodź do nurtu!", type: "warning", yesTo: "n8" },
         { id: "n5", label: "Zidentyfikuj pułapki: Strainers (gałęzie, siatki), Low-Head Dams, przewody", type: "process", yesTo: "n6" },
         { id: "n6", label: "Czy możliwa jest ewakuacja z lądu / rzutką / drabiną / z powietrza?", type: "decision", yesTo: "n7", noTo: "n8" },
         { id: "n7", label: "Wykonaj ewakuację metodą najmniej ryzykowną (nie wciągaj ratownika w nurt)", type: "process", yesTo: "n9" },
@@ -317,7 +317,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "2. Identyfikacja śmiertelnych pułapek (Hazards)",
-        desc: "Oceń obecność obiektów typu Strainer (gałęzie, płoty, wraki — przepuszczają wodę, ale zatrzymują człowieka pod powierzchnią) oraz jazów/progów wodnych (Low-Head Dam — „maszyna do topienia”).",
+        desc: "Oceń obecność obiektów typu Strainer (gałęzie, płoty, wraki - przepuszczają wodę, ale zatrzymują człowieka pod powierzchnią) oraz jazów/progów wodnych (Low-Head Dam - „maszyna do topienia”).",
       },
       {
         title: "3. Ewakuacja od najmniejszego ryzyka",
@@ -330,22 +330,22 @@ export const CAT13_ARTICLES = [
     ],
     safety: {
       level: "danger",
-      title: "Pułapki Swiftwater — zagrożenia śmiertelne",
+      title: "Pułapki Swiftwater - zagrożenia śmiertelne",
       items: [
         "SOP NIE zastępuje certyfikowanego kursu Swiftwater Technician (NFPA 1670/2500).",
         "ZAKAZ wjeżdżania wozami strażackimi w głęboką, płynącą wodę („Turn Around, Don’t Drown”).",
-        "NIGDY nie wiąż ratownika na stałe do liny w silnym nurcie — ryzyko wciągnięcia pod wodę (Entanglement).",
-        "ZAKAZ prób stawania na nogach w silnym nurcie powyżej kolan — ryzyko zaklinowania stopy (Foot Entrapment).",
+        "NIGDY nie wiąż ratownika na stałe do liny w silnym nurcie - ryzyko wciągnięcia pod wodę (Entanglement).",
+        "ZAKAZ prób stawania na nogach w silnym nurcie powyżej kolan - ryzyko zaklinowania stopy (Foot Entrapment).",
         "Uważaj na ukryte otwarte studzienki kanalizacyjne oraz zerwane kable elektryczne pod powierzchnią.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Auto porwane przez wezbrany kanał burzowy",
+      title: "FiveM RP - Auto porwane przez wezbrany kanał burzowy",
       dispatch:
-        "„Engine 18, Rescue 18, Battalion 18 — zgłoszenie samochodu osobowego uwięzionego na dnie kanału burzowego po ulewie w rejonie La Mesa. Kierowca stoi na dachu pojazdu, poziom wody szybko rośnie.”",
+        "„Engine 18, Rescue 18, Battalion 18 - zgłoszenie samochodu osobowego uwięzionego na dnie kanału burzowego po ulewie w rejonie La Mesa. Kierowca stoi na dachu pojazdu, poziom wody szybko rośnie.”",
       radio: [
         "Battalion 18: „Dispatch, Battalion 18 on scene. Przejmuję Channel Command. Poziom wody ok. 1 metra i rośnie. Wyznaczam Engine 18 jako Downstream Safety 100 m niżej z dwoma rzutkami, Truck 18 przygotowuje punkt Highline na moście.”",
-        "Rescue 18: „Command, Rescue 18 potwierdza — zespół w Dry Suitach i PFD Type V. Kierowca poinformowany przez megafon, aby nie wchodził do wody i został na dachu. Prosimy o asekurację LSPD na obu końcach mostu.”",
+        "Rescue 18: „Command, Rescue 18 potwierdza - zespół w Dry Suitach i PFD Type V. Kierowca poinformowany przez megafon, aby nie wchodził do wody i został na dachu. Prosimy o asekurację LSPD na obu końcach mostu.”",
       ],
       narrative: [
         "Nikt nie zjeżdża wozem w dół rampy kanału. Służby blokują dojazd od góry i od dołu, a kierowca dostaje wyraźny komunikat, by czekać na dachu auta.",
@@ -353,7 +353,7 @@ export const CAT13_ARTICLES = [
         "Po bezpiecznym podjęciu kierowcy cały sprzęt przechodzi szybkie płukanie i dekontaminację.",
       ],
       rpNote:
-        "W RP woda w kanale może wyglądać płytko na ekranie — zawsze opieraj narrację na informacjach z dyspozycji /me /do (prędkość nurtu, śmieci, rosnąca fala).",
+        "W RP woda w kanale może wyglądać płytko na ekranie - zawsze opieraj narrację na informacjach z dyspozycji /me /do (prędkość nurtu, śmieci, rosnąca fala).",
     },
     commonMistakes: [
       "Próba przejazdu samochodem gaśniczym przez zalaną jezdnię bez znajomości głębokości.",
@@ -390,7 +390,7 @@ export const CAT13_ARTICLES = [
     photoId: "mountain_sar_helicopter",
     basicInfo: [
       "Działania Mountain / Wilderness SAR (Search and Rescue) różnią się od ratownictwa miejskiego czasem dotarcia: dojście do poszkodowanego bywa liczone w godzinach, a warunki pogodowe (upadek temperatury po zachodzie słońca, mgła, silny wiatr w kanionach) potrafią szybko zamienić zwykły uraz w sytuację zagrażającą życiu.",
-      "Kluczowym ograniczeniem w terenie górskim jest łączność radiowa (Martwe strefy / Shadow Zones za grzbietami) oraz dostęp pojazdów — standardowe Engine i Truck nie nadają się na strome szlaki. Wykorzystuje się jednostki terenowe (Brush, Patrol, UTV) oraz śmigłowce ratownicze z wciągarką (Hoist).",
+      "Kluczowym ograniczeniem w terenie górskim jest łączność radiowa (Martwe strefy / Shadow Zones za grzbietami) oraz dostęp pojazdów - standardowe Engine i Truck nie nadają się na strome szlaki. Wykorzystuje się jednostki terenowe (Brush, Patrol, UTV) oraz śmigłowce ratownicze z wciągarką (Hoist).",
       "Norma NFPA 1670/2500 podkreśla, że każdy ratownik terenowy musi posiadać wyposażenie survivalowe na min. 24 godziny (woda, żywność energetyczna, odzież warstwowa, latarka, apteczka, gwizdek, nawigacja) oraz bezwzględnie stosować system pracy w parach (Buddy System).",
     ],
     purpose:
@@ -410,13 +410,13 @@ export const CAT13_ARTICLES = [
       { name: "Sprzęt do zabezpieczenia lądowiska (LZ Kit) dla Air Rescue" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Mountain / Wilderness SAR",
+      title: "Schemat decyzji - Mountain / Wilderness SAR",
       nodes: [
         { id: "n1", label: "Zgłoszenie poszkodowanego lub zaginionego w górach / lesie", type: "start", yesTo: "n2" },
         { id: "n2", label: "Zbierz dane: koordynaty/szlak, pogoda, stan osoby, wyposażenie, czas do zmroku", type: "process", yesTo: "n3" },
         { id: "n3", label: "Utwórz bazę operacyjną (ICP / Trailhead Staging) i sprawdź łączność", type: "process", yesTo: "n4" },
         { id: "n4", label: "Czy możliwy i bezpieczny jest szybki odbiór lotniczy (Air Rescue / Hoist)?", type: "decision", yesTo: "n5", noTo: "n6" },
-        { id: "n5", label: "Wyznacz lub przygotuj lądowisko (LZ) — usuń luźne przedmioty, oceń wiatr i linie", type: "process", yesTo: "n8" },
+        { id: "n5", label: "Wyznacz lub przygotuj lądowisko (LZ) - usuń luźne przedmioty, oceń wiatr i linie", type: "process", yesTo: "n8" },
         { id: "n6", label: "Wyślij dwuosobowe/wieloosobowe zespoły piesze lub UTV z planem trasy i czasem meldunku", type: "process", yesTo: "n7" },
         { id: "n7", label: "Po odnalezieniu: stabilizacja ABCDE, ochrona termiczna, decyzja: transport pieszy czy Hoist", type: "process", yesTo: "n8" },
         { id: "n8", label: "Ewakuacja do Trailhead / szpitala, pełny PAR wszystkich zespołów terenowych", type: "end" },
@@ -425,11 +425,11 @@ export const CAT13_ARTICLES = [
     steps: [
       {
         title: "1. Wywiad początkowy i Trailhead Command",
-        desc: "Zanim zespoły ruszą w teren, zapisz ostatnią znaną pozycję (LKP — Last Known Point), numer telefonu, godzinę zachodu słońca, ubiór i stan baterii zgłaszającego. Utwórz punkt zbiórki (Staging) u podnóża szlaku.",
+        desc: "Zanim zespoły ruszą w teren, zapisz ostatnią znaną pozycję (LKP - Last Known Point), numer telefonu, godzinę zachodu słońca, ubiór i stan baterii zgłaszającego. Utwórz punkt zbiórki (Staging) u podnóża szlaku.",
       },
       {
         title: "2. Organizacja zespołów terenowych",
-        desc: "Wysyłaj zespoły min. 2–4 osobowe z jasno przypisanymi sektorami, czasem powrotu i częstotliwością meldunków radiowych (np. co 15–30 minut). W strefach bez zasięgu wyznacz stację przekaźnikową (Radio Relay).",
+        desc: "Wysyłaj zespoły min. 2-4 osobowe z jasno przypisanymi sektorami, czasem powrotu i częstotliwością meldunków radiowych (np. co 15-30 minut). W strefach bez zasięgu wyznacz stację przekaźnikową (Radio Relay).",
       },
       {
         title: "3. Koordynacja ze śmigłowcem (LZ / Air Ops)",
@@ -447,17 +447,17 @@ export const CAT13_ARTICLES = [
         "SOP NIE zastępuje certyfikowanego szkolenia Wilderness SAR (NFPA 1670/2500).",
         "Zakaz samotnego wysyłania ratownika na szlak (obowiązuje Buddy System).",
         "Nie wjeżdżaj ciężkim wozem gaśniczym na nieutwardzone, wąskie drogi górskie bez rozpoznania.",
-        "Zmęczenie zespołu, brak wody i zapadający zmrok to główne przyczyny wypadków wtórnych — zaplanuj rotację.",
+        "Zmęczenie zespołu, brak wody i zapadający zmrok to główne przyczyny wypadków wtórnych - zaplanuj rotację.",
         "Zachowaj rygorystyczną ostrożność przy śmigłowcu (kask, ochrona oczu, brak latarek świecących w kabinę pilota).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Rowerzysta ze złamaną nogą na północnym szlaku Mount Chiliad",
+      title: "FiveM RP - Rowerzysta ze złamaną nogą na północnym szlaku Mount Chiliad",
       dispatch:
-        "„Station 18, Patrol 18, SASPR — zgłoszenie z telefonu komórkowego (bateria 15%). Rowerzysta spadł ze szlaku północnego Mount Chiliad, otwarte złamanie podudzia, nie może iść.”",
+        "„Station 18, Patrol 18, SASPR - zgłoszenie z telefonu komórkowego (bateria 15%). Rowerzysta spadł ze szlaku północnego Mount Chiliad, otwarte złamanie podudzia, nie może iść.”",
       radio: [
         "Battalion 18: „Dispatch, tworzę Chiliad Command u podnóża szlaku Paleto. Proszę o SASPR do koordynacji szlaku oraz sprawdzenie dostępności Air Rescue (Hoist). Brush 18 podjeżdża do połowy drogi jako Radio Relay.”",
-        "SASPR 41: „Command, SASPR 41 na szlaku, wizualny kontakt z poszkodowanym 400 m pod grzbietem. Teren stromy, lądowisko niemożliwe — sugeruję Hoist lub znoszenie na Stokes Basket.”",
+        "SASPR 41: „Command, SASPR 41 na szlaku, wizualny kontakt z poszkodowanym 400 m pod grzbietem. Teren stromy, lądowisko niemożliwe - sugeruję Hoist lub znoszenie na Stokes Basket.”",
       ],
       narrative: [
         "Służby dzielą role: SAFD prowadzi dowodzenie i stabilizację medyczną, SASPR (Rangerzy) pomaga w nawigacji po szlaku i zabezpieczeniu terenu.",
@@ -485,7 +485,7 @@ export const CAT13_ARTICLES = [
     badge: "Technical Rescue • OSHA / NFPA 1670",
     standardType: "hybrid",
     trainingRequired:
-      "Wymagane certyfikowane szkolenie Confined Space Rescue Technician (NFPA 1670/2500 + OSHA 29 CFR 1910.146). Niniejszy SOP NIE zastępuje szkolenia — nieuprawnionym strażakom zabrania się wejścia do przestrzeni zamkniętej.",
+      "Wymagane certyfikowane szkolenie Confined Space Rescue Technician (NFPA 1670/2500 + OSHA 29 CFR 1910.146). Niniejszy SOP NIE zastępuje szkolenia - nieuprawnionym strażakom zabrania się wejścia do przestrzeni zamkniętej.",
     tags: [
       "confined space",
       "przestrzeń zamknięta",
@@ -498,7 +498,7 @@ export const CAT13_ARTICLES = [
       "OSHA 1910.146",
     ],
     summary:
-      "Procedura ratownictwa w miejscach o ograniczonym wejściu/wyjściu i ryzyku atmosfery toksycznej lub niedoboru tlenu (zbiorniki, kanały, silosy, wykopy, piwnice techniczne). Wyjaśnia zasadę „Never rush in” — większość ofiar śmiertelnych w tych zdarzeniach to niedoszkoleni ratownicy próbujący szybko pomóc koledze.",
+      "Procedura ratownictwa w miejscach o ograniczonym wejściu/wyjściu i ryzyku atmosfery toksycznej lub niedoboru tlenu (zbiorniki, kanały, silosy, wykopy, piwnice techniczne). Wyjaśnia zasadę „Never rush in” - większość ofiar śmiertelnych w tych zdarzeniach to niedoszkoleni ratownicy próbujący szybko pomóc koledze.",
     photoId: "confined_space_rescue",
     basicInfo: [
       "Przestrzeń zamknięta (Confined Space) wg OSHA 29 CFR 1910.146 to miejsce: (1) wystarczająco duże, aby człowiek mógł wejść do środka, (2) mające ograniczone środki wejścia/wyjścia oraz (3) nieprzeznaczone do ciągłego przebywania ludzi. Gdy dodatkowo zawiera atmosferę niebezpieczną, ryzyko zasypania lub pułapki mechaniczne, jest to Permit-Required Confined Space.",
@@ -522,7 +522,7 @@ export const CAT13_ARTICLES = [
       { name: "Uprząż pełna (Class III), kask, łączność przewodowa lub iskrobezpieczne radio" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Confined Space Rescue",
+      title: "Schemat decyzji - Confined Space Rescue",
       nodes: [
         { id: "n1", label: "Zgłoszenie osoby uwięzionej / nieprzytomnej w zbiorniku lub studzience", type: "start", yesTo: "n2" },
         { id: "n2", label: "STOP! Zakaz spontanicznego wejścia do środka (ryzyko ofiar wtórnych)", type: "warning", yesTo: "n3" },
@@ -559,25 +559,25 @@ export const CAT13_ARTICLES = [
     ],
     safety: {
       level: "danger",
-      title: "Zasady życia i śmierci — Confined Space",
+      title: "Zasady życia i śmierci - Confined Space",
       items: [
         "SOP NIE zastępuje certyfikowanego szkolenia NFPA 1670/2500 i OSHA 1910.146.",
-        "NIGDY nie wchodź po nieprzytomnego kolegę bez pomiaru atmosfery i SCBA — „dwie ofiary nie rozwiązują problemu jednej”.",
+        "NIGDY nie wchodź po nieprzytomnego kolegę bez pomiaru atmosfery i SCBA - „dwie ofiary nie rozwiązują problemu jednej”.",
         "Brak wyczuwalnego zapachu NIE oznacza bezpiecznego powietrza (tlenek węgla jest bezwonny, a siarkowodór szybko poraża węch!).",
         "Przed wejściem zawsze musi być aktywny system LOTO oraz gotowy zespół asekuracyjny (Backup/RIT) na powierzchni.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Nieprzytomny serwisant w studzience przy oczyszczalni ścieków",
+      title: "FiveM RP - Nieprzytomny serwisant w studzience przy oczyszczalni ścieków",
       dispatch:
-        "„Engine 18, Rescue 18, HazMat 18 — pracownik spadł lub stracił przytomność w głębokiej studzience serwisowej w rejonie Cypress Flats. Drugi pracownik chce wejść po niego.”",
+        "„Engine 18, Rescue 18, HazMat 18 - pracownik spadł lub stracił przytomność w głębokiej studzience serwisowej w rejonie Cypress Flats. Drugi pracownik chce wejść po niego.”",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 on scene Cypress Flats. Powstrzymaliśmy drugiego pracownika przed wejściem! Rozstawiamy strefę bezpieczeństwa, podejrzana toksyczna atmosfera — proszę o priorytet dla Rescue 18 i HazMat.”",
+        "Engine 18: „Dispatch, Engine 18 on scene Cypress Flats. Powstrzymaliśmy drugiego pracownika przed wejściem! Rozstawiamy strefę bezpieczeństwa, podejrzana toksyczna atmosfera - proszę o priorytet dla Rescue 18 i HazMat.”",
         "Rescue 18: „Command, Rescue 18 przejmuje wejście. Wynik pomiaru detektorem na dnie: tlen 16.2%, H2S 28 ppm. Uruchamiamy wentylator, zakładamy SCBA i trójnóg. Ratownik wchodzi w pełnym zabezpieczeniu.”",
       ],
       narrative: [
         "Najważniejszy moment RP: pierwsza przybyła załoga zatrzymuje spanikowanego współpracownika przed wskoczeniem do studzienki.",
-        "Po pomiarze detektorem ujawnia się śmiertelny niedobór tlenu i siarkowodór — użycie wentylatora i SCBA ratuje życie także samemu ratownikowi.",
+        "Po pomiarze detektorem ujawnia się śmiertelny niedobór tlenu i siarkowodór - użycie wentylatora i SCBA ratuje życie także samemu ratownikowi.",
         "Używając trójnogu i wciągarki ratownicy wyprowadzają nieprzytomnego serwisanta w uprzęży na powierzchnię i przekazują go EMS z podaniem tlenu.",
       ],
       rpNote:
@@ -617,9 +617,9 @@ export const CAT13_ARTICLES = [
       "Organizacja działań po zawaleniu budynku, ściany lub stropu (trzęsienie ziemi, wybuch gazu, uderzenie pojazdu). Omawia priorytety US&R (najpierw zabezpieczenie i ocena stabilności, potem Surface Rescue, na końcu głębokie poszukiwania), system oznaczeń FEMA oraz strefy bezpieczeństwa.",
     photoId: "usar_rubble_rescue",
     basicInfo: [
-      "Urban Search and Rescue (US&R) należy do najbardziej złożonych operacji pożarniczych. W przeciwieństwie do zwykłego pożaru konstrukcja jest tutaj nieprzewidywalna — każdy nieostrożny ruch, wibracje ciężkiego sprzętu czy usuwanie jednego bloku mogą spowodować zawalenie wtórne (Secondary Collapse).",
-      "Amerykański system FEMA dzieli działania po zawaleniu na 5 faz (ASR — Assessment, Search and Rescue): (1) ocena ogólna i zabezpieczenie mediów (gaz, prąd, woda), (2) ewakuacja osób przytomnych na powierzchni (Surface Rescue), (3) poszukiwanie w przestrzeniach pustych (Void Space Search), (4) stabilizacja (Shoring) i przebijanie konstrukcji (Breaching & Breaking), (5) pełne przeszukanie z wykorzystaniem psów (K9) i kamer wziernikowych.",
-      "Na fasadach budynków ratownicy stosują standardowy system oznaczeń FEMA („Search Assessment Marking” — wielki znak X malowany farbą w sprayu: góra = czas/data, lewo = kod jednostki, prawo = zagrożenia, dół = liczba żywych/zmarłych).",
+      "Urban Search and Rescue (US&R) należy do najbardziej złożonych operacji pożarniczych. W przeciwieństwie do zwykłego pożaru konstrukcja jest tutaj nieprzewidywalna - każdy nieostrożny ruch, wibracje ciężkiego sprzętu czy usuwanie jednego bloku mogą spowodować zawalenie wtórne (Secondary Collapse).",
+      "Amerykański system FEMA dzieli działania po zawaleniu na 5 faz (ASR - Assessment, Search and Rescue): (1) ocena ogólna i zabezpieczenie mediów (gaz, prąd, woda), (2) ewakuacja osób przytomnych na powierzchni (Surface Rescue), (3) poszukiwanie w przestrzeniach pustych (Void Space Search), (4) stabilizacja (Shoring) i przebijanie konstrukcji (Breaching & Breaking), (5) pełne przeszukanie z wykorzystaniem psów (K9) i kamer wziernikowych.",
+      "Na fasadach budynków ratownicy stosują standardowy system oznaczeń FEMA („Search Assessment Marking” - wielki znak X malowany farbą w sprayu: góra = czas/data, lewo = kod jednostki, prawo = zagrożenia, dół = liczba żywych/zmarłych).",
     ],
     purpose:
       "Uchronienie ratowników przed zawaleniem wtórnym i maksymalizacja szans na odnalezienie osób uwięzionych w przestrzeniach pustych (Void Spaces) zgodnie ze strukturą US&R.",
@@ -633,11 +633,11 @@ export const CAT13_ARTICLES = [
       { name: "Pełne PPE ratownicze (kask techniczny z goglami, maska przeciwpyłowa N95/P100, rękawice)" },
       { name: "Sprzęt do rozpoznania i nasłuchu (kamera wziernikowa, urządzenia akustyczne, psy K9)" },
       { name: "Narzędzia do cięcia i wyburzania (piły do betonu, młoty udarowe, nożyce hydrauliczne)" },
-      { name: "Materiały do stemplowania (Shoring — drewno konstrukcyjne, podnośniki pneumatyczne / struts)" },
+      { name: "Materiały do stemplowania (Shoring - drewno konstrukcyjne, podnośniki pneumatyczne / struts)" },
       { name: "Farby do oznaczeń FEMA (Search Marking X) i syrena do alarmu ewakuacji (Air Horn)" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Structural Collapse / US&R",
+      title: "Schemat decyzji - Structural Collapse / US&R",
       nodes: [
         { id: "n1", label: "Zgłoszenie zawalenia budynku / wybuchu", type: "start", yesTo: "n2" },
         { id: "n2", label: "Wyznacz bezpieczny perymetr (min. 1.5x wysokości budynku) i odetnij gaz/prąd/wodę", type: "process", yesTo: "n3" },
@@ -664,11 +664,11 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "4. Stabilizacja (Shoring) i ostrożne usuwanie gruzu",
-        desc: "Zanim ratownicy wejdą w wyłom, zespół US&R stempluje strop. Nie używaj koparek ani ciężkiego sprzętu na ślepo — najpierw ręcznie usuwaj luźny gruz nad wyznaczoną przestrzenią.",
+        desc: "Zanim ratownicy wejdą w wyłom, zespół US&R stempluje strop. Nie używaj koparek ani ciężkiego sprzętu na ślepo - najpierw ręcznie usuwaj luźny gruz nad wyznaczoną przestrzenią.",
       },
       {
         title: "5. Medycyna przygniecenia (Crush Syndrome) i oznaczenia FEMA",
-        desc: "Osoba przygnieciona powyżej ok. 15–60 min jest zagrożona zespołem zmiażdżenia (nagłe uwolnienie toksycznych produktów rozpadu mięśni do krwiobiegu). W miarę możliwości powiadom Paramedic przed uniesieniem ciężaru. Na zakończenie oznacz obiekt symbolem FEMA X.",
+        desc: "Osoba przygnieciona powyżej ok. 15-60 min jest zagrożona zespołem zmiażdżenia (nagłe uwolnienie toksycznych produktów rozpadu mięśni do krwiobiegu). W miarę możliwości powiadom Paramedic przed uniesieniem ciężaru. Na zakończenie oznacz obiekt symbolem FEMA X.",
       },
     ],
     safety: {
@@ -682,20 +682,20 @@ export const CAT13_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wybuch gazu i częściowe zawalenie małego warsztatu w Blaine County",
+      title: "FiveM RP - Wybuch gazu i częściowe zawalenie małego warsztatu w Blaine County",
       dispatch:
-        "„All Station 18 units — silna eksplozja i zawalenie ściany warsztatu przy Route 68. Możliwe osoby uwięzione pod gruzami, silny zapach gazu.”",
+        "„All Station 18 units - silna eksplozja i zawalenie ściany warsztatu przy Route 68. Możliwe osoby uwięzione pod gruzami, silny zapach gazu.”",
       radio: [
         "Battalion 18: „Dispatch, Battalion 18 on scene Route 68. Jedna ściana nośna zawalona, strop pochylony (lean-to collapse). Tworzę Route 68 Command, strefa wykluczenia 50 m. Zakręcamy główny zawór gazu, wzywamy US&R/Heavy Rescue, LSSD do perymetru i gazownię.”",
-        "Rescue 18: „Command, chwila ciszy na miejscu — przeprowadzamy Call Out & Listen. Słyszymy stukanie w narożniku Delta za stalowym stołem. Zanim wejdziemy, stawiamy podpory (Shoring).”",
+        "Rescue 18: „Command, chwila ciszy na miejscu - przeprowadzamy Call Out & Listen. Słyszymy stukanie w narożniku Delta za stalowym stołem. Zanim wejdziemy, stawiamy podpory (Shoring).”",
       ],
       narrative: [
-        "Służby nie wbiegają pod wiszący dach — najpierw odcinają gaz, wyznaczają duży perimetr i wyprowadzają lekkie ofiary stojące na zewnątrz.",
+        "Służby nie wbiegają pod wiszący dach - najpierw odcinają gaz, wyznaczają duży perimetr i wyprowadzają lekkie ofiary stojące na zewnątrz.",
         "Na polecenie IC przez 20 sekund panuje cisza i wyłączane są generatory, co pozwala precyzyjnie zlokalizować głos uwięzionego mechanika.",
         "Po podstemplowaniu i ostrożnym odgruzowaniu poszkodowanego przejmuje Paramedic gotowy na powikłania zespołu zmiażdżenia (Crush Syndrome).",
       ],
       rpNote:
-        "W FiveM RP doskonałym elementem realizmu jest odegranie komendy „ALL STOP — cisza na gruzowisku!” oraz namalowanie znaku FEMA X na drzwiach/elewacji po zakończeniu przeszukania.",
+        "W FiveM RP doskonałym elementem realizmu jest odegranie komendy „ALL STOP - cisza na gruzowisku!” oraz namalowanie znaku FEMA X na drzwiach/elewacji po zakończeniu przeszukania.",
     },
     commonMistakes: [
       "Brak odcięcia gazu i prądu przed rozpoczęciem przeszukiwania gruzowiska.",
@@ -732,8 +732,8 @@ export const CAT13_ARTICLES = [
       "Metodyka zorganizowanych poszukiwań osób zaginionych w terenie miejskim, podmiejskim i leśnym (zaginione dzieci, osoby z demencją, zbiegli turyści). Obejmuje kluczowe pojęcia PLS/LKP, podział na sektory, Hasty Search vs Grid Search oraz współpracę z K9 i policją.",
     photoId: "mountain_sar_helicopter",
     basicInfo: [
-      "W systemie amerykańskim skuteczne poszukiwania opierają się na statystyce i metodycznym wykluczaniu sektorów, a nie na chaotycznym bieganiu po lesie. Najważniejsze dwa punkty wyjściowe to PLS (Point Last Seen — miejsce ostatniego bezpośredniego widzenia) oraz LKP (Last Known Point — ostatni potwierdzony ślad, np. ping telefonu lub porzucony plecak).",
-      "Poszukiwania dzielą się na dwa podstawowe etapy: Hasty Search (szybkie sprawdzenie najbardziej prawdopodobnych miejsc — szlaki, parkingi, budynki gospodarcze, brzegi wody) oraz Grid / Line Search (wolne, dokładne przeszukiwanie terenu tyralierą przez zespoły utrzymujące kontakt wzrokowy).",
+      "W systemie amerykańskim skuteczne poszukiwania opierają się na statystyce i metodycznym wykluczaniu sektorów, a nie na chaotycznym bieganiu po lesie. Najważniejsze dwa punkty wyjściowe to PLS (Point Last Seen - miejsce ostatniego bezpośredniego widzenia) oraz LKP (Last Known Point - ostatni potwierdzony ślad, np. ping telefonu lub porzucony plecak).",
+      "Poszukiwania dzielą się na dwa podstawowe etapy: Hasty Search (szybkie sprawdzenie najbardziej prawdopodobnych miejsc - szlaki, parkingi, budynki gospodarcze, brzegi wody) oraz Grid / Line Search (wolne, dokładne przeszukiwanie terenu tyralierą przez zespoły utrzymujące kontakt wzrokowy).",
       "Bardzo często operacje SAR są prowadzone w systemie Unified Command (np. LSSD/SASPR odpowiada za kryminalistykę i śledztwo, a SAFD odpowiada za logistykę poszukiwań, zespoły piesze, bezpieczeństwo i pomoc medyczną).",
     ],
     purpose:
@@ -752,7 +752,7 @@ export const CAT13_ARTICLES = [
       { name: "Wsparcie psów tropiących/ratowniczych (K9) oraz dronów / śmigłowca FLIR (jeśli dostępne)" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Search & Rescue Operations",
+      title: "Schemat decyzji - Search & Rescue Operations",
       nodes: [
         { id: "n1", label: "Zgłoszenie osoby zaginionej", type: "start", yesTo: "n2" },
         { id: "n2", label: "Sprawdź natychmiast dom, auto i okolicę PLS/LKP (nie lekceważ fałszywego alarmu)", type: "process", yesTo: "n3" },
@@ -767,7 +767,7 @@ export const CAT13_ARTICLES = [
     steps: [
       {
         title: "1. Wywiad i zabezpieczenie punktu PLS/LKP",
-        desc: "Zbierz dokładny opis: wiek, ubiór, choroby, leki, preferencje, obuwie. Chroń otoczenie PLS przed zadeptaniem — może być potrzebne dla psa tropiącego (Scent Article).",
+        desc: "Zbierz dokładny opis: wiek, ubiór, choroby, leki, preferencje, obuwie. Chroń otoczenie PLS przed zadeptaniem - może być potrzebne dla psa tropiącego (Scent Article).",
       },
       {
         title: "2. Podział mapy na sektory i Containment",
@@ -775,7 +775,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "3. Hasty Search i ochrona śladów",
-        desc: "Szybko przeszukaj miejsca najbardziej niebezpieczne (zbiorniki wodne, urwiska, studnie, pojazdy). Jeśli znajdziesz element garderoby lub ślad — NIE podnoś go gołymi rękami; oznacz taśmą, zgłoś GPS i powiadom IC/policję.",
+        desc: "Szybko przeszukaj miejsca najbardziej niebezpieczne (zbiorniki wodne, urwiska, studnie, pojazdy). Jeśli znajdziesz element garderoby lub ślad - NIE podnoś go gołymi rękami; oznacz taśmą, zgłoś GPS i powiadom IC/policję.",
       },
       {
         title: "4. Grid Search i kontrola postępów",
@@ -783,7 +783,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "5. Odnalezienie i zakończenie operacji",
-        desc: "Natychmiast wstrzymaj poszukiwania radiem, gdy potwierdzisz tożsamość odnalezionej osoby. Sprawdź wszystkie zespoły przez PAR (Personnel Accountability Report) — żaden ratownik nie zostaje w lesie!",
+        desc: "Natychmiast wstrzymaj poszukiwania radiem, gdy potwierdzisz tożsamość odnalezionej osoby. Sprawdź wszystkie zespoły przez PAR (Personnel Accountability Report) - żaden ratownik nie zostaje w lesie!",
       },
     ],
     safety: {
@@ -791,26 +791,26 @@ export const CAT13_ARTICLES = [
       title: "Bezpieczeństwo i higiena śladów w operacjach SAR",
       items: [
         "Nie uruchamiaj chaotycznego tłumu wolontariuszy przed wyznaczeniem sektorów i lidera.",
-        "Uważaj na możliwe zagrożenia kryminalne — zaginięcie może mieć tło przestępcze (współpraca z LSPD/LSSD).",
+        "Uważaj na możliwe zagrożenia kryminalne - zaginięcie może mieć tło przestępcze (współpraca z LSPD/LSSD).",
         "Zachowuj stały kontakt wzrokowy i radiowy w zespole; planuj wymianę ludzi przed wyczerpaniem.",
         "Po odnalezieniu osoby nie kończ akcji, dopóki każdy zespół nie zamelduje bezpiecznego powrotu do bazy (PAR).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Zaginięcie starszego mężczyzny z demencją w okolicy Grapeseed",
+      title: "FiveM RP - Zaginięcie starszego mężczyzny z demencją w okolicy Grapeseed",
       dispatch:
-        "„Station 18, LSSD — 78-letni mężczyzna wyszedł z domu w Grapeseed 2 godziny temu w lekkiej koszuli. Brak kontaktu, temperatura spada.”",
+        "„Station 18, LSSD - 78-letni mężczyzna wyszedł z domu w Grapeseed 2 godziny temu w lekkiej koszuli. Brak kontaktu, temperatura spada.”",
       radio: [
         "Battalion 18: „Command utworzone na parkingu sklepu w Grapeseed. Unified Command z LSSD Sergeant. PLS to dom na rogu Union Rd. Engine 18 wykonuje Hasty Search wzdłuż kanałów i linii drzew, Patrol 18 sprawdza pustostany w Sektorze B.”",
-        "Engine 18: „Command, Sektor A sprawdzony — brak osoby. Znaleźliśmy laskę przy brzegu rowu melioracyjnego. Oznaczam taśmą, nie dotykamy. Proszę o K9 i sprawdzenie w dół ścieżki.”",
+        "Engine 18: „Command, Sektor A sprawdzony - brak osoby. Znaleźliśmy laskę przy brzegu rowu melioracyjnego. Oznaczam taśmą, nie dotykamy. Proszę o K9 i sprawdzenie w dół ścieżki.”",
       ],
       narrative: [
         "Zamiast jeździć losowo radiowozami i wozami po całej mapie, dowódcy dzielą okolicę Grapeseed na 4 proste sektory.",
-        "Odnalezienie laski przy rowie to ważny trop — kieruje główne siły w stronę brzegu wody, co przyspiesza odnalezienie zmarzniętego mężczyzny.",
+        "Odnalezienie laski przy rowie to ważny trop - kieruje główne siły w stronę brzegu wody, co przyspiesza odnalezienie zmarzniętego mężczyzny.",
         "Po stabilizacji termicznej i podstawowym badaniu medycznym wszystkie załogi meldują powrót na zbiórkę (PAR).",
       ],
       rpNote:
-        "W FiveM RP nawet 2–3 zespoły mogą świetnie odegrać strukturę sektorową. Największa wartość rozgrywki to systematyczny podział, radio i ochrona śladów.",
+        "W FiveM RP nawet 2-3 zespoły mogą świetnie odegrać strukturę sektorową. Największa wartość rozgrywki to systematyczny podział, radio i ochrona śladów.",
     },
     commonMistakes: [
       "Brak dokładnego spisania PLS/LKP i rysopisu przed wysłaniem załóg w teren.",
@@ -846,8 +846,8 @@ export const CAT13_ARTICLES = [
       "Zasady działania SAFD podczas dużych katastrof naturalnych i technicznych (trzęsienia ziemi, rozległe powodzie, awarie infrastruktury, katastrofy lotnicze i kolejowe). Kładzie nacisk na przejście od trybu rutynowego do zarządzania zasobami ograniczonymi (ICS, Mutual Aid, Staging, Triage).",
     photoId: "command_post",
     basicInfo: [
-      "W katastrofie (Disaster) potrzeby ratownicze gwałtownie przekraczają lokalne możliwości sprzętowe i kadrowe. Procedura rutynowa („wszystkie wozy na jedno wezwanie”) błyskawicznie paraliżuje cały region — dlatego natychmiast uruchamia się strukturę ICS/NIMS, Staging Area oraz prośbę o wsparcie sąsiednich jednostek (Mutual Aid).",
-      "Priorytetem w pierwszych minutach katastrofy jest ocena sytuacji ogólnej (Windshield Survey / Rapid Needs Assessment), ochrona kluczowej infrastruktury (szpitale, remizy, drogi ewakuacyjne, sieci wodne), segregacja medyczna poszkodowanych (Triage) i jasna komunikacja z centrum zarządzania kryzysowego (EOC — Emergency Operations Center).",
+      "W katastrofie (Disaster) potrzeby ratownicze gwałtownie przekraczają lokalne możliwości sprzętowe i kadrowe. Procedura rutynowa („wszystkie wozy na jedno wezwanie”) błyskawicznie paraliżuje cały region - dlatego natychmiast uruchamia się strukturę ICS/NIMS, Staging Area oraz prośbę o wsparcie sąsiednich jednostek (Mutual Aid).",
+      "Priorytetem w pierwszych minutach katastrofy jest ocena sytuacji ogólnej (Windshield Survey / Rapid Needs Assessment), ochrona kluczowej infrastruktury (szpitale, remizy, drogi ewakuacyjne, sieci wodne), segregacja medyczna poszkodowanych (Triage) i jasna komunikacja z centrum zarządzania kryzysowego (EOC - Emergency Operations Center).",
       "Każdy strażak musi rozumieć różnicę między normalnym ratowaniem jednej osoby a taktyką katastrof: „zrobić jak najwięcej dobrego dla jak największej liczby ludzi” przy ograniczonym sprzęcie i czasie.",
     ],
     purpose:
@@ -860,17 +860,17 @@ export const CAT13_ARTICLES = [
     ],
     equipment: [
       { name: "Mobilne stanowisko dowodzenia (Command Post / Battalion Vehicle) z tablicami ICS" },
-      { name: "Zestawy segregacji medycznej (Triage Tags — system START: Zielony/Żółty/Czerwony/Czarny)" },
+      { name: "Zestawy segregacji medycznej (Triage Tags - system START: Zielony/Żółty/Czerwony/Czarny)" },
       { name: "Radiostacje z kanałami taktycznymi i międzyagencyjnymi (Command, Tac, EMS, Logistics)" },
       { name: "Generatory, oświetlenie polowe, zapas wody i paliwa dla długotrwałych działań" },
       { name: "Formularze ICS 201 (Incident Briefing) i ICS 214 (Activity Log)" },
     ],
     flowchart: {
-      title: "Schemat decyzji — Disaster Response (Pierwsza godzina)",
+      title: "Schemat decyzji - Disaster Response (Pierwsza godzina)",
       nodes: [
         { id: "n1", label: "Zjawisko katastrofalne / wiele jednoczesnych zgłoszeń", type: "start", yesTo: "n2" },
         { id: "n2", label: "Sprawdź bezpieczeństwo własnej remizy i załogi (Self-Check)", type: "process", yesTo: "n3" },
-        { id: "n3", label: "Wykonaj szybki objazd sektora (Windshield Survey) — zgłoś priorytety do Dispatch / EOC", type: "process", yesTo: "n4" },
+        { id: "n3", label: "Wykonaj szybki objazd sektora (Windshield Survey) - zgłoś priorytety do Dispatch / EOC", type: "process", yesTo: "n4" },
         { id: "n4", label: "Ustanów Command / Unified Command, wyznacz Staging Area i kanały radiowe", type: "process", yesTo: "n5" },
         { id: "n5", label: "Czy siły własne wystarczają do opanowania zdarzeń?", type: "decision", yesTo: "n7", noTo: "n6" },
         { id: "n6", label: "Wystąp o Mutual Aid, podziel teren na dywizje/sektory i wdróż Triage START", type: "process", yesTo: "n7" },
@@ -885,7 +885,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "2. Rozbudowa ICS i separacja kanałów",
-        desc: "Wydziel kanał Command (dla dowódców i Dispatch) oraz kanały taktyczne dla poszczególnych rejonów. Zatrzymuj nadjeżdżające wsparcie w wyznaczonym punkcie Staging Area — zakaz samozwańczego wjeżdżania (Self-Dispatching).",
+        desc: "Wydziel kanał Command (dla dowódców i Dispatch) oraz kanały taktyczne dla poszczególnych rejonów. Zatrzymuj nadjeżdżające wsparcie w wyznaczonym punkcie Staging Area - zakaz samozwańczego wjeżdżania (Self-Dispatching).",
       },
       {
         title: "3. Priorytetyzacja zasobów i segregacja",
@@ -902,20 +902,20 @@ export const CAT13_ARTICLES = [
       items: [
         "Wtórne zjawiska: wstrząsy wtórne po trzęsieniu ziemi, zerwane linie pod napięciem, wycieki gazu.",
         "Zjawisko „Self-Dispatching” blokuje drogi ewakuacyjne i uniemożliwia kontrolę nad ludźmi (Accountability).",
-        "Wyczerpanie ratowników i stres ostry — konieczna rotacja, woda oraz wsparcie zespołu po akcji (Critical Incident Stress Management / debriefing).",
-        "Przeciążenie sieci radiowej i komórkowej — stosuj krótkie komunikaty Plain Text.",
+        "Wyczerpanie ratowników i stres ostry - konieczna rotacja, woda oraz wsparcie zespołu po akcji (Critical Incident Stress Management / debriefing).",
+        "Przeciążenie sieci radiowej i komórkowej - stosuj krótkie komunikaty Plain Text.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Silne trzęsienie ziemi w rejonie Los Santos i Blaine County",
+      title: "FiveM RP - Silne trzęsienie ziemi w rejonie Los Santos i Blaine County",
       dispatch:
-        "„ALL UNITS — Emergency Broadcast: silne trzęsienie ziemi. Dziesiątki zgłoszeń o zawaleniach, pęknięciu rurociągu gazowego i zablokowanych drogach. Wszystkie remizy zgłaszają status i wyniki Windshield Survey.”",
+        "„ALL UNITS - Emergency Broadcast: silne trzęsienie ziemi. Dziesiątki zgłoszeń o zawaleniach, pęknięciu rurociągu gazowego i zablokowanych drogach. Wszystkie remizy zgłaszają status i wyniki Windshield Survey.”",
       radio: [
         "Station 18: „Dispatch, Station 18 operacyjna, brak uszkodzeń konstrukcyjnych. Wyprowadzamy Engine 18, Truck 18, Rescue 18 i Battalion 18. Przechodzimy na przegląd sektora południowego.”",
-        "Battalion 18: „Dispatch, na skrzyżowaniu Olympic Fwy zawalony wiadukt i 2 pożary aut — priorytet życia wysoki. Proszę o Staging dla posiłków przy parkingu stadionu i uruchomienie Unified Command z LSPD.”",
+        "Battalion 18: „Dispatch, na skrzyżowaniu Olympic Fwy zawalony wiadukt i 2 pożary aut - priorytet życia wysoki. Proszę o Staging dla posiłków przy parkingu stadionu i uruchomienie Unified Command z LSPD.”",
       ],
       narrative: [
-        "Dowództwo odmawia chaotycznej jazdy wszystkich wozów do pierwszego telefonu — zbiera obraz sytuacji i kieruje zasoby na najbardziej krytyczne ogniska.",
+        "Dowództwo odmawia chaotycznej jazdy wszystkich wozów do pierwszego telefonu - zbiera obraz sytuacji i kieruje zasoby na najbardziej krytyczne ogniska.",
         "W FiveM RP świetnie działa wydzielenie kanału Command i wprowadzenie krótkich meldunków sytuacyjnych z każdego sektora co kilka minut.",
         "Ratownicy pilnują, by poszkodowani byli segregowani i kierowani do punktu Collection Point zamiast losowo wożeni po zablokowanym mieście.",
       ],
@@ -923,7 +923,7 @@ export const CAT13_ARTICLES = [
         "Nawet przy małej liczbie graczy na serwerze katastrofę można świetnie odegrać jako ograniczone zasoby (np. jedno zdarzenie priorytetowe + w tle kolejne wezwania z dyspozycji).",
     },
     commonMistakes: [
-      "Self-Dispatching — samowolny wyjazd lub wjazd wozu do centrum katastrofy bez zgody Staging/IC.",
+      "Self-Dispatching - samowolny wyjazd lub wjazd wozu do centrum katastrofy bez zgody Staging/IC.",
       "Przeciążenie jednego kanału radiowego długimi rozmowami zamiast podziału na grupy.",
       "Ignorowanie drobnych zasad bezpieczeństwa (linie energetyczne, wyciek gazu, brak odpoczynku załóg).",
       "Angażowanie wszystkich jednostek w jeden incydent podczas gdy inne miejsca pozostają bez pomocy.",
@@ -935,7 +935,7 @@ export const CAT13_ARTICLES = [
     id: "cat13-technical-rescue-overview",
     categoryId: "cat-13",
     code: "13.9",
-    title: "Ratownictwo techniczne — przegląd (Technical Rescue Overview)",
+    title: "Ratownictwo techniczne - przegląd (Technical Rescue Overview)",
     shortTitle: "Przegląd technicznego",
     badge: "Overview • NFPA 1670/2500",
     standardType: "real",
@@ -957,7 +957,7 @@ export const CAT13_ARTICLES = [
     photoId: "veh_heavy_rescue",
     basicInfo: [
       "Standard NFPA 2500 (który połączył NFPA 1670, NFPA 1858 oraz NFPA 1983) porządkuje ratownictwo techniczne na kilkanaście odrębnych dyscyplin: od ratownictwa drogowego i linowego, przez wodne, powodziowe i górskie, aż po wykopowe (Trench), maszynowe (Machinery), w przestrzeniach zamkniętych (Confined Space) oraz gruzowiskowe (Structural Collapse).",
-      "Każda dyscyplina ma trzy ścisłe poziomy uprawnień: Awareness (rozpoznanie zagrożenia, wyznaczenie strefy, wezwanie wsparcia — każdy strażak), Operations (ograniczone, wspierające działania w strefie o kontrolowanym ryzyku) oraz Technician (zaawansowane techniki ratownicze i samodzielna praca w strefie podwyższonego ryzyka).",
+      "Każda dyscyplina ma trzy ścisłe poziomy uprawnień: Awareness (rozpoznanie zagrożenia, wyznaczenie strefy, wezwanie wsparcia - każdy strażak), Operations (ograniczone, wspierające działania w strefie o kontrolowanym ryzyku) oraz Technician (zaawansowane techniki ratownicze i samodzielna praca w strefie podwyższonego ryzyka).",
       "To kluczowa zasada bezpieczeństwa Station 18: „Wiedzieć, czego NIE wolno robić bez certyfikacji” ratuje życie równie często jak znajomość węzłów czy nożyc hydraulicznych. Żaden dokument SOP nie zastępuje ćwiczeń praktycznych ani uprawnień potwierdzonych przez jednostkę.",
     ],
     purpose:
@@ -974,7 +974,7 @@ export const CAT13_ARTICLES = [
       { name: "Karta procedur / checklisty dla poziomu Awareness" },
     ],
     table: {
-      caption: "Poziomy kompetencji Technical Rescue (NFPA 1670 / 2500) — Mapa SAFD Station 18",
+      caption: "Poziomy kompetencji Technical Rescue (NFPA 1670 / 2500) - Mapa SAFD Station 18",
       headers: ["Dyscyplina", "Awareness (Każdy strażak)", "Operations (Wsparcie)", "Technician (Specjalista)"],
       rows: [
         ["Rope / Wysokościowe", "Strefa upadku, wywiad, wezwanie Heavy Rescue", "Proste kotwiczenia Low-Angle, pomoc z brzegu", "High-Angle, podwójna lina, Stokes Basket na ścianie"],
@@ -986,20 +986,20 @@ export const CAT13_ARTICLES = [
       ],
     },
     flowchart: {
-      title: "Schemat decyzji — Czy moje uprawnienia wystarczają?",
+      title: "Schemat decyzji - Czy moje uprawnienia wystarczają?",
       nodes: [
         { id: "n1", label: "Zdarzenie z zakresu Technical Rescue", type: "start", yesTo: "n2" },
         { id: "n2", label: "Zidentyfikuj dyscyplinę (woda, wysokość, wykop, gruz, przestrzeń zamknięta, maszyna)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Oceń wymagany poziom: Awareness, Operations czy Technician", type: "decision", yesTo: "n4", noTo: "n5" },
         { id: "n4", label: "Wykonaj tylko działania mieszczące się w Twoim certyfikacie i sprzęcie", type: "process", yesTo: "n6" },
-        { id: "n5", label: "ZATRZYMAJ wejście w strefę gorącą — wyznacz perimetr i wezwij zespół Technician / Heavy Rescue", type: "warning", yesTo: "n6" },
+        { id: "n5", label: "ZATRZYMAJ wejście w strefę gorącą - wyznacz perimetr i wezwij zespół Technician / Heavy Rescue", type: "warning", yesTo: "n6" },
         { id: "n6", label: "Przekaż dowodzenie lub sektor specjaliście po przybyciu (Briefing CAN)", type: "end" },
       ],
     },
     steps: [
       {
         title: "1. Rozpoznanie typu zagrożenia (Identify the Discipline)",
-        desc: "Na pierwszym wozie nazwij wyraźnie rodzaj incydentu w meldunku radiowym (np. „mamy zdarzenie Confined Space”, „mamy High-Angle Rescue”) — ułatwia to dyspozytorowi dobór właściwych sił.",
+        desc: "Na pierwszym wozie nazwij wyraźnie rodzaj incydentu w meldunku radiowym (np. „mamy zdarzenie Confined Space”, „mamy High-Angle Rescue”) - ułatwia to dyspozytorowi dobór właściwych sił.",
       },
       {
         title: "2. Samodyscyplina kompetencji (Stay in Your Lane)",
@@ -1018,17 +1018,17 @@ export const CAT13_ARTICLES = [
       level: "warning",
       title: "Zasada nadrzędna Technical Rescue",
       items: [
-        "Przeczytanie tego SOP NIE nadaje uprawnień operacyjnych Technician — wymagane jest szkolenie praktyczne NFPA 1670/2500.",
+        "Przeczytanie tego SOP NIE nadaje uprawnień operacyjnych Technician - wymagane jest szkolenie praktyczne NFPA 1670/2500.",
         "Największym zagrożeniem w działaniach specjalistycznych jest brawura („hero syndrome”) pierwszego zespołu bez sprzętu.",
-        "Zawsze wyznaczaj Safety Officer — osoba nadzorująca nie wykonuje ręcznych robót, tylko pilnuje ludzi i zagrożeń.",
+        "Zawsze wyznaczaj Safety Officer - osoba nadzorująca nie wykonuje ręcznych robót, tylko pilnuje ludzi i zagrożeń.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pracownik zasypany po kolana w wykopie kanalizacyjnym",
+      title: "FiveM RP - Pracownik zasypany po kolana w wykopie kanalizacyjnym",
       dispatch:
-        "„Engine 18, Rescue 18 — zawalenie ściany wykopu budowlanego przy budowie wodociągu w Sandy Shores. Pracownik przysypany ziemią, przytomny.”",
+        "„Engine 18, Rescue 18 - zawalenie ściany wykopu budowlanego przy budowie wodociągu w Sandy Shores. Pracownik przysypany ziemią, przytomny.”",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 on scene. To zdarzenie Trench Rescue! Ściana wykopu ok. 2,5 m głębokości niestabilna. Zatrzymaliśmy koparkę i wszystkich robotników 15 m od krawędzi. Nie schodzimy do wykopu — wzywamy Heavy Rescue z szalunkami.”",
+        "Engine 18: „Dispatch, Engine 18 on scene. To zdarzenie Trench Rescue! Ściana wykopu ok. 2,5 m głębokości niestabilna. Zatrzymaliśmy koparkę i wszystkich robotników 15 m od krawędzi. Nie schodzimy do wykopu - wzywamy Heavy Rescue z szalunkami.”",
         "Rescue 18: „Command, Rescue 18 w drodze z panelami szalunkowymi. Prosimy o wyłożenie płyt (Ground Pads) obok wykopu i utrzymanie absolutnej ciszy wibracyjnej.”",
       ],
       narrative: [
@@ -1074,7 +1074,7 @@ export const CAT13_ARTICLES = [
     basicInfo: [
       "Żaden pojedynczy wóz strażacki nie posiada sprzętu ani kompetencji do rozwiązania każdej kryzysowej sytuacji. Sukces dużej akcji technicznej zależy od sprawnej integracji pierwszego zespołu (First-Due Company) z przybywającymi jednostkami specjalistycznymi (Technical Specialists).",
       "W systemie ICS/NIMS obowiązuje zasada ciągłości dowodzenia: pierwszy dowódca na miejscu (IC) utrzymuje dowodzenie ogólne i koordynację zewnętrzną (Unified Command, bezpieczeństwo ogólne, perimetr), podczas gdy lider zespołu specjalistycznego obejmuje funkcję Technical Rescue Group Supervisor / HazMat Branch Director odpowiedzialną za strefę roboczą.",
-      "Należy pamiętać o wsparciu cywilnym: na zdarzeniach specjalistycznych równie ważni jak strażacy są specjaliści spoza straży — pogotowie energetyczne, gazownia, zarządca obiektu, operator dźwigu czy inżynier budowlany (Structural Engineer).",
+      "Należy pamiętać o wsparciu cywilnym: na zdarzeniach specjalistycznych równie ważni jak strażacy są specjaliści spoza straży - pogotowie energetyczne, gazownia, zarządca obiektu, operator dźwigu czy inżynier budowlany (Structural Engineer).",
     ],
     purpose:
       "Ujednolicenie zasad wzywania, ustawiania w strefie Staging, przekazywania informacji (Briefing) oraz podziału odpowiedzialności pomiędzy załogami liniowymi a zespołami specjalistycznymi.",
@@ -1095,7 +1095,7 @@ export const CAT13_ARTICLES = [
         { id: "n1", label: "Pierwszy wóz rozpoznaje potrzebę wsparcia specjalistycznego", type: "start", yesTo: "n2" },
         { id: "n2", label: "Określ dokładny typ zasobu (Heavy Rescue, HazMat, Air, K9, gazownia/energetyka)", type: "process", yesTo: "n3" },
         { id: "n3", label: "Zabezpiecz miejsce dojazdu i wyznacz Staging Area", type: "process", yesTo: "n4" },
-        { id: "n4", label: "Przyjazd zespołu — meldunek lidera w ICP (Check-In)", type: "process", yesTo: "n5" },
+        { id: "n4", label: "Przyjazd zespołu - meldunek lidera w ICP (Check-In)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Przekaż zwięzły Briefing (CAN + zagrożenia + znane ofiary + media)", type: "process", yesTo: "n6" },
         { id: "n6", label: "IC utrzymuje perimetr i koordynację; Specjalista prowadzi strefę techniczną", type: "process", yesTo: "n7" },
         { id: "n7", label: "Czy zadanie specjalistyczne zostało zakończone bezpiecznie?", type: "decision", yesTo: "n8", noTo: "n6" },
@@ -1105,7 +1105,7 @@ export const CAT13_ARTICLES = [
     steps: [
       {
         title: "1. Wczesne wezwanie i opis potrzeb (Early Request)",
-        desc: "Wzywaj zespoły specjalistyczne od razu po rozpoznaniu — ich czas dojazdu (lub startu śmigłowca) jest dłuższy niż zwykłego Engine. W zgłoszeniu podaj konkretnie, jakiej umiejętności potrzebujesz (nie tylko „wyślijcie wszystko”).",
+        desc: "Wzywaj zespoły specjalistyczne od razu po rozpoznaniu - ich czas dojazdu (lub startu śmigłowca) jest dłuższy niż zwykłego Engine. W zgłoszeniu podaj konkretnie, jakiej umiejętności potrzebujesz (nie tylko „wyślijcie wszystko”).",
       },
       {
         title: "2. Organizacja wjazdu i Check-In",
@@ -1117,7 +1117,7 @@ export const CAT13_ARTICLES = [
       },
       {
         title: "4. Wsparcie operacyjne zamiast przeszkadzania",
-        desc: "Załoga liniowa (Engine/Truck) nie wchodzi pod ręce specjalistom — pomaga im logistycznie: nosi sprzęt, oświetla strefę, zabezpiecza wodę/gaśnice (Line Protection), kontroluje dostęp osób trzecich i utrzymuje łączność.",
+        desc: "Załoga liniowa (Engine/Truck) nie wchodzi pod ręce specjalistom - pomaga im logistycznie: nosi sprzęt, oświetla strefę, zabezpiecza wodę/gaśnice (Line Protection), kontroluje dostęp osób trzecich i utrzymuje łączność.",
       },
       {
         title: "5. Hot Wash (szybkie podsumowanie) i zwolnienie zasobu",
@@ -1129,25 +1129,25 @@ export const CAT13_ARTICLES = [
       title: "Zasady sprawnej współpracy bez dublowania ról",
       items: [
         "Jeden incydent = jeden jasny IC (lub Unified Command), który nie zmienia się po cichu.",
-        "Nie wydawaj sprzecznych rozkazów członkom zespołu specjalistycznego — przekazuj cel taktyczny przez ich lidera.",
+        "Nie wydawaj sprzecznych rozkazów członkom zespołu specjalistycznego - przekazuj cel taktyczny przez ich lidera.",
         "Zawsze weryfikuj, czy specjalista cywilny (energetyk, operator) ma podstawowe PPE w strefie zagrożenia.",
         "Prowadź wspólną ewidencję ludzi w strefie gorącej (Accountability).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Kolizja cysterny na estakadzie z wyciekiem i uwięzionym kierowcą",
+      title: "FiveM RP - Kolizja cysterny na estakadzie z wyciekiem i uwięzionym kierowcą",
       dispatch:
-        "„Engine 18, Truck 18, Heavy Rescue 18, HazMat 18, Battalion 18 — wypadek cysterny na estakadzie Olympic Fwy, możliwy wyciek substancji i kierowca uwięziony w kabinie.”",
+        "„Engine 18, Truck 18, Heavy Rescue 18, HazMat 18, Battalion 18 - wypadek cysterny na estakadzie Olympic Fwy, możliwy wyciek substancji i kierowca uwięziony w kabinie.”",
       radio: [
         "Battalion 18: „Command utworzone pod wiatrem od estakady. Engine 18 zabezpiecza perimetr z odległości i ustawia linię ochrony pianowej. HazMat 18 i Rescue 18 meldują się w Staging na wjeździe Alpha po briefing.”",
-        "HazMat 18: „Command, przejmuję strefę gorącą (HazMat Branch). Substancja zidentyfikowana z tablicy DOT — olej napędowy. Po zatamowaniu drobnego wycieku dajemy zielone światło dla Rescue 18 do stabilizacji i wycięcia kierowcy.”",
+        "HazMat 18: „Command, przejmuję strefę gorącą (HazMat Branch). Substancja zidentyfikowana z tablicy DOT - olej napędowy. Po zatamowaniu drobnego wycieku dajemy zielone światło dla Rescue 18 do stabilizacji i wycięcia kierowcy.”",
       ],
       narrative: [
         "Zespoły działają jak tryby w zegarku: HazMat bada wyciek, Rescue zabezpiecza pojazd i przygotowuje narzędzia, Engine utrzymuje ochronę gaśniczą i oświetlenie, a IC koordynuje policję i drogówkę.",
         "Żadna jednostka nie parkuje w sposób blokujący wjazd dla pozostałych specjalistycznych pojazdów.",
       ],
       rpNote:
-        "W FiveM RP nawet przy mniejszej obsadzie można jasno odgrywać delegację ról — wystarczy, że jeden gracz jest IC, a pozostali potwierdzają swoje strefy na radiu.",
+        "W FiveM RP nawet przy mniejszej obsadzie można jasno odgrywać delegację ról - wystarczy, że jeden gracz jest IC, a pozostali potwierdzają swoje strefy na radiu.",
     },
     commonMistakes: [
       "Zastawienie najlepszego miejsca wjazdu pierwszym wozem lub radiowozami (brak miejsca dla Heavy Rescue / Truck).",

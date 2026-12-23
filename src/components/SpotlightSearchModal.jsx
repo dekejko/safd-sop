@@ -63,7 +63,7 @@ export default function SpotlightSearchModal({
           id: art.id,
           code: art.code,
           title: art.title,
-          sub: `Kat. ${cat?.number || "??"} • ${cat?.title || ""} — ${art.summary}`,
+          sub: `Kat. ${cat?.number || "??"} • ${cat?.title || ""} - ${art.summary}`,
           score,
         });
       }
@@ -79,7 +79,7 @@ export default function SpotlightSearchModal({
     for (const ac of US_ACRONYMS) {
       const hay = normalizeText(`${ac.code} ${ac.full} ${ac.pl}`);
       if (words.every((w) => hay.includes(w))) {
-        matches.push({ type: "glossary", id: ac.code, code: ac.code, title: `${ac.code} — ${ac.full}`, sub: ac.pl, score: 5 });
+        matches.push({ type: "glossary", id: ac.code, code: ac.code, title: `${ac.code} - ${ac.full}`, sub: ac.pl, score: 5 });
       }
     }
 

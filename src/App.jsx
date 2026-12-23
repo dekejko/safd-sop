@@ -269,7 +269,7 @@ export default function App() {
                     <ChevronLeft className="w-4 h-4" />
                   </button>
                   <button type="button" onClick={() => setMobileMenuOpen(true)} className="flex-1 min-w-0 px-3 py-1.5 rounded-full safd-glass-tile text-xs font-bold truncate text-center cursor-pointer">
-                    {currentArticle.code} — {currentArticle.shortTitle || currentArticle.title}
+                    {currentArticle.code} - {currentArticle.shortTitle || currentArticle.title}
                   </button>
                   <button type="button" disabled={!nextArticle} onClick={() => nextArticle && handleSelectArticle(nextArticle.id)} className="w-9 h-9 rounded-full safd-glass-icon-btn flex items-center justify-center disabled:opacity-35 cursor-pointer">
                     <ChevronRight className="w-4 h-4" />

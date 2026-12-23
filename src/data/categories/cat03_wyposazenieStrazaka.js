@@ -1,5 +1,5 @@
 /**
- * Kategoria 03 — Wyposażenie strażaka (20 artykułów, kody 3.1–3.20)
+ * Kategoria 03 - Wyposażenie strażaka (20 artykułów, kody 3.1-3.20)
  * Jednolity kontrakt danych zgodny z src/data/articleSchema.js
  */
 
@@ -18,8 +18,8 @@ export const CAT03_ARTICLES = [
     photoId: "ppe_turnout_gear",
     schematicId: "ppe_diagram",
     basicInfo: [
-      "Ubranie specjalne typu Turnout Gear (nazywane też Bunker Gear — nazwa pochodzi historycznie od układania spodni na butach przy łóżku w remizie, aby skrócić czas wyjazdu) składa się z ciężkiej kurtki (Turnout Coat) i spodni na szelkach (Bunker Pants). Stanowi ono pierwszą barierę ochronną podczas pożarów budynków, pożarów pojazdów oraz działań ratowniczo-gaśniczych.",
-      "Zgodnie z wymaganiami normy NFPA 1971 (włączonej w pakiet NFPA 1970) każda część ubrania składa się z trzech współpracujących warstw: powłoki zewnętrznej (Outer Shell), membrany paroprzepuszczalnej i przeciwwilgociowej (Moisture Barrier) oraz podszewki termoizolacyjnej (Thermal Liner). Żadna z warstw nie działa skutecznie w pojedynkę — brak jednej z nich lub rozpięcie zapięć drastycznie obniża ochronę.",
+      "Ubranie specjalne typu Turnout Gear (nazywane też Bunker Gear - nazwa pochodzi historycznie od układania spodni na butach przy łóżku w remizie, aby skrócić czas wyjazdu) składa się z ciężkiej kurtki (Turnout Coat) i spodni na szelkach (Bunker Pants). Stanowi ono pierwszą barierę ochronną podczas pożarów budynków, pożarów pojazdów oraz działań ratowniczo-gaśniczych.",
+      "Zgodnie z wymaganiami normy NFPA 1971 (włączonej w pakiet NFPA 1970) każda część ubrania składa się z trzech współpracujących warstw: powłoki zewnętrznej (Outer Shell), membrany paroprzepuszczalnej i przeciwwilgociowej (Moisture Barrier) oraz podszewki termoizolacyjnej (Thermal Liner). Żadna z warstw nie działa skutecznie w pojedynkę - brak jednej z nich lub rozpięcie zapięć drastycznie obniża ochronę.",
       "Kluczowym ograniczeniem ubrania bojowego jest brak właściwości hermetycznych i gazoszczelnych. Nie chroni ono przed toksycznym dymem, parami chemicznymi ani długotrwałym zanurzeniem w płomieniu. Podczas pracy w środowisku IDLH (Immediately Dangerous to Life or Health) musi być zawsze łączone z aparatem SCBA, kominiarką, hełmem, rękawicami i butami."
     ],
     purpose:
@@ -104,13 +104,13 @@ export const CAT03_ARTICLES = [
       items: [
         "Turnout Gear nie jest odporne na substancje chemiczne klasy HazMat ani na długotrwały kontakt z otwartym ogniem.",
         "Mokre ubranie gwałtownie traci izolacyjność termiczną i może wywołać oparzenia parowe (steam burns) przy nagłym wzroście temperatury.",
-        "Zanieczyszczenie sadzą zawiera wielopierścieniowe węglowodory aromatyczne (WWA) i metale ciężkie — nie jedz, nie pij i nie dotykaj twarzy w brudnym ubraniu.",
+        "Zanieczyszczenie sadzą zawiera wielopierścieniowe węglowodory aromatyczne (WWA) i metale ciężkie - nie jedz, nie pij i nie dotykaj twarzy w brudnym ubraniu.",
         "Ubranie wycofuje się ze służby lub wysyła do naprawy autoryzowanej, jeśli którakolwiek warstwa jest przerwana lub zsztywniała od przegrzania."
       ]
     },
     rpExample: {
       title: "Wyjazd roty Engine 18 na pożar budynku mieszkalnego",
-      dispatch: "Dispatch: Engine 18, Truck 18, Battalion 1 — respond to a reported structure fire at Strawberry Avenue. Smoke visible from the second floor.",
+      dispatch: "Dispatch: Engine 18, Truck 18, Battalion 1 - respond to a reported structure fire at Strawberry Avenue. Smoke visible from the second floor.",
       radio: [
         "Engine 18: Engine 18 responding, full structural turnout gear.",
         "Engine 18 (po dojeździe): Engine 18 on scene, two-story residential, working fire. Crews donning SCBA and checking PPE seals."
@@ -118,7 +118,7 @@ export const CAT03_ARTICLES = [
       narrative: [
         "Załoga przed wyjazdem z remizy zakłada Bunker Pants na butach, poprawia szelki i sprawdza, czy pętla DRD nie jest zaplątana.",
         "Po przybyciu na miejsce strażacy zapinają kurtki pod samą szyję, zakładają kominiarki i wykonują szybki Buddy Check przed rozwinięciem linii gaśniczej.",
-        "Po zakończeniu akcji rota nie wsiada w brudnym ubraniu do czystej części wozu — sprzęt przechodzi wstępne oczyszczenie z sadzy."
+        "Po zakończeniu akcji rota nie wsiada w brudnym ubraniu do czystej części wozu - sprzęt przechodzi wstępne oczyszczenie z sadzy."
       ],
       rpNote: "W FiveM RP użyj krótkiego opisu /me potwierdzającego kompletny strój bojowy i kontrolę zapięć zamiast niepotrzebnego odgrywania każdej pojedynczej klamry podczas dynamicznego wyjazdu."
     },
@@ -146,7 +146,7 @@ export const CAT03_ARTICLES = [
     photoId: "fire_helmet",
     basicInfo: [
       "Zgodnie z normą NFPA 1971 hełm strukturalny musi posiadać skorupę odporną na uderzenie i przebicie, zawieszenie wewnętrzne (suspension system) absorbujące energię, osłonę karku i uszu (ear flaps), ochronę oczu (przyłbica lub gogle) oraz dwupunktowy pasek podbródkowy (chin strap).",
-      "Charakterystyczne długie tylne rondo (brim) hełmów amerykańskich kieruje gorącą wodę i odłamki z dala od szyi i kołnierza kurtki. W wielu jednostkach kolor hełmu oraz przednia tarcza identyfikacyjna (helmet shield / frontispiece) informują o stopniu lub roli na akcji — np. czarny dla strażaków, czerwony dla Company Officer/Captain, biały dla Chief Officers (zależnie od lokalnej polityki departamentu).",
+      "Charakterystyczne długie tylne rondo (brim) hełmów amerykańskich kieruje gorącą wodę i odłamki z dala od szyi i kołnierza kurtki. W wielu jednostkach kolor hełmu oraz przednia tarcza identyfikacyjna (helmet shield / frontispiece) informują o stopniu lub roli na akcji - np. czarny dla strażaków, czerwony dla Company Officer/Captain, biały dla Chief Officers (zależnie od lokalnej polityki departamentu).",
       "Prawidłowo wyregulowana więźba i zapięty pasek podbródkowy są kluczowe: hełm, który spadnie podczas przeciskania się przez okno lub uderzenia spadającym stropem, przestaje pełnić jakąkolwiek funkcję ochronną."
     ],
     purpose:
@@ -207,12 +207,12 @@ export const CAT03_ARTICLES = [
       items: [
         "Przyłbica i okulary typu Bourkes nie zastępują pełnej maski oddechowej ani certyfikowanych gogli podczas cięcia szkła lub metalu.",
         "Po silnym uderzeniu lub działaniu ekstremalnej temperatury hełm musi przejść przegląd niezależnie od tego, czy wygląda na cały.",
-        "Nie wierć otworów w skorupie ani nie maluj jej farbami niezatwierdzonymi przez producenta — osłabia to strukturę i odporność dielektryczną."
+        "Nie wierć otworów w skorupie ani nie maluj jej farbami niezatwierdzonymi przez producenta - osłabia to strukturę i odporność dielektryczną."
       ]
     },
     rpExample: {
       title: "Identyfikacja dowódcy na miejscu akcji",
-      dispatch: "Dispatch: Structure fire — Battalion 1 assuming command.",
+      dispatch: "Dispatch: Structure fire - Battalion 1 assuming command.",
       radio: [
         "Engine 18 Captain: Engine 18 to Battalion 1, we're at the Alpha side.",
         "Battalion 1: Copy, look for the white helmet at the command buggy."
@@ -247,7 +247,7 @@ export const CAT03_ARTICLES = [
     basicInfo: [
       "Dłonie strażaka należą do części ciała najczęściej narażonych na oparzenia i skaleczenia podczas działań. Rękawice strukturalne zgodne z NFPA 1971 mają trzy warstwy analogiczne do kurtki bojowej i występują z krótkim ściągaczem (wristlet) lub wydłużonym mankietem (gauntlet).",
       "Do działań przy wypadkach drogowych lub ratownictwie technicznym (bez ognia) często stosuje się lżejsze rękawice techniczne (Extrication Gloves), zapewniające lepszą precyzję przy obsłudze paneli, narzędzi hydraulicznych i małych elementów, natomiast do działań medycznych wyłącznie jednorazowe rękawice nitrylowe.",
-      "Źle dobrane — za małe lub za duże — rękawice znacznie zwiększają ryzyko oparzeń uciskowych (przy ciasnym chwycie warstwa izolacyjna się spłaszcza) albo uniemożliwiają bezpieczne operowanie prądownicą i radiostacją."
+      "Źle dobrane - za małe lub za duże - rękawice znacznie zwiększają ryzyko oparzeń uciskowych (przy ciasnym chwycie warstwa izolacyjna się spłaszcza) albo uniemożliwiają bezpieczne operowanie prądownicą i radiostacją."
     ],
     purpose:
       "Ochrona dłoni i nadgarstków przed urazami termicznymi, mechanicznymi i kontaktem z wilgocią przy zachowaniu zdolności operowania sprzętem gaśniczym i ratowniczym.",
@@ -286,7 +286,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Szczelne połączenie z mankietem kurtki",
-        desc: "Wsuń rękawicę tak, aby nie było żadnego paska gołej skóry między ściągaczem kurtki a mankietem rękawicy — szczególnie podczas unoszenia rąk.",
+        desc: "Wsuń rękawicę tak, aby nie było żadnego paska gołej skóry między ściągaczem kurtki a mankietem rękawicy - szczególnie podczas unoszenia rąk.",
         checklist: [
           "Podnieś ręce nad głowę i sprawdź, czy nie pojawia się szczelina.",
           "Wsuń pętlę na kciuk kurtki (thumb loop), jeśli model ją posiada."
@@ -294,7 +294,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Ochrona przed wilgocią i szybka wymiana",
-        desc: "Przemoczone rękawice wymień na zapasową parę natychmiast po wyjściu z roty — woda przewodzi ciepło wielokrotnie szybciej niż powietrze.",
+        desc: "Przemoczone rękawice wymień na zapasową parę natychmiast po wyjściu z roty - woda przewodzi ciepło wielokrotnie szybciej niż powietrze.",
         checklist: [
           "Zapasowa para suchych rękawic w kieszeni lub wozie.",
           "Brudne rękawice oddzielone do prania / dekontaminacji."
@@ -305,9 +305,9 @@ export const CAT03_ARTICLES = [
       level: "warning",
       title: "Zasady bezpieczeństwa dla dłoni",
       items: [
-        "Rękawice techniczne (Extrication) nie posiadają ochrony termicznej do pracy w pożarach budynków — nie wchodź w nich do strefy ogniowej.",
+        "Rękawice techniczne (Extrication) nie posiadają ochrony termicznej do pracy w pożarach budynków - nie wchodź w nich do strefy ogniowej.",
         "Mokre rękawice bojowe mogą błyskawicznie spowodować oparzenia parowe podczas chwytania gorącej klamki lub prądownicy.",
-        "Unikaj zaciskania dłoni bezpośrednio na rozgrzanych metalowych elementach — nawet dobra rękawica przeniesie ciepło pod wpływem silnego ścisku."
+        "Unikaj zaciskania dłoni bezpośrednio na rozgrzanych metalowych elementach - nawet dobra rękawica przeniesie ciepło pod wpływem silnego ścisku."
       ]
     },
     rpExample: {
@@ -344,7 +344,7 @@ export const CAT03_ARTICLES = [
       "Ciężkie buty ochronne typu Bunker Boots (skórzane lub gumowe/kompozytowe) wyposażone w wzmocniony nosek, wkładkę antyprzebiciową, odporną na wysoką temperaturę podeszwę i izolację termiczną. Chronią stopę i staw skokowy podczas pracy na gruzie, szkle i gorących powierzchniach.",
     photoId: "fire_gloves_boots",
     basicInfo: [
-      "W amerykańskiej straży pożarnej buty bojowe dzielą się głównie na skórzane (Leather Pull-On) — lżejsze i lepiej stabilizujące kostkę podczas długiego noszenia — oraz gumowe (Rubber Pull-On), które są łatwiejsze do spłukania podczas dekontaminacji, lecz cięższe i mniej wygodne na długich podejściach.",
+      "W amerykańskiej straży pożarnej buty bojowe dzielą się głównie na skórzane (Leather Pull-On) - lżejsze i lepiej stabilizujące kostkę podczas długiego noszenia - oraz gumowe (Rubber Pull-On), które są łatwiejsze do spłukania podczas dekontaminacji, lecz cięższe i mniej wygodne na długich podejściach.",
       "Każda para zgodna z NFPA 1971 musi posiadać ochronę palców (stalowy lub kompozytowy podnosek), odporność podeszwy na przebicie (np. gwoździe na pogorzelisku), ochronę śródstopia i podbicia oraz właściwości antypoślizgowe i odporność na ograniczony kontakt z gorącymi powierzchniami i prądem.",
       "Nogawki spodni bojowych zawsze muszą zachodzić na wierzch cholewek buta. Wkładanie spodni do środka butów powoduje wlewanie się wrzącej wody, żaru i odłamków prosto do stopy."
     ],
@@ -368,7 +368,7 @@ export const CAT03_ARTICLES = [
         { id: "b2", label: "Sprawdź bieżnik, czubki, pętle i brak uszkodzeń", type: "process" },
         { id: "b3", label: "Czy nogawki spodni swobodnie zakrywają górę cholewek?", type: "decision", yesTo: "b4", noTo: "b5" },
         { id: "b4", label: "Przejdź do dalszej kontroli PPE i SCBA", type: "process" },
-        { id: "b5", label: "Popraw długość szelek / nogawek — nie wkładaj spodni w buty", type: "warning" },
+        { id: "b5", label: "Popraw długość szelek / nogawek - nie wkładaj spodni w buty", type: "warning" },
         { id: "b6", label: "Obuwie gotowe do działań", type: "end" }
       ]
     },
@@ -392,7 +392,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Ograniczenie pracy w głębokiej wodzie",
-        desc: "Buty strażackie nie są obuwiem ratownictwa wodnego — w silnym nurcie szybko nabierają wody i ciągną strażaka w dół.",
+        desc: "Buty strażackie nie są obuwiem ratownictwa wodnego - w silnym nurcie szybko nabierają wody i ciągną strażaka w dół.",
         checklist: [
           "Przy ratownictwie wodnym przebierz się w odpowiedni zestaw PFD/suchy skafander.",
           "Po powrocie z wody wysusz wnętrze butów w temperaturze pokojowej."
@@ -418,7 +418,7 @@ export const CAT03_ARTICLES = [
         "W garażu leżą przepalone belki z wystającymi gwoździami i potłuczone szyby.",
         "Strażak ostrożnie stawia stopy na stabilnych fragmentach podłogi, wiedząc, że stalowy nosek i podeszwa antyprzebiciowa dają ochronę, ale nie zwalniają z patrzenia pod nogi."
       ],
-      rpNote: "W RP warto pamiętać o zmianie obuwia podczas akcji wodnych i leśnych — to prosty detal świadczący o wysokim poziomie wiedzy strażackiej."
+      rpNote: "W RP warto pamiętać o zmianie obuwia podczas akcji wodnych i leśnych - to prosty detal świadczący o wysokim poziomie wiedzy strażackiej."
     },
     commonMistakes: [
       "Wpychanie nogawek Bunker Pants do środka butów.",
@@ -466,7 +466,7 @@ export const CAT03_ARTICLES = [
         { id: "c2", label: "Załóż maskę SCBA bezpośrednio na skórę twarzy", type: "process", detail: "Krawędź maski musi przylegać do skóry, NIE do materiału kominiarki!" },
         { id: "c3", label: "Czy uszczelnienie maski jest szczelne (bez podwiniętego materiału)?", type: "decision", yesTo: "c4", noTo: "c5" },
         { id: "c4", label: "Naciągnij kominiarkę na głowę i nachodząco na rant maski", type: "process", detail: "Kołnierz kurtki nałóż na dolny fartuch kominiarki." },
-        { id: "c5", label: "Popraw ułożenie maski — usuń tkaninę spod uszczelki", type: "warning" },
+        { id: "c5", label: "Popraw ułożenie maski - usuń tkaninę spod uszczelki", type: "warning" },
         { id: "c6", label: "Wykonaj kontrolę wzrokową partnera i załóż hełm", type: "end" }
       ]
     },
@@ -502,8 +502,8 @@ export const CAT03_ARTICLES = [
       title: "Ostrzeżenia dotyczące maski i higieny",
       items: [
         "Wciągnięcie krawędzi kominiarki pod uszczelkę maski SCBA powoduje ucieczkę powietrza i przenikanie toksycznego dymu do płuc.",
-        "Nie noś mokrej lub przepoconej kominiarki ponownie w strefie wysokiej temperatury — szybko prowadzi do oparzeń uszu.",
-        "Przez spoconą skórę szyi toksyny wchłaniają się wielokrotnie szybciej niż przez suchą — regularne pranie kominiarek to podstawa profilaktyki zdrowotnej."
+        "Nie noś mokrej lub przepoconej kominiarki ponownie w strefie wysokiej temperatury - szybko prowadzi do oparzeń uszu.",
+        "Przez spoconą skórę szyi toksyny wchłaniają się wielokrotnie szybciej niż przez suchą - regularne pranie kominiarek to podstawa profilaktyki zdrowotnej."
       ]
     },
     rpExample: {
@@ -541,9 +541,9 @@ export const CAT03_ARTICLES = [
     photoId: "scba_pack",
     schematicId: "scba_diagram",
     basicInfo: [
-      "SCBA (Self-Contained Breathing Apparatus) dostarcza strażakowi czyste, oddychalne powietrze z butli kompozytowej mocowanej na stelażu plecowym (backplate/harness). Wewnątrz maski utrzymywane jest lekkie nadciśnienie — w razie drobnej nieszczelności powietrze ucieka na zewnątrz, zamiast wpuszczać trujący dym do środka.",
+      "SCBA (Self-Contained Breathing Apparatus) dostarcza strażakowi czyste, oddychalne powietrze z butli kompozytowej mocowanej na stelażu plecowym (backplate/harness). Wewnątrz maski utrzymywane jest lekkie nadciśnienie - w razie drobnej nieszczelności powietrze ucieka na zewnątrz, zamiast wpuszczać trujący dym do środka.",
       "Najważniejsze elementy zestawu to: butla z zaworem głównym, reduktor ciśnienia (pierwszego stopnia), stelaż z pasami biodrowym i naramiennymi, wąż wysokiego/średniego ciśnienia, manometr / HUD w masce, automat płucny (regulator drugiego stopnia / MMR), zintegrowany alarm PASS oraz uniwersalne złącze ratownicze (EBSS / UAC) do podania powietrza poszkodowanemu koledze.",
-      "Czas pracy butli jest zawsze krótszy od jej nazwy handlowej (np. butle określane jako '30-minutowe' lub '45-minutowe' przy dużym wysiłku w pożarze i ciężkim oddechu strażaka opróżniają się znacznie szybciej!). Dlatego stosuje się zasadę Air Management (Rule of Air Management — ROAM): planuj wyjście ze strefy niebezpiecznej zanim zabrzmi alarm rezerwy."
+      "Czas pracy butli jest zawsze krótszy od jej nazwy handlowej (np. butle określane jako '30-minutowe' lub '45-minutowe' przy dużym wysiłku w pożarze i ciężkim oddechu strażaka opróżniają się znacznie szybciej!). Dlatego stosuje się zasadę Air Management (Rule of Air Management - ROAM): planuj wyjście ze strefy niebezpiecznej zanim zabrzmi alarm rezerwy."
     ],
     purpose:
       "Całkowita ochrona dróg oddechowych strażaka przed dymem, tlenkiem węgla (CO), cyjanowodorem (HCN), niedoborem tlenu i toksycznymi gazami pożarowymi.",
@@ -565,10 +565,10 @@ export const CAT03_ARTICLES = [
         { id: "s1", label: "Załóż SCBA i odkręć zawór butli do pełna", type: "start", detail: "Sprawdź manometr, HUD w masce oraz test alarmu PASS." },
         { id: "s2", label: "Czy ciśnienie mieści się w zakresie operacyjnym i test PASS OK?", type: "decision", yesTo: "s3", noTo: "s4" },
         { id: "s3", label: "Wejście w składzie minimum 2-In / 2-Out (OSHA)", type: "process", detail: "Monitoruj zużycie powietrza i poziom zmęczenia co kilka minut." },
-        { id: "s4", label: "Wymień butlę / aparat — zakaz wejścia z niesprawnym SCBA", type: "warning" },
+        { id: "s4", label: "Wymień butlę / aparat - zakaz wejścia z niesprawnym SCBA", type: "warning" },
         { id: "s5", label: "Czy osiągnięto poziom powrotu / włączył się alarm niskiego ciśnienia (Vibralert)?", type: "decision", yesTo: "s6", noTo: "s3" },
-        { id: "s6", label: "Natychmiastowe wyjście całej roty ze strefy gorącej!", type: "warning", detail: "Jeśli utkniesz lub zabraknie powietrza — natychmiast ogłoś MAYDAY." },
-        { id: "s7", label: "Strefa czysta — wymiana butli, Rehab i kontrola", type: "end" }
+        { id: "s6", label: "Natychmiastowe wyjście całej roty ze strefy gorącej!", type: "warning", detail: "Jeśli utkniesz lub zabraknie powietrza - natychmiast ogłoś MAYDAY." },
+        { id: "s7", label: "Strefa czysta - wymiana butli, Rehab i kontrola", type: "end" }
       ]
     },
     steps: [
@@ -610,9 +610,9 @@ export const CAT03_ARTICLES = [
       caption: "Znaczenie poziomów ciśnienia i reakcja zespołu",
       headers: ["Poziom (orientacyjnie)", "Wskazanie", "Wymagane działanie roty"],
       rows: [
-        ["Pełna butla (~90–100%)", "Zielony HUD", "Pełna gotowość operacyjna do przydzielonego zadania."],
+        ["Pełna butla (~90-100%)", "Zielony HUD", "Pełna gotowość operacyjna do przydzielonego zadania."],
         ["Ok. połowa (~50%)", "Żółty / informacyjny", "Oceń drogę powrotu, czas do końca zadania i głębokość wejścia."],
-        ["Rezerwa (~33% wg nowszych norm NFPA; starsze ~25%)", "Alarm akustyczny / wibracyjny (Vibralert) / czerwony HUD", "Natychmiastowe wyjście całej roty ze strefy IDLH — zakaz kontynuowania ataku!"],
+        ["Rezerwa (~33% wg nowszych norm NFPA; starsze ~25%)", "Alarm akustyczny / wibracyjny (Vibralert) / czerwony HUD", "Natychmiastowe wyjście całej roty ze strefy IDLH - zakaz kontynuowania ataku!"],
         ["Brak powietrza / uwięzienie", "Ryzyko utraty świadomości", "Natychmiastowe wywołanie MAYDAY na kanale taktycznym, użycie zaworu bypass lub podpięcie EBSS/buddy breathing."]
       ]
     },
@@ -621,8 +621,8 @@ export const CAT03_ARTICLES = [
       title: "Zasady życia i śmierci przy pracy z SCBA",
       items: [
         "W butli SCBA znajduje się zwykłe filtrowane powietrze, NIE czysty tlen (czysty tlen w pożarze wywołałby katastrofalne zagrożenie wybuchem/przyspieszeniem spalania).",
-        "Nigdy nie zdejmuj maski podczas Overhaul tylko dlatego, że 'nie widać już płomieni' — niewidoczny CO i HCN zabijają po cichu.",
-        "Gdy zawór butli jest tylko częściowo otwarty, przy dużym wysiłku może zabraknąć przepływu — zawsze odkręcaj do oporu (full open).",
+        "Nigdy nie zdejmuj maski podczas Overhaul tylko dlatego, że 'nie widać już płomieni' - niewidoczny CO i HCN zabijają po cichu.",
+        "Gdy zawór butli jest tylko częściowo otwarty, przy dużym wysiłku może zabraknąć przepływu - zawsze odkręcaj do oporu (full open).",
         "Alarm niskiego ciśnienia to czas wyjścia, a nie sygnał, że 'zostało jeszcze sporo pracy'."
       ]
     },
@@ -638,10 +638,10 @@ export const CAT03_ARTICLES = [
         "Zamiast ignorować alarm Vibralert i kończyć przeszukiwanie, cała dwójka utrzymuje kontakt fizyczny i wraca po linii gaśniczej na zewnątrz.",
         "Na zewnątrz oficer kieruje rotę na wymianę butli przy pojeździe i odpoczynek w punkcie Rehab."
       ],
-      rpNote: "W FiveM RP nie trzeba liczyć co do sekundy każdego PSI — ważne, by odgrywać realne zużycie powietrza, nie być 'nieśmiertelnym' i reagować na alarm rezerwy odwrotem całej roty."
+      rpNote: "W FiveM RP nie trzeba liczyć co do sekundy każdego PSI - ważne, by odgrywać realne zużycie powietrza, nie być 'nieśmiertelnym' i reagować na alarm rezerwy odwrotem całej roty."
     },
     commonMistakes: [
-      "Nazywanie butli SCBA 'butlą z tlenem' (oxygen tank) — to poważny błąd terminologiczny.",
+      "Nazywanie butli SCBA 'butlą z tlenem' (oxygen tank) - to poważny błąd terminologiczny.",
       "Kontynuowanie akcji po włączeniu się alarmu niskiego ciśnienia (Vibralert).",
       "Zdejmowanie maski podczas rozbiórki lub przy pożarze samochodu z uwagi na 'lekki dym'.",
       "Niedokręcenie pasa biodrowego, przez co cały ciężar ciągnie ramiona i męczy strażaka.",
@@ -704,7 +704,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Kontrola szczelności (Seal Check)",
-        desc: "Po założeniu maski przyłóż dłoń do wlotu automatu i weź delikatny wdech — maska powinna lekko przylgnąć do twarzy bez słyszalnego syczenia.",
+        desc: "Po założeniu maski przyłóż dłoń do wlotu automatu i weź delikatny wdech - maska powinna lekko przylgnąć do twarzy bez słyszalnego syczenia.",
         checklist: [
           "Okulary korekcyjne wyłącznie w specjalnej ramce wewnętrznej.",
           "Gładko ogolona linia przylegania uszczelki.",
@@ -724,7 +724,7 @@ export const CAT03_ARTICLES = [
       level: "danger",
       title: "Krytyczne zasady szczelności maski",
       items: [
-        "Zwykłe okulary noszone pod maską niszczą uszczelnienie — używaj wyłącznie dedykowanego zestawu korekcyjnego.",
+        "Zwykłe okulary noszone pod maską niszczą uszczelnienie - używaj wyłącznie dedykowanego zestawu korekcyjnego.",
         "Zarost wzdłuż linii styku maski ze skórą łamie wymogi OSHA 1910.134 i pozwala na zasysanie toksycznego dymu.",
         "W przypadku rozbicia lub stopienia wizjera podczas akcji zasłoń wlot ręką/elementem ochronnym, natychmiast ogłoś MAYDAY i rozpocznij ewakuację."
       ]
@@ -765,7 +765,7 @@ export const CAT03_ARTICLES = [
     basicInfo: [
       "PASS (Personal Alert Safety System) ma jedno zadanie: zwrócić natychmiastową uwagę kolegów i ułatwić zlokalizowanie strażaka, który upadł, stracił przytomność, został przysypany lub wpadł w pułapkę w całkowitym dymie.",
       "Współczesne urządzenia są zintegrowane z aparatem SCBA i włączają się automatycznie w momencie odkręcenia zaworu butli. Urządzenie przechodzi w stan ostrzegawczy (pre-alarm) po ok. 20 sekundach bezruchu, a w pełny, przenikliwy alarm (full alarm) po ok. 30 sekundach braku ruchu.",
-      "Oprócz trybu automatycznego każdy PASS posiada wyraźny czerwony przycisk alarmu ręcznego (manual activation) — należy go użyć natychmiast przy ogłoszeniu MAYDAY, nawet jeśli nadal się poruszasz lub oddychasz."
+      "Oprócz trybu automatycznego każdy PASS posiada wyraźny czerwony przycisk alarmu ręcznego (manual activation) - należy go użyć natychmiast przy ogłoszeniu MAYDAY, nawet jeśli nadal się poruszasz lub oddychasz."
     ],
     purpose:
       "Skrócenie czasu wykrycia i zlokalizowania strażaka w stanie zagrożenia życia w zadymionym, głośnym lub zawalonym obiekcie.",
@@ -787,7 +787,7 @@ export const CAT03_ARTICLES = [
         { id: "p3", label: "Natychmiast potrząśnij / porusz tułowiem, aby wyciszyć Pre-Alarm", type: "process" },
         { id: "p4", label: "Natychmiast sprawdź partnera i poproś o ciszę na radiu (czy ktoś ma problem?)", type: "warning" },
         { id: "p5", label: "Czy źródłem jest unieruchomiony / zaginiony strażak?", type: "decision", yesTo: "p6", noTo: "p7" },
-        { id: "p6", label: "Zgłoś sytuację do IC — aktywacja MAYDAY i wejście zespołu RIT!", type: "warning", detail: "Kieruj się w stronę źródła dźwięku i świateł LED." },
+        { id: "p6", label: "Zgłoś sytuację do IC - aktywacja MAYDAY i wejście zespołu RIT!", type: "warning", detail: "Kieruj się w stronę źródła dźwięku i świateł LED." },
         { id: "p7", label: "Zweryfikuj reset u użytkownika i zanotuj fałszywy alarm", type: "process" },
         { id: "p8", label: "Udzielenie pomocy lub wznowienie kontroli", type: "end" }
       ]
@@ -812,7 +812,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Ręczna aktywacja w razie kryzysu",
-        desc: "W sytuacji utraty drogi, uwięzienia lub zawalenia wciśnij przycisk ręczny PASS i nadaj komunikat MAYDAY — po uspokojeniu akcji możesz go czasowo wyciszyć wyłącznie wtedy, gdy dowódca potwierdzi, że musisz słyszeć radio.",
+        desc: "W sytuacji utraty drogi, uwięzienia lub zawalenia wciśnij przycisk ręczny PASS i nadaj komunikat MAYDAY - po uspokojeniu akcji możesz go czasowo wyciszyć wyłącznie wtedy, gdy dowódca potwierdzi, że musisz słyszeć radio.",
         checklist: [
           "Aktywowany PASS działa jak latarnia akustyczna dla ratowników RIT.",
           "Kieruj głowę i radiostację w stronę drogi wejścia."
@@ -824,13 +824,13 @@ export const CAT03_ARTICLES = [
       title: "Zasada bezwzględnej reakcji na alarm",
       items: [
         "Każdy nieznany pełny alarm PASS w budynku traktuje się jako prawdziwy wypadek, dopóki nie zostanie potwierdzony kontakt wzrokowy lub głosowy ze strażakiem.",
-        "Nie wyłączaj systemu PASS, aby 'było ciszej' podczas postoju w strefie zadymienia — jest to śmiertelnie niebezpieczne naruszenie bezpieczeństwa.",
-        "Głośny dźwięk narzędzi tnących i pomp może zagłuszać PASS — po zgłoszeniu MAYDAY dowódca może nakazać chwilowe wyciszenie niepotrzebnego hałasu na odcinku."
+        "Nie wyłączaj systemu PASS, aby 'było ciszej' podczas postoju w strefie zadymienia - jest to śmiertelnie niebezpieczne naruszenie bezpieczeństwa.",
+        "Głośny dźwięk narzędzi tnących i pomp może zagłuszać PASS - po zgłoszeniu MAYDAY dowódca może nakazać chwilowe wyciszenie niepotrzebnego hałasu na odcinku."
       ]
     },
     rpExample: {
       title: "Zaginięcie strażaka po zawaleniu sufitu",
-      dispatch: "Dispatch: Emergency traffic — priority incident.",
+      dispatch: "Dispatch: Emergency traffic - priority incident.",
       radio: [
         "MAYDAY, MAYDAY, MAYDAY! Firefighter Kowalski, Engine 18, floor 2 rear bedroom, ceiling collapsed, pinned, PASS activated!",
         "Command: All units hold non-emergency traffic. RIT team deploy via Alpha side to locate PASS alarm."
@@ -884,7 +884,7 @@ export const CAT03_ARTICLES = [
       title: "Prawidłowe nadawanie komunikatu taktycznego",
       nodes: [
         { id: "r1", label: "Potrzeba przekazania informacji lub wezwania pomocy", type: "start" },
-        { id: "r2", label: "Sprawdź właściwy kanał (Dispatch vs Tactical) i nasłuchuj 1–2 s", type: "process" },
+        { id: "r2", label: "Sprawdź właściwy kanał (Dispatch vs Tactical) i nasłuchuj 1-2 s", type: "process" },
         { id: "r3", label: "Czy to sytuacja zagrażająca życiu (MAYDAY / Urgent)?", type: "decision", yesTo: "r4", noTo: "r5" },
         { id: "r4", label: "Naciśnij przycisk alarmowy / nadaj 'Emergency Traffic / MAYDAY!'", type: "warning", detail: "Wywołaj natychmiast, nawet przerywając inne rozmowy." },
         { id: "r5", label: "Wciśnij PTT, odczekaj sekundę i nadaj krótki Plain Text", type: "process", detail: "Kto do kogo + treść (np. model CAN)." },
@@ -922,9 +922,9 @@ export const CAT03_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo łączności na miejscu pożaru",
       items: [
-        "W przypadku braku potwierdzenia komunikatu przez dowódcę (Readback) powtórz go — milczenie nie oznacza zrozumienia.",
+        "W przypadku braku potwierdzenia komunikatu przez dowódcę (Readback) powtórz go - milczenie nie oznacza zrozumienia.",
         "Nie zakrywaj głośnika mokrym rękawem ani nie wciskaj PTT przypadkowo (zablokowanie kanału 'open mic' może odciąć wezwanie MAYDAY!).",
-        "W budynkach betonowych, piwnicach i tunelach łączność bywa osłabiona — wyjdź bliżej okna/wejścia lub skorzystaj z przekaźnika wozowego."
+        "W budynkach betonowych, piwnicach i tunelach łączność bywa osłabiona - wyjdź bliżej okna/wejścia lub skorzystaj z przekaźnika wozowego."
       ]
     },
     rpExample: {
@@ -933,7 +933,7 @@ export const CAT03_ARTICLES = [
       radio: [
         "Engine 18: Command, Engine 18 interior on Tac 2.",
         "Battalion 1: Go ahead, Engine 18.",
-        "Engine 18: Conditions — heavy heat and zero visibility on floor 1 kitchen. Actions — advancing handline to seat of fire. Needs — vertical ventilation and backup crew."
+        "Engine 18: Conditions - heavy heat and zero visibility on floor 1 kitchen. Actions - advancing handline to seat of fire. Needs - vertical ventilation and backup crew."
       ],
       narrative: [
         "Strażak wyjmuje ramię na ułamek sekundy, wciska PTT na lapel mic i przekazuje zwięzły meldunek CAN bez zbędnego żargonu.",
@@ -1003,7 +1003,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Efektywna praca światłem w dymie",
-        desc: "W gęstym dymie nie świeć prosto w górę w 'ścianę' — kieruj snop nisko wzdłuż podłogi lub po ścianie, by dostrzec schody, dziury i leżące osoby.",
+        desc: "W gęstym dymie nie świeć prosto w górę w 'ścianę' - kieruj snop nisko wzdłuż podłogi lub po ścianie, by dostrzec schody, dziury i leżące osoby.",
         checklist: [
           "Wykorzystuj reflektor Box Light przy drzwiach wyjściowych jako wizualny znak ewakuacyjny.",
           "Ograniczaj oślepianie kolegów i kierowców podczas zdarzeń drogowych."
@@ -1022,9 +1022,9 @@ export const CAT03_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo świetlne i zagrożenie wybuchem",
       items: [
-        "W strefach z podejrzeniem ulatniania gazu lub par benzyny nie używaj prywatnych, niecertyfikowanych latarek — iskra ze styku może wywołać zapłon.",
+        "W strefach z podejrzeniem ulatniania gazu lub par benzyny nie używaj prywatnych, niecertyfikowanych latarek - iskra ze styku może wywołać zapłon.",
         "Latarka nie zastępuje kamery termowizyjnej (TIC) w gęstym, gorącym dymie, ani nie wykrywa zagrożeń gazowych.",
-        "Zawsze miej przy sobie co najmniej jedno pewne źródło światła — wejście w pożar bez latarki grozi utratą orientacji."
+        "Zawsze miej przy sobie co najmniej jedno pewne źródło światła - wejście w pożar bez latarki grozi utratą orientacji."
       ]
     },
     rpExample: {
@@ -1037,7 +1037,7 @@ export const CAT03_ARTICLES = [
         "Dwójka strażaków zostawia mocną latarkę Box Light na progu schodów, kierując jej strumień w dół klatki, aby łatwiej było wrócić.",
         "Z latarkami kątowymi przypiętymi do kurtek mają obie ręce wolne do pracy z Halliganem i sprawdzania pomieszczeń."
       ],
-      rpNote: "Takie drobne elementy taktyczne — jak postawienie Box Light przy wyjściu — budują realistyczny klimat działań amerykańskich strażaków."
+      rpNote: "Takie drobne elementy taktyczne - jak postawienie Box Light przy wyjściu - budują realistyczny klimat działań amerykańskich strażaków."
     },
     commonMistakes: [
       "Brak sprawdzenia baterii przed wyjazdem i utrata światła w trakcie akcji.",
@@ -1061,8 +1061,8 @@ export const CAT03_ARTICLES = [
       "Podstawowe narzędzia bez napędu spalinowego ani hydraulicznego, które towarzyszą strażakom przy niemal każdej akcji: od wyważania drzwi i otwierania sufitów, przez rozbiórkę pogorzeliska, po działania leśne. Niezawodne, lekkie i niezależne od paliwa czy baterii.",
     photoId: "fire_axe",
     basicInfo: [
-      "W amerykańskiej straży pożarnej mówi się, że każdy strażak wchodzący do budynku powinien mieć przy sobie co najmniej jedno narzędzie ręczne dopasowane do swojej roli. Narzędzia dzieli się zwykle na: uderzające (Striking Tools — topór płaski, młot kowalski), podważające (Prying Tools — Halligan, łom), ciągnące/otwierające (Pulling/Pushing — Pike Pole, NY Hook), tnące (Cutting — przecinak do kabli, nożyce do śrub) oraz leśne (Pulaski, McLeod, łopata).",
-      "Klasycznym zestawem 'The Irons' jest połączenie topora płaskiego (Flat-Head Axe) oraz narzędzia Halligan — razem tworzą uniwersalny duet do wyważania drzwi, poszukiwań i autoratowania.",
+      "W amerykańskiej straży pożarnej mówi się, że każdy strażak wchodzący do budynku powinien mieć przy sobie co najmniej jedno narzędzie ręczne dopasowane do swojej roli. Narzędzia dzieli się zwykle na: uderzające (Striking Tools - topór płaski, młot kowalski), podważające (Prying Tools - Halligan, łom), ciągnące/otwierające (Pulling/Pushing - Pike Pole, NY Hook), tnące (Cutting - przecinak do kabli, nożyce do śrub) oraz leśne (Pulaski, McLeod, łopata).",
+      "Klasycznym zestawem 'The Irons' jest połączenie topora płaskiego (Flat-Head Axe) oraz narzędzia Halligan - razem tworzą uniwersalny duet do wyważania drzwi, poszukiwań i autoratowania.",
       "Dla bezpieczeństwa strażaka narzędzia ręczne przenosi się zawsze w sposób kontrolowany (głowicą/ostrzem w dół lub osłoniętym), bez biegania z podniesionym ostrym końcem."
     ],
     purpose:
@@ -1134,7 +1134,7 @@ export const CAT03_ARTICLES = [
       title: "Bezpieczeństwo pracy narzędziami ręcznymi",
       items: [
         "Wbijanie metalowego bosaka (Pike Pole) w sufit bez sprawdzenia instalacji elektrycznej grozi porażeniem prądem.",
-        "Nie naprawiaj pękniętych trzonków taśmą klejącą — oderwana głowica rani obsługującego lub kolegę.",
+        "Nie naprawiaj pękniętych trzonków taśmą klejącą - oderwana głowica rani obsługującego lub kolegę.",
         "Zawsze noś okulary/gogle lub maskę SCBA oraz rękawice przy pracy z rozbijanym tynkiem i drewnem."
       ]
     },
@@ -1142,7 +1142,7 @@ export const CAT03_ARTICLES = [
       title: "Badanie podłogi i otwieranie sufitu na pogorzelisku",
       dispatch: "Dispatch: Truck 18, check void spaces above the kitchen ceiling.",
       radio: [
-        "Truck 18: Copy, pulling ceiling in the kitchen with NY hooks — checking for extension."
+        "Truck 18: Copy, pulling ceiling in the kitchen with NY hooks - checking for extension."
       ],
       narrative: [
         "Jeden strażak stoi z boku strefy opadania płyt gipsowych, ostrzega partnera okrzykiem 'Pulling ceiling!' i ściąga kawałek sufitu.",
@@ -1173,7 +1173,7 @@ export const CAT03_ARTICLES = [
     photoId: "fire_axe",
     basicInfo: [
       "Flat-Head Axe (topór z płaskim obuchem) jest niezbędnym partnerem narzędzia Halligan w zestawie 'The Irons'. Płaski tył głowicy służy jako ciężki młot do wbijania klina lub widelca Halligana w futrynę drzwi.",
-      "Pick-Head Axe (topór z kolcem) lepiej sprawdza się przy przebijaniu poszycia dachowego, rozrywaniu zamków oraz zakotwiczeniu na miękkim podłożu — NIE wolno jednak używać go jako młota do uderzania innego stalowego narzędzia ze względu na brak płaskiej powierzchni i ryzyko odprysków.",
+      "Pick-Head Axe (topór z kolcem) lepiej sprawdza się przy przebijaniu poszycia dachowego, rozrywaniu zamków oraz zakotwiczeniu na miękkim podłożu - NIE wolno jednak używać go jako młota do uderzania innego stalowego narzędzia ze względu na brak płaskiej powierzchni i ryzyko odprysków.",
       "Trzonki wykonuje się współcześnie najczęściej z wytrzymałego włókna szklanego (fiberglass) lub tradycyjnego drewna hikory. Trzonek z włókna szklanego jest mniej podatny na wilgoć i złamanie przy uderzeniach poza punktem ciężkości, lecz nie jest niezniszczalny."
     ],
     purpose:
@@ -1196,7 +1196,7 @@ export const CAT03_ARTICLES = [
         { id: "a2", label: "Czy będziesz uderzać w inne stalowe narzędzie (np. Halligan)?", type: "decision", yesTo: "a3", noTo: "a4" },
         { id: "a3", label: "Użyj wyłącznie Flat-Head Axe (płaski obuch)", type: "process" },
         { id: "a4", label: "Dobierz Flat-Head lub Pick-Head odpowiednio do materiału", type: "process" },
-        { id: "a5", label: "Sprawdź strefę wokół — brak przewodów pod napięciem i kolegów?", type: "decision", yesTo: "a6", noTo: "a7" },
+        { id: "a5", label: "Sprawdź strefę wokół - brak przewodów pod napięciem i kolegów?", type: "decision", yesTo: "a6", noTo: "a7" },
         { id: "a6", label: "Wykonuj kontrolowane uderzenia w stabilnej pozycji", type: "process" },
         { id: "a7", label: "Wstrzymaj ruch, oczyść strefę i oceń zagrożenie elektryczne", type: "warning" },
         { id: "a8", label: "Zabezpiecz ostrze i odłóż narzędzie w bezpieczne miejsce", type: "end" }
@@ -1214,7 +1214,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Technika pracy w parze z Halliganem",
-        desc: "Słuchaj poleceń partnera trzymającego Halligan: 'Strike!' oznacza mocne, celne uderzenie płaskim obuchem; 'Hold!' — natychmiastowe zatrzymanie.",
+        desc: "Słuchaj poleceń partnera trzymającego Halligan: 'Strike!' oznacza mocne, celne uderzenie płaskim obuchem; 'Hold!' - natychmiastowe zatrzymanie.",
         checklist: [
           "Uderzaj zawsze płaską powierzchnią obucha, nie bokiem głowicy.",
           "Trzymaj bezpieczny balans i nie wymachuj toporem w tłumie."
@@ -1233,9 +1233,9 @@ export const CAT03_ARTICLES = [
       level: "warning",
       title: "Zasady bezpieczeństwa przy pracy z toporem",
       items: [
-        "Przecięcie ściany 'na ślepo' grozi przecięciem kabli energetycznych lub rur z gazem — zawsze oceń trasę instalacji.",
-        "Nie używaj Pick-Head Axe jako młota — kolec może się ułamać lub odbić w stronę twarzy.",
-        "Nie maluj drewnianego trzonka grubą farbą kryjącą — ukrywa ona pęknięcia strukturalne drewna."
+        "Przecięcie ściany 'na ślepo' grozi przecięciem kabli energetycznych lub rur z gazem - zawsze oceń trasę instalacji.",
+        "Nie używaj Pick-Head Axe jako młota - kolec może się ułamać lub odbić w stronę twarzy.",
+        "Nie maluj drewnianego trzonka grubą farbą kryjącą - ukrywa ona pęknięcia strukturalne drewna."
       ]
     },
     rpExample: {
@@ -1269,7 +1269,7 @@ export const CAT03_ARTICLES = [
     standardType: "real",
     tags: ["Halligan", "halligan bar", "pry", "fork", "adze", "pike", "The Irons", "wyważanie", "forcible entry"],
     summary:
-      "Jednoczęściowy, kuty stalowy łom wielofunkcyjny wynaleziony przez Hugh Halligana w Nowym Jorku — najważniejsze narzędzie do wyważania drzwi i tworzenia dostępu w amerykańskiej straży pożarnej. Tworzy kultowy duet 'The Irons' wraz z toporem Flat-Head.",
+      "Jednoczęściowy, kuty stalowy łom wielofunkcyjny wynaleziony przez Hugh Halligana w Nowym Jorku - najważniejsze narzędzie do wyważania drzwi i tworzenia dostępu w amerykańskiej straży pożarnej. Tworzy kultowy duet 'The Irons' wraz z toporem Flat-Head.",
     photoId: "halligan_tool",
     basicInfo: [
       "Siła Halligana wynika z trzech wyspecjalizowanych końcówek umieszczonych na jednym pręcie: płaskiej łopatki podważającej (Adze), ostrego kolca (Pike / Pick) do przebijania i rozbijania oraz rozdwojonego widelca (Fork) przeznaczonego do obejmowania rygla, drzwi lub zrywania kłódek.",
@@ -1293,13 +1293,13 @@ export const CAT03_ARTICLES = [
       title: "Standardowe podejście z Halliganem ('Try Before You Pry')",
       nodes: [
         { id: "hl1", label: "Podejście do zamkniętych drzwi lub przegrody", type: "start" },
-        { id: "hl2", label: "Sprawdź klamkę — czy drzwi są rzeczywiście zamknięte?", type: "decision", yesTo: "hl3", noTo: "hl4" },
-        { id: "hl3", label: "Otwórz normalnie i nie niszcz mienia — kontroluj przepływ powietrza!", type: "end" },
+        { id: "hl2", label: "Sprawdź klamkę - czy drzwi są rzeczywiście zamknięte?", type: "decision", yesTo: "hl3", noTo: "hl4" },
+        { id: "hl3", label: "Otwórz normalnie i nie niszcz mienia - kontroluj przepływ powietrza!", type: "end" },
         { id: "hl4", label: "Ustaw widelec/łopatkę między skrzydłem a futryną na wysokości zamka", type: "process" },
         { id: "hl5", label: "Czy potrzebujesz wbicia narzędzia przez partnera?", type: "decision", yesTo: "hl6", noTo: "hl7" },
         { id: "hl6", label: "Partner uderza Flat-Head Axe na komendę ('Hit it!')", type: "process" },
         { id: "hl7", label: "Zastosuj dźwignię (przekręć / dociśnij) i kontroluj otwarcie drzwi", type: "warning", detail: "Trzymaj kontrolę drzwi, by nie 'nakarmić' pożaru świeżym powietrzem!" },
-        { id: "hl8", label: "Przejście otwarte — gotowość dla linii gaśniczej", type: "end" }
+        { id: "hl8", label: "Przejście otwarte - gotowość dla linii gaśniczej", type: "end" }
       ]
     },
     steps: [
@@ -1312,7 +1312,7 @@ export const CAT03_ARTICLES = [
         ]
       },
       {
-        title: "Wykonanie szczeliny i osadzenie narzędzia (Gap–Set–Force)",
+        title: "Wykonanie szczeliny i osadzenie narzędzia (Gap-Set-Force)",
         desc: "Użyj łopatki (Adze) do stworzenia małej szczeliny, następnie osadź głębiej widelec (Fork), a na końcu wykorzystaj pełną dźwignię ramienia do wyważenia rygla.",
         checklist: [
           "Chroń twarz i stopy przed nagłym puszczeniem futryny.",
@@ -1321,9 +1321,9 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Kontrola drzwi po otwarciu (Door Control)",
-        desc: "Natychmiast po otwarciu zamka przymknij drzwi, dopóki rota gaśnicza nie jest gotowa z pełnym strumieniem wody — niekontrolowany napływ tlenu może przyspieszyć flashover.",
+        desc: "Natychmiast po otwarciu zamka przymknij drzwi, dopóki rota gaśnicza nie jest gotowa z pełnym strumieniem wody - niekontrolowany napływ tlenu może przyspieszyć flashover.",
         checklist: [
-          "Przekaż wyraźnie: 'Door is forced — holding control'.",
+          "Przekaż wyraźnie: 'Door is forced - holding control'.",
           "Zostaw drzwi domknięte, jeśli brak jeszcze linii wodnej."
         ]
       }
@@ -1341,7 +1341,7 @@ export const CAT03_ARTICLES = [
       title: "Try Before You Pry przy pożarze mieszkania",
       dispatch: "Dispatch: Engine 18, Truck 18, smoke coming from apartment 304.",
       radio: [
-        "Truck 18: Truck 18 on floor 3, checking apartment 304 — door is locked. Forcing entry now, Engine 18 standing by with the line."
+        "Truck 18: Truck 18 on floor 3, checking apartment 304 - door is locked. Forcing entry now, Engine 18 standing by with the line."
       ],
       narrative: [
         "Strażak z Truck Company najpierw chwyta klamkę (weryfikując, czy drzwi nie są otwarte), po czym ogląda zawiasy i zakłada płaską łopatkę Halligana przy zamku.",
@@ -1372,7 +1372,7 @@ export const CAT03_ARTICLES = [
     photoId: "forcible_entry",
     basicInfo: [
       "W taktyce amerykańskiej zasada 'Try Before You Pry' zawsze idzie w parze z zasadą proporcjonalności: nie używaj piły spalinowej do otwarcia zwykłych drzwi wejściowych, jeśli wystarczy prosty nóż Shove Knife, K-Tool lub duet 'The Irons'.",
-      "Metody otwierania dzielimy na: nieinwazyjne / przez zamek (Through-the-Lock — np. K-Tool, A-Tool, Shove Knife — idealne przy alarmach automatycznych lub interwencjach medycznych bez ognia), klasyczne siłowe (Conventional — Halligan + Flat-Head Axe) oraz ciężkie mechaniczne (piły tarczowe Rotary Saw / K-12 do rolet, krat i drzwi stalowych).",
+      "Metody otwierania dzielimy na: nieinwazyjne / przez zamek (Through-the-Lock - np. K-Tool, A-Tool, Shove Knife - idealne przy alarmach automatycznych lub interwencjach medycznych bez ognia), klasyczne siłowe (Conventional - Halligan + Flat-Head Axe) oraz ciężkie mechaniczne (piły tarczowe Rotary Saw / K-12 do rolet, krat i drzwi stalowych).",
       "Niezależnie od użytego sprzętu kluczowe jest myślenie o ochronie mienia, stabilności ścieżki przepływu powietrza (Flow Path) oraz stałym nadzorze nad otworem przed pojawieniem się linii gaśniczej."
     ],
     purpose:
@@ -1413,7 +1413,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Wybór najmniej niszczącej skutecznej metody",
-        desc: "Przy braku bezpośredniego pożaru priorytetem jest metoda Through-the-Lock lub poproszenie zarządcy o klucz (Knox Box). Przy aktywnym ogniu — szybki dostęp bez wahania.",
+        desc: "Przy braku bezpośredniego pożaru priorytetem jest metoda Through-the-Lock lub poproszenie zarządcy o klucz (Knox Box). Przy aktywnym ogniu - szybki dostęp bez wahania.",
         checklist: [
           "Wyeliminowano niepotrzebne niszczenie okien przy łatwym dostępie przez zamek.",
           "Dla rolet stalowych użyto zabezpieczenia przed nagłym opadnięciem."
@@ -1432,14 +1432,14 @@ export const CAT03_ARTICLES = [
       level: "danger",
       title: "Zagrożenia przy siłowym otwieraniu obiektów",
       items: [
-        "Praca piłą tarczową generuje gorące iskry — w obecności gazu lub wycieków paliwa stanowi natychmiastowe źródło zapłonu!",
+        "Praca piłą tarczową generuje gorące iskry - w obecności gazu lub wycieków paliwa stanowi natychmiastowe źródło zapłonu!",
         "Przecinanie rolety stalowej bez podparcia grozi jej nagłym opadnięciem lub odskoczeniem sprężyny naciągowej.",
-        "Po wyważeniu drzwi do mocno nagrzanego pomieszczenia może dojść do gwałtownego rozwoju ognia lub zjawiska backdraft — miej zawsze gotową linię wodną!"
+        "Po wyważeniu drzwi do mocno nagrzanego pomieszczenia może dojść do gwałtownego rozwoju ognia lub zjawiska backdraft - miej zawsze gotową linię wodną!"
       ]
     },
     rpExample: {
       title: "Wybór metody bez niszczenia drzwi przy wezwaniu medycznym",
-      dispatch: "Dispatch: Engine 18, welfare check — elderly resident not answering at Vinewood Boulevard.",
+      dispatch: "Dispatch: Engine 18, welfare check - elderly resident not answering at Vinewood Boulevard.",
       radio: [
         "Engine 18: Door is locked, no smoke visible. Attempting through-the-lock entry to minimize damage."
       ],
@@ -1462,7 +1462,7 @@ export const CAT03_ARTICLES = [
     id: "cat03-thermal-camera",
     categoryId: "cat-03",
     code: "3.15",
-    title: "Kamera termowizyjna (Thermal Imaging Camera — TIC)",
+    title: "Kamera termowizyjna (Thermal Imaging Camera - TIC)",
     shortTitle: "Kamera termowizyjna",
     badge: "Rozpoznanie i Szukanie • TIC",
     standardType: "real",
@@ -1471,9 +1471,9 @@ export const CAT03_ARTICLES = [
       "Urządzenie wykrywające promieniowanie podczerwone (różnice temperatur powierzchni) i przekształcające je w obraz widzialny w całkowitym zadymieniu. Pomaga lokalizować źródło pożaru, nieprzytomnych poszkodowanych, układ pomieszczeń oraz ukryte zarzewia ognia podczas rozbiórki.",
     photoId: "thermal_camera",
     basicInfo: [
-      "Kamera termowizyjna (TIC) nie 'widzi przez ściany' ani nie pokazuje dokładnej temperatury powietrza — mierzy promieniowanie cieplne powierzchni obiektów! Szkło, lustra, woda oraz wypolerowane powierzchnie metalowe odbijają ciepło jak lustro (zjawisko emisyjności), potrafiąc pokazać odbicie samego strażaka zamiast tego, co znajduje się za szybą.",
+      "Kamera termowizyjna (TIC) nie 'widzi przez ściany' ani nie pokazuje dokładnej temperatury powietrza - mierzy promieniowanie cieplne powierzchni obiektów! Szkło, lustra, woda oraz wypolerowane powierzchnie metalowe odbijają ciepło jak lustro (zjawisko emisyjności), potrafiąc pokazać odbicie samego strażaka zamiast tego, co znajduje się za szybą.",
       "W taktyce pożarowej TIC przyspiesza cztery kluczowe zadania: rozpoznanie zewnętrzne (Size-Up 360°), nawigację i odnalezienie zarzewia pożaru w zerowej widoczności, poszukiwanie poszkodowanych (często szybciej niż samo przeszukiwanie po omacku) oraz kontrolę pogorzeliska (Overhaul) w poszukiwaniu ukrytych hot spots w ścianach i stropach.",
-      "Kamera jest potężnym narzędziem wspomagającym, ale nigdy nie zastępuje fizycznego sprawdzenia pomieszczeń i nie zwalnia z zasad bezpieczeństwa — awaria baterii lub przegrzanie ekranu nie może zatrzymać roty."
+      "Kamera jest potężnym narzędziem wspomagającym, ale nigdy nie zastępuje fizycznego sprawdzenia pomieszczeń i nie zwalnia z zasad bezpieczeństwa - awaria baterii lub przegrzanie ekranu nie może zatrzymać roty."
     ],
     purpose:
       "Przyspieszenie lokalizacji ogniska pożaru, poszkodowanych i ukrytych źródeł ciepła oraz wsparcie decyzji taktycznych dowódcy i lidera roty w warunkach ograniczonej widoczności.",
@@ -1510,7 +1510,7 @@ export const CAT03_ARTICLES = [
         ]
       },
       {
-        title: "Prawidłowa technika skanowania (360° / Top–Down)",
+        title: "Prawidłowa technika skanowania (360° / Top-Down)",
         desc: "Skanuj pomieszczenie powoli i systematycznie: najpierw drzwi i sufit (szukanie ekstremalnego ciepła / oznak flashover), potem meble i podłogę (poszkodowani, dziury, schody).",
         checklist: [
           "Zatrzymuj się na chwilę po otwarciu drzwi, by obraz ustabilizował się.",
@@ -1519,7 +1519,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Rozpoznanie ograniczeń w praktyce",
-        desc: "Nie patrz w ekran przez okno w oczekiwaniu, że zobaczysz wnętrze pokoju — szyba zadziała jak lustro. W ciemnych miejscach pamiętaj o drobnych kablach i otwartych studzienkach, których TIC może nie wyodrębnić.",
+        desc: "Nie patrz w ekran przez okno w oczekiwaniu, że zobaczysz wnętrze pokoju - szyba zadziała jak lustro. W ciemnych miejscach pamiętaj o drobnych kablach i otwartych studzienkach, których TIC może nie wyodrębnić.",
         checklist: [
           "Równolegle badaj nośność podłogi narzędziem ręcznym (Sounding).",
           "Utrzymuj ciągły kontakt głosowy i wzrokowy z partnerem."
@@ -1532,21 +1532,21 @@ export const CAT03_ARTICLES = [
       items: [
         "TIC NIE widzi przez szyby, wodę ani grube ściany betonowe (widzi tylko temperaturę ich powierzchni zewnętrznej).",
         "Odczyt temperatury nie oznacza temperatury powietrza dookoła Ciebie ani nie chroni przed nagłym zjawiskiem flashover.",
-        "Nie chodź bez patrzenia po omacku z nosem przyklejonym do małego ekranu — wciąż grożą Ci dziury w podłodze i spadający strop."
+        "Nie chodź bez patrzenia po omacku z nosem przyklejonym do małego ekranu - wciąż grożą Ci dziury w podłodze i spadający strop."
       ]
     },
     rpExample: {
       title: "Wykrycie ukrytego ogniska i poszkodowanego w nocy",
       dispatch: "Dispatch: Engine 18, single-family residential fire, possible occupant missing.",
       radio: [
-        "Engine 18: TIC scan shows high heat concentration behind kitchen wall — opening up for overhaul.",
-        "Engine 18 (wcześniej): Using TIC during primary search — victim located near the far sofa."
+        "Engine 18: TIC scan shows high heat concentration behind kitchen wall - opening up for overhaul.",
+        "Engine 18 (wcześniej): Using TIC during primary search - victim located near the far sofa."
       ],
       narrative: [
         "Po wejściu do zadymionego salonu strażak skanuje podłogę i dostrzega jasną sylwetkę człowieka za przewróconym stolikiem.",
         "Po opanowaniu płomieni ta sama kamera wykrywa ukrytą gorącą smugę wzdłuż kanału wentylacyjnego nad kuchenką, pozwalając uniknąć nawrotu pożaru (rekindle)."
       ],
-      rpNote: "W FiveM RP unikaj traktowania kamery TIC jako 'rentgena widzącego ludzi przez grube mury' — jej realistyczne ograniczenia zwiększają jakość rozgrywki."
+      rpNote: "W FiveM RP unikaj traktowania kamery TIC jako 'rentgena widzącego ludzi przez grube mury' - jej realistyczne ograniczenia zwiększają jakość rozgrywki."
     },
     commonMistakes: [
       "Przekonanie, że kamera termowizyjna widzi przez szyby okienne lub grube ściany.",
@@ -1567,12 +1567,12 @@ export const CAT03_ARTICLES = [
     standardType: "real",
     tags: ["gas detector", "detektor gazów", "4-gas", "CO", "HCN", "O2", "LEL", "H2S", "atmosfera", "Overhaul"],
     summary:
-      "Przenośny czterogazowy miernik powietrza (zazwyczaj O₂, CO, LEL — dolna granica wybuchowości — oraz H₂S; w jednostkach pożarowych coraz częściej także HCN). Służy do bezpiecznej oceny atmosfery przy podejrzeniu wycieku gazu, w przestrzeniach zamkniętych i podczas końcowej fazy rozbiórki (Overhaul).",
+      "Przenośny czterogazowy miernik powietrza (zazwyczaj O₂, CO, LEL - dolna granica wybuchowości - oraz H₂S; w jednostkach pożarowych coraz częściej także HCN). Służy do bezpiecznej oceny atmosfery przy podejrzeniu wycieku gazu, w przestrzeniach zamkniętych i podczas końcowej fazy rozbiórki (Overhaul).",
     photoId: "gas_detector",
     basicInfo: [
-      "Zagrożenia gazowe są niewidoczne, a często również bezwonne (jak tlenek węgla CO). Detektor czterogazowy (Multi-Gas Monitor) nieustannie mierzy: poziom tlenu (O₂ — wartość prawidłowa ok. 20,9%), gazy wybuchowe wyrażone w % LEL, tlenek węgla (CO) oraz siarkowodór (H₂S). Wiele straży doposaża mierniki w czujnik cyjanowodoru (HCN) z uwagi na spalanie tworzyw sztucznych.",
-      "Każdy miernik wymaga regularnego testu poprawności reakcji (Bump Test — zazwyczaj codziennie przed służbą lub przed ważnym pomiarem) oraz okresowej kalibracji gazem wzorcowym zgodnie z zaleceniami producenta.",
-      "Pamiętaj: zwykły detektor czterogazowy nie wykrywa WSZYSTKICH toksycznych substancji chemicznych (np. amoniaku, chloru czy oparów kwasów) — do nieznanych zdarzeń chemicznych wzywa się jednostkę HazMat."
+      "Zagrożenia gazowe są niewidoczne, a często również bezwonne (jak tlenek węgla CO). Detektor czterogazowy (Multi-Gas Monitor) nieustannie mierzy: poziom tlenu (O₂ - wartość prawidłowa ok. 20,9%), gazy wybuchowe wyrażone w % LEL, tlenek węgla (CO) oraz siarkowodór (H₂S). Wiele straży doposaża mierniki w czujnik cyjanowodoru (HCN) z uwagi na spalanie tworzyw sztucznych.",
+      "Każdy miernik wymaga regularnego testu poprawności reakcji (Bump Test - zazwyczaj codziennie przed służbą lub przed ważnym pomiarem) oraz okresowej kalibracji gazem wzorcowym zgodnie z zaleceniami producenta.",
+      "Pamiętaj: zwykły detektor czterogazowy nie wykrywa WSZYSTKICH toksycznych substancji chemicznych (np. amoniaku, chloru czy oparów kwasów) - do nieznanych zdarzeń chemicznych wzywa się jednostkę HazMat."
     ],
     purpose:
       "Wykrywanie niedoboru tlenu, atmosfer wybuchowych i najczęstszych gazów toksycznych przed zdjęciem ochrony dróg oddechowych lub podjęciem decyzji o ewakuacji.",
@@ -1593,7 +1593,7 @@ export const CAT03_ARTICLES = [
         { id: "gd1", label: "Wejście na interwencję gazową / pomiar po pożarze", type: "start" },
         { id: "gd2", label: "Włącz miernik w czystym powietrzu (Fresh Air Zero / Bump Test)", type: "process" },
         { id: "gd3", label: "Czy odczyty mieszczą się w bezpiecznych progach?", type: "decision", yesTo: "gd4", noTo: "gd5" },
-        { id: "gd4", label: "Kontynuuj monitoring — przy pracy po pożarze możesz raportować bezpieczeństwo", type: "end" },
+        { id: "gd4", label: "Kontynuuj monitoring - przy pracy po pożarze możesz raportować bezpieczeństwo", type: "end" },
         { id: "gd5", label: "Natychmiastowy alarm! Wycofaj niechronione osoby", type: "warning", detail: "Przy wzroście LEL zakaz iskrzenia i przełączników elektrycznych!" },
         { id: "gd6", label: "Użyj SCBA / ewakuuj / wezwij HazMat i służbę gazową", type: "process" },
         { id: "gd7", label: "Utrzymuj strefę wykluczenia do spadku stężenia", type: "end" }
@@ -1611,7 +1611,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Pomiar w strefie oddychania i na różnych wysokościach",
-        desc: "Różne gazy mają różną gęstość — niektóre gromadzą się przy podłodze (np. propan), inne unoszą pod sufit (np. metan/gaz ziemny). Poruszaj miernikiem powoli, dając czujnikom czas na reakcję.",
+        desc: "Różne gazy mają różną gęstość - niektóre gromadzą się przy podłodze (np. propan), inne unoszą pod sufit (np. metan/gaz ziemny). Poruszaj miernikiem powoli, dając czujnikom czas na reakcję.",
         checklist: [
           "Sprawdź przy wejściu przed przekroczeniem progu.",
           "Przy wysokim LEL natychmiast zatrzymaj załogę i wyłącz źródła zapłonu."
@@ -1619,7 +1619,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Reakcja na przekroczenie progów alarmowych",
-        desc: "Jeśli miernik zapiszczy lub zawibruje, nie zgaduj przyczyny — wyjdź z zespołem do czystego powietrza, załóż SCBA, powiadom IC i zabezpiecz strefę.",
+        desc: "Jeśli miernik zapiszczy lub zawibruje, nie zgaduj przyczyny - wyjdź z zespołem do czystego powietrza, załóż SCBA, powiadom IC i zabezpiecz strefę.",
         checklist: [
           "Podaj dokładny odczyt i nazwę gazu na radiu (np. 'CO 140 ppm', 'LEL 12%').",
           "Nie wietrz pomieszczeń za pomocą zwykłych elektrycznych wentylatorów w atmosferze wybuchowej!"
@@ -1641,7 +1641,7 @@ export const CAT03_ARTICLES = [
       title: "Ostrzeżenia dotyczące pomiarów atmosfery",
       items: [
         "W atmosferze z wysokim odczytem LEL nie naciskaj włączników światła, nie uruchamiaj zwykłych wentylatorów i nie używaj nieiskrobezpiecznych narzędzi.",
-        "Nie ignoruj wyzerowanego lub 'dziwnie skaczącego' odczytu — uszkodzony czujnik wymaga wycofania urządzenia.",
+        "Nie ignoruj wyzerowanego lub 'dziwnie skaczącego' odczytu - uszkodzony czujnik wymaga wycofania urządzenia.",
         "Zero na detektorze czterogazowym NIE oznacza automatycznie braku nieznanych oparów chemicznych (np. w wypadku cysterny HazMat)!"
       ]
     },
@@ -1677,7 +1677,7 @@ export const CAT03_ARTICLES = [
     standardType: "real",
     tags: ["Jaws of Life", "narzędzia hydrauliczne", "nożyce", "rozpieracz", "spreader", "cutter", "ram", "extrication", "wypadek"],
     summary:
-      "Ciężkie narzędzia ratownicze — potocznie nazywane 'Jaws of Life' — obejmujące nożyce (Cutter), rozpieracz ramieniowy (Spreader), rozpieracz kolumnowy (Ram) oraz narzędzie kombinowane (Combi-Tool). Stosowane głównie do uwalniania osób zakleszczonych w pojazdach po wypadkach drogowych.",
+      "Ciężkie narzędzia ratownicze - potocznie nazywane 'Jaws of Life' - obejmujące nożyce (Cutter), rozpieracz ramieniowy (Spreader), rozpieracz kolumnowy (Ram) oraz narzędzie kombinowane (Combi-Tool). Stosowane głównie do uwalniania osób zakleszczonych w pojazdach po wypadkach drogowych.",
     photoId: "hydraulic_rescue_tool",
     basicInfo: [
       "W nowoczesnym ratownictwie technicznym wykorzystuje się dwie główne architektury zasilania: klasyczne narzędzia przewodowe (z agregatem hydraulicznym i wężami wysokociśnieniowymi) oraz coraz powszechniejsze narzędzia akumulatorowe (eDRAULIC / Battery-Powered), które eliminują potykanie się o węże i skracają czas rozstawienia.",
@@ -1694,7 +1694,7 @@ export const CAT03_ARTICLES = [
     ],
     equipment: [
       { name: "Rozpieracz (Spreader)", note: "Tworzenie szczelin, wyważanie drzwi, ściskanie lub odginanie blachy." },
-      { name: "Nożyce (Cutter)", note: "Cięcie słupków A/B/C, zawiasów i dachu — sprawdzaj lokalizację nabojów airbag!" },
+      { name: "Nożyce (Cutter)", note: "Cięcie słupków A/B/C, zawiasów i dachu - sprawdzaj lokalizację nabojów airbag!" },
       { name: "Rozpieracz kolumnowy (Ram)", note: "Wypychanie deski rozdzielczej (Dash Push/Roll)." },
       { name: "Kliniki i podpory stabilizacyjne (Cribbing / Struts)", note: "Obowiązkowe przed rozpoczęciem cięcia!" },
       { name: "Ochrona pacjenta (koc ochronny / tarcza twarda) oraz gaśnica/linia gaśnicza", note: "Ochrona przed szkłem i odłamkami." }
@@ -1742,8 +1742,8 @@ export const CAT03_ARTICLES = [
       title: "Krytyczne zagrożenia przy pracy z hydrauliką",
       items: [
         "Przecięcie naboju pirotechnicznego poduszki powietrznej lub przewodu wysokiego napięcia EV może spowodować eksplozję odłamków lub śmiertelne porażenie!",
-        "Węże wysokociśnieniowe przy uszkodzeniu mogą przebić skórę strumieniem oleju — nie łap wycieku gołą ręką.",
-        "Nie tnij i nie podpieraj nieustabilizowanego pojazdu — nagłe przesunięcie auta grozi zmiażdżeniem ratownika i pacjenta."
+        "Węże wysokociśnieniowe przy uszkodzeniu mogą przebić skórę strumieniem oleju - nie łap wycieku gołą ręką.",
+        "Nie tnij i nie podpieraj nieustabilizowanego pojazdu - nagłe przesunięcie auta grozi zmiażdżeniem ratownika i pacjenta."
       ]
     },
     rpExample: {
@@ -1778,7 +1778,7 @@ export const CAT03_ARTICLES = [
     emsScope: "Mixed",
     tags: ["EMS", "BLS", "trauma bag", "AED", "tourniquet", "opaska uciskowa", "tlen", "apteczka", "medyczny", "EMT"],
     summary:
-      "Podstawowy zestaw ratownictwa medycznego (Jump Bag / Trauma Kit) przewożony na każdym wozie Engine, Truck i Rescue. Umożliwia rozpoczęcie działań ratujących życie na poziomie EMR/EMT (BLS) — tamowanie krwotoków, tlenoterapię, udrożnienie dróg oddechowych i resuscytację z AED — jeszcze przed przyjazdem karetki Paramedic.",
+      "Podstawowy zestaw ratownictwa medycznego (Jump Bag / Trauma Kit) przewożony na każdym wozie Engine, Truck i Rescue. Umożliwia rozpoczęcie działań ratujących życie na poziomie EMR/EMT (BLS) - tamowanie krwotoków, tlenoterapię, udrożnienie dróg oddechowych i resuscytację z AED - jeszcze przed przyjazdem karetki Paramedic.",
     photoId: "medical_kit_ems",
     basicInfo: [
       "W amerykańskim systemie ratownictwa ponad większość wyjazdów jednostek straży pożarnej stanowią zdarzenia medyczne (EMS). Z tego powodu każdy wóz gaśniczy przewozi torbę urazową / BLS oraz defibrylator AED, a strażacy-EMT rozpoczynają stabilizację pacjenta zanim dojedzie jednostka ALS/Paramedic.",
@@ -1788,7 +1788,7 @@ export const CAT03_ARTICLES = [
     purpose:
       "Natychmiastowe podtrzymanie funkcji życiowych i zabezpieczenie urazów zgodnie z zakresem uprawnień BLS/EMT do czasu przekazania pacjenta zespołowi transportowemu lub ALS.",
     whenToUse: [
-      "Nagłe zatrzymanie krążenia (Cardiac Arrest) — włączenie wysokiej jakości RKO i AED.",
+      "Nagłe zatrzymanie krążenia (Cardiac Arrest) - włączenie wysokiej jakości RKO i AED.",
       "Wypadki drogowe, upadki, rany cięte i postrzałowe z silnym krwawieniem (po zabezpieczeniu sceny przez policję!).",
       "Zaburzenia oddychania, omdlenia, drgawki oraz podejrzenie udaru lub zawału.",
       "Zabezpieczenie ratowników i cywili podczas długotrwałych pożarów (punkt Rehab)."
@@ -1808,7 +1808,7 @@ export const CAT03_ARTICLES = [
         { id: "mk3", label: "Natychmiastowy ucisk bezpośredni / opaska uciskowa (Tourniquet)", type: "warning", detail: "Zapisz dokładny czas założenia na opasce i karcie!" },
         { id: "mk4", label: "Czy pacjent jest przytomny i oddycha prawidłowo?", type: "decision", yesTo: "mk5", noTo: "mk6" },
         { id: "mk5", label: "Wywiad, ocena ABCDE, tlen (jeśli wskazany), komfort termiczny", type: "process" },
-        { id: "mk6", label: "Brak oddechu / krążenia — rozpocznij RKO i podłącz AED (AHA)", type: "warning" },
+        { id: "mk6", label: "Brak oddechu / krążenia - rozpocznij RKO i podłącz AED (AHA)", type: "warning" },
         { id: "mk7", label: "Kontynuuj opiekę do przekazania zespołowi Ambulance / Paramedic", type: "end" }
       ]
     },
@@ -1902,12 +1902,12 @@ export const CAT03_ARTICLES = [
     flowchart: {
       title: "Poranna procedura kontroli gotowości (Morning Check)",
       nodes: [
-        { id: "di1", label: "Rozpoczęcie zmiany — przejęcie odpowiedzialności za sprzęt", type: "start" },
+        { id: "di1", label: "Rozpoczęcie zmiany - przejęcie odpowiedzialności za sprzęt", type: "start" },
         { id: "di2", label: "Kontrola wizualna PPE, SCBA/PASS, radia, latarki i detektorów", type: "process" },
         { id: "di3", label: "Kontrola wozu: paliwo, woda, pompa, narzędzia, AED i apteczki", type: "process" },
         { id: "di4", label: "Czy wykryto brak, uszkodzenie lub wyczerpaną baterię?", type: "decision", yesTo: "di5", noTo: "di6" },
         { id: "di5", label: "Napraw / wymień od razu lub oznacz 'OUT OF SERVICE' i zgłoś oficerowi", type: "warning" },
-        { id: "di6", label: "Zapisz wynik w dzienniku kontroli — jednostka 'In Service'", type: "end" }
+        { id: "di6", label: "Zapisz wynik w dzienniku kontroli - jednostka 'In Service'", type: "end" }
       ]
     },
     steps: [
@@ -1955,7 +1955,7 @@ export const CAT03_ARTICLES = [
       ],
       narrative: [
         "Podczas porannego sprawdzania wozu strażak otwiera zawór butli i słyszy ciche syczenie przy manometrze.",
-        "Nie macha ręką na drobny wyciek — wiesza etykietę 'Out of Service', montuje zapasowy aparat i melduje sprawę kapitanowi przed przyjściem pierwszego alarmu."
+        "Nie macha ręką na drobny wyciek - wiesza etykietę 'Out of Service', montuje zapasowy aparat i melduje sprawę kapitanowi przed przyjściem pierwszego alarmu."
       ],
       rpNote: "Krótkie odegranie porannego 'Rig Check' na początku służby to świetny początek zmiany w RP, nadający realizm codziennemu życiu remizy Station 18."
     },
@@ -1996,7 +1996,7 @@ export const CAT03_ARTICLES = [
       { name: "Zestaw do Gross Decon (szczotki z miękkim włosiem, łagodne mydło, wąż z niskim ciśnieniem)", note: "Trzymany w wozie lub pojeździe wsparcia." },
       { name: "Szczelne worki na zabrudzone PPE", note: "Separacja brudnego sprzętu od kabiny załogi." },
       { name: "Chusteczki dekontaminacyjne do szyi, twarzy i rąk", note: "Używane jeszcze na miejscu akcji przed jedzeniem i piciem." },
-      { name: "Pralka przemysłowa (Extractor) i szafa susząca", note: "Wyłącznie do PPE — nigdy domowa pralka!" }
+      { name: "Pralka przemysłowa (Extractor) i szafa susząca", note: "Wyłącznie do PPE - nigdy domowa pralka!" }
     ],
     flowchart: {
       title: "Procedura dekontaminacji i konserwacji sprzętu po pożarze",
@@ -2021,7 +2021,7 @@ export const CAT03_ARTICLES = [
       },
       {
         title: "Koncepcja czystej kabiny (Clean Cab)",
-        desc: "Nie wrzucaj przesiąkniętych dymem kurtek, rękawic i masek bezpośrednio na siedzenia w kabinie pojazdu — przewoź je w szczelnych workach w oddzielnym schowku lub aucie wsparcia.",
+        desc: "Nie wrzucaj przesiąkniętych dymem kurtek, rękawic i masek bezpośrednio na siedzenia w kabinie pojazdu - przewoź je w szczelnych workach w oddzielnym schowku lub aucie wsparcia.",
         checklist: [
           "Brak jedzenia i picia w brudnym sprzęcie.",
           "Strażacy wracają w suchych i czystych rzeczach lub po przetarciu skóry."
@@ -2041,7 +2041,7 @@ export const CAT03_ARTICLES = [
       level: "danger",
       title: "Profilaktyka zdrowotna i błędy niszczące sprzęt",
       items: [
-        "Pranie ubrania strażackiego w domowej pralce przenosi toksyczną sadzę na odzież rodziny i dzieci — jest to surowo zabronione!",
+        "Pranie ubrania strażackiego w domowej pralce przenosi toksyczną sadzę na odzież rodziny i dzieci - jest to surowo zabronione!",
         "Myjki ciśnieniowe, chlor/wybielacz oraz wysoka temperatura suszarki bębnowej trwale degradują ognioodporne właściwości Turnout Gear.",
         "Uznawanie brudnego, osmolonego hełmu lub kurtki za 'oznakę doświadczenia' to przestarzały i śmiertelnie szkodliwy mit w strażactwie."
       ]

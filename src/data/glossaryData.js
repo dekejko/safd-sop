@@ -5,7 +5,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Rozgorzenie (Flashover)",
     en: "Flashover",
-    def: "Nagłe, niemal jednoczesne zapalenie się wszystkich materiałów palnych w pomieszczeniu w wyniku silnego promieniowania cieplnego z warstwy gorących gazów pod sufitem. Zwykle zachodzi przy ok. 500–600°C (900–1100°F) i stanowi bezpośrednie zagrożenie życia dla ratowników wewnątrz.",
+    def: "Nagłe, niemal jednoczesne zapalenie się wszystkich materiałów palnych w pomieszczeniu w wyniku silnego promieniowania cieplnego z warstwy gorących gazów pod sufitem. Zwykle zachodzi przy ok. 500-600°C (900-1100°F) i stanowi bezpośrednie zagrożenie życia dla ratowników wewnątrz.",
   },
   {
     term: "Wsteczny ciąg płomieni (Backdraft)",
@@ -20,7 +20,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Eksplozja dymu",
     en: "Smoke Explosion",
-    def: "Szybki zapłon mieszaniny gazów pożarowych z powietrzem, gdy stężenie paliwa osiągnie zakres wybuchowy (LEL–UEL) poza pierwotną strefą spalania. Różni się od backdraftu tym, że nie wymaga niedoboru tlenu w chwili zapłonu.",
+    def: "Szybki zapłon mieszaniny gazów pożarowych z powietrzem, gdy stężenie paliwa osiągnie zakres wybuchowy (LEL-UEL) poza pierwotną strefą spalania. Różni się od backdraftu tym, że nie wymaga niedoboru tlenu w chwili zapłonu.",
   },
   {
     term: "Rozpoznanie wstępne (Size-Up)",
@@ -35,7 +35,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Ochrona mienia (Salvage)",
     en: "Salvage",
-    def: "Działania prowadzone równolegle z gaszeniem i po nim w celu ograniczenia strat wtórnych od wody, dymu i ciepła — np. przykrywanie wyposażenia plandekami (salvage covers), odprowadzanie wody czy zabezpieczanie otworów dachowych.",
+    def: "Działania prowadzone równolegle z gaszeniem i po nim w celu ograniczenia strat wtórnych od wody, dymu i ciepła - np. przykrywanie wyposażenia plandekami (salvage covers), odprowadzanie wody czy zabezpieczanie otworów dachowych.",
   },
   {
     term: "Wentylacja taktyczna",
@@ -65,12 +65,12 @@ export const GLOSSARY_TERMS = [
   {
     term: "Ewidencja sił i środków",
     en: "Accountability",
-    def: "System stałego śledzenia tożsamości, przynależności do roty, lokalizacji i czasu pracy każdego strażaka na terenie akcji — najczęściej za pomocą tabliczek imiennych (passport/tag system) i meldunków radiowych.",
+    def: "System stałego śledzenia tożsamości, przynależności do roty, lokalizacji i czasu pracy każdego strażaka na terenie akcji - najczęściej za pomocą tabliczek imiennych (passport/tag system) i meldunków radiowych.",
   },
   {
     term: "Meldunek stanu osobowego (PAR)",
     en: "Personnel Accountability Report",
-    def: "Potwierdzenie obecności i bezpieczeństwa wszystkich członków załogi/roty na żądanie dowódcy (IC). Wywoływany m.in. co 15–20 minut w działaniach wewnętrznych, po zmianie strategii, zawaleniu konstrukcji lub ogłoszeniu MAYDAY.",
+    def: "Potwierdzenie obecności i bezpieczeństwa wszystkich członków załogi/roty na żądanie dowódcy (IC). Wywoływany m.in. co 15-20 minut w działaniach wewnętrznych, po zmianie strategii, zawaleniu konstrukcji lub ogłoszeniu MAYDAY.",
   },
   {
     term: "Zespół ratowniczy ds. strażaków (RIT / RIC)",
@@ -90,7 +90,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Hydrant pożarowy",
     en: "Hydrant (Wet/Dry Barrel)",
-    def: "Punkt poboru wody z sieci wodociągowej. W ciepłych rejonach USA (w tym w Kalifornii / San Andreas) dominują hydranty mokre (wet barrel) z wodą w korpusie pod ciśnieniem, a w zimnych — suche (dry barrel).",
+    def: "Punkt poboru wody z sieci wodociągowej. W ciepłych rejonach USA (w tym w Kalifornii / San Andreas) dominują hydranty mokre (wet barrel) z wodą w korpusie pod ciśnieniem, a w zimnych - suche (dry barrel).",
   },
   {
     term: "Prąd rozproszony (mgłowy)",
@@ -110,7 +110,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Strefa koncentracji sił",
     en: "Staging Area",
-    def: "Wyznaczone przez IC bezpieczne miejsce poza bezpośrednim terenem akcji (najczęściej 1–2 przecznice dalej lub przed wjazdem na osiedle), w którym kolejne jednostki oczekują w pełnej gotowości na przydział zadań.",
+    def: "Wyznaczone przez IC bezpieczne miejsce poza bezpośrednim terenem akcji (najczęściej 1-2 przecznice dalej lub przed wjazdem na osiedle), w którym kolejne jednostki oczekują w pełnej gotowości na przydział zadań.",
   },
   {
     term: "Dowództwo Zunifikowane",
@@ -125,7 +125,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Strefa Gorąca / Ciepła / Zimna",
     en: "Hot / Warm / Cold Zone",
-    def: "Trójstrefowy podział miejsca zdarzenia (głównie HazMat i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) — IC, Staging i EMS.",
+    def: "Trójstrefowy podział miejsca zdarzenia (głównie HazMat i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) - IC, Staging i EMS.",
   },
   {
     term: "Dekontaminacja wstępna",
@@ -143,7 +143,7 @@ export const GLOSSARY_TERMS = [
     def: "Technika sprawdzania granicy pożaru leśnego gołą dłonią (z zachowaniem ostrożności) na wypalonym skraju, aby wykluczyć obecność ukrytego żaru bez niepotrzebnego niszczenia gruntu.",
   },
   {
-    term: "Strefa styku las–zabudowa (WUI)",
+    term: "Strefa styku las-zabudowa (WUI)",
     en: "Wildland-Urban Interface",
     def: "Obszar, gdzie naturalna roślinność i tereny leśne stykają się lub przenikają z zabudową mieszkalną i infrastrukturą. Charakteryzuje się wysokim ryzykiem szybkiego przeniesienia pożaru przez żagwie i trudną ewakuacją.",
   },
@@ -180,7 +180,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Punkt zakotwiczenia (pożar lasu)",
     en: "Anchor Point",
-    def: "Bezpieczne miejsce na granicy pożaru leśnego (droga, rzeka, spalony czarny obszar — black), od którego rozpoczyna się budowę linii obrony (fireline), aby zminimalizować ryzyko obejścia ratowników przez ogień.",
+    def: "Bezpieczne miejsce na granicy pożaru leśnego (droga, rzeka, spalony czarny obszar - black), od którego rozpoczyna się budowę linii obrony (fireline), aby zminimalizować ryzyko obejścia ratowników przez ogień.",
   },
   {
     term: "Pas przeciwpożarowy / Linia obrony",
@@ -213,7 +213,7 @@ export const GLOSSARY_TERMS = [
     def: "Ofensywna oznacza aktywne natarcie wewnętrzne w celu szybkiego ugaszenia pożaru i ratowania ludzi. Defensywna (exterior) polega na gaszeniu z zewnątrz i ochronie exposures, gdy konstrukcja lub intensywność pożaru wyklucza bezpieczne wejście.",
   },
   {
-    term: "Zasada ryzyko–korzyść",
+    term: "Zasada ryzyko-korzyść",
     en: "Risk-Benefit Rule",
     def: "Podstawowa doktryna taktyczna USA: „Podejmiemy duże ryzyko, aby uratować życie, które można ocalić; umiarkowane ryzyko dla mienia; i żadnego ryzyka dla życia lub mienia już utraconego”.",
   },
@@ -235,15 +235,15 @@ export const US_ACRONYMS = [
   { code: "IAP", full: "Incident Action Plan", pl: "Plan działań ratowniczych (ustny przy małych akcjach, pisemny przy dużych incydentach)" },
   { code: "PIO", full: "Public Information Officer", pl: "Oficer prasowy i ds. informacji publicznej współpracujący z mediami oraz mieszkańcami" },
   { code: "RIT", full: "Rapid Intervention Team", pl: "Zespół szybkiego reagowania wydzielony wyłącznie do ratowania strażaków" },
-  { code: "RIC", full: "Rapid Intervention Crew", pl: "Alternatywna (często zachodnia/kalifornijska) nazwa dla RIT — załoga ratownicza ds. strażaków" },
+  { code: "RIC", full: "Rapid Intervention Crew", pl: "Alternatywna (często zachodnia/kalifornijska) nazwa dla RIT - załoga ratownicza ds. strażaków" },
   { code: "PAR", full: "Personnel Accountability Report", pl: "Raport stanu osobowego potwierdzający, że wszyscy strażacy są obecni i bezpieczni" },
   { code: "CAN", full: "Conditions, Actions, Needs", pl: "Krótki meldunek taktyczny: Warunki, Podejmowane działania, Potrzeby" },
   { code: "LUNAR", full: "Location, Unit, Name, Assignment/Air, Resources", pl: "Schemat meldunku podczas MAYDAY: Lokalizacja, Jednostka, Nazwisko, Zadanie/Powietrze, Potrzebne zasoby" },
-  { code: "RECEO-VS", full: "Rescue, Exposures, Confinement, Extinguishment, Overhaul — Ventilation, Salvage", pl: "Kolejność priorytetów taktycznych w pożarach budynków (V i S realizowane w miarę możliwości)" },
+  { code: "RECEO-VS", full: "Rescue, Exposures, Confinement, Extinguishment, Overhaul - Ventilation, Salvage", pl: "Kolejność priorytetów taktycznych w pożarach budynków (V i S realizowane w miarę możliwości)" },
   { code: "LCES", full: "Lookouts, Communications, Escape Routes, Safety Zones", pl: "Zasady bezpieczeństwa w pożarach lasów: Obserwatorzy, Łączność, Drogi ewakuacji, Strefy bezpieczne" },
   { code: "WUI", full: "Wildland-Urban Interface", pl: "Strefa styku lasów/roślinności otwartej z zabudową mieszkalną i infrastrukturą" },
-  { code: "EMT", full: "Emergency Medical Technician", pl: "Ratownik medyczny poziomu podstawowego (BLS) — stabilizacja, tlen, AED, tamowanie krwotoków" },
-  { code: "EMR", full: "Emergency Medical Responder", pl: "Pierwszy ratownik medyczny — podstawowe czynności ratujące życie przed przybyciem ambulansu" },
+  { code: "EMT", full: "Emergency Medical Technician", pl: "Ratownik medyczny poziomu podstawowego (BLS) - stabilizacja, tlen, AED, tamowanie krwotoków" },
+  { code: "EMR", full: "Emergency Medical Responder", pl: "Pierwszy ratownik medyczny - podstawowe czynności ratujące życie przed przybyciem ambulansu" },
   { code: "ALS", full: "Advanced Life Support", pl: "Zaawansowane czynności ratunkowe (Paramedic): intubacja, dostęp dożylny, leki, kardiowerter/EKG" },
   { code: "BLS", full: "Basic Life Support", pl: "Podstawowe czynności ratunkowe realizowane przez EMT i strażaków bez procedur inwazyjnych" },
   { code: "CPR", full: "Cardiopulmonary Resuscitation", pl: "Resuscytacja krążeniowo-oddechowa (RKO)" },
@@ -257,30 +257,30 @@ export const US_ACRONYMS = [
   { code: "PCR", full: "Patient Care Report", pl: "Karta medyczna / raport z opieki nad pacjentem (dokumentacja prawna i kliniczna zdarzenia)" },
   { code: "NFPA", full: "National Fire Protection Association", pl: "Amerykańska organizacja tworząca normy pożarnicze i bezpieczeństwa (np. NFPA 704, 1500, 1971)" },
   { code: "FEMA", full: "Federal Emergency Management Agency", pl: "Federalna Agencja Zarządzania Kryzysowego koordynująca duże katastrofy i system NIMS" },
-  { code: "USFA", full: "U.S. Fire Administration", pl: "Amerykańska Administracja Pożarnicza podległa FEMA — szkolenia, statystyki i badania" },
-  { code: "OSHA", full: "Occupational Safety and Health Administration", pl: "Agencja BHP w USA — twórca m.in. przepisów 2-In/2-Out (29 CFR 1910.134)" },
+  { code: "USFA", full: "U.S. Fire Administration", pl: "Amerykańska Administracja Pożarnicza podległa FEMA - szkolenia, statystyki i badania" },
+  { code: "OSHA", full: "Occupational Safety and Health Administration", pl: "Agencja BHP w USA - twórca m.in. przepisów 2-In/2-Out (29 CFR 1910.134)" },
   { code: "NIOSH", full: "National Institute for Occupational Safety and Health", pl: "Instytut badający wypadki śmiertelne strażaków (LODD) i certyfikujący aparaty SCBA" },
-  { code: "CAL FIRE", full: "California Department of Forestry and Fire Protection", pl: "Kalifornijska służba ochrony lasów i przeciwpożarowej — wzorzec dla taktyki WUI w USA" },
+  { code: "CAL FIRE", full: "California Department of Forestry and Fire Protection", pl: "Kalifornijska służba ochrony lasów i przeciwpożarowej - wzorzec dla taktyki WUI w USA" },
   { code: "NWCG", full: "National Wildfire Coordinating Group", pl: "Krajowa grupa koordynująca standardy szkolenia i taktyki pożarów lasów (np. LCES)" },
   { code: "ERG", full: "Emergency Response Guidebook", pl: "Podręcznik reagowania na zdarzenia HazMat (strefy ewakuacji i izolacji na podstawie numeru UN)" },
-  { code: "DOT", full: "Department of Transportation", pl: "Departament Transportu USA — system tabliczek ostrzegawczych HazMat na pojazdach" },
+  { code: "DOT", full: "Department of Transportation", pl: "Departament Transportu USA - system tabliczek ostrzegawczych HazMat na pojazdach" },
   { code: "HAZWOPER", full: "Hazardous Waste Operations and Emergency Response", pl: "Standard OSHA (29 CFR 1910.120) określający poziomy wyszkolenia w zdarzeniach HazMat" },
   { code: "US&R", full: "Urban Search and Rescue", pl: "Grupa miejskiego poszukiwania i ratownictwa w gruzowiskach i zawalonych budynkach" },
   { code: "MVC", full: "Motor Vehicle Collision", pl: "Wypadek lub kolizja pojazdu mechanicznego (dawniej często nazywana MVA)" },
   { code: "EV", full: "Electric Vehicle", pl: "Pojazd elektryczny z akumulatorem wysokiego napięcia (HV) i ryzykiem thermal runaway" },
-  { code: "CO", full: "Carbon Monoxide", pl: "Tlenek węgla (czad) — bezwonny, bezbarwny i silnie toksyczny gaz powstający przy niepełnym spalaniu" },
-  { code: "LPG", full: "Liquefied Petroleum Gas", pl: "Skroplony gaz ropopochodny (np. propan/butan) — cięższy od powietrza, gromadzi się w zagłębieniach" },
-  { code: "IDLH", full: "Immediately Dangerous to Life or Health", pl: "Atmosfera natychmiastowo zagrażająca życiu lub zdrowiu — wymaga pełnej ochrony dróg oddechowych" },
+  { code: "CO", full: "Carbon Monoxide", pl: "Tlenek węgla (czad) - bezwonny, bezbarwny i silnie toksyczny gaz powstający przy niepełnym spalaniu" },
+  { code: "LPG", full: "Liquefied Petroleum Gas", pl: "Skroplony gaz ropopochodny (np. propan/butan) - cięższy od powietrza, gromadzi się w zagłębieniach" },
+  { code: "IDLH", full: "Immediately Dangerous to Life or Health", pl: "Atmosfera natychmiastowo zagrażająca życiu lub zdrowiu - wymaga pełnej ochrony dróg oddechowych" },
 ];
 
 export const FAQ_ITEMS = [
   {
     q: "Czym różnią się realne procedury USA od realiów FiveM RP w SAFD Station 18?",
-    a: "Portal opiera się na prawdziwych standardach amerykańskich (NFPA, NIMS/ICS, NWCG, OSHA, AHA), aby budować spójną i realistyczną rozgrywkę. W FiveM RP upraszczamy jednak czas trwania niektórych czynności (np. napełnianie butli, dekontaminacja, cięcie auta), liczbę wozów z jednego wezwania czy procedury formalne, gdy brakuje pełnej obsady — zachowując przy tym logikę bezpieczeństwa, kolejność działań i poprawną komunikację.",
+    a: "Portal opiera się na prawdziwych standardach amerykańskich (NFPA, NIMS/ICS, NWCG, OSHA, AHA), aby budować spójną i realistyczną rozgrywkę. W FiveM RP upraszczamy jednak czas trwania niektórych czynności (np. napełnianie butli, dekontaminacja, cięcie auta), liczbę wozów z jednego wezwania czy procedury formalne, gdy brakuje pełnej obsady - zachowując przy tym logikę bezpieczeństwa, kolejność działań i poprawną komunikację.",
   },
   {
     q: "Czy używamy kodów radiowych (10-codes) czy Plain Text?",
-    a: "Zgodnie ze standardem NIMS/ICS w USA zalecamy czysty język angielski/polski (Plain Text) bez niejednoznacznych kodów dziesiętnych — zwłaszcza przy współpracy między służbami (SAFD, LSPD, BCSO, EMS). Jedynymi stałymi hasłami taktycznymi są uniwersalne sygnały alarmowe takie jak MAYDAY, PAR, CAN oraz kody statusów dyspozytorskich, jeśli serwer wymaga ich w CAD.",
+    a: "Zgodnie ze standardem NIMS/ICS w USA zalecamy czysty język angielski/polski (Plain Text) bez niejednoznacznych kodów dziesiętnych - zwłaszcza przy współpracy między służbami (SAFD, LSPD, BCSO, EMS). Jedynymi stałymi hasłami taktycznymi są uniwersalne sygnały alarmowe takie jak MAYDAY, PAR, CAN oraz kody statusów dyspozytorskich, jeśli serwer wymaga ich w CAD.",
   },
   {
     q: "Jaka jest różnica między EMT (BLS) a Paramedic (ALS)?",
@@ -300,11 +300,11 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Kiedy na miejscu akcji uruchamia się Unified Command (Dowództwo Zunifikowane)?",
-    a: "Zawsze wtedy, gdy zdarzenie wymaga skoordynowanych działań wielu służb lub jurysdykcji — np. duży wypadek drogowy z zablokowaną autostradą (SAFD + LSPD/SAHP), zdarzenie masowe (MCI), pożar WUI na granicy powiatów czy wyciek HazMat. Dowódcy służb pracują razem w jednym punkcie Command Post nad wspólnym planem działań.",
+    a: "Zawsze wtedy, gdy zdarzenie wymaga skoordynowanych działań wielu służb lub jurysdykcji - np. duży wypadek drogowy z zablokowaną autostradą (SAFD + LSPD/SAHP), zdarzenie masowe (MCI), pożar WUI na granicy powiatów czy wyciek HazMat. Dowódcy służb pracują razem w jednym punkcie Command Post nad wspólnym planem działań.",
   },
   {
     q: "Kiedy w RP musimy bezwzględnie zakładać aparat SCBA?",
-    a: "Przy każdym wejściu do zadymionego budynku, podczas pożarów pojazdów (szczególnie EV i wnętrza), w pobliżu nieznanych gazów/dymów (HazMat) oraz podczas fazy overhaul, gdy nadal występują toksyczne opary CO i cyjanowodoru. Zasada: „Jeśli czujesz dym lub nie wiesz, czym oddychasz — zakładasz maskę”.",
+    a: "Przy każdym wejściu do zadymionego budynku, podczas pożarów pojazdów (szczególnie EV i wnętrza), w pobliżu nieznanych gazów/dymów (HazMat) oraz podczas fazy overhaul, gdy nadal występują toksyczne opary CO i cyjanowodoru. Zasada: „Jeśli czujesz dym lub nie wiesz, czym oddychasz - zakładasz maskę”.",
   },
   {
     q: "Jak postępujemy przy pożarze pojazdu elektrycznego (EV) w realiach RP?",
@@ -312,19 +312,19 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Czy w każdym pożarze musimy wyznaczać RIT/RIC?",
-    a: "W działaniach wewnętrznych w atmosferze IDLH tak — wymaga tego zasada OSHA 2-In/2-Out. Jeśli na serwerze w danym momencie na służbie jest tylko jeden wóz z 2–3 osobami, informujemy dyspozytora o ograniczeniu zasobów, priorytetyzujemy bezpieczeństwo i stosujemy strategię defensywną, chyba że potwierdzono bezpośrednie zagrożenie życia do natychmiastowego ratunku.",
+    a: "W działaniach wewnętrznych w atmosferze IDLH tak - wymaga tego zasada OSHA 2-In/2-Out. Jeśli na serwerze w danym momencie na służbie jest tylko jeden wóz z 2-3 osobami, informujemy dyspozytora o ograniczeniu zasobów, priorytetyzujemy bezpieczeństwo i stosujemy strategię defensywną, chyba że potwierdzono bezpośrednie zagrożenie życia do natychmiastowego ratunku.",
   },
   {
     q: "Do czego służy meldunek CAN i jak często go nadawać?",
-    a: "CAN (Conditions – Actions – Needs) to zwięzły sposób raportowania z odcinka bojowego bez zatykania kanału radiowego. Nadajemy go po zajęciu pozycji, po wejściu do obiektu, przy istotnej zmianie warunków (np. przebicie ognia na dach) oraz zawsze wtedy, gdy potrzebujemy dodatkowych sił, wody lub narzędzi.",
+    a: "CAN (Conditions - Actions - Needs) to zwięzły sposób raportowania z odcinka bojowego bez zatykania kanału radiowego. Nadajemy go po zajęciu pozycji, po wejściu do obiektu, przy istotnej zmianie warunków (np. przebicie ognia na dach) oraz zawsze wtedy, gdy potrzebujemy dodatkowych sił, wody lub narzędzi.",
   },
   {
     q: "Kiedy ogłasza się alarm MAYDAY i co robią pozostali strażacy?",
-    a: "MAYDAY ogłasza każdy strażak (lub jego partner), który znalazł się w nagłym zagrożeniu: brak lub krytycznie niski poziom powietrza, uwięzienie, upadek przez strop, dezorientacja lub nagłe pogorszenie stanu zdrowia. Pozostali utrzymują bezwzględną ciszę radiową na kanale taktycznym, kontynuują swoje zadania i czekają na rozkazy IC — wyłącznie dowódca i RIT przejmują akcję ratunkową.",
+    a: "MAYDAY ogłasza każdy strażak (lub jego partner), który znalazł się w nagłym zagrożeniu: brak lub krytycznie niski poziom powietrza, uwięzienie, upadek przez strop, dezorientacja lub nagłe pogorszenie stanu zdrowia. Pozostali utrzymują bezwzględną ciszę radiową na kanale taktycznym, kontynuują swoje zadania i czekają na rozkazy IC - wyłącznie dowódca i RIT przejmują akcję ratunkową.",
   },
   {
     q: "Co zrobić, gdy na miejscu akcji wykryjemy substancję niebezpieczną (HazMat) i nie mamy pełnego zespołu HazMat?",
-    a: "Stosujemy zasadę „Rozpoznaj, Odizoluj, Powiadom” (Identify – Isolate – Notify): zatrzymujemy pojazd pod wiatr i wyżej niż wyciek, używamy lornetki do odczytania tabliczek DOT/numeru UN, sprawdzamy dystans izolacji w podręczniku ERG, wyznaczamy strefy (Hot/Warm/Cold) i wzywamy specjalistyczną jednostkę HazMat. Nie wchodzimy w obłok ani rozlewisko w zwykłym ubraniu bojowym.",
+    a: "Stosujemy zasadę „Rozpoznaj, Odizoluj, Powiadom” (Identify - Isolate - Notify): zatrzymujemy pojazd pod wiatr i wyżej niż wyciek, używamy lornetki do odczytania tabliczek DOT/numeru UN, sprawdzamy dystans izolacji w podręczniku ERG, wyznaczamy strefy (Hot/Warm/Cold) i wzywamy specjalistyczną jednostkę HazMat. Nie wchodzimy w obłok ani rozlewisko w zwykłym ubraniu bojowym.",
   },
   {
     q: "Czym różni się Overhaul od Mop-Up?",
@@ -332,7 +332,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Czy można opuścić miejsce zdarzenia bez wykonania dokumentacji (PCR / raportu akcji)?",
-    a: "W RP każdy incydent zakończony pomocą medyczną powinien mieć krótki wpis PCR (dane pacjenta, MIST/SAMPLE, wykonane procedury, przekazanie), a każdy poważniejszy pożar lub akcja techniczna — podstawowy raport w systemie CAD lub na Discordzie/panelu frakcji. Ułatwia to kontynuację wątków i analizę poakcyjną (AAR).",
+    a: "W RP każdy incydent zakończony pomocą medyczną powinien mieć krótki wpis PCR (dane pacjenta, MIST/SAMPLE, wykonane procedury, przekazanie), a każdy poważniejszy pożar lub akcja techniczna - podstawowy raport w systemie CAD lub na Discordzie/panelu frakcji. Ułatwia to kontynuację wątków i analizę poakcyjną (AAR).",
   },
   {
     q: "Jak wygląda współpraca SAFD z LSPD/BCSO na miejscu wypadku drogowego (MVC)?",
@@ -344,6 +344,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Dlaczego w strefie WUI tak często mówi się o LCES?",
-    a: "Pożary roślinności zmieniają kierunek w ciągu sekund przy zmianie wiatru lub ukształtowania terenu (komin terenowy, siodło). LCES (Lookouts, Communications, Escape Routes, Safety Zones) musi być wyznaczone i potwierdzone przez całą załogę przed rozpoczęciem pracy przy linii ognia — to najważniejsza bariera przed uwięzieniem strażaków przez płomienie.",
+    a: "Pożary roślinności zmieniają kierunek w ciągu sekund przy zmianie wiatru lub ukształtowania terenu (komin terenowy, siodło). LCES (Lookouts, Communications, Escape Routes, Safety Zones) musi być wyznaczone i potwierdzone przez całą załogę przed rozpoczęciem pracy przy linii ognia - to najważniejsza bariera przed uwięzieniem strażaków przez płomienie.",
   },
 ];

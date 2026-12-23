@@ -26,8 +26,8 @@ export const CAT05_ARTICLES = [
     schematicId: "radio_comm",
     basicInfo: [
       "W Stanach Zjednoczonych nie istnieje jeden ogólnokrajowy słownik kodów radiowych (tzw. ten-codes, np. 10-4, 10-20) obowiązujący we wszystkich departamentach straży pożarnej. Każdy stan, hrabstwo, a nawet miasto (np. LAFD, LACoFD, FDNY, Chicago FD) może stosować własne oznaczenia, skróty i lokalne kody statusowe.",
-      "Z tego powodu FEMA w ramach systemu NIMS (National Incident Management System) jednoznacznie zaleca stosowanie tzw. Plain Text (Plain Language — jasnego, potocznego języka pozbawionego żargonu i niejednoznacznych kodów), szczególnie podczas zdarzeń z udziałem wielu służb i agencji (mutual aid, multi-agency incidents). Jedynie zrozumiały dla wszystkich komunikat eliminuje ryzyko śmiertelnej pomyłki, np. gdy „10-50” w jednej służbie oznacza wypadek drogowy, a w sąsiednim hrabstwie coś zupełnie innego.",
-      "Łączność pożarnicza działa zazwyczaj w architekturze wielokanałowej: kanał główny (Dispatch / Command Channel) służy do dysponowania, meldunków przyjazdu i raportów do dyspozytora, natomiast kanały taktyczne (Tactical Channels — TAC 1, TAC 2 itd.) służą do bezpośredniej pracy zespołów gaśniczych i ratowniczych na miejscu zdarzenia.",
+      "Z tego powodu FEMA w ramach systemu NIMS (National Incident Management System) jednoznacznie zaleca stosowanie tzw. Plain Text (Plain Language - jasnego, potocznego języka pozbawionego żargonu i niejednoznacznych kodów), szczególnie podczas zdarzeń z udziałem wielu służb i agencji (mutual aid, multi-agency incidents). Jedynie zrozumiały dla wszystkich komunikat eliminuje ryzyko śmiertelnej pomyłki, np. gdy „10-50” w jednej służbie oznacza wypadek drogowy, a w sąsiednim hrabstwie coś zupełnie innego.",
+      "Łączność pożarnicza działa zazwyczaj w architekturze wielokanałowej: kanał główny (Dispatch / Command Channel) służy do dysponowania, meldunków przyjazdu i raportów do dyspozytora, natomiast kanały taktyczne (Tactical Channels - TAC 1, TAC 2 itd.) służą do bezpośredniej pracy zespołów gaśniczych i ratowniczych na miejscu zdarzenia.",
       "W modelu FiveM RP dla SAFD Station 18 przyjęto podejście hybrydowe: głównym standardem merytorycznym jest Plain Text (krótkie, precyzyjne komunikaty po polsku lub angielsku zgodnie z wytycznymi serwera), przy czym dopuszczalne są powszechnie znane zwroty statusowe (np. En Route, On Scene, Copy/Received), jeżeli nie zaburzają zrozumiałości meldunku.",
     ],
     purpose:
@@ -41,14 +41,14 @@ export const CAT05_ARTICLES = [
     equipment: [
       { name: "Radiotelefon nasobny (Portable Radio) z mikrofonem głośnikowym (Lapel Mic)", note: "Standard NFPA / odporny na wysoką temperaturę i wilgoć" },
       { name: "Radiotelefon samochodowy (Mobile Radio) w kabinie pojazdu", note: "Wyższa moc nadawania, stałe zasilanie" },
-      { name: "Karta podziału kanałów (Channel / Comms Plan — ICS 205)", note: "Dla większych zdarzeń wieloalarmowych" },
+      { name: "Karta podziału kanałów (Channel / Comms Plan - ICS 205)", note: "Dla większych zdarzeń wieloalarmowych" },
       { name: "Zapasowy akumulator do radiotelefonu", note: "Wymiana przy spadku poniżej 30% lub po długiej akcji" },
     ],
     flowchart: {
       title: "Schemat poprawnej transmisji radiowej (Model Plain Text)",
       nodes: [
         { id: "n1", label: "Potrzeba nadania komunikatu", type: "start", detail: "Ustal najważniejszą informację przed naciśnięciem PTT." },
-        { id: "n2", label: "Czy kanał jest wolny?", type: "decision", detail: "Nasłuchuj przez 2–3 sekundy, nie przerywaj trwającej transmisji.", yesTo: "n3", noTo: "n4" },
+        { id: "n2", label: "Czy kanał jest wolny?", type: "decision", detail: "Nasłuchuj przez 2-3 sekundy, nie przerywaj trwającej transmisji.", yesTo: "n3", noTo: "n4" },
         { id: "n4", label: "Czekaj (chyba że Emergency Traffic / MAYDAY)", type: "warning", detail: "Tylko sytuacja zagrożenia życia pozwala wejść w transmisję." },
         { id: "n3", label: "Formuła: [Adresat] od [Nadawca] + Plain Text", type: "process", detail: "Naciśnij PTT, odczekaj sekundę, mów wyraźnie i bez kodów." },
         { id: "n5", label: "Odbiorca potwierdza treść (Read-back / Copy)", type: "process", detail: "Kluczowe rozkazy i lokalizacje muszą być powtórzone." },
@@ -70,16 +70,16 @@ export const CAT05_ARTICLES = [
         desc: "Przemyśl trzy elementy: kto jest adresatem, kim jesteś i co dokładnie chcesz przekazać. Unikaj niejednoznacznych kodów numerycznych typu „10-XX”.",
       },
       {
-        title: "Zastosuj zasadę „Pause–Speak–Release”",
-        desc: "Naciśnij przycisk nadawania (Push-To-Talk), odczekaj ok. 0,5–1 sekundy (aby repeater otworzył łącze i nie uciął pierwszego słowa), przekaż treść spokojnym głosem i natychmiast zwolnij PTT.",
+        title: "Zastosuj zasadę „Pause-Speak-Release”",
+        desc: "Naciśnij przycisk nadawania (Push-To-Talk), odczekaj ok. 0,5-1 sekundy (aby repeater otworzył łącze i nie uciął pierwszego słowa), przekaż treść spokojnym głosem i natychmiast zwolnij PTT.",
       },
       {
         title: "Upewnij się, że odbiorca zrozumiał",
-        desc: "Jeżeli nadajesz ważny rozkaz, prośbę o wsparcie lub zmianę taktyki, oczekuj potwierdzenia (lub powtórzenia kluczowej informacji — tzw. Echo/Read-back).",
+        desc: "Jeżeli nadajesz ważny rozkaz, prośbę o wsparcie lub zmianę taktyki, oczekuj potwierdzenia (lub powtórzenia kluczowej informacji - tzw. Echo/Read-back).",
       },
     ],
     table: {
-      caption: "Dlaczego Plain Text (NIMS) zamiast kodów „10-XX”? — porównanie",
+      caption: "Dlaczego Plain Text (NIMS) zamiast kodów „10-XX”? - porównanie",
       headers: ["Sytuacja", "Niejednoznaczny kod (ryzyko błędu)", "Rekomendowany Plain Text (NIMS / SAFD)"],
       rows: [
         ["Przyjazd na miejsce", "10-23 / 10-97 (różne znaczenia w różnych hrabstwach)", "Engine 18 na miejscu (On Scene), rozpoczynam Size-Up."],
@@ -95,7 +95,7 @@ export const CAT05_ARTICLES = [
       items: [
         "W USA nie ma jednego spisanego prawa narzucającego identyczne ten-codes w każdej jednostce. Nawet sąsiednie miasta w jednym stanie mogą stosować inne znaczenia tych samych liczb.",
         "Na incydentach z udziałem wielu służb (np. SAFD + LSPD + LSSD + SAHP) używanie kodów bez wcześniejszego uzgodnienia jest niezgodne z zaleceniami FEMA NIMS.",
-        "Nigdy nie używaj kodów numerycznych w sytuacjach krytycznych (MAYDAY, ewakuacja budynku, Emergency Traffic) — zawsze stosuj czysty, jednoznaczny język.",
+        "Nigdy nie używaj kodów numerycznych w sytuacjach krytycznych (MAYDAY, ewakuacja budynku, Emergency Traffic) - zawsze stosuj czysty, jednoznaczny język.",
       ],
     },
     rpExample: {
@@ -104,8 +104,8 @@ export const CAT05_ARTICLES = [
       radio: [
         "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie na Strawberry Ave 114, przechodzimy w drodze na TAC 2 po potwierdzeniu.",
         "Engine 18, tu Dispatch, przyjęto. Jesteście w drodze (En Route), potwierdzam kanał taktyczny TAC 2.",
-        "Truck 18, tu Engine 18 na TAC 2 — słyszysz mnie czysto?",
-        "Engine 18, tu Truck 18 — głośno i wyraźnie (Loud and clear), dojazd za około minutę.",
+        "Truck 18, tu Engine 18 na TAC 2 - słyszysz mnie czysto?",
+        "Engine 18, tu Truck 18 - głośno i wyraźnie (Loud and clear), dojazd za około minutę.",
       ],
       narrative: [
         "Zespół Engine 18 nie używa tajemniczych kodów „10-XX” w rozmowie z nową załogą Truck 18 ani z policją oczekującą w pobliżu.",
@@ -141,9 +141,9 @@ export const CAT05_ARTICLES = [
       "Zasady utrzymania czystego, szybkiego i profesjonalnego kanału radiowego. Dyscyplina radiowa decyduje o tym, czy krytyczne ostrzeżenie przed zawaleniem dachu lub MAYDAY dotrze do dowódcy w ułamku sekundy.",
     photoId: "fire_radio",
     basicInfo: [
-      "W trakcie poważnego pożaru kanał radiowy jest dobrem deficytowym — może na nim nadawać jednocześnie kilkudziesięciu ratowników, ale w danym momencie technicznie słychać tylko jedną osobę. Zjawisko wzajemnego zagłuszania (stepping on / doubling) może całkowicie zablokować kluczowy meldunek.",
+      "W trakcie poważnego pożaru kanał radiowy jest dobrem deficytowym - może na nim nadawać jednocześnie kilkudziesięciu ratowników, ale w danym momencie technicznie słychać tylko jedną osobę. Zjawisko wzajemnego zagłuszania (stepping on / doubling) może całkowicie zablokować kluczowy meldunek.",
       "Amerykańska doktryna pożarnicza opiera się na zasadzie 3C/3K: Clear (jasny), Concise (zwięzły), Calm (spokojny). W nerwowej sytuacji głos naturalnie przyspiesza i podnosi się, dlatego świadome obniżenie tempa mówienia zwiększa zrozumiałość przez maskę SCBA i w hałasie pomp.",
-      "Zasada ciszy radiowej oznacza, że w eterze pojawiają się wyłącznie informacje niezbędne do bezpiecznego i skutecznego prowadzenia działań — nie komentarze osobiste, nie żarty, nie zbędne „dziękuję, życzę miłego dnia”.",
+      "Zasada ciszy radiowej oznacza, że w eterze pojawiają się wyłącznie informacje niezbędne do bezpiecznego i skutecznego prowadzenia działań - nie komentarze osobiste, nie żarty, nie zbędne „dziękuję, życzę miłego dnia”.",
       "W realiach FiveM RP dobra dyscyplina radiowa polega również na unikaniu mieszania komunikacji IC z uwagami OOC oraz niepowtarzania tych samych informacji przez trzy różne osoby z tego samego zastępu.",
     ],
     purpose:
@@ -161,8 +161,8 @@ export const CAT05_ARTICLES = [
       nodes: [
         { id: "n1", label: "Chcę nadać komunikat", type: "start" },
         { id: "n2", label: "Czy informacja ma wartość operacyjną?", type: "decision", detail: "Czy wpływa na bezpieczeństwo, decyzje IC lub zasoby?", yesTo: "n3", noTo: "n4" },
-        { id: "n4", label: "Nie nadawaj — użyj rozmowy twarzą w twarz", type: "end", detail: "Zachowaj kanał dla ważnych raportów." },
-        { id: "n3", label: "Czy to mogę powiedzieć w mniej niż 10–15 sekund?", type: "decision", yesTo: "n5", noTo: "n6" },
+        { id: "n4", label: "Nie nadawaj - użyj rozmowy twarzą w twarz", type: "end", detail: "Zachowaj kanał dla ważnych raportów." },
+        { id: "n3", label: "Czy to mogę powiedzieć w mniej niż 10-15 sekund?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n6", label: "Skróć do faktów lub poproś o zmianę kanału / spotkanie", type: "process", detail: "Bez zbędnych opisów." },
         { id: "n5", label: "Nasłuchuj 2 sek. i nadaj spokojnym głosem", type: "end" },
       ],
@@ -174,7 +174,7 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Prowadź komunikację w oparciu o fakty, nie emocje",
-        desc: "Mów wolniej niż w normalnej rozmowie. Zamiast krzyku używaj spokojnego, stanowczego tonu — zwłaszcza podczas nagłego pogorszenia sytuacji.",
+        desc: "Mów wolniej niż w normalnej rozmowie. Zamiast krzyku używaj spokojnego, stanowczego tonu - zwłaszcza podczas nagłego pogorszenia sytuacji.",
       },
       {
         title: "Nie wcinaj się i nie reaguj na niedokładne wezwania podwójnym pytaniem",
@@ -200,7 +200,7 @@ export const CAT05_ARTICLES = [
       radio: [
         "[ŹLE] „Eee, chłopaki, no pali się tu mocno z tyłu, dym straszny, chyba coś się tam wali, weźcie no podjedźcie szybciej bo nie wiem gdzie mam iść!”",
         "[DOBRZE] „Command, tu Engine 18. Gęsty ciemny dym wydobywa się z tylnej ściany Bravo. Proszę o linię zasilającą oraz sprawdzenie dachu przez Truck 18.”",
-        "[DOBRZE] „Engine 18, tu Command — przyjęto. Truck 18, potwierdź wejście na dach po stronie Bravo.”",
+        "[DOBRZE] „Engine 18, tu Command - przyjęto. Truck 18, potwierdź wejście na dach po stronie Bravo.”",
       ],
       narrative: [
         "Pierwsza transmisja trwała długo, zawierała panikę i zero precyzyjnej lokalizacji (który bok budynku?).",
@@ -228,10 +228,10 @@ export const CAT05_ARTICLES = [
     standardType: "hybrid",
     tags: ["wywoływanie", "callsign", "kryptonim", "engine 18", "receiver first", "hej ty", "identyfikacja", "funkcja"],
     summary:
-      "Standardowa kolejność wywołania „Kogo wywołuję — od kogo — treść” (Receiver-First / Hey You, It’s Me). Wyjaśnia też używanie nazw funkcji (IC, Interior, Vent) zamiast imion prywatnych podczas dużych akcji.",
+      "Standardowa kolejność wywołania „Kogo wywołuję - od kogo - treść” (Receiver-First / Hey You, It’s Me). Wyjaśnia też używanie nazw funkcji (IC, Interior, Vent) zamiast imion prywatnych podczas dużych akcji.",
     photoId: "fire_radio",
     basicInfo: [
-      "W amerykańskiej straży pożarnej oraz w systemie FEMA NIMS obowiązuje kolejność „Adresat — Nadawca” (ang. Receiver First, potocznie: „Hey You, It’s Me”). Przykład: „Dispatch, Engine 18” lub „Command, Truck 18”. Dzięki temu adresat od pierwszych ułamków sekundy wie, że ma słuchać.",
+      "W amerykańskiej straży pożarnej oraz w systemie FEMA NIMS obowiązuje kolejność „Adresat - Nadawca” (ang. Receiver First, potocznie: „Hey You, It’s Me”). Przykład: „Dispatch, Engine 18” lub „Command, Truck 18”. Dzięki temu adresat od pierwszych ułamków sekundy wie, że ma słuchać.",
       "Używanie imion i nazwisk na kanale operacyjnym jest błędem (np. „Marek, tu Tomek”). Podczas dużej akcji z udziałem wielu zmian i jednostek wsparcia nikt nie wie, gdzie jest „Marek”. Zamiast tego używa się kryptonimu pojazdu lub przydzielonej funkcji taktycznej (np. „Engine 18 Officer”, „Interior Group”, „Alpha Division”, „Staging”).",
       "Wywołanie wstępne (Call-and-Wait) stosuje się przy głośnym kanale lub długim meldunku: najpierw wywołujesz adresata („Command, Engine 18”), czekasz na zgodę („Engine 18, go ahead / nadawaj”), a dopiero potem podajesz treść. Na małym zdarzeniu z czystym kanałem można od razu podać krótką informację.",
     ],
@@ -252,7 +252,7 @@ export const CAT05_ARTICLES = [
         { id: "n2", label: "Czy kanał jest obciążony lub meldunek długi?", type: "decision", yesTo: "n3", noTo: "n4" },
         { id: "n3", label: "Call-and-Wait: „[Adresat], [Nadawca]”", type: "process", detail: "Np. „Command, Engine 18”. Czekaj na odpowiedź." },
         { id: "n5", label: "Odpowiedź: „[Nadawca], nadawaj / go ahead”", type: "process" },
-        { id: "n4", label: "Direct Call: „[Adresat], [Nadawca] — [krótka treść]”", type: "process", detail: "Np. „Dispatch, Engine 18 na miejscu.”" },
+        { id: "n4", label: "Direct Call: „[Adresat], [Nadawca] - [krótka treść]”", type: "process", detail: "Np. „Dispatch, Engine 18 na miejscu.”" },
         { id: "n6", label: "Przekazanie treści i potwierdzenie", type: "end" },
       ],
     },
@@ -271,7 +271,7 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Zakończ pełnym zamknięciem komunikacji",
-        desc: "Po otrzymaniu odpowiedzi potwierdź krótkim „Przyjęto (Copy)” — nie zostawiaj nadawcy bez informacji, czy wiadomość dotarła.",
+        desc: "Po otrzymaniu odpowiedzi potwierdź krótkim „Przyjęto (Copy)” - nie zostawiaj nadawcy bez informacji, czy wiadomość dotarła.",
       },
     ],
     table: {
@@ -290,7 +290,7 @@ export const CAT05_ARTICLES = [
       level: "info",
       title: "Dlaczego kryptonimy ratują porządek?",
       items: [
-        "W przypadku zmiany dowódcy (Transfer of Command) nazwa „Strawberry Command” pozostaje taka sama — zmienia się tylko osoba za mikrofonem. Zastępy nie muszą zapamiętywać nowego nazwiska.",
+        "W przypadku zmiany dowódcy (Transfer of Command) nazwa „Strawberry Command” pozostaje taka sama - zmienia się tylko osoba za mikrofonem. Zastępy nie muszą zapamiętywać nowego nazwiska.",
         "Skracanie „Engine 18” do „18” powoduje chaos, gdy wszystkie pojazdy stacji mają numer 18.",
       ],
     },
@@ -299,10 +299,10 @@ export const CAT05_ARTICLES = [
       dispatch: "Akcja ratunkowa na autostradzie Great Ocean Highway z udziałem 4 jednostek SAFD i 2 patroli SAHP.",
       radio: [
         "Highway Command, tu Engine 18.",
-        "Engine 18, tu Highway Command — nadawaj (go ahead).",
+        "Engine 18, tu Highway Command - nadawaj (go ahead).",
         "Command, odblokowaliśmy drzwi kierowcy w pojeździe A. Przekazujemy pacjenta zespołowi Medic 18.",
         "Przyjęto Engine 18, dobra robota. Medic 18, potwierdź przejęcie pacjenta.",
-        "Command, Medic 18 — pacjent przejęty, rozpoczynamy ocenę urazową.",
+        "Command, Medic 18 - pacjent przejęty, rozpoczynamy ocenę urazową.",
       ],
       narrative: [
         "Dzięki metodzie Call-and-Wait Engine 18 nie zaczął referować sytuacji w momencie, gdy IC akurat rozmawiał z SAHP na drugim radiu.",
@@ -311,7 +311,7 @@ export const CAT05_ARTICLES = [
         "Jeśli prowadzisz dowodzenie w FiveM RP i akurat wpisujesz coś na /me lub /do, krótkie „Standby / Oczekuj” dla wywołującego jest bardzo realistyczne i poprawia płynność sceny.",
     },
     commonMistakes: [
-      "Mówienie „Tu Engine 18 do Dispatch” (odwrotna kolejność — odbiorca słyszy siebie na końcu).",
+      "Mówienie „Tu Engine 18 do Dispatch” (odwrotna kolejność - odbiorca słyszy siebie na końcu).",
       "Mówienie po imieniu („Kuba, podjedź tu wozem”) zamiast po kryptonimie.",
       "Skracanie różnych typów pojazdów do samego numeru stacji („18, na miejscu”).",
     ],
@@ -328,17 +328,17 @@ export const CAT05_ARTICLES = [
     standardType: "real",
     tags: ["can report", "conditions actions needs", "size-up", "meldunek sytuacyjny", "rozwój pożaru", "raport"],
     summary:
-      "Standardowy raport amerykańskiej straży pożarnej w formacie CAN (Conditions — Actions — Needs), czyli: Warunki / Sytuacja — Podjęte działania — Potrzeby. Umożliwia IC podejmowanie decyzji bez zadawania dodatkowych pytań.",
+      "Standardowy raport amerykańskiej straży pożarnej w formacie CAN (Conditions - Actions - Needs), czyli: Warunki / Sytuacja - Podjęte działania - Potrzeby. Umożliwia IC podejmowanie decyzji bez zadawania dodatkowych pytań.",
     photoId: "command_post",
     basicInfo: [
-      "W taktyce pożarniczej USA najczęściej stosowanym schematem raportu śródakcyjnego (Progress Report) jest akronim CAN: Conditions (warunki — co widzisz i co się zmienia), Actions (działania — co dokładnie robisz i gdzie), Needs (potrzeby — czego potrzebujesz od dowódcy lub innych zespołów).",
+      "W taktyce pożarniczej USA najczęściej stosowanym schematem raportu śródakcyjnego (Progress Report) jest akronim CAN: Conditions (warunki - co widzisz i co się zmienia), Actions (działania - co dokładnie robisz i gdzie), Needs (potrzeby - czego potrzebujesz od dowódcy lub innych zespołów).",
       "Raport CAN jest krótki, wystandaryzowany i eliminuje zjawisko meldowania „tylko problemów” bez informacji o tym, czy ogień słabnie czy narasta. Zawsze mówi się o faktach obserwowanych (np. „dużo czarnego dymu pod sufitem, brak widocznego płomienia, temperatura rośnie”).",
       "Pierwszy raport sytuacyjny po przyjeździe (Initial Size-Up) rozszerza ten schemat o typ budynku, wielkość, rodzaj konstrukcji, tryb działania (Offensive/Defensive) i ewentualne zagrożenia zewnętrzne.",
     ],
     purpose:
       "Zapewnienie dowódcy incydentu (IC) kompletnego, spójnego obrazu sytuacji ze wszystkich sektorów bez konieczności zadawania pytań doprecyzowujących.",
     whenToUse: [
-      "Po ok. 5–10 minutach od wejścia do budynku lub rozpoczęcia działań (Progress Report).",
+      "Po ok. 5-10 minutach od wejścia do budynku lub rozpoczęcia działań (Progress Report).",
       "Natychmiast po wykryciu istotnej zmiany (np. znalezienie źródła ognia, odnalezienie poszkodowanego, naruszenie konstrukcji, wzrost temperatury).",
       "Na żądanie dowódcy (IC) w trakcie aktualizacji planu akcji (IAP).",
     ],
@@ -350,28 +350,28 @@ export const CAT05_ARTICLES = [
       title: "Konstrukcja raportu CAN",
       nodes: [
         { id: "n1", label: "Wezwanie lub potrzeba raportu CAN", type: "start" },
-        { id: "n2", label: "C — Conditions (Warunki)", type: "process", detail: "Dym, ogień, ciepło, stabilność, poszkodowani." },
-        { id: "n3", label: "A — Actions (Działania)", type: "process", detail: "Gdzie jesteście i jakie zadanie wykonujecie." },
-        { id: "n4", label: "N — Needs (Potrzeby)", type: "process", detail: "Wsparcie, wentylacja, RIT, EMS lub „brak potrzeb”." },
+        { id: "n2", label: "C - Conditions (Warunki)", type: "process", detail: "Dym, ogień, ciepło, stabilność, poszkodowani." },
+        { id: "n3", label: "A - Actions (Działania)", type: "process", detail: "Gdzie jesteście i jakie zadanie wykonujecie." },
+        { id: "n4", label: "N - Needs (Potrzeby)", type: "process", detail: "Wsparcie, wentylacja, RIT, EMS lub „brak potrzeb”." },
         { id: "n5", label: "Potwierdzenie od IC i aktualizacja taktyki", type: "end" },
       ],
     },
     steps: [
       {
-        title: "C — Conditions (Warunki)",
+        title: "C - Conditions (Warunki)",
         desc: "Opisz krótko, co widzisz i czujesz: kolor i ciśnienie dymu, obecność płomieni, widoczność, temperaturę na TIC, zagrożenia konstrukcyjne oraz stan osób poszkodowanych.",
       },
       {
-        title: "A — Actions (Działania)",
+        title: "A - Actions (Działania)",
         desc: "Podaj swoją dokładną lokalizację (piętro, sektor A/B/C/D) i wykonywane czynności (np. „prowadzimy natarcie linią gaśniczą na kuchnię na 1. piętrze”).",
       },
       {
-        title: "N — Needs (Potrzeby)",
-        desc: "Wskaż jasno, czego potrzebujesz, aby bezpiecznie dokończyć zadanie — lub wprost powiedz „Na ten moment brak dodatkowych potrzeb”.",
+        title: "N - Needs (Potrzeby)",
+        desc: "Wskaż jasno, czego potrzebujesz, aby bezpiecznie dokończyć zadanie - lub wprost powiedz „Na ten moment brak dodatkowych potrzeb”.",
       },
     ],
     table: {
-      caption: "Schemat raportu CAN — przykładowa struktura",
+      caption: "Schemat raportu CAN - przykładowa struktura",
       headers: ["Litera", "Znaczenie (EN / PL)", "Przykładowa treść meldunku"],
       rows: [
         ["C", "Conditions (Warunki)", "Silne zadymienie na 1. piętrze, zero widoczności, pożar zlokalizowany w kuchni."],
@@ -384,7 +384,7 @@ export const CAT05_ARTICLES = [
       title: "Raportuj również brak potrzeb",
       items: [
         "Wypowiedzenie słowa „Potrzeb brak / No additional needs at this time” daje IC jasny sygnał, że nie pominąłeś ostatniej części meldunku.",
-        "Jeżeli warunki (Conditions) gwałtownie się pogarszają (np. gęsty pulsujący dym, trzask konstrukcji), nie czekaj na kolejne pytania — zgłoś to od razu.",
+        "Jeżeli warunki (Conditions) gwałtownie się pogarszają (np. gęsty pulsujący dym, trzask konstrukcji), nie czekaj na kolejne pytania - zgłoś to od razu.",
       ],
     },
     rpExample: {
@@ -393,7 +393,7 @@ export const CAT05_ARTICLES = [
       radio: [
         "Forum Command, tu Engine 18 z raportem CAN.",
         "Engine 18, nadawaj CAN.",
-        "Command: Warunki — gęsty czarny dym do połowy ściany na parterze, aktywny ogień w tylnym pokoju. Działania — prowadzimy natarcie główną linią i sprawdzamy sąsiednie pokoje. Potrzeby — prosimy o wentylację nadciśnieniową przez drzwi główne i linię wsparcia z Truck 18.",
+        "Command: Warunki - gęsty czarny dym do połowy ściany na parterze, aktywny ogień w tylnym pokoju. Działania - prowadzimy natarcie główną linią i sprawdzamy sąsiednie pokoje. Potrzeby - prosimy o wentylację nadciśnieniową przez drzwi główne i linię wsparcia z Truck 18.",
         "Przyjęto Engine 18. Truck 18, ustawcie wentylator na Alpha i przygotujcie drugą rotę.",
       ],
       narrative: [
@@ -420,7 +420,7 @@ export const CAT05_ARTICLES = [
     standardType: "real",
     tags: ["potwierdzanie", "read-back", "copy", "received", "akceptacja rozkazu", "echo", "błąd komunikacji"],
     summary:
-      "Zasada zamkniętej pętli komunikacyjnej (Closed-Loop Communication): każdy kluczowy rozkaz, dyspozycja, zmiana kanału lub parametr zagrożenia muszą zostać potwierdzone, a najważniejsze z nich — powtórzone dosłownie (Read-Back).",
+      "Zasada zamkniętej pętli komunikacyjnej (Closed-Loop Communication): każdy kluczowy rozkaz, dyspozycja, zmiana kanału lub parametr zagrożenia muszą zostać potwierdzone, a najważniejsze z nich - powtórzone dosłownie (Read-Back).",
     photoId: "fire_dispatch",
     basicInfo: [
       "Samo słowo „Przyjęto (Copy)” nie zawsze wystarcza. W sytuacjach wysokiego stresu, hałasu i dużego ryzyka stosuje się metodę Read-Back (powtórzenie sedna polecenia własnymi słowami). Dzięki temu nadawca ma pewność, że odbiorca usłyszał poprawny adres, kanał, zadanie lub informację o zagrożeniu.",
@@ -460,7 +460,7 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Zastosuj Read-Back przy rozkazach taktycznych",
-        desc: "Zamiast samego „Copy”, powtórz krótkie zadanie: „Engine 18 przyjęło — zabezpieczamy hydrant przy rogu Carson i podajemy linię zasilającą”.",
+        desc: "Zamiast samego „Copy”, powtórz krótkie zadanie: „Engine 18 przyjęło - zabezpieczamy hydrant przy rogu Carson i podajemy linię zasilającą”.",
       },
     ],
     safety: {
@@ -473,11 +473,11 @@ export const CAT05_ARTICLES = [
     },
     rpExample: {
       title: "Potwierdzenie zmiany trybu działań przez Read-Back",
-      dispatch: "Pożar pustostanu — gwałtowny wzrost ryzyka zawalenia dachu.",
+      dispatch: "Pożar pustostanu - gwałtowny wzrost ryzyka zawalenia dachu.",
       radio: [
         "Wszystkie jednostki, tu Command. Przechodzimy w tryb obronny (Defensive). Wszystkie roty natychmiast opuszczają budynek. Potwierdźcie kolejno.",
-        "Command, Engine 18 przyjęło — tryb obronny, wycofujemy rotę przez drzwi Alpha.",
-        "Command, Truck 18 przyjęło — tryb obronny, schodzimy z dachu i zbieramy się przy wozie.",
+        "Command, Engine 18 przyjęło - tryb obronny, wycofujemy rotę przez drzwi Alpha.",
+        "Command, Truck 18 przyjęło - tryb obronny, schodzimy z dachu i zbieramy się przy wozie.",
         "Przyjęto od obu jednostek. Po wyjściu zgłoście pełen stan osobowy (PAR).",
       ],
       narrative: [
@@ -504,12 +504,12 @@ export const CAT05_ARTICLES = [
     standardType: "real",
     tags: ["on-scene", "arrival report", "initial size-up", "pierwsza jednostka", "meldunek przyjazdu", "ic", "tryb działania"],
     summary:
-      "Najważniejszy meldunek całego incydentu — nadawany przez pierwszą przybyłą jednostkę. Zawiera ocenę obiektu, widocznych zagrożeń, trybu działania, lokalizacji ewentualnego dowodzenia oraz decyzji o przejęciu komendy (IC).",
+      "Najważniejszy meldunek całego incydentu - nadawany przez pierwszą przybyłą jednostkę. Zawiera ocenę obiektu, widocznych zagrożeń, trybu działania, lokalizacji ewentualnego dowodzenia oraz decyzji o przejęciu komendy (IC).",
     photoId: "veh_fire_engine",
     basicInfo: [
       "W amerykańskiej straży pożarnej mówi się, że „pierwsze 5 minut określa kolejne 5 godzin”. Meldunek przyjazdu (Initial Radio Report / On-Scene Size-Up) pierwszej jednostki daje dyspozytorni i kolejnym wozom jasny obraz, czego mają się spodziewać i jak się ustawić.",
       "Standardowy meldunek przyjazdu składa się z 6 stałych elementów: 1) Identyfikacja i status „On Scene” (na miejscu), 2) Opis obiektu lub zdarzenia (np. dom parterowy, 2 auta), 3) Co widać z zewnątrz (brak oznak, lekki/gęsty dym, widoczne płomienie), 4) Bezpośrednie działania i tryb pracy (Offensive / Investigative / Defensive), 5) Potrzeby początkowe (np. kolejna jednostka, EMS, woda z hydrantu), 6) Przejęcie dowodzenia i nazwa Command.",
-      "Jeżeli na miejscu nic nie widać (Nothing Showing), pierwsza jednostka również natychmiast to melduje, informując, że udaje się na rozpoznanie („Engine 18 na miejscu, nic nie widać z zewnątrz, sprawdzamy obiekt — tryb rozpoznawczy / Investigating”). Kolejne jednostki wtedy zwalniają lub oczekują zgodnie z procedurą lokalną.",
+      "Jeżeli na miejscu nic nie widać (Nothing Showing), pierwsza jednostka również natychmiast to melduje, informując, że udaje się na rozpoznanie („Engine 18 na miejscu, nic nie widać z zewnątrz, sprawdzamy obiekt - tryb rozpoznawczy / Investigating”). Kolejne jednostki wtedy zwalniają lub oczekują zgodnie z procedurą lokalną.",
     ],
     purpose:
       "Szybkie ustanowienie kontroli nad incydentem, potwierdzenie prawdziwości zgłoszenia i przekazanie kolejnym zastępom krytycznych informacji dojazdowych.",
@@ -539,11 +539,11 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Nadaj krótki, pełny Initial Size-Up",
-        desc: "Nie wysiadaj z pojazdu bez zgłoszenia przyjazdu. Meldunek powinien trwać około 15–20 sekund i obejmować fakty, nie domysły.",
+        desc: "Nie wysiadaj z pojazdu bez zgłoszenia przyjazdu. Meldunek powinien trwać około 15-20 sekund i obejmować fakty, nie domysły.",
       },
       {
         title: "Ustanów tymczasowe dowodzenie (Command)",
-        desc: "Użyj nazwy ulicy lub obiektu (np. „Davis Command”) — nazwa ta pozostanie stała nawet po przyjeździe Battalion Chief.",
+        desc: "Użyj nazwy ulicy lub obiektu (np. „Davis Command”) - nazwa ta pozostanie stała nawet po przyjeździe Battalion Chief.",
       },
       {
         title: "Uzupełnij raport po obchodzie 360°",
@@ -555,15 +555,15 @@ export const CAT05_ARTICLES = [
       title: "Nie wjeżdżaj „w ciemno” pod źródło zagrożenia",
       items: [
         "W przypadku zgłoszeń HazMat, wycieku gazu lub pożaru dużego budynku zatrzymaj pojazd w bezpiecznej odległości i pod wiatr (upwind/uphill), zanim nadasz meldunek przyjazdu.",
-        "Nie zgłaszaj „pożar opanowany” podczas pierwszego Size-Up — to status końcowy po dokładnej kontroli.",
+        "Nie zgłaszaj „pożar opanowany” podczas pierwszego Size-Up - to status końcowy po dokładnej kontroli.",
       ],
     },
     rpExample: {
       title: "Wzór wzorowego meldunku przyjazdu w FiveM RP",
       dispatch: "Zgłoszenie dymu z budynku mieszkalnego przy Grove Street 402.",
       radio: [
-        "Dispatch, tu Engine 18 — na miejscu (On Scene) przy Grove Street 402. Jednopiętrowy dom drewniany, widoczny gęsty czarny dym z okna na piętrze od strony Alpha. Przechodzimy w tryb natarcia i ratownictwa (Offensive), rozwijamy linię z własnego zbiornika. Engine 18 obejmuje dowodzenie jako Grove Command. Proszę potwierdzić wyjazd Truck 18 oraz zespołu Medic.",
-        "Przyjęto Engine 18 — Grove Command ustanowione. Truck 18 i Medic 18 w drodze, ETA 2 minuty.",
+        "Dispatch, tu Engine 18 - na miejscu (On Scene) przy Grove Street 402. Jednopiętrowy dom drewniany, widoczny gęsty czarny dym z okna na piętrze od strony Alpha. Przechodzimy w tryb natarcia i ratownictwa (Offensive), rozwijamy linię z własnego zbiornika. Engine 18 obejmuje dowodzenie jako Grove Command. Proszę potwierdzić wyjazd Truck 18 oraz zespołu Medic.",
+        "Przyjęto Engine 18 - Grove Command ustanowione. Truck 18 i Medic 18 w drodze, ETA 2 minuty.",
       ],
       narrative: [
         "Pierwsza jednostka przekazała typ budynku, warunki, zamiary taktyczne, nazwę dowodzenia i potwierdziła potrzebę wsparcia w jednym spójnym komunikacie.",
@@ -593,7 +593,7 @@ export const CAT05_ARTICLES = [
       "Zasady zgłaszania momentu faktycznego wejścia do strefy zagrożenia (IDLH), podania pierwszego prądu wody, rozpoczęcia cięcia hydraulicznego lub wejścia na dach. Kluczowe dla ewidencji czasu i bezpieczeństwa ratowników.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "W systemach bezpieczeństwa straży pożarnej (OSHA 29 CFR 1910.134 i NFPA 1500) dowódca incydentu musi znać dokładny moment, w którym rota przekracza próg strefy bezpośredniego zagrożenia życia i zdrowia (IDLH — np. wchodzi do zadymionego budynku).",
+      "W systemach bezpieczeństwa straży pożarnej (OSHA 29 CFR 1910.134 i NFPA 1500) dowódca incydentu musi znać dokładny moment, w którym rota przekracza próg strefy bezpośredniego zagrożenia życia i zdrowia (IDLH - np. wchodzi do zadymionego budynku).",
       "Krótkie meldunki o rozpoczęciu kluczowych kamieni milowych pozwalają Dispatch notować czasy operacyjne (Benchmarki): „Entry made” (wejście do budynku), „Water on the fire” (woda na ogień), „Extrication started” (rozpoczęcie uwalniania), „Primary search underway” (trwa przeszukanie pierwotne).",
       "Zawsze zgłasza się również lokalizację wejścia (np. „przez drzwi Alpha”) i liczbę osób wchodzących w skład zespołu (np. „rota dwuosobowa na powietrzu”).",
     ],
@@ -625,11 +625,11 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Zgłoś wejście i dokładną stronę budynku",
-        desc: "Podaj krótką formułę: „Command, Engine 18 — dwuosobowa rota wchodzi przez stronę Alpha z linią natarcia, cel: gaszenie parteru i przeszukanie”.",
+        desc: "Podaj krótką formułę: „Command, Engine 18 - dwuosobowa rota wchodzi przez stronę Alpha z linią natarcia, cel: gaszenie parteru i przeszukanie”.",
       },
       {
         title: "Zamelduj kluczowy moment działania",
-        desc: "Po osiągnięciu ogniska pożaru poinformuj krótko o „Water on the fire” (podaniu wody) — jest to kluczowy benchmark dla dowódcy.",
+        desc: "Po osiągnięciu ogniska pożaru poinformuj krótko o „Water on the fire” (podaniu wody) - jest to kluczowy benchmark dla dowódcy.",
       },
     ],
     safety: {
@@ -644,13 +644,13 @@ export const CAT05_ARTICLES = [
       title: "Meldowanie wejścia i podania wody",
       dispatch: "Pożar sklepu spożywczego przy Innocence Blvd.",
       radio: [
-        "Innocence Command, tu Engine 18. Dwie osoby na powietrzu wchodzą drzwiami Alpha z linią główną — rozpoczynamy natarcie i przeszukanie sali sprzedaży.",
-        "Przyjęto Engine 18 — wejście Alpha odnotowane, czas rozpoczęcia zapisany.",
-        "[Po 2 minutach] Command, Engine 18 — dotarliśmy do zaplecza, podajemy wodę na ogień (Water on the fire).",
+        "Innocence Command, tu Engine 18. Dwie osoby na powietrzu wchodzą drzwiami Alpha z linią główną - rozpoczynamy natarcie i przeszukanie sali sprzedaży.",
+        "Przyjęto Engine 18 - wejście Alpha odnotowane, czas rozpoczęcia zapisany.",
+        "[Po 2 minutach] Command, Engine 18 - dotarliśmy do zaplecza, podajemy wodę na ogień (Water on the fire).",
         "Przyjęto, Water on the fire odnotowane.",
       ],
       narrative: [
-        "Krótkie raporty pozwalają dowódcy oraz dyspozytorowi dokładnie kontrolować zużycie powietrza w butlach (typowy czas ok. 20–30 minut) i przebieg akcji.",
+        "Krótkie raporty pozwalają dowódcy oraz dyspozytorowi dokładnie kontrolować zużycie powietrza w butlach (typowy czas ok. 20-30 minut) i przebieg akcji.",
       ],
       rpNote:
         "W FiveM RP ten nawyk znacząco podnosi realizm oraz pomaga w późniejszym opisywaniu raportów powypadkowych i akcji szkoleniowych.",
@@ -673,10 +673,10 @@ export const CAT05_ARTICLES = [
     standardType: "real",
     tags: ["wsparcie", "additional resources", "second alarm", "mutual aid", "ems", "policja", "staging", "zasoby"],
     summary:
-      "Jak precyzyjnie zgłaszać zapotrzebowanie na dodatkowe wozy gaśnicze, zespoły EMS, specjalistów HazMat/Rescue, policję (LSPD/LSSD/SAHP) lub podniesienie alarmu — wraz z określeniem priorytetu i miejsca zbiórki.",
+      "Jak precyzyjnie zgłaszać zapotrzebowanie na dodatkowe wozy gaśnicze, zespoły EMS, specjalistów HazMat/Rescue, policję (LSPD/LSSD/SAHP) lub podniesienie alarmu - wraz z określeniem priorytetu i miejsca zbiórki.",
     photoId: "multi_agency_scene",
     basicInfo: [
-      "Jednym z najczęstszych błędów początkujących dowódców jest opóźnione wzywanie posiłków. W amerykańskiej doktrynie pożarniczej obowiązuje zasada: „Order early, cancel later” (zamów wcześniej, odwołasz później) — lepiej, żeby wóz zawrócił w drodze, niż żeby na miejscu zabrakło ludzi do uratowania życia lub ochrony sąsiedniego budynku.",
+      "Jednym z najczęstszych błędów początkujących dowódców jest opóźnione wzywanie posiłków. W amerykańskiej doktrynie pożarniczej obowiązuje zasada: „Order early, cancel later” (zamów wcześniej, odwołasz później) - lepiej, żeby wóz zawrócił w drodze, niż żeby na miejscu zabrakło ludzi do uratowania życia lub ochrony sąsiedniego budynku.",
       "Prośba o wsparcie musi zawsze określać 4 elementy: 1) Jaki rodzaj i ile jednostek (np. 1x Engine, 2x Medic ALS, LSPD), 2) Z jakim priorytetem (pilnie/Emergency z sygnałami czy spokojnie/Non-Emergency), 3) Do jakiego zadania (np. zasilanie z hydrantu, blokada skrzyżowania, transport), 4) Gdzie mają się zgłosić (adres bezpośredni lub strefa wyczekiwania Staging Area).",
       "Jeśli potrzebne są inne służby (np. blokada autostrady, odcięcie prądu, pomoc medyczna, ciężki sprzęt budowlany), prośbę kieruje się do Dispatch, podając konkretny cel współpracy.",
     ],
@@ -685,7 +685,7 @@ export const CAT05_ARTICLES = [
     whenToUse: [
       "Gdy obecne zasoby nie wystarczają do jednoczesnego ratowania ludzi, gaszenia i zabezpieczenia strefy.",
       "Przy pożarach szybko rozprzestrzeniających się, w obiektach wielkokondygnacyjnych lub przy dużym ryzyku ekspozycji.",
-      "Gdy potrzebna jest specjalistyczna pomoc (HazMat, Technical Rescue, Utility — prąd/gaz, Heavy Tow, koroner, LSPD/SAHP).",
+      "Gdy potrzebna jest specjalistyczna pomoc (HazMat, Technical Rescue, Utility - prąd/gaz, Heavy Tow, koroner, LSPD/SAHP).",
     ],
     equipment: [
       { name: "Radiotelefon (kanał Dispatch lub Command)", note: "Prośba o nowe zasoby zawsze trafia przez IC do Dispatch" },
@@ -728,7 +728,7 @@ export const CAT05_ARTICLES = [
       dispatch: "Pożar hurtowni opon z dużą ilością gęstego dymu i ruchem na pobliskiej drodze.",
       radio: [
         "Dispatch, tu Cypress Command. Podnosimy zdarzenie do drugiego alarmu (2nd Alarm). Proszę o dwa dodatkowe wozy Engine, jeden Truck, jeden Medic oraz wsparcie LSPD do całkowitego zamknięcia skrzyżowania. Wszystkie nowe jednostki straży proszę kierować do strefy Staging na rogu Popular i Dutch London, dojazd od północy. Podajcie ETA.",
-        "Cypress Command, tu Dispatch — przyjęto drugi alarm. Wysyłamy wskazane zasoby oraz informujemy LSPD. ETA pierwszych dodatkowych jednostek około 4 minuty.",
+        "Cypress Command, tu Dispatch - przyjęto drugi alarm. Wysyłamy wskazane zasoby oraz informujemy LSPD. ETA pierwszych dodatkowych jednostek około 4 minuty.",
       ],
       narrative: [
         "Kierowcy wiedzą dokładnie, skąd nadjechać i gdzie się zatrzymać, a LSPD zna dokładne skrzyżowanie do zamknięcia.",
@@ -757,8 +757,8 @@ export const CAT05_ARTICLES = [
       "Procedura natychmiastowego wstrzymania bieżącej korespondencji radiowej w sytuacji nagłego zagrożenia (np. ryzyko zawalenia, zerwana linia energetyczna, flashover, agresywny świadek), gdy jeszcze nie doszło do uwięzienia strażaka (MAYDAY).",
     photoId: "hero_firefighters",
     basicInfo: [
-      "Amerykańskie departamenty stosują wyraźną hierarchię pilności komunikatów radiowych: 1) Zwykły ruch operacyjny (Routine Traffic), 2) Urgent / Priority (pilne zagrożenie wymagające szybkiej uwagi, ale nie całkowitego zamrożenia eteru), 3) Emergency Traffic (najwyższy priorytet — natychmiastowe wstrzymanie wszystkich rozmów na kanale), 4) MAYDAY (bezpośrednie zagrożenie życia strażaka).",
-      "Komunikat „Emergency Traffic” używa się m.in. wtedy, gdy ktoś zauważy nagłe oznaki zawalenia dachu, wybuch butli gazowej, zbliżający się pojazd taranujący strefę lub obecność uzbrojonego sprawcy. W przeciwieństwie do MAYDAY nie oznacza on, że strażak już jest uwięziony — ma temu zapobiec.",
+      "Amerykańskie departamenty stosują wyraźną hierarchię pilności komunikatów radiowych: 1) Zwykły ruch operacyjny (Routine Traffic), 2) Urgent / Priority (pilne zagrożenie wymagające szybkiej uwagi, ale nie całkowitego zamrożenia eteru), 3) Emergency Traffic (najwyższy priorytet - natychmiastowe wstrzymanie wszystkich rozmów na kanale), 4) MAYDAY (bezpośrednie zagrożenie życia strażaka).",
+      "Komunikat „Emergency Traffic” używa się m.in. wtedy, gdy ktoś zauważy nagłe oznaki zawalenia dachu, wybuch butli gazowej, zbliżający się pojazd taranujący strefę lub obecność uzbrojonego sprawcy. W przeciwieństwie do MAYDAY nie oznacza on, że strażak już jest uwięziony - ma temu zapobiec.",
       "Po usłyszeniu hasła „Emergency Traffic” wszystkie jednostki natychmiast przestają nadawać i przechodzą na pełen nasłuch, aż dowódca (IC) lub nadawca potwierdzi rozwiązanie zagrożenia i przywróci zwykły ruch radiowy („All clear / Resume normal traffic”).",
     ],
     purpose:
@@ -766,11 +766,11 @@ export const CAT05_ARTICLES = [
     whenToUse: [
       "Gdy zauważysz objawy bliskiego flashoveru, backdraftu lub pękanie konstrukcji nośnej.",
       "Gdy przewód elektryczny spadnie na pojazd lub ziemię w strefie działań.",
-      "Gdy na miejscu pojawi się zagrożenie kryminalne (strzały, agresywny napastnik) — konieczność wycofania i wezwania LSPD.",
+      "Gdy na miejscu pojawi się zagrożenie kryminalne (strzały, agresywny napastnik) - konieczność wycofania i wezwania LSPD.",
       "Gdy pojazd z zewnątrz przedrze się przez blokadę strefy wypadku.",
     ],
     equipment: [
-      { name: "Radiotelefon nasobny — przycisk Emergency (pomarańczowy)", note: "Używany zgodnie z lokalną polityką (część departamentów aktywuje go wyłącznie dla MAYDAY)" },
+      { name: "Radiotelefon nasobny - przycisk Emergency (pomarańczowy)", note: "Używany zgodnie z lokalną polityką (część departamentów aktywuje go wyłącznie dla MAYDAY)" },
       { name: "Sygnał dźwiękowy pojazdu (Air Horn)", note: "Wspierające ostrzeżenie akustyczne przy ewakuacji" },
     ],
     flowchart: {
@@ -787,7 +787,7 @@ export const CAT05_ARTICLES = [
     steps: [
       {
         title: "Wyraźnie zatrzymaj ruch radiowy",
-        desc: "Powiedz: „Emergency Traffic! Wszystkie jednostki wstrzymać korespondencję — [twoja jednostka] z pilnym ostrzeżeniem”.",
+        desc: "Powiedz: „Emergency Traffic! Wszystkie jednostki wstrzymać korespondencję - [twoja jednostka] z pilnym ostrzeżeniem”.",
       },
       {
         title: "Podaj zagrożenie i sektor",
@@ -806,8 +806,8 @@ export const CAT05_ARTICLES = [
       level: "danger",
       title: "Nie nadużywaj hasła Emergency Traffic",
       items: [
-        "Emergency Traffic jest zarezerwowane dla realnego zagrożenia życia, zdrowia lub stabilności obiektu — nigdy dla pytań logistycznych.",
-        "Gdy usłyszysz „Emergency Traffic”, natychmiast zdejmij palec z PTT i nie pytaj „co się stało?” — słuchaj komunikatu.",
+        "Emergency Traffic jest zarezerwowane dla realnego zagrożenia życia, zdrowia lub stabilności obiektu - nigdy dla pytań logistycznych.",
+        "Gdy usłyszysz „Emergency Traffic”, natychmiast zdejmij palec z PTT i nie pytaj „co się stało?” - słuchaj komunikatu.",
       ],
     },
     rpExample: {
@@ -815,15 +815,15 @@ export const CAT05_ARTICLES = [
       dispatch: "Wypadek drogowy z uderzeniem w słup energetyczny.",
       radio: [
         "EMERGENCY TRAFFIC! Wszystkie jednostki wstrzymać korespondencję, tu Engine 18.",
-        "Engine 18 z Emergency Traffic, nadawaj — kanał jest czysty.",
+        "Engine 18 z Emergency Traffic, nadawaj - kanał jest czysty.",
         "Zauważyliśmy zerwany przewód energetyczny pod napięciem leżący w kałuży przy tylnym lewym kole auta B. Wszyscy wycofują się 15 metrów od pojazdu i słupa. Potrzebujemy pilnie pogotowia energetycznego.",
-        "Przyjęto Engine 18 — wszystkie jednostki utrzymać dystans od strony auta B. Dispatch, priorytetowo energetyka.",
+        "Przyjęto Engine 18 - wszystkie jednostki utrzymać dystans od strony auta B. Dispatch, priorytetowo energetyka.",
       ],
       narrative: [
         "Każdy ratownik, w tym nadjeżdżający Medic i policjant, błyskawicznie przerywa pracę i nie wchodzi w niebezpieczną kałużę.",
       ],
       rpNote:
-        "Emergency Traffic to jedno z najbardziej emocjonujących i realistycznych narzędzi w FiveM RP — używaj go świadomie i wyłącznie przy realnym zagrożeniu.",
+        "Emergency Traffic to jedno z najbardziej emocjonujących i realistycznych narzędzi w FiveM RP - używaj go świadomie i wyłącznie przy realnym zagrożeniu.",
     },
     commonMistakes: [
       "Mówienie w eterze podczas trwania Emergency Traffic („kto to mówił?”, „powtórz bo nie słyszałem”).",
@@ -849,7 +849,7 @@ export const CAT05_ARTICLES = [
       "MAYDAY to międzynarodowy i amerykański komunikat alarmowy najwyższego priorytetu oznaczający, że strażak (lub cała rota) znalazł się w bezpośrednim zagrożeniu życia: zgubił się, został uwięziony, spadł przez podłogę, skończyło mu się powietrze (low air / out of air) lub stracił przytomność partnera.",
       "Do przekazania danych w trakcie MAYDAY stosuje się akronim LUNAR (lub warianty jak LIP/CAN): Location (dokładna lub ostatnia znana lokalizacja), Unit (jednostka/zastęp), Name (imię/identyfikator ratownika), Assignment (przydzielone zadanie), Resources (jakiej pomocy potrzebujesz i ile powietrza zostało w butli, np. „500 PSI / 10%”).",
       "Sygnały ewakuacji (Evacuation Tones) w USA to zazwyczaj kombinacja trzech długich dźwięków syreny pneumatycznej (Air Horn) z wozów strażackich trwających ok. 3 sekundy każdy, powtarzanych wielokrotnie, połączona ze specjalnym tonem radiowym (Alert Tone) oraz jednoznacznym komunikatem głosowym IC: „All units evacuate the structure immediately!”.",
-      "Gdy padnie MAYDAY, żaden inny zastęp nie porzuca samowolnie swojego stanowiska ani nie rusza „hurtem” na ratunek — do akcji ratunkowej wchodzi dedykowany zespół RIT (Rapid Intervention Team), a pozostali ratownicy mogą otrzymać osobny kanał taktyczny, by utrzymać ciszę radiową wokół MAYDAY.",
+      "Gdy padnie MAYDAY, żaden inny zastęp nie porzuca samowolnie swojego stanowiska ani nie rusza „hurtem” na ratunek - do akcji ratunkowej wchodzi dedykowany zespół RIT (Rapid Intervention Team), a pozostali ratownicy mogą otrzymać osobny kanał taktyczny, by utrzymać ciszę radiową wokół MAYDAY.",
     ],
     purpose:
       "Zapewnienie maksymalnej szansy na przeżycie ratownika w kryzysie oraz bezpieczne, uporządkowane wycofanie całego personelu w przypadku zagrożenia katastrofalnego.",
@@ -892,11 +892,11 @@ export const CAT05_ARTICLES = [
       },
     ],
     table: {
-      caption: "Akronim LUNAR — obowiązkowe elementy zgłoszenia MAYDAY",
+      caption: "Akronim LUNAR - obowiązkowe elementy zgłoszenia MAYDAY",
       headers: ["Litera", "Pojęcie (EN / PL)", "Pytanie pomocnicze", "Przykład"],
       rows: [
         ["L", "Location (Lokalizacja)", "Gdzie dokładnie lub ostatnio byłeś?", "2. piętro, pokój od strony Charlie/Delta"],
-        ["U", "Unit (Jednostka)", "Do jakiego zastępu należysz?", "Engine 18 — rota wewnętrzna"],
+        ["U", "Unit (Jednostka)", "Do jakiego zastępu należysz?", "Engine 18 - rota wewnętrzna"],
         ["N", "Name (Imię / Nazwisko)", "Kto potrzebuje pomocy?", "Strażak A. Nowak (lub drugi z pary)"],
         ["A", "Assignment (Zadanie)", "Jakie zadanie wykonywałeś?", "Przeszukanie pierwotne (Primary Search)"],
         ["R", "Resources (Potrzeby / Powietrze)", "Co się stało i ile masz powietrza?", "Zawalona belka na nodze, 800 PSI (25%)"],
@@ -907,7 +907,7 @@ export const CAT05_ARTICLES = [
       title: "Zasada bezwzględna: lepiej wezwać MAYDAY za wcześnie niż za późno",
       items: [
         "W analizach śmiertelnych wypadków NIOSH najczęstszym błędem jest zwlekanie z MAYDAY („sam się jakoś wyplączę”), aż skończy się powietrze.",
-        "Gdy trwa MAYDAY, pozostali strażacy zachowują absolutną ciszę radiową — nie podpowiadają, nie komentują, nie pytają co się dzieje.",
+        "Gdy trwa MAYDAY, pozostali strażacy zachowują absolutną ciszę radiową - nie podpowiadają, nie komentują, nie pytają co się dzieje.",
         "Nigdy nie wyłączaj radiotelefonu i nie zdejmuj maski SCBA w zadymionym pomieszczeniu, aby „lepiej krzyczeć”.",
       ],
     },
@@ -916,15 +916,15 @@ export const CAT05_ARTICLES = [
       dispatch: "Pożar starej kamienicy. Rota Engine 18 pracuje na drugim piętrze.",
       radio: [
         "MAYDAY, MAYDAY, MAYDAY! Tu Engine 18, Firefighter Kowalski!",
-        "Wszystkie jednostki wstrzymać korespondencję! Engine 18 z MAYDAY, tu Command — słyszę cię, nadawaj LUNAR.",
-        "Lokalizacja: 2. piętro, tył budynku przy oknie od strony Charlie. Jednostka: Engine 18. Imię: Kowalski, jestem sam — straciłem kontakt z partnerem. Zadanie: przeszukanie pokoju. Zasoby: zapadła się podłoga, noga zakleszczona, zostało mi ok. 20% powietrza.",
-        "Przyjęto Kowalski, zostajesz ze mną na tym kanale. Aktywuj swój PASS i oszczędzaj oddech. RIT 18 — ruszacie natychmiast po Kowalskiego i drugiego członka Engine 18 od strony Charlie! Pozostałe jednostki przechodzą na TAC 2 i robią PAR.",
+        "Wszystkie jednostki wstrzymać korespondencję! Engine 18 z MAYDAY, tu Command - słyszę cię, nadawaj LUNAR.",
+        "Lokalizacja: 2. piętro, tył budynku przy oknie od strony Charlie. Jednostka: Engine 18. Imię: Kowalski, jestem sam - straciłem kontakt z partnerem. Zadanie: przeszukanie pokoju. Zasoby: zapadła się podłoga, noga zakleszczona, zostało mi ok. 20% powietrza.",
+        "Przyjęto Kowalski, zostajesz ze mną na tym kanale. Aktywuj swój PASS i oszczędzaj oddech. RIT 18 - ruszacie natychmiast po Kowalskiego i drugiego członka Engine 18 od strony Charlie! Pozostałe jednostki przechodzą na TAC 2 i robią PAR.",
       ],
       narrative: [
         "Ruch radiowy zostaje natychmiast podzielony: poszkodowany ma spokojny, otwarty kanał z IC, RIT rusza precyzyjnie do celu, a akcja gaśnicza nie zagłusza ratowania kolegi.",
       ],
       rpNote:
-        "W FiveM RP MAYDAY jest sytuacją wyjątkową — należy je odgrywać z pełną powagą, spokojnym tempem i bez chaosu w głosówkach.",
+        "W FiveM RP MAYDAY jest sytuacją wyjątkową - należy je odgrywać z pełną powagą, spokojnym tempem i bez chaosu w głosówkach.",
     },
     commonMistakes: [
       "Zwlekanie z ogłoszeniem MAYDAY do momentu wyczerpania powietrza w butli.",
@@ -948,9 +948,9 @@ export const CAT05_ARTICLES = [
       "Jak zamykać etapy interwencji (Fire Knocked Down, Under Control, Overhaul Complete) oraz jak zgłaszać rozwiązanie dowodzenia (Command Terminated) i powrót pojazdów do gotowości operacyjnej.",
     photoId: "veh_fire_engine",
     basicInfo: [
-      "W amerykańskim systemie raportowania pożarów kluczowe są tzw. Benchmarki końcowe, które Dispatch zapisuje ze znacznikiem czasu: „Primary Search All Clear” (wstępne przeszukanie — brak osób), „Fire Knocked Down” (ogień stłumiony/zgaszony z wierzchu), „Under Control” (pożar opanowany, nie ma ryzyka rozprzestrzenienia), „Secondary Search All Clear” (powtórne przeszukanie czyste).",
-      "Samo ugaszenie płomieni nie oznacza końca akcji — następuje dogaszanie (Overhaul), kontrola kamerą termowizyjną i sprzątanie/zwijanie węży. Dopiero gdy wszystkie jednostki są gotowe i nie ma zagrożeń ukrytych, IC przekazuje obiekt właścicielowi, policji lub inspektorowi pożarowemu (Fire Investigator) i ogłasza „Command Terminated” (rozwiązanie dowodzenia).",
-      "Każdy zwalniany pojazd osobno melduje powrót do gotowości: „Available / In Service” (gotowy do kolejnego wyjazdu) lub „Returning to Station — Out of Service” (wraca do remizy w celu uzupełnienia paliwa, wody lub sprzętu, chwilowo niedostępny).",
+      "W amerykańskim systemie raportowania pożarów kluczowe są tzw. Benchmarki końcowe, które Dispatch zapisuje ze znacznikiem czasu: „Primary Search All Clear” (wstępne przeszukanie - brak osób), „Fire Knocked Down” (ogień stłumiony/zgaszony z wierzchu), „Under Control” (pożar opanowany, nie ma ryzyka rozprzestrzenienia), „Secondary Search All Clear” (powtórne przeszukanie czyste).",
+      "Samo ugaszenie płomieni nie oznacza końca akcji - następuje dogaszanie (Overhaul), kontrola kamerą termowizyjną i sprzątanie/zwijanie węży. Dopiero gdy wszystkie jednostki są gotowe i nie ma zagrożeń ukrytych, IC przekazuje obiekt właścicielowi, policji lub inspektorowi pożarowemu (Fire Investigator) i ogłasza „Command Terminated” (rozwiązanie dowodzenia).",
+      "Każdy zwalniany pojazd osobno melduje powrót do gotowości: „Available / In Service” (gotowy do kolejnego wyjazdu) lub „Returning to Station - Out of Service” (wraca do remizy w celu uzupełnienia paliwa, wody lub sprzętu, chwilowo niedostępny).",
     ],
     purpose:
       "Precyzyjne dokumentowanie zakończenia interwencji, unikanie przedwczesnego opuszczania pogorzeliska oraz natychmiastowe aktualizowanie gotowości floty dla Dispatch.",
@@ -969,7 +969,7 @@ export const CAT05_ARTICLES = [
         { id: "n1", label: "Ogień zgaszony i sprawdzony TIC (Overhaul zakończony)", type: "start" },
         { id: "n2", label: "Benchmark: „Under Control” + wyniki przeszukań", type: "process" },
         { id: "n3", label: "Przekazanie miejsca (właściciel / LSPD / Fire Investigator)", type: "process" },
-        { id: "n4", label: "„Command Terminated” — wyjście z kanału TAC", type: "process" },
+        { id: "n4", label: "„Command Terminated” - wyjście z kanału TAC", type: "process" },
         { id: "n5", label: "Jednostki meldują „Available” lub „Out of Service (rehab/refill)”", type: "end" },
       ],
     },
@@ -1000,16 +1000,16 @@ export const CAT05_ARTICLES = [
       dispatch: "Akcja przy Grove Street 402 dobiega końca.",
       radio: [
         "Dispatch, tu Grove Command. Pożar opanowany (Under Control). Przeszukanie pierwotne i wtórne czyste. Overhaul zakończony, kamera termowizyjna nie wykazuje punktów ciepła. Miejsce przekazano LSPD oraz właścicielowi.",
-        "Przyjęto Grove Command — zapisuję czas Under Control.",
-        "Wszystkie jednostki, tu Grove Command — rozwiązuję dowodzenie (Command Terminated). Wracamy na kanał Dispatch.",
+        "Przyjęto Grove Command - zapisuję czas Under Control.",
+        "Wszystkie jednostki, tu Grove Command - rozwiązuję dowodzenie (Command Terminated). Wracamy na kanał Dispatch.",
         "Dispatch, Engine 18 wolny, wracamy do stacji 18 (Available).",
-        "Dispatch, Truck 18 chwilowo niedostępny — uzupełnienie sprzętu i butli w Station 18 (Out of Service).",
+        "Dispatch, Truck 18 chwilowo niedostępny - uzupełnienie sprzętu i butli w Station 18 (Out of Service).",
       ],
       narrative: [
         "Dyspozytor od razu wie, że Engine 18 może już jechać do kolejnego zdarzenia, a Truck 18 potrzebuje chwili na przywrócenie pełnej gotowości.",
       ],
       rpNote:
-        "Nie zapominaj w FiveM RP o meldunku powrotu z kanału TAC na kanał główny Dispatch — to częsty błąd nawet u doświadczonych graczy.",
+        "Nie zapominaj w FiveM RP o meldunku powrotu z kanału TAC na kanał główny Dispatch - to częsty błąd nawet u doświadczonych graczy.",
     },
     commonMistakes: [
       "Odjechanie z miejsca zdarzenia bez poinformowania Dispatch i bez zamknięcia Command.",
@@ -1032,9 +1032,9 @@ export const CAT05_ARTICLES = [
       "Zasady bezpośredniej komunikacji pomiędzy dwoma zastępami na miejscu akcji (np. Engine z Truck podczas wentylacji lub Engine z kierowcą przy pompie). Wyjaśnia, kiedy rozmawiać bezpośrednio, a kiedy włączyć IC.",
     photoId: "fire_crew_briefing",
     basicInfo: [
-      "Nie każda prośba między dwoma zastępami musi iść okrężną drogą przez IC — zwłaszcza gdy zadania są już przydzielone i wymagają szybkiej synchronizacji (np. „Engine 18 do Truck 18: potrzebujemy otwarcia dachu po stronie Bravo, dajcie znać kiedy zaczniecie”).",
-      "Najwyższą i najbezpieczniejszą formą komunikacji przy krótkim dystansie jest zawsze rozmowa bezpośrednia twarzą w twarz (Face-to-Face) — nie zajmuje pasma radiowego i pozwala uniknąć błędów.",
-      "Gdy jednak zastępy podejmują decyzję zmieniającą główną taktykę (np. wybicie okna wentylacyjnego zmienia przepływ dymu dla roty wewnątrz!), IC zawsze musi być świadomy tej koordynacji — dlatego na wspólnym kanale taktycznym TAC słyszy wszystkie kluczowe ustalenia.",
+      "Nie każda prośba między dwoma zastępami musi iść okrężną drogą przez IC - zwłaszcza gdy zadania są już przydzielone i wymagają szybkiej synchronizacji (np. „Engine 18 do Truck 18: potrzebujemy otwarcia dachu po stronie Bravo, dajcie znać kiedy zaczniecie”).",
+      "Najwyższą i najbezpieczniejszą formą komunikacji przy krótkim dystansie jest zawsze rozmowa bezpośrednia twarzą w twarz (Face-to-Face) - nie zajmuje pasma radiowego i pozwala uniknąć błędów.",
+      "Gdy jednak zastępy podejmują decyzję zmieniającą główną taktykę (np. wybicie okna wentylacyjnego zmienia przepływ dymu dla roty wewnątrz!), IC zawsze musi być świadomy tej koordynacji - dlatego na wspólnym kanale taktycznym TAC słyszy wszystkie kluczowe ustalenia.",
     ],
     purpose:
       "Płynna synchronizacja działań równoległych (gaśniczych, wentylacyjnych, zasilania wodnego i ratownictwa medycznego) bez przeciążania dowódcy drobiazgami.",
@@ -1082,11 +1082,11 @@ export const CAT05_ARTICLES = [
     },
     rpExample: {
       title: "Koordynacja wentylacji pomiędzy Truck 18 i Engine 18",
-      dispatch: "Pożar parterowego magazynu — trwa natarcie wewnętrzne.",
+      dispatch: "Pożar parterowego magazynu - trwa natarcie wewnętrzne.",
       radio: [
         "Engine 18, tu Truck 18 na TAC 1. Jesteśmy gotowi na otwarcie drzwi garażowych od strony Bravo do wentylacji. Czy mamy zgodę?",
-        "Truck 18, tu Engine 18 — wstrzymajcie się jeszcze minutę! Dopiero docieramy do ognia, damy znać.",
-        "[Po 60 sekundach] Truck 18, Engine 18 — woda jest na ogniu, możecie otwierać stronę Bravo.",
+        "Truck 18, tu Engine 18 - wstrzymajcie się jeszcze minutę! Dopiero docieramy do ognia, damy znać.",
+        "[Po 60 sekundach] Truck 18, Engine 18 - woda jest na ogniu, możecie otwierać stronę Bravo.",
         "Przyjęto Engine 18, otwieramy drzwi Bravo.",
       ],
       narrative: [
@@ -1098,7 +1098,7 @@ export const CAT05_ARTICLES = [
     commonMistakes: [
       "Prywatne dogadywanie się między zastępami poza kanałem (np. na Discordzie OOC zamiast przez radio IC).",
       "Rozbijanie okien „na własną rękę” bez upewnienia się, czy rota ma już wodę.",
-      "Niejasne rozkazy do kierowcy („daj wodę!” — gdy rozwinięte są dwie lub trzy linie).",
+      "Niejasne rozkazy do kierowcy („daj wodę!” - gdy rozwinięte są dwie lub trzy linie).",
     ],
     relatedIds: ["cat05-wywolywanie-jednostek", "cat05-komunikacja-z-ic", "cat06-operations-section"],
     sourceIds: ["fema_nims", "usfa", "nfpa_1710", "safd_rp"],
@@ -1116,9 +1116,9 @@ export const CAT05_ARTICLES = [
       "Jak efektywnie komunikować się z Incident Commanderem (IC), nie przeciążając go nadmiarem szczegółów. Zasady zachowania łańcucha dowodzenia (Chain of Command) i filtrowania informacji przed wejściem na kanał Command.",
     photoId: "veh_command_vehicle",
     basicInfo: [
-      "Dowódca incydentu (IC) w trakcie dużego zdarzenia jednocześnie słucha 2–3 kanałów, prowadzi tablicę dowodzenia, koordynuje inne służby, śledzi czas pracy rot oraz planuje kolejne kroki. Jego uwaga jest jednym z najbardziej wrażliwych zasobów na całej akcji.",
-      "Dlatego w systemie ICS (NIMS) obowiązuje zasada zachowania łańcucha dowodzenia (Chain of Command): pojedynczy strażak nie wywołuje bezpośrednio IC, aby zapytać, gdzie leży łom — zwraca się do dowódcy swojego zastępu (Company Officer). Dopiero dowódca zastępu lub lider sektora (Division/Group Supervisor) komunikuje się z IC.",
-      "Zasada „Brief, Bottom Line First” (najważniejsze na początku): kiedy łączysz się z IC, podaj najpierw wynik lub problem wymagający decyzji (np. „Brak przejścia przez klatkę schodową — potrzebujemy drabiny na okno Bravo”), a dopiero potem ewentualne krótkie szczegóły.",
+      "Dowódca incydentu (IC) w trakcie dużego zdarzenia jednocześnie słucha 2-3 kanałów, prowadzi tablicę dowodzenia, koordynuje inne służby, śledzi czas pracy rot oraz planuje kolejne kroki. Jego uwaga jest jednym z najbardziej wrażliwych zasobów na całej akcji.",
+      "Dlatego w systemie ICS (NIMS) obowiązuje zasada zachowania łańcucha dowodzenia (Chain of Command): pojedynczy strażak nie wywołuje bezpośrednio IC, aby zapytać, gdzie leży łom - zwraca się do dowódcy swojego zastępu (Company Officer). Dopiero dowódca zastępu lub lider sektora (Division/Group Supervisor) komunikuje się z IC.",
+      "Zasada „Brief, Bottom Line First” (najważniejsze na początku): kiedy łączysz się z IC, podaj najpierw wynik lub problem wymagający decyzji (np. „Brak przejścia przez klatkę schodową - potrzebujemy drabiny na okno Bravo”), a dopiero potem ewentualne krótkie szczegóły.",
     ],
     purpose:
       "Ochrona zdolności decyzyjnej IC przed przeciążeniem informacyjnym i utrzymanie przejrzystej struktury raportowania zgodnej z ICS.",
@@ -1139,13 +1139,13 @@ export const CAT05_ARTICLES = [
         { id: "n4", label: "Przekaż najpierw dowódcy swojego zastępu", type: "end" },
         { id: "n3", label: "Czy IC musi o tym wiedzieć lub podjąć decyzję?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n6", label: "Rozwiąż lokalnie w zespole / z innym zastępem", type: "end" },
-        { id: "n5", label: "Wywołaj Command — podaj najpierw sedno (Bottom Line First)", type: "end" },
+        { id: "n5", label: "Wywołaj Command - podaj najpierw sedno (Bottom Line First)", type: "end" },
       ],
     },
     steps: [
       {
-        title: "Stosuj właściwy tytuł — „Command” lub „[Nazwa ulicy] Command”",
-        desc: "Nigdy nie zwracaj się do IC per „szefie”, „kapitanie” albo po imieniu — w radiu istnieje tylko jedna rola Command.",
+        title: "Stosuj właściwy tytuł - „Command” lub „[Nazwa ulicy] Command”",
+        desc: "Nigdy nie zwracaj się do IC per „szefie”, „kapitanie” albo po imieniu - w radiu istnieje tylko jedna rola Command.",
       },
       {
         title: "Daj się wezwać i poczekaj na gotowość IC",
@@ -1153,14 +1153,14 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Zgłaszaj zakończenie zadania i pytaj o kolejne",
-        desc: "„Command, Engine 18 — przeszukanie parteru zakończone, wynik czysty. Jesteśmy gotowi na następne zadanie”.",
+        desc: "„Command, Engine 18 - przeszukanie parteru zakończone, wynik czysty. Jesteśmy gotowi na następne zadanie”.",
       },
     ],
     safety: {
       level: "info",
       title: "Wyjątek od łańcucha dowodzenia",
       items: [
-        "W sytuacji bezpośredniego zagrożenia życia (MAYDAY, nagłe zawalenie, Emergency Traffic) każdy strażak — niezależnie od stopnia — ma prawo i obowiązek wywołać Command bezpośrednio.",
+        "W sytuacji bezpośredniego zagrożenia życia (MAYDAY, nagłe zawalenie, Emergency Traffic) każdy strażak - niezależnie od stopnia - ma prawo i obowiązek wywołać Command bezpośrednio.",
       ],
     },
     rpExample: {
@@ -1169,14 +1169,14 @@ export const CAT05_ARTICLES = [
       radio: [
         "Davis Command, tu Truck 18.",
         "Truck 18, nadawaj.",
-        "Przeszukanie 2. piętra czyste — brak osób. Klatka schodowa nadal przejezdna, widoczność się poprawia. Oczekujemy na kolejne zadanie.",
-        "Przyjęto Truck 18. Dobra robota — zejdźcie przed budynek, odpocznijcie i wymieńcie butle (Rehab). Potem przejmiecie wsparcie dla Engine 18.",
+        "Przeszukanie 2. piętra czyste - brak osób. Klatka schodowa nadal przejezdna, widoczność się poprawia. Oczekujemy na kolejne zadanie.",
+        "Przyjęto Truck 18. Dobra robota - zejdźcie przed budynek, odpocznijcie i wymieńcie butle (Rehab). Potem przejmiecie wsparcie dla Engine 18.",
       ],
       narrative: [
         "Komunikat jest pozbawiony zbędnych słów, IC nie musiał zgadywać co się stało i natychmiast zaplanował rotację zmęczonych strażaków.",
       ],
       rpNote:
-        "Jeśli grasz jako dowódca (IC) w FiveM RP, nie bój się mówić „Zaczekaj sekundę (Standby)” — daje to czas na sensowną reakcję zamiast chaotycznego przerywania.",
+        "Jeśli grasz jako dowódca (IC) w FiveM RP, nie bój się mówić „Zaczekaj sekundę (Standby)” - daje to czas na sensowną reakcję zamiast chaotycznego przerywania.",
     },
     commonMistakes: [
       "Mijanie swojego dowódcy zastępu i bezpośrednie wywoływanie IC w drobnych sprawach.",
@@ -1201,8 +1201,8 @@ export const CAT05_ARTICLES = [
     basicInfo: [
       "Dyspozytor (Fire Dispatcher / Telecommunicator) jest okiem i uchem całej służby poza miejscem zdarzenia. Odpowiada za rejestrowanie czasów (timestamps), wysyłanie posiłków, kontakt z innymi agencjami (LSPD, LSSD, SAHP, szpitale, energetyka, gazownia), monitorowanie gotowości remiz oraz obsługę systemów lokalizacji.",
       "Na kanale głównym (Dispatch Channel) zgłasza się wyłącznie podstawowe statusy jednostek i prośby zewnętrzne: wyjazd ze stacji (Responding / En Route), przyjazd na miejsce (On Scene), raporty okresowe do dziennika zdarzenia (opcjonalnie), prośba o dodatkowe służby oraz zakończenie i powrót do gotowości (Available / In Service).",
-      "W niektórych departamentach w USA Dispatch prowadzi także tzw. Incident Clock (zegar incydentu) — co 10 lub 15 minut przypomina IC o czasie trwania akcji („Command, minęło 15 minut akcji — poproszę aktualizację sytuacji”). Dzięki temu dowódca nie traci poczucia czasu na stresującej akcji.",
-      "W FiveM RP rolę Dispatch może pełnić żywy gracz (dyspozytor), system tekstowy/CAD lub — gdy brakuje dyspozytora — krótkie meldunki statusowe realizowane bezpośrednio na kanale głównym lub w /do.",
+      "W niektórych departamentach w USA Dispatch prowadzi także tzw. Incident Clock (zegar incydentu) - co 10 lub 15 minut przypomina IC o czasie trwania akcji („Command, minęło 15 minut akcji - poproszę aktualizację sytuacji”). Dzięki temu dowódca nie traci poczucia czasu na stresującej akcji.",
+      "W FiveM RP rolę Dispatch może pełnić żywy gracz (dyspozytor), system tekstowy/CAD lub - gdy brakuje dyspozytora - krótkie meldunki statusowe realizowane bezpośrednio na kanale głównym lub w /do.",
     ],
     purpose:
       "Utrzymanie dokładnego rejestru czasu zdarzenia, aktualnej mapy dostępności jednostek i sprawnego wsparcia spoza miejsca akcji.",
@@ -1229,11 +1229,11 @@ export const CAT05_ARTICLES = [
     steps: [
       {
         title: "Pamiętaj o kluczowych słowach statusowych",
-        desc: "En Route (w drodze), On Scene (na miejscu), Transporting (transport pacjenta — opcjonalnie szpital), At Hospital (w szpitalu), Available / In Service (wolny), Out of Service (niedostępny).",
+        desc: "En Route (w drodze), On Scene (na miejscu), Transporting (transport pacjenta - opcjonalnie szpital), At Hospital (w szpitalu), Available / In Service (wolny), Out of Service (niedostępny).",
       },
       {
         title: "Nie obciążaj dyspozytora taktyką wewnętrzną",
-        desc: "Dyspozytor nie musi wiedzieć, którą prądownicę rozwijacie ani kto trzyma klucz do hydrantu — to informacje na kanał taktyczny (TAC).",
+        desc: "Dyspozytor nie musi wiedzieć, którą prądownicę rozwijacie ani kto trzyma klucz do hydrantu - to informacje na kanał taktyczny (TAC).",
       },
       {
         title: "Słuchaj zapytań kontrolnych (Elapsed Time Check)",
@@ -1255,7 +1255,7 @@ export const CAT05_ARTICLES = [
         "Przyjęto Medic 18, En Route.",
         "Dispatch, Medic 18 na miejscu (On Scene). Wchodzimy z torbą BLS/ALS i monitorem.",
         "[Po 8 minutach] Dispatch, Medic 18 rozpoczyna transport jednego dorosłego mężczyzny z bólem w klatce piersiowej do Pillbox Hospital, priorytet 2 (bez sygnałów lub z sygnałami zgodnie ze stanem).",
-        "Przyjęto Medic 18 — informuję szpital Pillbox.",
+        "Przyjęto Medic 18 - informuję szpital Pillbox.",
         "Dispatch, Medic 18 w szpitalu Pillbox, przekazujemy pacjenta.",
         "Dispatch, Medic 18 wolny (Available), wracamy na teren Station 18.",
       ],
@@ -1284,12 +1284,12 @@ export const CAT05_ARTICLES = [
     standardType: "rp",
     tags: ["przykłady", "dialogi", "fivem", "roleplay", "rozmowy radiowe", "szablon", "ściągawka", "skrypt", "cwiczenia"],
     summary:
-      "Kompletna ściągawka z realistycznymi dialogami radiowymi SAFD Station 18 dostosowanymi do FiveM RolePlay — obejmuje pożar budynku, wypadek drogowy z zakleszczeniem oraz krótką wymianę MAYDAY/RIT z wykorzystaniem Plain Text.",
+      "Kompletna ściągawka z realistycznymi dialogami radiowymi SAFD Station 18 dostosowanymi do FiveM RolePlay - obejmuje pożar budynku, wypadek drogowy z zakleszczeniem oraz krótką wymianę MAYDAY/RIT z wykorzystaniem Plain Text.",
     photoId: "fire_radio",
     basicInfo: [
-      "Poniższe dialogi pokazują praktyczne zastosowanie wszystkich reguł z Kategorii 05: kolejność „Adresat — Nadawca”, Plain Text zamiast niejednoznacznych kodów „10-XX”, pełny meldunek przyjazdu (Initial Size-Up), raport CAN, Read-Back, zarządzanie kanałem TAC oraz zamykanie incydentu.",
+      "Poniższe dialogi pokazują praktyczne zastosowanie wszystkich reguł z Kategorii 05: kolejność „Adresat - Nadawca”, Plain Text zamiast niejednoznacznych kodów „10-XX”, pełny meldunek przyjazdu (Initial Size-Up), raport CAN, Read-Back, zarządzanie kanałem TAC oraz zamykanie incydentu.",
       "Dialogi można wykorzystywać zarówno na szkoleniach rekrutów Akademii SAFD, jak i jako punkt odniesienia podczas normalnych patroli i akcji na serwerze FiveM RP.",
-      "W tabeli poniżej przedstawiono pełny zapis korespondencji od alarmu do zakończenia działań dla trzech typowych sytuacji RP. Zwróć uwagę na krótką długość każdej linii — jedno zdanie rzadko przekracza 10–12 sekund wypowiedzi.",
+      "W tabeli poniżej przedstawiono pełny zapis korespondencji od alarmu do zakończenia działań dla trzech typowych sytuacji RP. Zwróć uwagę na krótką długość każdej linii - jedno zdanie rzadko przekracza 10-12 sekund wypowiedzi.",
     ],
     purpose:
       "Dostarczenie gotowych, poprawnych merytorycznie i klimatycznych wzorców dialogów radiowych dla strażaków SAFD Station 18 w FiveM RP.",
@@ -1319,7 +1319,7 @@ export const CAT05_ARTICLES = [
       },
       {
         title: "Zmieniaj szczegóły, zachowaj strukturę",
-        desc: "Podstawiaj inne ulice, kolory dymu, liczbę poszkodowanych czy jednostki wsparcia — nie ucz się zdań na pamięć, tylko kolejności informacji.",
+        desc: "Podstawiaj inne ulice, kolory dymu, liczbę poszkodowanych czy jednostki wsparcia - nie ucz się zdań na pamięć, tylko kolejności informacji.",
       },
       {
         title: "Sprawdź użycie Plain Text",
@@ -1334,19 +1334,19 @@ export const CAT05_ARTICLES = [
         ["Pożar domu", "Dispatch", "Engine 18 → Dispatch", "Dispatch, tu Engine 18. Przyjęliśmy Forum Drive 118, jesteśmy w drodze (En Route), po wyjeździe przechodzimy na TAC 1."],
         ["Pożar domu", "Dispatch", "Engine 18 → Dispatch", "Dispatch, Engine 18 na miejscu (On Scene). Jednopiętrowy dom jednorodzinny, gęsty czarny dym z okna kuchni od strony Alpha. Przechodzimy w tryb natarcia (Offensive). Engine 18 obejmuje dowodzenie jako Forum Command. Truck 18 proszę o zasilanie z hydrantu przy rogu."],
         ["Pożar domu", "TAC 1", "Truck 18 → Command", "Forum Command, tu Truck 18 na miejscu. Zasilanie podłączone do hydrantu przy skrzyżowaniu, przechodzimy do przygotowania wentylacji."],
-        ["Pożar domu", "TAC 1", "Engine 18 → Command", "Command, Engine 18 — dwuosobowa rota wchodzi drzwiami Alpha z linią natarcia, szukamy ognia w kuchni."],
+        ["Pożar domu", "TAC 1", "Engine 18 → Command", "Command, Engine 18 - dwuosobowa rota wchodzi drzwiami Alpha z linią natarcia, szukamy ognia w kuchni."],
         ["Pożar domu", "TAC 1", "Engine 18 → Command", "Command, raport CAN od Engine 18. Warunki: wysoka temperatura, pożar w kuchni przygasa. Działania: podajemy wodę (Water on the fire), przeszukanie salonu czyste. Potrzeby: wentylacja przez drzwi Alpha i kamera do sprawdzenia sufitu."],
-        ["Pożar domu", "TAC 1", "Command → Truck 18", "Truck 18, tu Command — macie zgodę na ustawienie wentylatora na drzwiach Alpha oraz wejście z kamerą termowizyjną do pomocy przy kontroli sufitu."],
+        ["Pożar domu", "TAC 1", "Command → Truck 18", "Truck 18, tu Command - macie zgodę na ustawienie wentylatora na drzwiach Alpha oraz wejście z kamerą termowizyjną do pomocy przy kontroli sufitu."],
         ["Pożar domu", "Dispatch", "Command → Dispatch", "Dispatch, tu Forum Command. Pożar opanowany (Under Control). Przeszukania pierwotne i wtórne czyste. Rozwiązuję dowodzenie (Command Terminated). Jednostki wracają na kanał główny."],
         ["Wypadek drogowy", "Dispatch", "Dispatch → Station 18", "Engine 18, Medic 18, wypadek dwóch pojazdów osobowych, Great Ocean Highway przy zjeździe Banham. Brak pożaru, możliwa osoba zakleszczona."],
         ["Wypadek drogowy", "Dispatch", "Engine 18 → Dispatch", "Dispatch, Engine 18 na miejscu. Dwa samochody osobowe po zderzeniu czołowym na prawym pasie, jedna osoba przytomna uwięziona w pojeździe A. Engine 18 przejmuje Highway Command. Proszę o SAHP do zabezpieczenia prawego pasa."],
-        ["Wypadek drogowy", "TAC 2", "Engine 18 → Command", "Command, Engine 18 — pojazdy ustabilizowane, akumulatory odłączone. Rozpoczynamy cięcie słupka B w pojeździe A. Medic 18 wewnątrz monitoruje pacjenta."],
-        ["Wypadek drogowy", "TAC 2", "Engine 18 → Command", "Command, Engine 18 — drzwi otwarte, pacjent uwolniony i przekazany Medic 18 na nosze."],
+        ["Wypadek drogowy", "TAC 2", "Engine 18 → Command", "Command, Engine 18 - pojazdy ustabilizowane, akumulatory odłączone. Rozpoczynamy cięcie słupka B w pojeździe A. Medic 18 wewnątrz monitoruje pacjenta."],
+        ["Wypadek drogowy", "TAC 2", "Engine 18 → Command", "Command, Engine 18 - drzwi otwarte, pacjent uwolniony i przekazany Medic 18 na nosze."],
         ["Wypadek drogowy", "Dispatch", "Medic 18 → Dispatch", "Dispatch, Medic 18 transportuje jednego dorosłego pacjenta z urazem kończyny dolnej do Pillbox Hospital, stan stabilny."],
         ["Sytuacja krytyczna", "TAC 1", "Firefighter → Command", "MAYDAY, MAYDAY, MAYDAY! Engine 18, Firefighter Miller!"],
-        ["Sytuacja krytyczna", "TAC 1", "Command → Wszystkie", "Wszystkie jednostki wstrzymać korespondencję! Engine 18 z MAYDAY — nadawaj LUNAR."],
+        ["Sytuacja krytyczna", "TAC 1", "Command → Wszystkie", "Wszystkie jednostki wstrzymać korespondencję! Engine 18 z MAYDAY - nadawaj LUNAR."],
         ["Sytuacja krytyczna", "TAC 1", "Firefighter → Command", "Lokalizacja: piwnica, klatka schodowa od strony Bravo. Jednostka: Engine 18. Imię: Miller. Zadanie: przeszukanie piwnicy. Zasoby: przewróciła się półka i przygniotła nogę, zostało ok. 30% powietrza."],
-        ["Sytuacja krytyczna", "TAC 1", "Command → RIT 18", "Przyjęto Miller, włącz PASS i oszczędzaj oddech. RIT 18 — wejście stroną Bravo, ratujecie Millera! Pozostałe zastępy przechodzą na TAC 2."],
+        ["Sytuacja krytyczna", "TAC 1", "Command → RIT 18", "Przyjęto Miller, włącz PASS i oszczędzaj oddech. RIT 18 - wejście stroną Bravo, ratujecie Millera! Pozostałe zastępy przechodzą na TAC 2."],
       ],
     },
     safety: {
@@ -1361,8 +1361,8 @@ export const CAT05_ARTICLES = [
       title: "Szybkie ćwiczenie „60 sekund do rozruchu”",
       dispatch: "Scenariusz treningowy na dziedzińcu Station 18.",
       radio: [
-        "Trener: „Masz zgłoszenie — dym z dachu warsztatu przy Popular Street 45, widać iskry na słupie. Zrób meldunek przyjazdu.”",
-        "Rekrut: „Dispatch, Engine 18 na miejscu przy Popular Street 45. Jednopiętrowy warsztat, widoczny dym z dachu oraz iskrzenie na słupie energetycznym — strefa niebezpieczna. Zostajemy w bezpiecznej odległości, tryb obronny/oczekujący do czasu odcięcia prądu. Engine 18 obejmuje Popular Command. Proszę pilnie o energetykę.”",
+        "Trener: „Masz zgłoszenie - dym z dachu warsztatu przy Popular Street 45, widać iskry na słupie. Zrób meldunek przyjazdu.”",
+        "Rekrut: „Dispatch, Engine 18 na miejscu przy Popular Street 45. Jednopiętrowy warsztat, widoczny dym z dachu oraz iskrzenie na słupie energetycznym - strefa niebezpieczna. Zostajemy w bezpiecznej odległości, tryb obronny/oczekujący do czasu odcięcia prądu. Engine 18 obejmuje Popular Command. Proszę pilnie o energetykę.”",
       ],
       narrative: [
         "Instruktor sprawdza, czy rekrut nie zapomniał o zagrożeniu energetycznym, nazwie dowodzenia i wyraźnym Plain Text.",

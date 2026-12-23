@@ -1,7 +1,7 @@
 /**
  * Kategoria 02: Podstawy strażactwa
- * SAFD Station 18 (Beavers) — Standard Operating Procedures (SOP)
- * 18 artykułów (2.1–2.18) zgodnych z articleSchema.js.
+ * SAFD Station 18 (Beavers) - Standard Operating Procedures (SOP)
+ * 18 artykułów (2.1-2.18) zgodnych z articleSchema.js.
  */
 
 export const CAT02_ARTICLES = [
@@ -18,7 +18,7 @@ export const CAT02_ARTICLES = [
       "Pożar to niekontrolowana reakcja chemiczna spalania (utleniania), w wyniku której wydzielają się ciepło, światło i produkty spalania (dym i gazy). Zrozumienie jego czterech faz rozwoju to podstawa bezpiecznej taktyki.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "Spalanie to gwałtowna reakcja egzotermiczna (wydzielająca ciepło) pomiędzy paliwem a utleniaczem — najczęściej tlenem zawartym w powietrzu (około 21%). Aby nazwać spalanie pożarem, musi ono przebiegać poza kontrolą człowieka i stwarzać zagrożenie dla życia, mienia lub środowiska.",
+      "Spalanie to gwałtowna reakcja egzotermiczna (wydzielająca ciepło) pomiędzy paliwem a utleniaczem - najczęściej tlenem zawartym w powietrzu (około 21%). Aby nazwać spalanie pożarem, musi ono przebiegać poza kontrolą człowieka i stwarzać zagrożenie dla życia, mienia lub środowiska.",
       "W amerykańskiej nauce o pożarze (NFPA 1001 / USFA) wyróżnia się cztery klasyczne fazy rozwoju pożaru w pomieszczeniu: Incipient (faza początkowa / zarodkowa), Growth (faza wzrostu), Fully Developed (faza pełnego rozwinięcia) oraz Decay (faza wygasania). Pożar może być przy tym ograniczony paliwem (fuel-limited) albo dostępem powietrza (ventilation-limited).",
       "Współczesne mieszkania pełne są tworzyw sztucznych i pianek poliuretanowych, które palą się znacznie szybciej i wytwarzają więcej ciepła oraz toksycznego dymu niż dawne wyposażenie z litego drewna. Z tego powodu czas na bezpieczną reakcję jest dziś znacznie krótszy."
     ],
@@ -61,20 +61,20 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Pamiętaj o produktach spalania",
-        desc: "Pożar to nie tylko płomienie — równie groźne są toksyczne gazy (m.in. CO, HCN), brak tlenu i niewidzialna temperatura gromadząca się pod sufitem."
+        desc: "Pożar to nie tylko płomienie - równie groźne są toksyczne gazy (m.in. CO, HCN), brak tlenu i niewidzialna temperatura gromadząca się pod sufitem."
       }
     ],
     safety: {
       level: "warning",
       title: "Współczesne pożary rozwijają się wielokrotnie szybciej",
       items: [
-        "Zgodnie z badaniami USFA/UL nowoczesne materiały syntetyczne mogą doprowadzić do rozgorzenia (flashover) w ciągu zaledwie 3–5 minut od zapłonu.",
-        "Faza Decay nie oznacza, że budynek jest bezpieczny — osłabiona konstrukcja i gorące gazy nadal stwarzają śmiertelne ryzyko."
+        "Zgodnie z badaniami USFA/UL nowoczesne materiały syntetyczne mogą doprowadzić do rozgorzenia (flashover) w ciągu zaledwie 3-5 minut od zapłonu.",
+        "Faza Decay nie oznacza, że budynek jest bezpieczny - osłabiona konstrukcja i gorące gazy nadal stwarzają śmiertelne ryzyko."
       ]
     },
     rpExample: {
       title: "Rozpoznanie fazy pożaru w domu w Davis",
-      dispatch: "Engine 18 — reported house fire, black smoke from window, Carson Ave.",
+      dispatch: "Engine 18 - reported house fire, black smoke from window, Carson Ave.",
       radio: [
         "Engine 18: \"Engine 18 on scene, single-story house, thick brown-black smoke pushing from side Bravo window. Appears ventilation-limited. Holding front door closed until attack line is charged.\""
       ],
@@ -166,13 +166,13 @@ export const CAT02_ARTICLES = [
       level: "info",
       title: "Pamiętaj o ponownym zapłonie",
       items: [
-        "Samo chwilowe zdławienie płomienia (np. przez CO₂) nie usuwa ciepła — jeśli temperatura paliwa pozostaje wysoka, a wróci tlen, pożar natychmiast się wznowi.",
+        "Samo chwilowe zdławienie płomienia (np. przez CO₂) nie usuwa ciepła - jeśli temperatura paliwa pozostaje wysoka, a wróci tlen, pożar natychmiast się wznowi.",
         "Dlatego po użyciu środka tłumiącego zawsze upewnij się, że źródło ciepła zostało schłodzone lub zabezpieczone."
       ]
     },
     rpExample: {
       title: "Zakręcenie zaworu gazu zamiast samego lania wody",
-      dispatch: "Engine 18 — gas grill fire next to wooden patio, Vinewood Hills.",
+      dispatch: "Engine 18 - gas grill fire next to wooden patio, Vinewood Hills.",
       narrative: [
         "Płomień z nieszczelnego wężyka butli gazowej liże drewnianą ścianę.",
         "Strażak najpierw chłodzi elewację strumieniem wody (usuwa ciepło), a jego partner w rękawicach zakręca zawór butli (usuwa paliwo), zamiast próbować „zdmuchnąć” sam płomień gazowy.",
@@ -192,7 +192,7 @@ export const CAT02_ARTICLES = [
     id: "cat02-klasy-pozarow",
     categoryId: "cat-02",
     code: "2.3",
-    title: "Klasy pożarów (A, B, C, D, K — standard USA NFPA)",
+    title: "Klasy pożarów (A, B, C, D, K - standard USA NFPA)",
     shortTitle: "Klasy pożarów (USA)",
     badge: "Klasyfikacja • NFPA 10 (USA)",
     standardType: "real",
@@ -223,28 +223,28 @@ export const CAT02_ARTICLES = [
       nodes: [
         { id: "n1", type: "start", label: "Zidentyfikuj rodzaj paliwa i obecność prądu", detail: "Sprawdź otoczenie przed podaniem środka." },
         { id: "n2", type: "decision", label: "Czy w grę wchodzi urządzenie pod napięciem elektrycznym?", yesTo: "n3", noTo: "n4" },
-        { id: "n3", type: "warning", label: "Klasa C (USA) — odłącz zasilanie lub użyj CO₂ / proszku!", detail: "Po odłączeniu prądu klasyfikuj jak zwykłe paliwo (zwykle A lub B)." },
+        { id: "n3", type: "warning", label: "Klasa C (USA) - odłącz zasilanie lub użyj CO₂ / proszku!", detail: "Po odłączeniu prądu klasyfikuj jak zwykłe paliwo (zwykle A lub B)." },
         { id: "n4", type: "decision", label: "Czy to olej/tłuszcz kuchenny lub metal palny?", yesTo: "n5", noTo: "n6" },
-        { id: "n5", type: "process", label: "Klasa K (tłuszcze) lub Klasa D (metale)", detail: "Bezwzględnie użyj specjalistycznego środka — nie lej zwykłej wody!" },
+        { id: "n5", type: "process", label: "Klasa K (tłuszcze) lub Klasa D (metale)", detail: "Bezwzględnie użyj specjalistycznego środka - nie lej zwykłej wody!" },
         { id: "n6", type: "end", label: "Klasa A (ciała stałe) lub Klasa B (ciecze/gazy palne)", detail: "Woda/piana dla A; piana/CO₂/proszek dla B." }
       ]
     },
     steps: [
       {
-        title: "Klasa A — Zwykłe materiały palne (Ordinary Combustibles)",
+        title: "Klasa A - Zwykłe materiały palne (Ordinary Combustibles)",
         desc: "Drewno, papier, karton, tkaniny, śmieci, większość tworzyw sztucznych. Najlepiej gasi się wodą lub środkiem chłodzącym (zielony trójkąt z literą A na gaśnicach w USA)."
       },
       {
-        title: "Klasa B — Ciecze i gazy palne (Flammable Liquids & Gases)",
+        title: "Klasa B - Ciecze i gazy palne (Flammable Liquids & Gases)",
         desc: "Benzyna, olej napędowy, rozpuszczalniki, farby, propan, metan. Gaszenie pianą, CO₂ lub proszkiem; zwykły zwarty strumień wody może rozchlapać paliwo (czerwony kwadrat z literą B)."
       },
       {
-        title: "Klasa C — Urządzenia pod napięciem elektrycznym (Energized Electrical)",
+        title: "Klasa C - Urządzenia pod napięciem elektrycznym (Energized Electrical)",
         desc: "Rozdzielnice, transformatory, komputery, okablowanie pod prądem. Użyj środków nieprzewodzących prądu (CO₂, proszek) i w miarę możliwości odłącz zasilanie (niebieskie koło z literą C)."
       },
       {
-        title: "Klasa D — Metale palne (Combustible Metals) i Klasa K — Tłuszcze kuchenne",
-        desc: "Klasa D to magnez, tytan, sód, potas (wymaga specjalnego suchego proszku — żółta gwiazda D). Klasa K to gorące oleje i tłuszcze roślinne/zwierzęce w kuchniach gastronomicznych (gaśnice mokre chemiczne — Wet Chemical, czarna sześciokątna ikona K)."
+        title: "Klasa D - Metale palne (Combustible Metals) i Klasa K - Tłuszcze kuchenne",
+        desc: "Klasa D to magnez, tytan, sód, potas (wymaga specjalnego suchego proszku - żółta gwiazda D). Klasa K to gorące oleje i tłuszcze roślinne/zwierzęce w kuchniach gastronomicznych (gaśnice mokre chemiczne - Wet Chemical, czarna sześciokątna ikona K)."
       }
     ],
     table: {
@@ -253,7 +253,7 @@ export const CAT02_ARTICLES = [
       rows: [
         ["Class A (zielony trójkąt)", "Drewno, papier, tekstylia, zwykłe tworzywa", "Klasa A", "Woda, piana, proszek ABC"],
         ["Class B (czerwony kwadrat)", "Ciecze palne ORAZ gazy palne (propan, gaz ziemny)", "Klasa B (ciecze) i Klasa C (gazy)", "Piana, CO₂, proszek BC/ABC"],
-        ["Class C (niebieskie koło)", "Urządzenia elektryczne POD NAPIĘCIEM", "Dawna klasa E (brak w EN 2 — dodatkowy zakaz/limit napięcia)", "CO₂, proszek, czyste gazy (po wyłączeniu prądu → A/B)"],
+        ["Class C (niebieskie koło)", "Urządzenia elektryczne POD NAPIĘCIEM", "Dawna klasa E (brak w EN 2 - dodatkowy zakaz/limit napięcia)", "CO₂, proszek, czyste gazy (po wyłączeniu prądu → A/B)"],
         ["Class D (żółta gwiazda)", "Metale palne (magnez, tytan, sód, lit metaliczny)", "Klasa D", "Specjalistyczne proszki suche (Class D)"],
         ["Class K (czarny sześciokąt)", "Oleje i tłuszcze kuchenne w gastronomii", "Klasa F", "Wet Chemical (środek mokry chemiczny / zmydlający)"]
       ]
@@ -268,7 +268,7 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Pożar frytkownicy w restauracji w Little Seoul",
-      dispatch: "Engine 18 — commercial kitchen fire, reported grease flare-up, Ginger Street.",
+      dispatch: "Engine 18 - commercial kitchen fire, reported grease flare-up, Ginger Street.",
       radio: [
         "Engine 18: \"Engine 18 on scene, small Class K grease fire contained to deep fryer, kitchen hood system partially activated. Requesting gas and power shutoff.\""
       ],
@@ -279,7 +279,7 @@ export const CAT02_ARTICLES = [
       rpNote: "Poprawne nazwanie pożaru kuchni jako Class K (a nie europejskiego F) i rozdzielni jako Class C pokazuje prawdziwą znajomość amerykańskich realiów."
     },
     commonMistakes: [
-      "Mówienie na pożar gazu „Klasa C” (w USA to błąd — gazy są w Class B, a Class C to prąd!).",
+      "Mówienie na pożar gazu „Klasa C” (w USA to błąd - gazy są w Class B, a Class C to prąd!).",
       "Używanie europejskiej klasy „F” zamiast amerykańskiej Class K.",
       "Polewanie wodą płonącej frytkownicy lub działającej rozdzielnicy elektrycznej.",
       "Stosowanie zwykłego proszku ABC na pożar metali palnych (np. blok silnika z magnezu)."
@@ -300,7 +300,7 @@ export const CAT02_ARTICLES = [
       "Pożar przenosi się z jednego miejsca na drugie na cztery główne sposoby: konwekcję, promieniowanie cieplne, przewodzenie ciepła oraz bezpośredni kontakt płomieni i przenoszenie żaru (firebrands / spotting).",
     photoId: "residential_house_fire",
     basicInfo: [
-      "Ogień niemal nigdy nie pozostaje w jednym miejscu, dopóki wokół znajduje się kolejne paliwo i dopływ tlenu. Zrozumienie dróg rozprzestrzeniania pozwala strażakowi przewidzieć, gdzie pożar znajdzie się za 2, 5 lub 10 minut — i z wyprzedzeniem go tam zatrzymać.",
+      "Ogień niemal nigdy nie pozostaje w jednym miejscu, dopóki wokół znajduje się kolejne paliwo i dopływ tlenu. Zrozumienie dróg rozprzestrzeniania pozwala strażakowi przewidzieć, gdzie pożar znajdzie się za 2, 5 lub 10 minut - i z wyprzedzeniem go tam zatrzymać.",
       "W pożarach budynków i terenów leśnych działają trzy klasyczne mechanizmy wymiany ciepła: przewodzenie (Conduction), konwekcja (Convection) oraz promieniowanie (Radiation). Do tego dochodzi kontakt bezpośredni płomienia (Direct Flame Contact) oraz przerzut iskier i żaru na znaczne odległości (Spotting / Flying Brands), szczególnie groźny przy silnym wietrze w Kalifornii / San Andreas.",
       "Zagrożone sąsiednie obiekty i kondygnacje określa się w USA mianem Exposures (obiekty zagrożone). Ochrona sąsiednich domów (Exposure Protection) bywa priorytetem równym gaszeniu samego ogniska."
     ],
@@ -334,7 +334,7 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Szukaj pionowych dróg rozwoju (Vertical Extension)",
-        desc: "Gorące gazy zawsze idą w górę — klatkami schodowymi, szybami wind, szachtami instalacyjnymi i przez puste przestrzenie w ścianach (balloon-frame construction)."
+        desc: "Gorące gazy zawsze idą w górę - klatkami schodowymi, szybami wind, szachtami instalacyjnymi i przez puste przestrzenie w ścianach (balloon-frame construction)."
       },
       {
         title: "Chroń sąsiednie obiekty (Exposures)",
@@ -350,12 +350,12 @@ export const CAT02_ARTICLES = [
       title: "Ogień rozwija się szybciej nad głową niż pod stopami",
       items: [
         "Wchodząc do płonącego budynku, pamiętaj, że pożar na parterze może już po cichu rozprzestrzeniać się na strychu (Attic Fire) ponad Twoją głową.",
-        "Obserwuj sąsiednie dachy i tarasy przy silnym wietrze — pojedyncza iskra w suchych igłach sosnowych może wywołać nowy pożar."
+        "Obserwuj sąsiednie dachy i tarasy przy silnym wietrze - pojedyncza iskra w suchych igłach sosnowych może wywołać nowy pożar."
       ]
     },
     rpExample: {
       title: "Ochrona sąsiedniego domu w Mirror Park",
-      dispatch: "Engine 18, Engine 12 — house fire spreading to neighboring residence.",
+      dispatch: "Engine 18, Engine 12 - house fire spreading to neighboring residence.",
       radio: [
         "Engine 18: \"Engine 18 on scene, heavy fire from side Charlie garage, radiating to Bravo exposure. Engine 12, deploy exposure line between main house and Bravo residence.\""
       ],
@@ -384,10 +384,10 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["promieniowanie", "radiation", "podczerwień", "flashover", "exposures", "ciepło", "odległość"],
     summary:
-      "Promieniowanie cieplne (Radiation) to przekazywanie energii cieplnej w postaci fal elektromagnetycznych (podczerwieni) bez potrzeby kontaktu bezpośredniego ani przepływu powietrza — główny motor zjawiska flashover i zapłonu sąsiednich budynków.",
+      "Promieniowanie cieplne (Radiation) to przekazywanie energii cieplnej w postaci fal elektromagnetycznych (podczerwieni) bez potrzeby kontaktu bezpośredniego ani przepływu powietrza - główny motor zjawiska flashover i zapłonu sąsiednich budynków.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "W odróżnieniu od konwekcji i przewodzenia, promieniowanie cieplne nie wymaga żadnego nośnika materialnego (powietrza ani metalu) i rozchodzi się w linii prostej we wszystkich kierunkach — dokładnie tak, jak ciepło słoneczne dociera do Ziemi.",
+      "W odróżnieniu od konwekcji i przewodzenia, promieniowanie cieplne nie wymaga żadnego nośnika materialnego (powietrza ani metalu) i rozchodzi się w linii prostej we wszystkich kierunkach - dokładnie tak, jak ciepło słoneczne dociera do Ziemi.",
       "W pożarach budynków promieniowanie od rozgrzanej warstwy dymu pod sufitem nagrzewa meble, dywany i ściany na dole. Gdy osiągną one temperaturę zapłonu, dochodzi do gwałtownego rozgorzenia (flashover).",
       "Na zewnątrz promieniowanie jest najczęstszą przyczyną zapalania się sąsiednich samochodów, elewacji (Exposure Fires), a także poparzeń twarzy i dłoni strażaków stojących zbyt blisko płonącego obiektu."
     ],
@@ -396,7 +396,7 @@ export const CAT02_ARTICLES = [
     whenToUse: [
       "Przy pożarach dużych obiektów (magazyny, stodoły, pojazdy ciężarowe) zagrażających sąsiedniej zabudowie.",
       "Gdy wyczuwasz nagły wzrost żaru na kasku i kurtce PPE mimo braku bezpośredniego płomienia.",
-      "Podczas doboru miejsca postoju wozów strażackich (Apparatus Placement) — plastikowe lampy i lusterka potrafią się stopić z dużej odległości."
+      "Podczas doboru miejsca postoju wozów strażackich (Apparatus Placement) - plastikowe lampy i lusterka potrafią się stopić z dużej odległości."
     ],
     equipment: [
       { name: "Pełny zestaw PPE / Turnout Gear", note: "Ochrona ciała przed promieniowaniem cieplnym" },
@@ -420,7 +420,7 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Stosuj osłonę fizyczną lub chłodzenie wodą",
-        desc: "Promieniowanie biegnie w linii prostej — schłodzenie powierzchni zagrożonej (np. ściany sąsiedniego domu lub zbiornika) jest skuteczniejsze niż samo lanie wody w pustą przestrzeń między budynkami."
+        desc: "Promieniowanie biegnie w linii prostej - schłodzenie powierzchni zagrożonej (np. ściany sąsiedniego domu lub zbiornika) jest skuteczniejsze niż samo lanie wody w pustą przestrzeń między budynkami."
       },
       {
         title: "Rozpoznaj zagrożenie od sufitu (Pre-flashover)",
@@ -435,13 +435,13 @@ export const CAT02_ARTICLES = [
       level: "warning",
       title: "Stopione elementy wozu to kosztowny sygnał ostrzegawczy",
       items: [
-        "W raportach USFA częstym uszkodzeniem jest stopienie belek świetlnych i zderzaków wozu zaparkowanego zbyt blisko płonącego domu lub auta — nawet gdy nie było wiatru.",
+        "W raportach USFA częstym uszkodzeniem jest stopienie belek świetlnych i zderzaków wozu zaparkowanego zbyt blisko płonącego domu lub auta - nawet gdy nie było wiatru.",
         "Jeśli czujesz, że temperatura „parzy przez ubranie bojowe”, natychmiast wycofaj się w głąb bezpiecznej strefy lub schłodź przestrzeń nad głową."
       ]
     },
     rpExample: {
       title: "Topienie się bocznego okna sąsiedniego budynku",
-      dispatch: "Engine 18 — commercial dumpster and wood shed fire behind market.",
+      dispatch: "Engine 18 - commercial dumpster and wood shed fire behind market.",
       narrative: [
         "Główny pożar szopy znajduje się 4 metry od zaplecza sklepu, ale od żaru zaczyna pękać szyba i wydziela się dym z ramy okiennej sklepu.",
         "Kierowca przestawia Engine 18 dalej od ognia, a para strażaków podaje wachlarz wody na elewację sklepu, zanim płomienie przeskoczą na cały dach."
@@ -466,11 +466,11 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["konwekcja", "convection", "gorące gazy", "strefa neutralna", "thermal layering", "klatka schodowa"],
     summary:
-      "Konwekcja (Convection) to przenoszenie ciepła przez ruch gorących gazów i dymu. Ponieważ gorące gazy są lżejsze od zimnego powietrza, unoszą się ku górze — to główny sposób rozprzestrzeniania się pożaru wewnątrz wielokondygnacyjnych budynków.",
+      "Konwekcja (Convection) to przenoszenie ciepła przez ruch gorących gazów i dymu. Ponieważ gorące gazy są lżejsze od zimnego powietrza, unoszą się ku górze - to główny sposób rozprzestrzeniania się pożaru wewnątrz wielokondygnacyjnych budynków.",
     photoId: "fire_smoke_column",
     basicInfo: [
       "Gorące produkty spalania rozszerzają się, stają się mniej gęste i unoszą w górę jak balon. W pomieszczeniu tworzy to zjawisko rozwarstwienia termicznego (Thermal Layering): najgorętszy dym i gazy gromadzą się pod sufitem, a najchłodniejsze i najczystsze powietrze pozostaje bliżej podłogi.",
-      "W budynku wielopiętrowym konwekcja potrafi błyskawicznie przenieść śmiertelną temperaturę i dym przez otwartą klatkę schodową, szyb windowy lub otwór w stropie na wyższe kondygnacje — nawet jeśli sam ogień wciąż płonie na parterze.",
+      "W budynku wielopiętrowym konwekcja potrafi błyskawicznie przenieść śmiertelną temperaturę i dym przez otwartą klatkę schodową, szyb windowy lub otwór w stropie na wyższe kondygnacje - nawet jeśli sam ogień wciąż płonie na parterze.",
       "Ten sam mechanizm działa na zewnątrz: w pożarach lasów i zboczy górskich gorące powietrze unosi się w górę stoku, wstępnie podsuszając drzewa i przyspieszając bieg ognia (efekt kominowy)."
     ],
     purpose:
@@ -499,7 +499,7 @@ export const CAT02_ARTICLES = [
     steps: [
       {
         title: "Poruszaj się nisko (Stay Low)",
-        desc: "Wewnątrz zadymionego budynku temperatura przy suficie może przekraczać 500–600°C, podczas gdy przy podłodze jest znacznie chłodniej. Zawsze schodź poniżej warstwy gorącego dymu."
+        desc: "Wewnątrz zadymionego budynku temperatura przy suficie może przekraczać 500-600°C, podczas gdy przy podłodze jest znacznie chłodniej. Zawsze schodź poniżej warstwy gorącego dymu."
       },
       {
         title: "Unikaj przebywania bezpośrednio nad otwartym pożarem",
@@ -524,12 +524,12 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Przejście dymu na 2. piętro w budynku apartamentowym",
-      dispatch: "Engine 18, Truck 18 — apartment fire, floor one, residents calling from floor two.",
+      dispatch: "Engine 18, Truck 18 - apartment fire, floor one, residents calling from floor two.",
       radio: [
         "Truck 18: \"Command, Truck 18 going to floor two to check for extension and shelter residents in place until Engine 18 knocks the fire on one.\""
       ],
       narrative: [
-        "Ogień płonie na parterze, ale ktoś zostawił otwarte drzwi na klatkę schodową — gorący dym błyskawicznie wypełnia korytarz na piętrze.",
+        "Ogień płonie na parterze, ale ktoś zostawił otwarte drzwi na klatkę schodową - gorący dym błyskawicznie wypełnia korytarz na piętrze.",
         "Załoga Engine 18 zamyka dopływ tlenu i tłumi ogień na dole, a Truck 18 sprawdza górę w niskiej pozycji, by ewakuować mieszkańców lub osłonić ich za zamkniętymi drzwiami."
       ],
       rpNote: "Ogrzewanie górnych pięter przez konwekcję tłumaczy, dlaczego strażacy tak bardzo pilnują zamykania drzwi na klatkach schodowych."
@@ -552,12 +552,12 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["przewodzenie", "conduction", "metal", "rury", "strop", "konstrukcja", "ukryty pożar"],
     summary:
-      "Przewodzenie ciepła (Conduction) to przenoszenie energii cieplnej przez bezpośredni kontakt wewnątrz ciał stałych — najszybciej zachodzi w metalach (rury, belki stalowe, przewody kominowe), które mogą zapalić materiały w sąsiednim pokoju bez widocznego płomienia.",
+      "Przewodzenie ciepła (Conduction) to przenoszenie energii cieplnej przez bezpośredni kontakt wewnątrz ciał stałych - najszybciej zachodzi w metalach (rury, belki stalowe, przewody kominowe), które mogą zapalić materiały w sąsiednim pokoju bez widocznego płomienia.",
     photoId: "fire_overhaul",
     basicInfo: [
       "Ciepło wędruje przez cząsteczki ciała stałego z miejsca cieplejszego do chłodniejszego. Najlepszymi przewodnikami ciepła w budownictwie są metale (stal, miedź, aluminium), natomiast drewno, gips czy wełna mineralna przewodzą ciepło znacznie gorzej (pełnią rolę izolatorów).",
       "W praktyce strażackiej przewodzenie odpowiada za „ciche” rozprzestrzenianie się ognia: rozgrzana rura kominowa, przewód wentylacyjny lub stalowy dwuteownik przechodzący przez ścianę potrafi z czasem nagrzać i zapalić belkę albo kartony w zupełnie innym pomieszczeniu.",
-      "Przewodzenie stanowi też zagrożenie dla samego strażaka — dotknięcie gorącej klamki, drzwi lub konstrukcji stalowej może błyskawicznie spowodować oparzenie kontaktowe, a ściśnięcie mokrego PPE dociska ciepło do skóry."
+      "Przewodzenie stanowi też zagrożenie dla samego strażaka - dotknięcie gorącej klamki, drzwi lub konstrukcji stalowej może błyskawicznie spowodować oparzenie kontaktowe, a ściśnięcie mokrego PPE dociska ciepło do skóry."
     ],
     purpose:
       "Zrozumienie ukrytych dróg transportu ciepła w elementach stalowych i instalacjach oraz nawyku sprawdzania temperatury powierzchni przed ich dotknięciem.",
@@ -592,27 +592,27 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Chroń się przed oparzeniem kontaktowym",
-        desc: "Unikaj klękania na rozgrzanym betonie lub metalu przez długi czas — ściśnięta warstwa izolacyjna w spodniach PPE przewodzi ciepło szybciej."
+        desc: "Unikaj klękania na rozgrzanym betonie lub metalu przez długi czas - ściśnięta warstwa izolacyjna w spodniach PPE przewodzi ciepło szybciej."
       },
       {
         title: "Kontroluj po zakończeniu gaszenia",
-        desc: "Ciepło zgromadzone w grubym elemencie stalowym oddaje się powoli — wróć z kamerą po kilku minutach, zanim uznasz akcję za zakończoną."
+        desc: "Ciepło zgromadzone w grubym elemencie stalowym oddaje się powoli - wróć z kamerą po kilku minutach, zanim uznasz akcję za zakończoną."
       }
     ],
     safety: {
       level: "info",
       title: "Przewodzenie a osłabienie stali",
       items: [
-        "Stal nie musi się palić, żeby zawalić budynek — pod wpływem ciepła traci wytrzymałość i wydłuża się, wypychając ściany nośne (patrz też: 2.11 Zagrożenia konstrukcyjne).",
+        "Stal nie musi się palić, żeby zawalić budynek - pod wpływem ciepła traci wytrzymałość i wydłuża się, wypychając ściany nośne (patrz też: 2.11 Zagrożenia konstrukcyjne).",
         "Mokre rękawice lub kurtka znacznie gorzej izolują przed ciepłem przewodzonym niż suche PPE."
       ]
     },
     rpExample: {
       title: "Przeniesienie pożaru przez stalowy komin na poddasze",
-      dispatch: "Engine 18 — chimney fire reported in Paleto Bay cabin.",
+      dispatch: "Engine 18 - chimney fire reported in Paleto Bay cabin.",
       narrative: [
         "Ogień w samym kominku wydaje się już opanowany, ale strażak skanuje kamerą ścianę piętro wyżej i widzi gorącą smugę biegnącą wzdłuż metalowego przewodu.",
-        "Po odsłonięciu fragmentu zabudowy okazuje się, że belka stropowa dotykająca rury już się tli — szybkie schłodzenie zapobiega spaleniu całego dachu w nocy."
+        "Po odsłonięciu fragmentu zabudowy okazuje się, że belka stropowa dotykająca rury już się tli - szybkie schłodzenie zapobiega spaleniu całego dachu w nocy."
       ],
       rpNote: "Świetny scenariusz do odegrania spokojnego, dokładnego overhaul z użyciem kamery termowizyjnej."
     },
@@ -634,12 +634,12 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["dym", "toksyczność", "Reading Smoke", "CO", "HCN", "tlenek węgla", "cyjanowodór", "SCBA"],
     summary:
-      "Dym to nie „nieszkodliwa chmura” — to niedopalone paliwo w postaci gorących, wybuchowych i silnie toksycznych gazów (m.in. CO i HCN). Umiejętność czytania dymu (Reading Smoke) ostrzega przed flashoverem i backdraftem.",
+      "Dym to nie „nieszkodliwa chmura” - to niedopalone paliwo w postaci gorących, wybuchowych i silnie toksycznych gazów (m.in. CO i HCN). Umiejętność czytania dymu (Reading Smoke) ostrzega przed flashoverem i backdraftem.",
     photoId: "fire_smoke_column",
     basicInfo: [
-      "W statystykach pożarniczych (USFA/NFPA) to właśnie zatrucie dymem, a nie same oparzenia płomieniem, zabija większość ofiar pożarów budynków. Dym zawiera mieszaninę trujących gazów — przede wszystkim tlenek węgla (CO), cyjanowodór (HCN z tworzyw sztucznych i gąbek), chlorowodór oraz cząstki rakotwórcze (sadza, WWA).",
+      "W statystykach pożarniczych (USFA/NFPA) to właśnie zatrucie dymem, a nie same oparzenia płomieniem, zabija większość ofiar pożarów budynków. Dym zawiera mieszaninę trujących gazów - przede wszystkim tlenek węgla (CO), cyjanowodór (HCN z tworzyw sztucznych i gąbek), chlorowodór oraz cząstki rakotwórcze (sadza, WWA).",
       "Ponadto dym jest paliwem! Gęsty, ciemny dym pełen niespalonych związków węgla może się zapalić niczym gaz ziemny (Smoke Explosion / Flashover), jeśli dostanie źródło zapłonu i odpowiednią ilość powietrza.",
-      "W amerykańskim pożarnictwie stosuje się metodę Reading Smoke (ocena 4 cech dymu — VVDC): Volume (objętość), Velocity (prędkość wypływu), Density (gęstość) oraz Color (kolor). Razem dają one szybki obraz tego, jak duży, gorący i niebezpieczny jest pożar."
+      "W amerykańskim pożarnictwie stosuje się metodę Reading Smoke (ocena 4 cech dymu - VVDC): Volume (objętość), Velocity (prędkość wypływu), Density (gęstość) oraz Color (kolor). Razem dają one szybki obraz tego, jak duży, gorący i niebezpieczny jest pożar."
     ],
     purpose:
       "Wykształcenie nawyku bezwzględnej ochrony dróg oddechowych w dymie oraz wstępnej oceny zagrożeń na podstawie wyglądu dymu.",
@@ -657,17 +657,17 @@ export const CAT02_ARTICLES = [
       title: "Ocena zagrożenia dymem (metoda VVDC)",
       nodes: [
         { id: "n1", type: "start", label: "Widoczny dym na miejscu zdarzenia", detail: "Obserwuj z bezpiecznej odległości przy dojeździe." },
-        { id: "n2", type: "process", label: "Oceń: Volume (ilość), Velocity (szybkość), Density (gęstość), Color (kolor)", detail: "Im więcej, szybciej, gęściej i ciemniej — tym goręcej i groźniej." },
+        { id: "n2", type: "process", label: "Oceń: Volume (ilość), Velocity (szybkość), Density (gęstość), Color (kolor)", detail: "Im więcej, szybciej, gęściej i ciemniej - tym goręcej i groźniej." },
         { id: "n3", type: "decision", label: "Czy dym jest czarny, gęsty i wydostaje się turbulentnie lub pulsuje?", yesTo: "n4", noTo: "n5" },
         { id: "n4", type: "warning", label: "Wysokie ryzyko flashover / backdraft!", detail: "Nie otwieraj niekontrolowanie drzwi; pełne PPE + SCBA obowiązkowe." },
-        { id: "n5", type: "process", label: "Lekki szary/biały dym — wciąż może być toksyczny!", detail: "Zawsze traktuj jako strefę wymagającą SCBA, dopóki detektor nie wykaże inaczej." },
+        { id: "n5", type: "process", label: "Lekki szary/biały dym - wciąż może być toksyczny!", detail: "Zawsze traktuj jako strefę wymagającą SCBA, dopóki detektor nie wykaże inaczej." },
         { id: "n6", type: "end", label: "Bezpieczne działanie w SCBA i kontrola powietrza po akcji", detail: "Ochrona życia i długoterminowego zdrowia." }
       ]
     },
     steps: [
       {
         title: "Bezwzględna zasada SCBA w dymie",
-        desc: "„If you see smoke, wear your SCBA” — również przy pożarze auta, śmietnika czy dogaszaniu pogorzeliska (Overhaul). Rakotwórcze związki i CO utrzymują się długo po zniknięciu płomieni."
+        desc: "„If you see smoke, wear your SCBA” - również przy pożarze auta, śmietnika czy dogaszaniu pogorzeliska (Overhaul). Rakotwórcze związki i CO utrzymują się długo po zniknięciu płomieni."
       },
       {
         title: "Analizuj Volume, Velocity, Density, Color",
@@ -702,9 +702,9 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Meldunek Reading Smoke po przyjeździe na pożar magazynu",
-      dispatch: "Engine 18, Truck 18 — smoke showing from commercial unit, Popular Street.",
+      dispatch: "Engine 18, Truck 18 - smoke showing from commercial unit, Popular Street.",
       radio: [
-        "Engine 18: \"Engine 18 on scene, large commercial unit, heavy volume of dense, pressurized black smoke pushing from roof vents — high heat indicator. Switching to defensive assessment.\""
+        "Engine 18: \"Engine 18 on scene, large commercial unit, heavy volume of dense, pressurized black smoke pushing from roof vents - high heat indicator. Switching to defensive assessment.\""
       ],
       narrative: [
         "Nie widać jeszcze otwartych płomieni z ulicy, ale z wywietrzników na dachu gęsty czarny dym wypływa pod dużym ciśnieniem.",
@@ -715,7 +715,7 @@ export const CAT02_ARTICLES = [
     commonMistakes: [
       "Gaszenie płonącego auta lub śmietnika bez maski SCBA („przecież to na świeżym powietrzu”).",
       "Przedwczesne zdejmowanie maski podczas overhaul, bo „już się nie pali”.",
-      "Wchodzenie do garażu z lekkim białym dymem bez sprzętu — biały dym może oznaczać parowanie/nagrzewanie paliw tuż przed zapłonem."
+      "Wchodzenie do garażu z lekkim białym dymem bez sprzętu - biały dym może oznaczać parowanie/nagrzewanie paliw tuż przed zapłonem."
     ],
     relatedIds: ["cat02-flashover", "cat02-backdraft", "cat02-konwekcja"],
     sourceIds: ["nfpa_1500", "niosh_fire", "usfa"]
@@ -733,9 +733,9 @@ export const CAT02_ARTICLES = [
       "Flashover (rozgorzenie) to gwałtowne przejście pożaru w fazę pełnego rozwinięcia (Fully Developed), w której niemal wszystkie palne powierzchnie w pomieszczeniu zapłoną jednocześnie wskutek promieniowania cieplnego.",
     photoId: "fire_flashover_training",
     basicInfo: [
-      "Flashover zachodzi zazwyczaj w pomieszczeniu z wystarczającym dopływem tlenu, gdy warstwa gorącego dymu pod sufitem osiąga temperaturę rzędu ok. 500–600°C (ponad 900–1100°F). Intensywne promieniowanie cieplne podgrzewa meble, wykładziny i ściany, które wydzielają palne gazy (piroliza) — aż w jednej chwili całe pomieszczenie staje w ogniu.",
+      "Flashover zachodzi zazwyczaj w pomieszczeniu z wystarczającym dopływem tlenu, gdy warstwa gorącego dymu pod sufitem osiąga temperaturę rzędu ok. 500-600°C (ponad 900-1100°F). Intensywne promieniowanie cieplne podgrzewa meble, wykładziny i ściany, które wydzielają palne gazy (piroliza) - aż w jednej chwili całe pomieszczenie staje w ogniu.",
       "Nawet strażak w pełnym, certyfikowanym ubraniu bojowym (Turnout Gear) ma zaledwie kilka sekund na przeżycie w warunkach pełnego flashoveru. Dlatego kluczowe jest rozpoznanie sygnałów ostrzegawczych, zanim zjawisko nastąpi!",
-      "Najbardziej charakterystycznym sygnałem poprzedzającym jest tzw. Rollover (Flameover) — języki ognia przemieszczające się i „tańczące” w górnej warstwie dymu pod sufitem."
+      "Najbardziej charakterystycznym sygnałem poprzedzającym jest tzw. Rollover (Flameover) - języki ognia przemieszczające się i „tańczące” w górnej warstwie dymu pod sufitem."
     ],
     purpose:
       "Nauczenie natychmiastowego rozpoznawania objawów zbliżającego się flashoveru oraz właściwej reakcji obronnej (schłodzenie warstwy gazów lub wycofanie).",
@@ -768,11 +768,11 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Natychmiast ostrzeż partnera i dowódcę",
-        desc: "Krótki, zdecydowany komunikat: „Rollover pod sufitem — wycofujemy się!” pozwala całej parze zareagować w ułamku sekundy."
+        desc: "Krótki, zdecydowany komunikat: „Rollover pod sufitem - wycofujemy się!” pozwala całej parze zareagować w ułamku sekundy."
       },
       {
         title: "Schłodź gazy pożarowe (Gas Cooling)",
-        desc: "Jeśli masz naładowaną linię, podaj krótkie impulsy wody (np. półotwarty stożek 30–45° / krótkie strzały) w górną warstwę dymu, nie mieszając nadmiernie całego powietrza, żeby zbić temperaturę i zyskać czas na wycofanie."
+        desc: "Jeśli masz naładowaną linię, podaj krótkie impulsy wody (np. półotwarty stożek 30-45° / krótkie strzały) w górną warstwę dymu, nie mieszając nadmiernie całego powietrza, żeby zbić temperaturę i zyskać czas na wycofanie."
       },
       {
         title: "Zamknij drzwi przy odwrocie",
@@ -783,19 +783,19 @@ export const CAT02_ARTICLES = [
       level: "danger",
       title: "Flashover zabija w kilka sekund",
       items: [
-        "W temperaturze flashover (ok. 500–600°C i więcej) żaden strój strażacki nie chroni dłużej niż pojedyncze sekundy przed krytycznymi oparzeniami i uszkodzeniem wizjera SCBA.",
+        "W temperaturze flashover (ok. 500-600°C i więcej) żaden strój strażacki nie chroni dłużej niż pojedyncze sekundy przed krytycznymi oparzeniami i uszkodzeniem wizjera SCBA.",
         "Nigdy nie przekraczaj progu pokoju z widocznym Rollover bez naładowanej linii gaśniczej pod ręką."
       ]
     },
     rpExample: {
       title: "Rozpoznanie Rollover podczas przeszukania salonu",
-      dispatch: "Engine 18 — house fire, bedroom fully involved, living room heavy smoke.",
+      dispatch: "Engine 18 - house fire, bedroom fully involved, living room heavy smoke.",
       radio: [
-        "Engine 18 Attack: \"Command, Engine 18 Attack — getting rollover in the hallway! Backing out to cool the overhead and regroup.\""
+        "Engine 18 Attack: \"Command, Engine 18 Attack - getting rollover in the hallway! Backing out to cool the overhead and regroup.\""
       ],
       narrative: [
         "Para strażaków posuwa się nisko z linią 1¾″. Nagle zauważają, że nad ich głowami w czarnym dymie zaczynają przeskakiwać pomarańczowe języki ognia, a temperatura błyskawicznie bije w hełmy.",
-        "Nie idą ślepo naprzód — natychmiast zgłaszają rollover, podają dwa krótkie impulsy wody w górną warstwę dymu i cofają się za próg drzwi, ratując siebie przed rozgorzeniem."
+        "Nie idą ślepo naprzód - natychmiast zgłaszają rollover, podają dwa krótkie impulsy wody w górną warstwę dymu i cofają się za próg drzwi, ratując siebie przed rozgorzeniem."
       ],
       rpNote: "Odegranie kontrolowanego odwrotu przed flashoverem to jedna z najbardziej emocjonujących i realistycznych scen w strażackim RP."
     },
@@ -821,7 +821,7 @@ export const CAT02_ARTICLES = [
     photoId: "fire_flashover_training",
     basicInfo: [
       "W szczelnym budynku (np. z nowoczesnymi oknami PVC) pożar może zużyć większość tlenu i wejść w fazę dławienia (ventilation-limited / smoldering). Płomienie niemal gasną, ale wnętrze wciąż wypełnione jest niezwykle gorącymi gazami pożarowymi (m.in. CO), które „czekają” wyłącznie na tlen.",
-      "Kiedy nieprzygotowany strażak lub mieszkaniec otworzy drzwi albo wybije okno, do środka gwałtownie zasysane jest świeże powietrze. W ułamku sekundy miesza się ono z gazami, co kończy się potężną falą ognia i ciśnienia wyrzuconą z powrotem przez otwór — często wyrywającą drzwi i odrzucającą ratowników.",
+      "Kiedy nieprzygotowany strażak lub mieszkaniec otworzy drzwi albo wybije okno, do środka gwałtownie zasysane jest świeże powietrze. W ułamku sekundy miesza się ono z gazami, co kończy się potężną falą ognia i ciśnienia wyrzuconą z powrotem przez otwór - często wyrywającą drzwi i odrzucającą ratowników.",
       "Główna różnica między flashover a backdraftem: flashover wynika ze skrajnego wzrostu temperatury i promieniowania (przy dostępnym tlenie), a backdraft jest wyzwalany przez nagły dopływ tlenu do przegrzanego, pozbawionego powietrza pomieszczenia."
     ],
     purpose:
@@ -854,7 +854,7 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Nie stój na wprost drzwi (Fatal Funnel)",
-        desc: "Jeśli podejrzewasz backdraft, nikt nie stoi naprzeciwko otworu — załoga ustawia się z boku, za ścianą lub osłoną skrzydła drzwi."
+        desc: "Jeśli podejrzewasz backdraft, nikt nie stoi naprzeciwko otworu - załoga ustawia się z boku, za ścianą lub osłoną skrzydła drzwi."
       },
       {
         title: "Zastosuj kontrolę drzwi (Door Control)",
@@ -885,7 +885,7 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Ostrzeżenie przed backdraftem przy sklepie z roletami",
-      dispatch: "Engine 18, Truck 18 — smoke coming from locked liquor store, Strawberry.",
+      dispatch: "Engine 18, Truck 18 - smoke coming from locked liquor store, Strawberry.",
       radio: [
         "Engine 18: \"All units, hold ventilation! Heavy pulsing yellowish-brown smoke from front door seams, stained hot glass, no flame visible. High backdraft potential.\""
       ],
@@ -893,7 +893,7 @@ export const CAT02_ARTICLES = [
         "Młody strażak sięga po Halligana, żeby wybić boczną witrynę i „wypuścić dym”.",
         "Kapitan zatrzymuje go stanowczym poleceniem, ustawia załogę z boku za narożnikiem muru i najpierw rozciąga linię gaśniczą oraz konsultuje z Truck 18 możliwość kontrolowanego otwarcia od góry."
       ],
-      rpNote: "Jasny komunikat „hold ventilation — high backdraft potential” idealnie oddaje dyscyplinę nowoczesnej amerykańskiej straży pożarnej."
+      rpNote: "Jasny komunikat „hold ventilation - high backdraft potential” idealnie oddaje dyscyplinę nowoczesnej amerykańskiej straży pożarnej."
     },
     commonMistakes: [
       "Wyważanie drzwi i otwieranie ich na oścież stojąc dokładnie na środku progu.",
@@ -907,18 +907,18 @@ export const CAT02_ARTICLES = [
     id: "cat02-zagrozenia-konstrukcyjne",
     categoryId: "cat-02",
     code: "2.11",
-    title: "Zagrożenia konstrukcyjne (Building Construction Types I–V)",
+    title: "Zagrożenia konstrukcyjne (Building Construction Types I-V)",
     shortTitle: "Zagrożenia konstrukcyjne",
     badge: "Budownictwo USA • NFPA 1001",
     standardType: "real",
     tags: ["konstrukcja", "Type I", "Type II", "Type III", "Type IV", "Type V", "lightweight truss", "collapse zone", "zawalenie"],
     summary:
-      "W USA budynki dzieli się na 5 typów konstrukcji (Types I–V): od odpornych żelbetowych wieżowców po lekkie drewniane domy szkieletowe (Type V). W połączeniu z lekkimi kratownicami (lightweight trusses) rodzaj budynku decyduje o ryzyku zawalenia.",
+      "W USA budynki dzieli się na 5 typów konstrukcji (Types I-V): od odpornych żelbetowych wieżowców po lekkie drewniane domy szkieletowe (Type V). W połączeniu z lekkimi kratownicami (lightweight trusses) rodzaj budynku decyduje o ryzyku zawalenia.",
     photoId: "residential_house_fire",
     basicInfo: [
-      "Amerykańska architektura — szczególnie w Kalifornii / San Andreas — różni się od europejskiej murowanej zabudowy. Ogromna część domów jednorodzinnych i apartamentowców to lekkie konstrukcje drewniane (Type V Wood-Frame), które w pożarze ulegają szybkiemu osłabieniu.",
-      "Znajomość 5 klas konstrukcyjnych pozwala przewidzieć zachowanie obiektu: jak szybko rozprzestrzeni się ogień w ukrytych przestrzeniach (stropy, strychy) oraz kiedy trzeba opuścić środek i wyznaczyć strefę zawalenia (Collapse Zone — tradycyjnie ok. 1,5 × wysokość zagrożonej ściany).",
-      "Wyjątkowym zagrożeniem współczesnych dachów i stropów są lekkie wiązary kratowe (Lightweight Truss Construction) łączone metalowymi płytkami kolczastymi (gusset plates) — mogą runąć niemal bez ostrzeżenia już po kilkunastu minutach intensywnego pożaru."
+      "Amerykańska architektura - szczególnie w Kalifornii / San Andreas - różni się od europejskiej murowanej zabudowy. Ogromna część domów jednorodzinnych i apartamentowców to lekkie konstrukcje drewniane (Type V Wood-Frame), które w pożarze ulegają szybkiemu osłabieniu.",
+      "Znajomość 5 klas konstrukcyjnych pozwala przewidzieć zachowanie obiektu: jak szybko rozprzestrzeni się ogień w ukrytych przestrzeniach (stropy, strychy) oraz kiedy trzeba opuścić środek i wyznaczyć strefę zawalenia (Collapse Zone - tradycyjnie ok. 1,5 × wysokość zagrożonej ściany).",
+      "Wyjątkowym zagrożeniem współczesnych dachów i stropów są lekkie wiązary kratowe (Lightweight Truss Construction) łączone metalowymi płytkami kolczastymi (gusset plates) - mogą runąć niemal bez ostrzeżenia już po kilkunastu minutach intensywnego pożaru."
     ],
     purpose:
       "Rozpoznawanie głównych typów konstrukcji w USA oraz objawów zagrożenia zawaleniem budynku podczas działań gaśniczych.",
@@ -935,12 +935,12 @@ export const CAT02_ARTICLES = [
     flowchart: {
       title: "Ocena stabilności konstrukcji podczas pożaru",
       nodes: [
-        { id: "n1", type: "start", label: "Określ typ budynku (Type I–V) i wiek/materiał", detail: "Zwróć uwagę na dach płaski, kratownice i szyldy." },
+        { id: "n1", type: "start", label: "Określ typ budynku (Type I-V) i wiek/materiał", detail: "Zwróć uwagę na dach płaski, kratownice i szyldy." },
         { id: "n2", type: "decision", label: "Czy to lekka konstrukcja (Type V / truss) lub widoczne uszkodzenia?", yesTo: "n3", noTo: "n4" },
         { id: "n3", type: "warning", label: "Krótki czas bezpiecznej pracy! Ciągła obserwacja dachu i ścian", detail: "Szukaj pęknięć, ugięć, trzasków i dymu z podbitki." },
         { id: "n4", type: "process", label: "Sprawdzaj puste przestrzenie i obciążenia na dachu (klimatyzatory)", detail: "Ciężkie urządzenia przyspieszają zapadanie dachu." },
         { id: "n5", type: "decision", label: "Czy zauważono oznaki zawalenia (ugięcie, pękanie muru, jęk stali)?", yesTo: "n6", noTo: "n7" },
-        { id: "n6", type: "warning", label: "NATYCHMIASTOWA EWAKUACJA — Collapse Zone (min. 1,5× wysokość ściany)!", detail: "Przejście do taktyki defensywnej." },
+        { id: "n6", type: "warning", label: "NATYCHMIASTOWA EWAKUACJA - Collapse Zone (min. 1,5× wysokość ściany)!", detail: "Przejście do taktyki defensywnej." },
         { id: "n7", type: "end", label: "Kontynuuj z zachowaniem stałego nadzoru bezpieczeństwa", detail: "Monitoruj upływ czasu i zmiany w ogniu." }
       ]
     },
@@ -966,11 +966,11 @@ export const CAT02_ARTICLES = [
       caption: "Pięć typów konstrukcji budowlanych w USA (klasyfikacja NFPA)",
       headers: ["Typ (USA)", "Materiał główny", "Odporność ogniowa / charakterystyka", "Główne zagrożenia dla straży"],
       rows: [
-        ["Type I (Fire-Resistive)", "Żelbet i zabezpieczona stal", "Najwyższa — duże biurowce, wieżowce, parkingi", "Wysokie obciążenie ogniowe wnętrza, trudna logistyka/dym"],
-        ["Type II (Noncombustible)", "Niezabezpieczona stal, blacha, beton", "Średnia — magazyny, sklepy wielkopowierzchniowe", "Szybkie odkształcenie i zawalenie dachu stalowego w żarze"],
-        ["Type III (Ordinary)", "Ściany zewnętrzne murowane + wnętrze/dach drewniane", "Zmieszana — starsze kamienice, sklepy Main Street", "Ukryty ogień w stropach, upadek ciężkiej ceglanej fasady"],
-        ["Type IV (Heavy Timber)", "Grube belki drewniane (Heavy Timber)", "Dobra przy dużym przekroju — stare fabryki, stodoły", "Ogromna ilość paliwa, trudne dogaszanie w stykach belek"],
-        ["Type V (Wood-Frame)", "Lekki szkielet drewniany (Wood-Frame)", "Najniższa — większość domów w USA / San Andreas", "Bardzo szybki pożar, lekkie kratownice, błyskawiczne zawalenie"]
+        ["Type I (Fire-Resistive)", "Żelbet i zabezpieczona stal", "Najwyższa - duże biurowce, wieżowce, parkingi", "Wysokie obciążenie ogniowe wnętrza, trudna logistyka/dym"],
+        ["Type II (Noncombustible)", "Niezabezpieczona stal, blacha, beton", "Średnia - magazyny, sklepy wielkopowierzchniowe", "Szybkie odkształcenie i zawalenie dachu stalowego w żarze"],
+        ["Type III (Ordinary)", "Ściany zewnętrzne murowane + wnętrze/dach drewniane", "Zmieszana - starsze kamienice, sklepy Main Street", "Ukryty ogień w stropach, upadek ciężkiej ceglanej fasady"],
+        ["Type IV (Heavy Timber)", "Grube belki drewniane (Heavy Timber)", "Dobra przy dużym przekroju - stare fabryki, stodoły", "Ogromna ilość paliwa, trudne dogaszanie w stykach belek"],
+        ["Type V (Wood-Frame)", "Lekki szkielet drewniany (Wood-Frame)", "Najniższa - większość domów w USA / San Andreas", "Bardzo szybki pożar, lekkie kratownice, błyskawiczne zawalenie"]
       ]
     },
     safety: {
@@ -983,13 +983,13 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Wyznaczenie Collapse Zone przy pożarze sklepu Type III",
-      dispatch: "Engine 18, Truck 18, Battalion 18 — working commercial fire, Davis.",
+      dispatch: "Engine 18, Truck 18, Battalion 18 - working commercial fire, Davis.",
       radio: [
         "Battalion 18: \"All units, evacuate the structure immediately. Emergency tones. Establishing collapse zone one-and-a-half times building height on Alpha and Bravo sides.\""
       ],
       narrative: [
         "Podczas pożaru starszego budynku z ceglaną elewacją i drewnianym dachem (Type III) dowódca zauważa wygięcie ściany nad szyldem i odpadającą zaprawę.",
-        "Natychmiast ogłasza ewakuację wnętrza i odsuwa załogi za wyznaczoną strefę bezpieczną — po kilku minutach dach zapada się do środka bez żadnych ofiar."
+        "Natychmiast ogłasza ewakuację wnętrza i odsuwa załogi za wyznaczoną strefę bezpieczną - po kilku minutach dach zapada się do środka bez żadnych ofiar."
       ],
       rpNote: "Nawet krótkie nazwanie typu budynku (np. „Type V single-family” albo „Type II warehouse”) dodaje ogromnego realizmu w meldunkach Size-Up."
     },
@@ -1014,9 +1014,9 @@ export const CAT02_ARTICLES = [
       "Każdy środek gaśniczy oddziałuje na inny bok czworościanu spalania: woda chłodzi, piana izoluje i chłodzi paliwa, CO₂ wypiera tlen bez pozostawiania osadu, proszek przerywa reakcję łańcuchową, a Wet Chemical zmydla gorące tłuszcze.",
     photoId: "fire_nozzle",
     basicInfo: [
-      "Woda pozostaje najważniejszym, najtańszym i najbardziej uniwersalnym środkiem gaśniczym na świecie — posiada ogromną zdolność pochłaniania ciepła przy zamianie w parę wodną. Nie nadaje się jednak do urządzeń pod napięciem, metali palnych (Class D), gorących tłuszczów (Class K) ani bezpośredniego zwartego natarcia na niektóre ciecze palne lżejsze od wody.",
-      "Piana gaśnicza (Foam) powstaje przez zmieszanie wody, koncentratu i powietrza. W USA wyraźnie rozróżnia się pianę Class A (do drewna, lasów, śmieci — zwiększa zwilżanie i wnika w paliwo) oraz pianę Class B (do cieczy palnych, np. benzyny — tworzy szczelny koc odcinający pary paliwa od tlenu).",
-      "Środki specjalne — dwutlenek węgla (CO₂), proszki gaśnicze (ABC/BC), suche proszki do metali (Class D) oraz środki mokre chemiczne (Wet Chemical / Class K) — stosuje się tam, gdzie woda byłaby nieskuteczna lub niebezpieczna."
+      "Woda pozostaje najważniejszym, najtańszym i najbardziej uniwersalnym środkiem gaśniczym na świecie - posiada ogromną zdolność pochłaniania ciepła przy zamianie w parę wodną. Nie nadaje się jednak do urządzeń pod napięciem, metali palnych (Class D), gorących tłuszczów (Class K) ani bezpośredniego zwartego natarcia na niektóre ciecze palne lżejsze od wody.",
+      "Piana gaśnicza (Foam) powstaje przez zmieszanie wody, koncentratu i powietrza. W USA wyraźnie rozróżnia się pianę Class A (do drewna, lasów, śmieci - zwiększa zwilżanie i wnika w paliwo) oraz pianę Class B (do cieczy palnych, np. benzyny - tworzy szczelny koc odcinający pary paliwa od tlenu).",
+      "Środki specjalne - dwutlenek węgla (CO₂), proszki gaśnicze (ABC/BC), suche proszki do metali (Class D) oraz środki mokre chemiczne (Wet Chemical / Class K) - stosuje się tam, gdzie woda byłaby nieskuteczna lub niebezpieczna."
     ],
     purpose:
       "Świadomy dobór właściwego środka gaśniczego do klasy pożaru i specyfiki miejsca zdarzenia.",
@@ -1052,7 +1052,7 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Uwzględnij bezpieczeństwo w zamkniętych pomieszczeniach",
-        desc: "CO₂ wypiera tlen, a proszek gaśniczy błyskawicznie ogranicza widoczność i drażni drogi oddechowe — po użyciu wywietrz pomieszczenie."
+        desc: "CO₂ wypiera tlen, a proszek gaśniczy błyskawicznie ogranicza widoczność i drażni drogi oddechowe - po użyciu wywietrz pomieszczenie."
       },
       {
         title: "Po użyciu środka tłumiącego kontroluj temperaturę",
@@ -1075,13 +1075,13 @@ export const CAT02_ARTICLES = [
       level: "warning",
       title: "Piana gaśnicza i środowisko",
       items: [
-        "Współczesne departamenty w USA odchodzą od pian fluorowych (PFAS) na rzecz bezpieczniejszych koncentratów bezfluorowych — staraj się unikać niepotrzebnego spuszczania piany do studzienek deszczowych.",
-        "Nie podawaj zwykłego strumienia wody bezpośrednio na koc pianowy Class B — zniszczysz warstwę ochronną i pożar wróci."
+        "Współczesne departamenty w USA odchodzą od pian fluorowych (PFAS) na rzecz bezpieczniejszych koncentratów bezfluorowych - staraj się unikać niepotrzebnego spuszczania piany do studzienek deszczowych.",
+        "Nie podawaj zwykłego strumienia wody bezpośrednio na koc pianowy Class B - zniszczysz warstwę ochronną i pożar wróci."
       ]
     },
     rpExample: {
       title: "Rozlana benzyna przy stacji paliw",
-      dispatch: "Engine 18 — fuel spill with small fire near pump two, Grove Street gas station.",
+      dispatch: "Engine 18 - fuel spill with small fire near pump two, Grove Street gas station.",
       radio: [
         "Engine 18: \"Engine 18 on scene, emergency shutoff activated, applying Class B foam blanket over fuel spill. Requesting HazMat awareness cleanup.\""
       ],
@@ -1113,7 +1113,7 @@ export const CAT02_ARTICLES = [
       "Gaśnice przenośne służą wyłącznie do małych pożarów w fazie początkowej (Incipient). W USA obsługuje się je według prostej procedury PASS (Pull, Aim, Squeeze, Sweep), mając zawsze za plecami czystą drogę odwrotu.",
     photoId: "fire_extinguisher",
     basicInfo: [
-      "W amerykańskich budynkach, szkołach i na wozach strażackich najczęściej spotyka się gaśnice proszkowe wielozadaniowe (ABC Dry Chemical), gaśnice wodne pod ciśnieniem (Pressurized Water — Class A), gaśnice CO₂ (Class B/C), gaśnice kuchenne Wet Chemical (Class K) oraz specjalistyczne gaśnice proszkowe do metali (Class D).",
+      "W amerykańskich budynkach, szkołach i na wozach strażackich najczęściej spotyka się gaśnice proszkowe wielozadaniowe (ABC Dry Chemical), gaśnice wodne pod ciśnieniem (Pressurized Water - Class A), gaśnice CO₂ (Class B/C), gaśnice kuchenne Wet Chemical (Class K) oraz specjalistyczne gaśnice proszkowe do metali (Class D).",
       "Pamiętaj, że gaśnica przenośna działa zaledwie przez kilkanaście do kilkudziesięciu sekund! Jest to narzędzie pierwszego reagowania dla małego, rozwijającego się ogniska (np. kosz na śmieci, mały pożar silnika lub patelni), a nie zamiennik linii gaśniczej.",
       "Standardowa amerykańska technika użycia gaśnicy to akronim PASS: Pull (wyciągnij zawleczkę), Aim (wyceluj w podstawę ognia), Squeeze (ściśnij dźwignię), Sweep (omiataj na boki wzdłuż podstawy płomieni)."
     ],
@@ -1126,7 +1126,7 @@ export const CAT02_ARTICLES = [
     ],
     equipment: [
       { name: "Gaśnica proszkowa ABC", note: "Najpopularniejsza na wozach i w budynkach (np. 10 lb / 20 lb)" },
-      { name: "Gaśnica CO₂ (z szerokim lejkiem)", note: "Urządzenia elektryczne i małe rozlewiska — uwaga na odmrożenia lejka!" },
+      { name: "Gaśnica CO₂ (z szerokim lejkiem)", note: "Urządzenia elektryczne i małe rozlewiska - uwaga na odmrożenia lejka!" },
       { name: "Gaśnica wodna / Class K / Class D", note: "Zależnie od profilu obiektu lub wozu" }
     ],
     flowchart: {
@@ -1134,9 +1134,9 @@ export const CAT02_ARTICLES = [
       nodes: [
         { id: "n1", type: "start", label: "Zauważony mały pożar", detail: "Sprawdź klasę paliwa i czy dym nie odcina wyjścia." },
         { id: "n2", type: "decision", label: "Czy pożar jest mały i masz drogę odwrotu za plecami?", yesTo: "n3", noTo: "n4" },
-        { id: "n3", type: "process", label: "Dobierz odpowiednią gaśnicę (A, B, C, D lub K)", detail: "P — Pull (wyciągnij zawleczkę)." },
+        { id: "n3", type: "process", label: "Dobierz odpowiednią gaśnicę (A, B, C, D lub K)", detail: "P - Pull (wyciągnij zawleczkę)." },
         { id: "n4", type: "warning", label: "Ewakuuj i przejdź do linii gaśniczej!", detail: "Nie walcz z dużym pożarem małą gaśnicą." },
-        { id: "n5", type: "process", label: "A — Aim (podstawa ognia) • S — Squeeze (ściśnij) • S — Sweep (omiataj)", detail: "Utrzymuj bezpieczny dystans i kieruj z wiatrem." },
+        { id: "n5", type: "process", label: "A - Aim (podstawa ognia) • S - Squeeze (ściśnij) • S - Sweep (omiataj)", detail: "Utrzymuj bezpieczny dystans i kieruj z wiatrem." },
         { id: "n6", type: "end", label: "Ogień ugaszony? Cofaj się przodem do miejsca pożaru", detail: "Nie odwracaj się plecami i sprawdź ponowny zapłon." }
       ]
     },
@@ -1146,20 +1146,20 @@ export const CAT02_ARTICLES = [
         desc: "Upewnij się, że ogień nie jest większy niż typowy kosz/szafka, wiesz jaka to klasa pożaru (USA) i masz za plecami otwarte wyjście."
       },
       {
-        title: "P — Pull (Wyciągnij zawleczkę)",
+        title: "P - Pull (Wyciągnij zawleczkę)",
         desc: "Przekręć i wyciągnij zabezpieczenie z rączki gaśnicy."
       },
       {
-        title: "A — Aim (Wyceluj nisko)",
+        title: "A - Aim (Wyceluj nisko)",
         desc: "Skieruj dyszę u podstawy płomieni (na samo paliwo), nie w czubki ognia ani w dym."
       },
       {
-        title: "S — Squeeze (Ściśnij) oraz S — Sweep (Omiataj)",
+        title: "S - Squeeze (Ściśnij) oraz S - Sweep (Omiataj)",
         desc: "Ściśnij dźwignię płynnie i wykonuj spokojne ruchy w lewo i prawo u podstawy pożaru. Zbliżaj się ostrożnie dopiero wtedy, gdy płomień wyraźnie ustępuje."
       },
       {
         title: "Wycofaj się twarzą do pogorzeliska",
-        desc: "Nawet po zgaszeniu ognia nie odwracaj się plecami — pożar może się ponownie zapalić. Sprawdź stan zużycia i odłóż gaśnicę do ponownego nabicia."
+        desc: "Nawet po zgaszeniu ognia nie odwracaj się plecami - pożar może się ponownie zapalić. Sprawdź stan zużycia i odłóż gaśnicę do ponownego nabicia."
       }
     ],
     table: {
@@ -1168,7 +1168,7 @@ export const CAT02_ARTICLES = [
       rows: [
         ["Pressurized Water (APW)", "Class A", "Srebrny stalowy zbiornik, zwykła woda", "Nie używaj na prąd, paliwa ani olej!"],
         ["Dry Chemical ABC", "Class A, B, C", "Najczęstsza czerwona gaśnica z manometrem", "Proszek bardzo silnie zapyla i niszczy elektronikę"],
-        ["CO₂", "Class B, C", "Brak manometru, duży czarny lejek (horn)", "Lejek robi się lodowaty — nie trzymaj za niego!"],
+        ["CO₂", "Class B, C", "Brak manometru, duży czarny lejek (horn)", "Lejek robi się lodowaty - nie trzymaj za niego!"],
         ["Wet Chemical", "Class K (i pomocniczo A)", "Srebrny zbiornik z mgłową lancą (gastronomia)", "Przeznaczona do gorących olejów w kuchni"],
         ["Dry Powder (Class D)", "Class D", "Żółty zbiornik (np. sód/magnez)", "Tylko do konkretnych metali palnych"]
       ]
@@ -1178,12 +1178,12 @@ export const CAT02_ARTICLES = [
       title: "Kiedy odpuścić gaśnicę?",
       items: [
         "Jeśli po opróżnieniu jednej gaśnicy pożar nie maleje, natychmiast się wycofaj i sięgnij po linię wodną lub zamknij drzwi.",
-        "Na gaśnicy CO₂ zawsze chwytaj wyłącznie za izolowany uchwyt — kontakt gołej skóry z zamarzniętym lejkiem powoduje odmrożenia."
+        "Na gaśnicy CO₂ zawsze chwytaj wyłącznie za izolowany uchwyt - kontakt gołej skóry z zamarzniętym lejkiem powoduje odmrożenia."
       ]
     },
     rpExample: {
       title: "Gaszenie małego pożaru kosza za garażem",
-      dispatch: "Engine 18 — small rubbish fire next to commercial alley, Vespucci.",
+      dispatch: "Engine 18 - small rubbish fire next to commercial alley, Vespucci.",
       narrative: [
         "Pali się pojedynczy plastikowy kontener z dala od ścian budynku.",
         "Strażak z Engine 18 bierze gaśnicę wodną/ABC lub szybką linię, staje z wiatrem i za pomocą metody PASS tłumi płomień u podstawy, a potem kontroluje pogorzelisko pod kątem żaru."
@@ -1203,17 +1203,17 @@ export const CAT02_ARTICLES = [
     id: "cat02-hydranty",
     categoryId: "cat-02",
     code: "2.14",
-    title: "Hydranty pożarnicze (Fire Hydrants — oznaczenia USA)",
+    title: "Hydranty pożarnicze (Fire Hydrants - oznaczenia USA)",
     shortTitle: "Hydranty (USA)",
     badge: "Zaopatrzenie wodne • NFPA 291",
     standardType: "real",
     tags: ["hydrant", "wet barrel", "dry barrel", "NFPA 291", "GPM", "kolory hydrantów", "Steamer", "woda"],
     summary:
-      "W USA stosuje się dwa główne typy hydrantów nadziemnych: mokre (Wet Barrel — typowe dla ciepłej Kalifornii/San Andreas) i suche (Dry Barrel — rejony mroźne). Według zalecanego systemu NFPA 291 kolor czapy i zaślepek informuje o wydajności wody (GPM).",
+      "W USA stosuje się dwa główne typy hydrantów nadziemnych: mokre (Wet Barrel - typowe dla ciepłej Kalifornii/San Andreas) i suche (Dry Barrel - rejony mroźne). Według zalecanego systemu NFPA 291 kolor czapy i zaślepek informuje o wydajności wody (GPM).",
     photoId: "fire_hydrant",
     basicInfo: [
-      "Hydranty w Ameryce różnią się wizualnie od polskich hydrantów podziemnych — niemal wszędzie w miastach są to charakterystyczne, solidne słupki nadziemne z dużym wylotem frontowym (Steamer Connection, zwykle 4,5″) oraz dwoma bocznymi wylotami 2,5″.",
-      "W południowej Kalifornii i na nizinach San Andreas dominują hydranty mokre (Wet Barrel), w których woda stoi pod ciśnieniem aż do samego wylotu zaworu — ponieważ nie ma tam silnych mrozów. W rejonach górskich lub północnych stanach USA stosuje się hydranty suche (Dry Barrel), gdzie główny zawór jest głęboko pod ziemią, a korpus odwadnia się po zamknięciu.",
+      "Hydranty w Ameryce różnią się wizualnie od polskich hydrantów podziemnych - niemal wszędzie w miastach są to charakterystyczne, solidne słupki nadziemne z dużym wylotem frontowym (Steamer Connection, zwykle 4,5″) oraz dwoma bocznymi wylotami 2,5″.",
+      "W południowej Kalifornii i na nizinach San Andreas dominują hydranty mokre (Wet Barrel), w których woda stoi pod ciśnieniem aż do samego wylotu zaworu - ponieważ nie ma tam silnych mrozów. W rejonach górskich lub północnych stanach USA stosuje się hydranty suche (Dry Barrel), gdzie główny zawór jest głęboko pod ziemią, a korpus odwadnia się po zamknięciu.",
       "Amerykański system zalecany przez NFPA 291 wykorzystuje kolory czapy (Bonnet) i zaślepek (Caps), aby załoga już z okna wozu oceniła realną wydajność wodną hydrantu w galonach na minutę (GPM; 1 GPM ≈ 3,785 l/min). Warto pamiętać, że w realnych miastach korpus bywa żółty, srebrny lub czerwony zależnie od gminy."
     ],
     purpose:
@@ -1225,7 +1225,7 @@ export const CAT02_ARTICLES = [
     ],
     equipment: [
       { name: "Klucz hydrantowy (Hydrant Wrench)", note: "Otwieranie zaworu i odkręcanie zaślepek" },
-      { name: "Wąż zasilający (LDH 4″/5″ lub 2,5″–3″)", note: "Podłączenie do portu Steamer lub bocznego" },
+      { name: "Wąż zasilający (LDH 4″/5″ lub 2,5″-3″)", note: "Podłączenie do portu Steamer lub bocznego" },
       { name: "Zawór kulowy / rozdzielacz (Gate Valve)", note: "Zależnie od potrzeby podłączenia drugiej linii" }
     ],
     flowchart: {
@@ -1242,7 +1242,7 @@ export const CAT02_ARTICLES = [
     steps: [
       {
         title: "Odczytaj klasę hydrantu (NFPA 291)",
-        desc: "Zwróć uwagę na kolor czapy (Bonnet) i zaślepek (Caps) — dzięki temu od razu wiesz, czy jeden hydrant wystarczy na cały pożar, czy trzeba rozwinąć drugi."
+        desc: "Zwróć uwagę na kolor czapy (Bonnet) i zaślepek (Caps) - dzięki temu od razu wiesz, czy jeden hydrant wystarczy na cały pożar, czy trzeba rozwinąć drugi."
       },
       {
         title: "Obejdź i przepłucz hydrant (Flush) jeśli jest ryzyko osadu",
@@ -1258,13 +1258,13 @@ export const CAT02_ARTICLES = [
       }
     ],
     table: {
-      caption: "Kodowanie kolorystyczne wydajności hydrantów w USA (NFPA 291 — Bonnet / Caps)",
+      caption: "Kodowanie kolorystyczne wydajności hydrantów w USA (NFPA 291 - Bonnet / Caps)",
       headers: ["Klasa / Kolor czapy (Bonnet)", "Wydajność (GPM)", "Ok. wydajność (l/min)", "Zastosowanie taktyczne"],
       rows: [
-        ["Klasa AA — Jasnoniebieski (Light Blue)", "1500+ GPM", "5680+ l/min", "Bardzo wysoka — duże pożary komercyjne i przemysłowe"],
-        ["Klasa A — Zielony (Green)", "1000–1499 GPM", "3785–5675 l/min", "Wysoka — większość zabudowy miejskiej i mieszkalnej"],
-        ["Klasa B — Pomarańczowy (Orange)", "500–999 GPM", "1890–3780 l/min", "Średnia — wystarcza do mniejszych pożarów, czasem potrzeba 2. hydrantu"],
-        ["Klasa C — Czerwony (Red)", "Poniżej 500 GPM", "< 1890 l/min", "Niska — ograniczona sieć; rozważ wsparcie cysterną lub 2. źródło!"]
+        ["Klasa AA - Jasnoniebieski (Light Blue)", "1500+ GPM", "5680+ l/min", "Bardzo wysoka - duże pożary komercyjne i przemysłowe"],
+        ["Klasa A - Zielony (Green)", "1000-1499 GPM", "3785-5675 l/min", "Wysoka - większość zabudowy miejskiej i mieszkalnej"],
+        ["Klasa B - Pomarańczowy (Orange)", "500-999 GPM", "1890-3780 l/min", "Średnia - wystarcza do mniejszych pożarów, czasem potrzeba 2. hydrantu"],
+        ["Klasa C - Czerwony (Red)", "Poniżej 500 GPM", "< 1890 l/min", "Niska - ograniczona sieć; rozważ wsparcie cysterną lub 2. źródło!"]
       ]
     },
     safety: {
@@ -1272,14 +1272,14 @@ export const CAT02_ARTICLES = [
       title: "Unikaj uderzenia hydraulicznego (Water Hammer)",
       items: [
         "Gwałtowne otwarcie lub zamknięcie hydrantu albo zaworu na dużym wężu LDH wywołuje skok ciśnienia zdolny uszkodzić pompę i rurociąg miejski.",
-        "Nie stawaj bezpośrednio przed zdejmowaną zaślepką hydrantu (Caps) — jeśli zawór przepuszcza, ciśnienie może ją wyrzucić z ogromną siłą."
+        "Nie stawaj bezpośrednio przed zdejmowaną zaślepką hydrantu (Caps) - jeśli zawór przepuszcza, ciśnienie może ją wyrzucić z ogromną siłą."
       ]
     },
     rpExample: {
       title: "Rozpoznanie słabego hydrantu (Red Cap) na obrzeżach",
-      dispatch: "Engine 18 — large barn fire, Grapeseed.",
+      dispatch: "Engine 18 - large barn fire, Grapeseed.",
       radio: [
-        "Engine 18 (Engineer): \"Command, hooked to the hydrant on Main — red bonnet, under 500 GPM. Recommend requesting a Water Tender early.\""
+        "Engine 18 (Engineer): \"Command, hooked to the hydrant on Main - red bonnet, under 500 GPM. Recommend requesting a Water Tender early.\""
       ],
       narrative: [
         "Kierowca podłącza linię do hydrantu przy wiejskiej drodze, widzi czerwoną czapę (Class C) i od razu ostrzega dowódcę, że wydajność nie wystarczy do zasilenia dużego natarcia.",
@@ -1289,7 +1289,7 @@ export const CAT02_ARTICLES = [
     },
     commonMistakes: [
       "Otwieranie lub zamykanie hydrantu gwałtownym szarpnięciem.",
-      "Przekonanie, że kolor całego korpusu zawsze oznacza wydajność — w NFPA 291 decyduje kolor czapy/zaślepek (a część miast ma własne systemy, np. fioletowy dla wody niepitnej/szarej!).",
+      "Przekonanie, że kolor całego korpusu zawsze oznacza wydajność - w NFPA 291 decyduje kolor czapy/zaślepek (a część miast ma własne systemy, np. fioletowy dla wody niepitnej/szarej!).",
       "Stanie dokładnie naprzeciwko wylotu podczas odkręcania zaślepki.",
       "Pozostawienie niedomkniętego hydrantu lub brak założonej zaślepki po akcji."
     ],
@@ -1306,12 +1306,12 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["węże", "fire hose", "attack line", "supply line", "LDH", "booster line", "1.75", "2.5", "5 inch"],
     summary:
-      "W amerykańskiej straży pożarnej węże mierzy się w calach i dzieli na trzy główne rodziny: linie natarcia (Attack Lines: zwykle 1¾″ i 2½″), linie zasilające (Supply Lines / LDH: 4″–5″) oraz węże szybkiego natarcia (Booster Lines: ¾″–1″).",
+      "W amerykańskiej straży pożarnej węże mierzy się w calach i dzieli na trzy główne rodziny: linie natarcia (Attack Lines: zwykle 1¾″ i 2½″), linie zasilające (Supply Lines / LDH: 4″-5″) oraz węże szybkiego natarcia (Booster Lines: ¾″-1″).",
     photoId: "fire_hose",
     basicInfo: [
-      "Zrozumienie rozmiarów węży amerykańskich (1 cal = 2,54 cm) jest kluczowe przy obsłudze wozów typu Engine. Najpopularniejszą linią do pożarów mieszkań i samochodów jest 1¾″ (około 44 mm) — wystarczająco lekka do manewrowania w dwie osoby i dająca wydajność rzędu ~125–185 GPM.",
-      "Przy większych pożarach komercyjnych, magazynów lub budynków wielopiętrowych stosuje się ciężką linię natarcia 2½″ (około 64 mm), która wymaga większej siły i stabilnego zaparcia załogi (często 2–3 strażaków), ale dostarcza znacznie więcej wody (250–325+ GPM).",
-      "Do zasilania pompy z hydrantu służą węże o dużej średnicy — LDH (Large Diameter Hose), w miastach Kalifornii najczęściej 4″ lub 5″ (około 100–127 mm). Do małych pożarów traw czy koszy na śmieci przydaje się sztywny wąż zwijany (Booster Line / Trash Line)."
+      "Zrozumienie rozmiarów węży amerykańskich (1 cal = 2,54 cm) jest kluczowe przy obsłudze wozów typu Engine. Najpopularniejszą linią do pożarów mieszkań i samochodów jest 1¾″ (około 44 mm) - wystarczająco lekka do manewrowania w dwie osoby i dająca wydajność rzędu ~125-185 GPM.",
+      "Przy większych pożarach komercyjnych, magazynów lub budynków wielopiętrowych stosuje się ciężką linię natarcia 2½″ (około 64 mm), która wymaga większej siły i stabilnego zaparcia załogi (często 2-3 strażaków), ale dostarcza znacznie więcej wody (250-325+ GPM).",
+      "Do zasilania pompy z hydrantu służą węże o dużej średnicy - LDH (Large Diameter Hose), w miastach Kalifornii najczęściej 4″ lub 5″ (około 100-127 mm). Do małych pożarów traw czy koszy na śmieci przydaje się sztywny wąż zwijany (Booster Line / Trash Line)."
     ],
     purpose:
       "Rozróżnianie przeznaczenia węży pożarniczych w standardzie USA oraz bezpieczne ich rozwijanie, użytkowanie i zabezpieczanie.",
@@ -1330,7 +1330,7 @@ export const CAT02_ARTICLES = [
       nodes: [
         { id: "n1", type: "start", label: "Rozpoznanie rodzaju i skali pożaru", detail: "Oceń ilość paliwa, zasięg i potrzebną wodę (GPM)." },
         { id: "n2", type: "decision", label: "Czy to drobny pożar zewnętrzny (śmieci/krzewy)?", yesTo: "n3", noTo: "n4" },
-        { id: "n3", type: "process", label: "Booster Line (¾″–1″) lub Bumper Line", detail: "Szybkie rozwinięcie i łatwe zwinięcie." },
+        { id: "n3", type: "process", label: "Booster Line (¾″-1″) lub Bumper Line", detail: "Szybkie rozwinięcie i łatwe zwinięcie." },
         { id: "n4", type: "decision", label: "Czy pożar jest duży, komercyjny lub w pełni rozwinięty?", yesTo: "n5", noTo: "n6" },
         { id: "n5", type: "process", label: "Linia 2½″ (ew. Master Stream) + zasilanie LDH 4″/5″", detail: "Wysoki przepływ wody, potrzeba większej obsady." },
         { id: "n6", type: "end", label: "Standardowa linia natarcia 1¾″ (+ LDH z hydrantu)", detail: "Optymalna mobilność w budynkach mieszkalnych." }
@@ -1351,17 +1351,17 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Zwróć uwagę na łączniki (Couplings)",
-        desc: "W USA tradycyjne węże mają łączniki gwintowane (NH/NST — męski i żeński), a duże węże LDH bardzo często szybkozłącza symetryczne Storz (ćwierć obrotu)."
+        desc: "W USA tradycyjne węże mają łączniki gwintowane (NH/NST - męski i żeński), a duże węże LDH bardzo często szybkozłącza symetryczne Storz (ćwierć obrotu)."
       }
     ],
     table: {
       caption: "Główne typy węży pożarniczych w USA",
       headers: ["Typ / Rozmiar (USA)", "Przybliżona średnica", "Zastosowanie", "Typowy przepływ"],
       rows: [
-        ["Booster Line (¾″–1″)", "19–25 mm", "Szybkie natarcie (trawa, kosze, małe ogniska)", "15–30 GPM"],
-        ["Attack Line 1¾″", "44 mm", "Standardowe natarcie: domy, mieszkania, auta", "~125–185 GPM"],
-        ["Attack Line 2½″", "64 mm", "Duże pożary komercyjne, magazyny, ciężkie natarcie", "~250–325 GPM"],
-        ["LDH Supply Line (4″–5″)", "100–127 mm", "Zasilanie pompy z hydrantu (Supply)", "1000+ GPM"]
+        ["Booster Line (¾″-1″)", "19-25 mm", "Szybkie natarcie (trawa, kosze, małe ogniska)", "15-30 GPM"],
+        ["Attack Line 1¾″", "44 mm", "Standardowe natarcie: domy, mieszkania, auta", "~125-185 GPM"],
+        ["Attack Line 2½″", "64 mm", "Duże pożary komercyjne, magazyny, ciężkie natarcie", "~250-325 GPM"],
+        ["LDH Supply Line (4″-5″)", "100-127 mm", "Zasilanie pompy z hydrantu (Supply)", "1000+ GPM"]
       ]
     },
     safety: {
@@ -1374,7 +1374,7 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Wybór linii 2½″ zamiast 1¾″ przy pożarze hali",
-      dispatch: "Engine 18, Truck 18 — large commercial fire, warehouse on El Rancho Blvd.",
+      dispatch: "Engine 18, Truck 18 - large commercial fire, warehouse on El Rancho Blvd.",
       radio: [
         "Engine 18: \"Pulling the 2-and-a-half inch blitz line for high-heat knock down, Truck 18 watch traffic around the 5-inch supply.\""
       ],
@@ -1406,8 +1406,8 @@ export const CAT02_ARTICLES = [
       "Prądownica kształtuje strumień wody, reguluje przepływ (GPM) i tworzy ciśnienie pracy. W USA dominują dwa główne rodzaje ręcznych prądownic: gładkolufowe (Smooth Bore) oraz mgłowe/uniwersalne (Combination / Fog Nozzle), a do największych pożarów działka (Master Stream).",
     photoId: "fire_nozzle",
     basicInfo: [
-      "Prądownica (Nozzle) jest końcowym narzędziem na linii natarcia — decyduje o zasięgu, kształcie strumienia i wielkości kropli wody. Prawidłowe ciśnienie i dobór ustawienia bezpośrednio wpływają na skuteczność gaszenia oraz siłę odrzutu (Nozzle Reaction), którą muszą utrzymać strażacy.",
-      "Prądownica gładkolufowa (Smooth Bore) podaje ciężki, zwarty strumień (Solid Stream) o dużym zasięgu, głębokiej penetracji i mniejszej ilości pary wodnej — idealny do wysokiego żaru i dużych odległości.",
+      "Prądownica (Nozzle) jest końcowym narzędziem na linii natarcia - decyduje o zasięgu, kształcie strumienia i wielkości kropli wody. Prawidłowe ciśnienie i dobór ustawienia bezpośrednio wpływają na skuteczność gaszenia oraz siłę odrzutu (Nozzle Reaction), którą muszą utrzymać strażacy.",
+      "Prądownica gładkolufowa (Smooth Bore) podaje ciężki, zwarty strumień (Solid Stream) o dużym zasięgu, głębokiej penetracji i mniejszej ilości pary wodnej - idealny do wysokiego żaru i dużych odległości.",
       "Prądownica mgłowa/uniwersalna (Combination / Fog Nozzle) pozwala płynnie zmieniać strumień od zwartego prostego (Straight Stream) po szeroki stożek mgłowy (Narrow / Wide Fog). Wymaga wyższego ciśnienia na dyszy (zwykle ok. 100 PSI lub 75 PSI w modelach niskociśnieniowych) i dobrze sprawdza się przy chłodzeniu gazów, ochronie Exposure czy gaszeniu aut."
     ],
     purpose:
@@ -1429,7 +1429,7 @@ export const CAT02_ARTICLES = [
         { id: "n2", type: "decision", label: "Czy potrzebujesz dalekiego zasięgu i przebicia się do ogniska?", yesTo: "n3", noTo: "n4" },
         { id: "n3", type: "process", label: "Strumień zwarty (Smooth Bore lub Straight Stream)", detail: "Mniej pary wodnej, większy zasięg rzutu." },
         { id: "n4", type: "decision", label: "Czy chłodzisz warstwę dymu lub osłaniasz sąsiednią ścianę?", yesTo: "n5", noTo: "n6" },
-        { id: "n5", type: "process", label: "Strumień stożkowy / mgłowy (Narrow / Wide Fog)", detail: "Krótkie impulsy — nie zalewaj pokoju parą!" },
+        { id: "n5", type: "process", label: "Strumień stożkowy / mgłowy (Narrow / Wide Fog)", detail: "Krótkie impulsy - nie zalewaj pokoju parą!" },
         { id: "n6", type: "end", label: "Zamknij płynnie po zadaniu (ochrona przed Water Hammer)", detail: "Kontroluj efekt i widoczność." }
       ]
     },
@@ -1444,7 +1444,7 @@ export const CAT02_ARTICLES = [
       },
       {
         title: "Uważaj z mgłą wodną wewnątrz budynku",
-        desc: "Szeroki strumień mgłowy (Wide Fog) w nagrzanym pomieszczeniu błyskawicznie produkuje gigantyczną ilość pary wodnej i popycha dym przed siebie — używaj go świadomie, nigdy „na ślepo” podczas natarcia."
+        desc: "Szeroki strumień mgłowy (Wide Fog) w nagrzanym pomieszczeniu błyskawicznie produkuje gigantyczną ilość pary wodnej i popycha dym przed siebie - używaj go świadomie, nigdy „na ślepo” podczas natarcia."
       },
       {
         title: "Komunikuj się z operatorem pompy",
@@ -1456,8 +1456,8 @@ export const CAT02_ARTICLES = [
       headers: ["Rodzaj prądownicy", "Kształt strumienia", "Typowe ciśnienie pracy (dysza)", "Zalety / Kiedy używać"],
       rows: [
         ["Smooth Bore (gładkolufowa)", "Wyłącznie zwarty (Solid Stream)", "Zwykle ~50 PSI (ręczna)", "Daleki zasięg, duża penetracja, mniej pary, mniejszy odrzut przy tym samym GPM"],
-        ["Combination / Fog (uniwersalna)", "Od zwartego po szeroką mgłę", "Zwykle ~75–100 PSI", "Wszechstronna: ochrona Exposure, impulsowe chłodzenie dymu, pożary aut"],
-        ["Master Stream / Monitor (działko)", "Potężny strumień zwarty lub mgłowy", "80 PSI (smooth) / 100 PSI (fog)", "Bardzo duże pożary defensywne (500–1000+ GPM); nigdy na niepewnego człowieka"]
+        ["Combination / Fog (uniwersalna)", "Od zwartego po szeroką mgłę", "Zwykle ~75-100 PSI", "Wszechstronna: ochrona Exposure, impulsowe chłodzenie dymu, pożary aut"],
+        ["Master Stream / Monitor (działko)", "Potężny strumień zwarty lub mgłowy", "80 PSI (smooth) / 100 PSI (fog)", "Bardzo duże pożary defensywne (500-1000+ GPM); nigdy na niepewnego człowieka"]
       ]
     },
     safety: {
@@ -1465,12 +1465,12 @@ export const CAT02_ARTICLES = [
       title: "Wide Fog wewnątrz i siła działka",
       items: [
         "W ciasnych korytarzach szeroka mgła potrafi natychmiast zakłócić warstwę termiczną (Thermal Layering) i poparzyć parą załogę.",
-        "Nie kieruj działka wodnego (Master Stream) prosto w strefę, w której przebywają inni strażacy lub poszkodowani — siła wody może zranić lub zawalić osłabioną ścianę."
+        "Nie kieruj działka wodnego (Master Stream) prosto w strefę, w której przebywają inni strażacy lub poszkodowani - siła wody może zranić lub zawalić osłabioną ścianę."
       ]
     },
     rpExample: {
       title: "Przełączenie ze strumienia zwartego na ochronę sąsiedniej ściany",
-      dispatch: "Engine 18 — vehicle fire next to wooden carport, Rancho.",
+      dispatch: "Engine 18 - vehicle fire next to wooden carport, Rancho.",
       narrative: [
         "Prądownik podaje najpierw zwarty strumień w komorę silnika i podwozie auta, żeby szybko zbić temperaturę.",
         "Gdy zaczyna podnosić się żar przy drewnianych słupach wiaty, otwiera kąt strumienia na wąską mgłę (Narrow Fog), schładzając całą powierzchnię drewna i zapobiegając przeniesieniu ognia."
@@ -1495,12 +1495,12 @@ export const CAT02_ARTICLES = [
     standardType: "real",
     tags: ["zaopatrzenie wodne", "water supply", "Forward Lay", "Reverse Lay", "Relay Pumping", "Water Shuttle", "Tanker", "GPM"],
     summary:
-      "Zbiornik własny wozu gaśniczego (zwykle 500–750 galonów w mieście) wystarcza tylko na kilka minut intensywnego gaszenia. Ciągłość wody zapewnia sieć hydrantów (Forward/Reverse Lay), przepompowywanie (Relay Pumping) lub wahadłowy dowóz cysternami (Water Shuttle).",
+      "Zbiornik własny wozu gaśniczego (zwykle 500-750 galonów w mieście) wystarcza tylko na kilka minut intensywnego gaszenia. Ciągłość wody zapewnia sieć hydrantów (Forward/Reverse Lay), przepompowywanie (Relay Pumping) lub wahadłowy dowóz cysternami (Water Shuttle).",
     photoId: "water_supply_pump",
     basicInfo: [
-      "Każda linia gaśnicza 1¾″ zużywa około 150 GPM wody na minutę. Typowy miejski Engine przewozi 500–750 galonów (ok. 1900–2800 litrów) — oznacza to, że bez podpięcia do hydrantu lub innego źródła zbiornik opróżni się w ciągu zaledwie 3–5 minut!",
+      "Każda linia gaśnicza 1¾″ zużywa około 150 GPM wody na minutę. Typowy miejski Engine przewozi 500-750 galonów (ok. 1900-2800 litrów) - oznacza to, że bez podpięcia do hydrantu lub innego źródła zbiornik opróżni się w ciągu zaledwie 3-5 minut!",
       "W USA podstawowym schematem na terenie miejskim jest Forward Lay (rozwinięcie węża zasilającego od hydrantu w kierunku pożaru przez pierwszy wóz) albo Reverse Lay (rozwinięcie od miejsca pożaru z powrotem do hydrantu, np. gdy pożar jest w wąskiej uliczce).",
-      "Poza miastem — np. w Blaine County, Grapeseed lub na zboczach Mount Chiliad — gdzie nie ma hydrantów, straż pożarna organizuje Relay Pumping (szeregowe przepompowywanie wody przez kilka Engine) albo Water Shuttle (wahadłowy dowóz wody przez cysterny / Water Tenders do rozkładanych basenów przenośnych Portable Drop Tanks)."
+      "Poza miastem - np. w Blaine County, Grapeseed lub na zboczach Mount Chiliad - gdzie nie ma hydrantów, straż pożarna organizuje Relay Pumping (szeregowe przepompowywanie wody przez kilka Engine) albo Water Shuttle (wahadłowy dowóz wody przez cysterny / Water Tenders do rozkładanych basenów przenośnych Portable Drop Tanks)."
     ],
     purpose:
       "Zapewnienie nieprzerwanej dostawy wody dla załóg pracujących w strefie ognia oraz uniknięcie sytuacji „pustej linii” podczas ataku wewnętrznego.",
@@ -1510,7 +1510,7 @@ export const CAT02_ARTICLES = [
       "Gdy jedna linia zasilająca nie pokrywa zapotrzebowania wszystkich działających wozów."
     ],
     equipment: [
-      { name: "Zbiornik pokładowy Engine (Booster Tank)", note: "Zwykle 500–750 galonów — tylko na start akcji!" },
+      { name: "Zbiornik pokładowy Engine (Booster Tank)", note: "Zwykle 500-750 galonów - tylko na start akcji!" },
       { name: "Wąż LDH (4″/5″) i hydrant", linkId: "cat02-hydranty", note: "Stałe zasilanie miejskie" },
       { name: "Water Tender (cysterna) / Portable Tank", note: "Dowóz wody w rejonach bez hydrantów" }
     ],
@@ -1520,7 +1520,7 @@ export const CAT02_ARTICLES = [
         { id: "n1", type: "start", label: "Dojazd pierwszego Engine na pożar", detail: "Start z wody ze zbiornika wozu (Tank Water)." },
         { id: "n2", type: "decision", label: "Czy w pobliżu jest sprawny hydrant miejski?", yesTo: "n3", noTo: "n4" },
         { id: "n3", type: "process", label: "Forward Lay lub Reverse Lay do hydrantu", detail: "Drugi wóz (lub strażak) otwiera hydrant i dopina LDH." },
-        { id: "n4", type: "warning", label: "Rejon bez hydrantów — zgłoś potrzebę Water Supply!", detail: "Nie trać wody na puste lanie." },
+        { id: "n4", type: "warning", label: "Rejon bez hydrantów - zgłoś potrzebę Water Supply!", detail: "Nie trać wody na puste lanie." },
         { id: "n5", type: "process", label: "Relay Pumping (długi odcinek) lub Water Shuttle (cysterny + basen)", detail: "Ciągły dopływ z odległego źródła / jeziora." },
         { id: "n6", type: "end", label: "Stałe zasilanie (Sustained Water Supply)", detail: "Bezpieczna kontynuacja natarcia." }
       ]
@@ -1547,7 +1547,7 @@ export const CAT02_ARTICLES = [
       caption: "Główne metody zaopatrzenia wodnego w amerykańskiej straży pożarnej",
       headers: ["Metoda", "Na czym polega", "Gdzie stosujemy"],
       rows: [
-        ["Tank Water (zbiornik wozu)", "Start z własnej wody (500–750 gal.)", "Pierwsze 2–4 minuty / pożary aut i koszy"],
+        ["Tank Water (zbiornik wozu)", "Start z własnej wody (500-750 gal.)", "Pierwsze 2-4 minuty / pożary aut i koszy"],
         ["Forward Lay", "Wąż LDH ciągnięty od hydrantu w stronę pożaru", "Standard miejski (Engine staje przy pożarze)"],
         ["Reverse Lay", "Wąż ciągnięty od pożaru do hydrantu", "Gdy pierwszy wóz musi od razu podać wodę w ciasnym miejscu"],
         ["Relay Pumping", "Kilka wozów ustawionych szeregowo pompuje wodę", "Długie odległości między hydrantem a pożarem"],
@@ -1564,7 +1564,7 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Przełączenie na Water Shuttle w Blaine County",
-      dispatch: "Engine 18, Water Tender 18 — fully involved barn fire, Route 68.",
+      dispatch: "Engine 18, Water Tender 18 - fully involved barn fire, Route 68.",
       radio: [
         "Engine 18 (Engineer): \"Command, Tank at half, no hydrants on this stretch. Requesting second Water Tender to establish shuttle with drop tank.\""
       ],
@@ -1572,7 +1572,7 @@ export const CAT02_ARTICLES = [
         "Na wiejskiej drodze nie ma hydrantów, więc pierwszy Engine podaje oszczędny atak ze zbiornika, a załoga ostrzega dowódcę, gdy poziom spada do 50%.",
         "Water Tender zrzuca wodę do przenośnego basenu (Drop Tank) i wraca do najbliższego hydrantu w miasteczku po kolejną porcję."
       ],
-      rpNote: "Ograniczanie ilości wody poza miastem to świetny element realizmu w San Andreas — w końcu nie każdy skrawek mapy Blaine County ma sieć hydrantów!"
+      rpNote: "Ograniczanie ilości wody poza miastem to świetny element realizmu w San Andreas - w końcu nie każdy skrawek mapy Blaine County ma sieć hydrantów!"
     },
     commonMistakes: [
       "Lanie wody przez 30 minut z jednego wozu bez żadnego hydrantu ani cysterny (nierealistyczna „nieskończona woda”).",
@@ -1661,7 +1661,7 @@ export const CAT02_ARTICLES = [
     },
     safety: {
       level: "warning",
-      title: "Spójna strategia dla wszystkich — zakaz mieszania trybów bez kontroli",
+      title: "Spójna strategia dla wszystkich - zakaz mieszania trybów bez kontroli",
       items: [
         "W jednym momencie w tej samej strefie pożaru nie powinny trwać nieskoordynowane działania ofensywne (ludzie w środku) i defensywne (silne strumienie wody z zewnątrz wypychające parę i ogień na zespół w środku!).",
         "Każda zmiana strategii (np. z Offensive na Defensive) musi zostać głośno ogłoszona przez IC i potwierdzona przez wszystkie załogi."
@@ -1669,9 +1669,9 @@ export const CAT02_ARTICLES = [
     },
     rpExample: {
       title: "Modelowe przejęcie i poprowadzenie pożaru domu w Mirror Park",
-      dispatch: "Engine 18, Truck 18, Rescue 18 — structure fire, possible trapped occupant, Mirror Park Blvd.",
+      dispatch: "Engine 18, Truck 18, Rescue 18 - structure fire, possible trapped occupant, Mirror Park Blvd.",
       radio: [
-        "Engine 18: \"Engine 18 on scene, single-story Type V residence, heavy black smoke from side Alpha. Assuming Mirror Park Command. Offensive strategy — deploying 1¾ line for fire attack and primary search.\"",
+        "Engine 18: \"Engine 18 on scene, single-story Type V residence, heavy black smoke from side Alpha. Assuming Mirror Park Command. Offensive strategy - deploying 1¾ line for fire attack and primary search.\"",
         "Truck 18: \"Truck 18 on scene, taking ventilation and primary search support, side Alpha.\""
       ],
       narrative: [

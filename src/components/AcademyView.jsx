@@ -126,7 +126,7 @@ export default function AcademyView({ isDark, initialTab = "probie" }) {
             }`}>
               <div>
                 <h3 className="text-lg font-black">
-                  Wynik egzaminu: {score} / {EXAM_QUESTIONS.length} ({passPct}%) — {passPct >= 80 ? "ZALICZONY" : "DO POPRAWY (wymagane 80%)"}
+                  Wynik egzaminu: {score} / {EXAM_QUESTIONS.length} ({passPct}%) - {passPct >= 80 ? "ZALICZONY" : "DO POPRAWY (wymagane 80%)"}
                 </h3>
                 <p className="text-xs opacity-80">Sprawdź wyjaśnienia pod pytaniami poniżej.</p>
               </div>

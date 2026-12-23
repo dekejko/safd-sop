@@ -1,7 +1,7 @@
 /**
  * Kategoria 01: Informacje podstawowe
- * SAFD Station 18 (Beavers) — Standard Operating Procedures (SOP)
- * 15 artykułów (1.1–1.15) zgodnych z articleSchema.js.
+ * SAFD Station 18 (Beavers) - Standard Operating Procedures (SOP)
+ * 15 artykułów (1.1-1.15) zgodnych z articleSchema.js.
  */
 
 export const CAT01_ARTICLES = [
@@ -18,7 +18,7 @@ export const CAT01_ARTICLES = [
       "San Andreas Fire Department (SAFD) to fikcyjna stanowa służba ratowniczo-gaśnicza i medyczna działająca na serwerze FiveM RolePlay, wzorowana na amerykańskich departamentach straży pożarnej (przede wszystkim z Kalifornii, takich jak LAFD, LACoFD i CAL FIRE).",
     photoId: "hero_firefighters",
     basicInfo: [
-      "San Andreas Fire Department (SAFD) to profesjonalna, umundurowana formacja odpowiadająca za ochronę życia, zdrowia, mienia oraz środowiska na terenie całego stanu San Andreas — od gęstej zabudowy Los Santos po obszary wiejskie Blaine County, Paleto Bay i tereny leśne.",
+      "San Andreas Fire Department (SAFD) to profesjonalna, umundurowana formacja odpowiadająca za ochronę życia, zdrowia, mienia oraz środowiska na terenie całego stanu San Andreas - od gęstej zabudowy Los Santos po obszary wiejskie Blaine County, Paleto Bay i tereny leśne.",
       "W odróżnieniu od polskiego modelu (PSP/OSP i oddzielnego PRM), w USA większość miejskich i hrabiowskich departamentów straży pożarnej działa w modelu all-hazards (wszystkie zagrożenia). Oznacza to, że SAFD realizuje jednocześnie działania gaśnicze, ratownictwo techniczne, ratownictwo medyczne (EMS), reagowanie na materiały niebezpieczne (HazMat) oraz walkę z pożarami lasów (Wildland).",
       "Portal szkoleniowy jest przypisany do jednostki bazowej SAFD Station 18 (Beavers). Wszystkie procedury w tej dokumentacji wyraźnie oddzielają realne amerykańskie standardy (NFPA, FEMA/NIMS, OSHA, USFA, AHA) od uproszczeń przyjętych na potrzeby płynnej rozgrywki FiveM RolePlay."
     ],
@@ -68,15 +68,15 @@ export const CAT01_ARTICLES = [
     ],
     safety: {
       level: "info",
-      title: "Zasada nadrzędna — Realizm i granice RP",
+      title: "Zasada nadrzędna - Realizm i granice RP",
       items: [
         "SAFD jest fikcyjną jednostką FiveM RP. Nie przedstawiaj zasad serwerowych jako obowiązującego prawa w USA ani w Polsce.",
-        "Bezpieczeństwo ratowników (Life Safety) stoi zawsze przed ratowaniem mienia — w RP również unikamy nierealistycznego „heroizmu”."
+        "Bezpieczeństwo ratowników (Life Safety) stoi zawsze przed ratowaniem mienia - w RP również unikamy nierealistycznego „heroizmu”."
       ]
     },
     rpExample: {
       title: "Wyjaśnienie roli SAFD na miejscu kolizji w Los Santos",
-      dispatch: "Engine 18, Rescue 18 — respond to a two-vehicle collision with possible injuries, Vespucci Blvd & Palomino Ave.",
+      dispatch: "Engine 18, Rescue 18 - respond to a two-vehicle collision with possible injuries, Vespucci Blvd & Palomino Ave.",
       radio: [
         "Engine 18: \"Dispatch, Engine 18 en route, crew of four.\"",
         "Engine 18: \"Engine 18 on scene, two vehicles moderate damage, blocking lane two. Assuming Vespucci Command.\""
@@ -111,7 +111,7 @@ export const CAT01_ARTICLES = [
     photoId: "fire_station",
     basicInfo: [
       "W świecie gry San Andreas Fire Department powstał z połączenia lokalnych miejskich kompanii gaśniczych Los Santos oraz hrabiowskich placówek obsługujących Blaine County i tereny górskie wokół Mount Chiliad. Celem integracji było ujednolicenie łączności, szkoleń i procedur dowodzenia.",
-      "Charakterystyka operacyjna SAFD jest silnie wzorowana na realiach południowej Kalifornii (LAFD, LACoFD i CAL FIRE). Departament mierzy się jednocześnie z pożarami budynków wielorodzinnych i magazynów, wypadkami na wielopasmowych autostradach (Freeways), ratownictwem wodnym i górskim oraz sezonowymi pożarami zarośli na styku lasów i zabudowy (WUI — Wildland-Urban Interface).",
+      "Charakterystyka operacyjna SAFD jest silnie wzorowana na realiach południowej Kalifornii (LAFD, LACoFD i CAL FIRE). Departament mierzy się jednocześnie z pożarami budynków wielorodzinnych i magazynów, wypadkami na wielopasmowych autostradach (Freeways), ratownictwem wodnym i górskim oraz sezonowymi pożarami zarośli na styku lasów i zabudowy (WUI - Wildland-Urban Interface).",
       "W ramach struktury SAFD Station 18 (Beavers) pełni rolę wszechstronnej stacji liniowej utrzymującej stałą gotowość bojową. Jej znak rozpoznawczy symbolizuje wytrwałość, pracę zespołową oraz praktyczne podejście do trudnych zadań ratowniczych."
     ],
     purpose:
@@ -153,7 +153,7 @@ export const CAT01_ARTICLES = [
       },
       {
         title: "Buduj wiarygodną historię jednostki",
-        desc: "Nie wymyślaj w trakcie akcji nieistniejących skandali czy fikcyjnych uprawnień federalnych — opieraj się na oficjalnej charakterystyce SAFD."
+        desc: "Nie wymyślaj w trakcie akcji nieistniejących skandali czy fikcyjnych uprawnień federalnych - opieraj się na oficjalnej charakterystyce SAFD."
       }
     ],
     safety: {
@@ -166,10 +166,10 @@ export const CAT01_ARTICLES = [
     },
     rpExample: {
       title: "Rozmowa w remizie przed pierwszym dyżurem rekruta",
-      dispatch: "Brak aktywnego wezwania — czas szkolenia porannego w Station 18.",
+      dispatch: "Brak aktywnego wezwania - czas szkolenia porannego w Station 18.",
       narrative: [
         "Kapitan oprowadza nowego Probationary Firefighter po garażu (Apparatus Bay) i wskazuje tablicę pamiątkową Station 18 Beavers.",
-        "Wyjaśnia, dlaczego na ścianie wisi mapa zarówno Los Santos, jak i okolic Paleto Bay oraz masywu Mount Chiliad — załoga musi być gotowa zmienić taktykę z pożaru mieszkania na ochronę domów przy suchym wietrze z gór.",
+        "Wyjaśnia, dlaczego na ścianie wisi mapa zarówno Los Santos, jak i okolic Paleto Bay oraz masywu Mount Chiliad - załoga musi być gotowa zmienić taktykę z pożaru mieszkania na ochronę domów przy suchym wietrze z gór.",
         "Podkreśla, że tradycja stacji to przede wszystkim solidna robota, a nie efekciarstwo."
       ],
       rpNote: "Elementy lore (maskotka Beavers, historia stacji) świetnie budują klimat w remizie, ale podczas akcji priorytetem pozostają zwięzłe, profesjonalne procedury."
@@ -262,16 +262,16 @@ export const CAT01_ARTICLES = [
       level: "warning",
       title: "Zasada działania w granicach wyszkolenia",
       items: [
-        "W przypadku zdarzeń z bronią lub przemocą nie wjeżdżaj na nieoznakowane lub niezabezpieczone miejsce — czekaj w strefie bezpiecznej (Staging) na sygnał od policji.",
+        "W przypadku zdarzeń z bronią lub przemocą nie wjeżdżaj na nieoznakowane lub niezabezpieczone miejsce - czekaj w strefie bezpiecznej (Staging) na sygnał od policji.",
         "Nie podejmuj zadań HazMat Technician ani ratownictwa wysokościowego bez wymaganego przeszkolenia i sprzętu (NFPA 1500 / 1670/2500)."
       ]
     },
     rpExample: {
       title: "Pożar samochodu z podejrzeniem podpalenia",
-      dispatch: "Engine 18 — vehicle fire behind the strip mall, Strawberry Ave. Unknown cause.",
+      dispatch: "Engine 18 - vehicle fire behind the strip mall, Strawberry Ave. Unknown cause.",
       radio: [
         "Engine 18: \"Engine 18 on scene, single sedan fully involved, no exposures threatened. Pulling bumper line.\"",
-        "Engine 18: \"Fire knocked down. Requesting LSPD for suspicious circumstances — possible accelerant odor.\""
+        "Engine 18: \"Fire knocked down. Requesting LSPD for suspicious circumstances - possible accelerant odor.\""
       ],
       narrative: [
         "Załoga Engine 18 gasi pojazd i sprawdza, czy w środku lub w pobliżu nie ma osób poszkodowanych.",
@@ -299,10 +299,10 @@ export const CAT01_ARTICLES = [
     standardType: "rp",
     tags: ["misja", "wartości", "motto", "odwaga", "etyka", "Station 18", "Beavers"],
     summary:
-      "Misją SAFD Station 18 jest szybka, profesjonalna i bezpieczna ochrona życia, mienia oraz środowiska. Wartości jednostki opierają się na haśle: Odwaga, Służba, Ochrona — Gotowi do działania.",
+      "Misją SAFD Station 18 jest szybka, profesjonalna i bezpieczna ochrona życia, mienia oraz środowiska. Wartości jednostki opierają się na haśle: Odwaga, Służba, Ochrona - Gotowi do działania.",
     photoId: "honor_guard_ceremony",
     basicInfo: [
-      "Motto SAFD Station 18 brzmi: „Courage, Duty, Protection — Ready to Respond” (Odwaga, Służba, Ochrona — Gotowi do działania). Nie jest to jedynie slogan na naszywce, lecz praktyczny drogowskaz przy podejmowaniu decyzji zarówno w remizie, jak i podczas wymagających akcji.",
+      "Motto SAFD Station 18 brzmi: „Courage, Duty, Protection - Ready to Respond” (Odwaga, Służba, Ochrona - Gotowi do działania). Nie jest to jedynie slogan na naszywce, lecz praktyczny drogowskaz przy podejmowaniu decyzji zarówno w remizie, jak i podczas wymagających akcji.",
       "Priorytety taktyczne departamentu układają się w stałą kolejność, znaną w USA jako RECEO-VS / Life Safety First: 1. Ochrona życia (poszkodowanych i ratowników), 2. Stabilizacja zdarzenia, 3. Ochrona mienia i środowiska.",
       "W środowisku FiveM RP wartości jednostki przekładają się również na kulturę fair play: szacunek do innych graczy, budowanie realistycznej narracji ratowniczej oraz unikanie toksycznej rywalizacji."
     ],
@@ -332,15 +332,15 @@ export const CAT01_ARTICLES = [
     },
     steps: [
       {
-        title: "Odwaga (Courage) — rozsądna, nie brawurowa",
+        title: "Odwaga (Courage) - rozsądna, nie brawurowa",
         desc: "Odwaga w straży pożarnej oznacza opanowanie strachu i wykonywanie trudnych zadań z wykorzystaniem procedur i sprzętu, a nie bezmyślne łamanie zasad bezpieczeństwa."
       },
       {
-        title: "Służba (Duty) — gotowość każdego dnia",
+        title: "Służba (Duty) - gotowość każdego dnia",
         desc: "Punktualność, rzetelna kontrola sprzętu, chęć nauki i wspieranie partnera na zmianie to fundament prawdziwej służby."
       },
       {
-        title: "Ochrona (Protection) — życie zawsze na pierwszym miejscu",
+        title: "Ochrona (Protection) - życie zawsze na pierwszym miejscu",
         desc: "Chronimy obywateli, ich mienie i środowisko, ale pamiętamy, że nie możemy nikomu pomóc, jeśli sami staniemy się kolejną ofiarą."
       },
       {
@@ -353,12 +353,12 @@ export const CAT01_ARTICLES = [
       title: "Odwaga nie oznacza nieśmiertelności",
       items: [
         "W amerykańskiej straży obowiązuje zasada zarządzania ryzykiem: „Risk a lot to save a lot; risk a little to save a little; risk nothing to save what is already lost”.",
-        "Wycofanie się z niestabilnego, pustego budynku to nie tchórzostwo — to przejaw profesjonalizmu i troski o załogę."
+        "Wycofanie się z niestabilnego, pustego budynku to nie tchórzostwo - to przejaw profesjonalizmu i troski o załogę."
       ]
     },
     rpExample: {
       title: "Decyzja o rezygnacji z wejścia do pustego magazynu",
-      dispatch: "Engine 18, Truck 18 — confirmed structure fire, abandoned warehouse, Cypress Flats.",
+      dispatch: "Engine 18, Truck 18 - confirmed structure fire, abandoned warehouse, Cypress Flats.",
       radio: [
         "Engine 18 (IC): \"All units, defensive operations only. Warehouse is confirmed vacant with roof sagging. Establishing collapse zone.\""
       ],
@@ -371,7 +371,7 @@ export const CAT01_ARTICLES = [
     },
     commonMistakes: [
       "Mylenie odwagi z brawurą i samotnym wbieganiem w ogień bez sprzętu oraz asekuracji.",
-      "Lekceważenie drobnych zgłoszeń (np. zablokowane drzwi, fałszywy alarm) — każdy obywatel zasługuje na szacunek.",
+      "Lekceważenie drobnych zgłoszeń (np. zablokowane drzwi, fałszywy alarm) - każdy obywatel zasługuje na szacunek.",
       "Budowanie ego zamiast pracy zespołowej.",
       "Zapominanie o zasadzie: najpierw bezpieczeństwo, potem szybkość."
     ],
@@ -415,7 +415,7 @@ export const CAT01_ARTICLES = [
         { id: "n2", type: "process", label: "Sprawdzenie sprzętu i wozu", detail: "Gotowość bojowa przed pierwszym alarmem." },
         { id: "n3", type: "decision", label: "Czy na akcji zachowana jest zasada zespołu (min. 2 osoby)?", yesTo: "n4", noTo: "n5" },
         { id: "n4", type: "process", label: "Realizacja zadania wg rozkazu dowódcy", detail: "Stała łączność i kontrola zużycia powietrza/sił." },
-        { id: "n5", type: "warning", label: "Zatrzymaj działanie — poczekaj na partnera / asekurację", detail: "Brak wyjątków, poza skrajnym ratowaniem życia wg oceny IC." },
+        { id: "n5", type: "warning", label: "Zatrzymaj działanie - poczekaj na partnera / asekurację", detail: "Brak wyjątków, poza skrajnym ratowaniem życia wg oceny IC." },
         { id: "n6", type: "end", label: "Regeneracja, odtworzenie gotowości i raport", detail: "Wóz gotowy do kolejnego wyjazdu." }
       ]
     },
@@ -446,12 +446,12 @@ export const CAT01_ARTICLES = [
       title: "Zakaz „freelancingu” i samotnych wejść",
       items: [
         "Samowolne działanie bez wiedzy dowódcy (freelancing) jest jedną z najczęstszych przyczyn wypadków śmiertelnych strażaków w raportach NIOSH.",
-        "Jeżeli utracisz kontakt z partnerem lub zgubisz drogę w dymie, nie działaj chaotycznie — zatrzymaj się i zgłoś problem na radiu zgodnie z procedurą MAYDAY."
+        "Jeżeli utracisz kontakt z partnerem lub zgubisz drogę w dymie, nie działaj chaotycznie - zatrzymaj się i zgłoś problem na radiu zgodnie z procedurą MAYDAY."
       ]
     },
     rpExample: {
       title: "Wstrzymanie samotnego wejścia do zadymionego budynku",
-      dispatch: "Engine 18 — residential structure fire, smoke visible from second floor, Forum Drive.",
+      dispatch: "Engine 18 - residential structure fire, smoke visible from second floor, Forum Drive.",
       radio: [
         "Engine 18: \"Engine 18 on scene, light smoke from alpha side. Waiting for Rescue 18 / Truck 18 to establish 2-in/2-out before interior entry unless confirmed rescue.\""
       ],
@@ -463,7 +463,7 @@ export const CAT01_ARTICLES = [
       rpNote: "Nawet na mniejszym serwerze, gdzie brakuje pełnych 4 osób na wozie, wyraźne trzymanie się zasady pary (min. 2 strażaków razem) i omówienie 2-In/2-Out nadaje akcji ogromny realizm."
     },
     commonMistakes: [
-      "Freelancing — bieganie w inne miejsce akcji bez meldunku do IC lub kapitana.",
+      "Freelancing - bieganie w inne miejsce akcji bez meldunku do IC lub kapitana.",
       "Wchodzenie do zadymionego budynku w pojedynkę bez asekuracji i łączności.",
       "Zostawianie pustego zbiornika wody lub rozładowanego sprzętu po zakończeniu akcji.",
       "Lekceważenie obowiązku zapięcia pasów w pojeździe lub braku pełnego PPE na miejscu akcji."
@@ -481,11 +481,11 @@ export const CAT01_ARTICLES = [
     standardType: "hybrid",
     tags: ["organizacja", "batalion", "biura", "dywizje", "Operations", "Training", "EMS", "Prevention"],
     summary:
-      "Amerykański departament straży pożarnej dzieli się na piony funkcjonalne (biura/dywizje) — od operacji liniowych, przez ratownictwo medyczne i szkolenia, po prewencję oraz logistykę.",
+      "Amerykański departament straży pożarnej dzieli się na piony funkcjonalne (biura/dywizje) - od operacji liniowych, przez ratownictwo medyczne i szkolenia, po prewencję oraz logistykę.",
     photoId: "command_post",
     basicInfo: [
       "Duży departament w USA, taki jak LAFD czy LACoFD, przypomina rozbudowaną instytucję podzieloną na wyraźne piony (Bureaus / Divisions). Dzięki temu załogi wyjazdowe mogą skupić się na akcjach ratowniczych, podczas gdy zaplecze dba o szkolenia, sprzęt, budynki i profilaktykę.",
-      "W uproszczonej wersji SAFD Station 18 wyróżniamy kluczowe obszary: Pion Operacyjny (Operations — stacje liniowe, pojazdy i zmiany bojowe), Pion Medyczny (EMS Division — nadzór nad standardem EMT/Paramedic), Pion Szkoleniowy (Training Bureau — Akademia SAFD), Pion Prewencji i Dochodzeń (Fire Prevention / Fire Marshal) oraz Logistykę (Support Services — serwis wozów i magazyn).",
+      "W uproszczonej wersji SAFD Station 18 wyróżniamy kluczowe obszary: Pion Operacyjny (Operations - stacje liniowe, pojazdy i zmiany bojowe), Pion Medyczny (EMS Division - nadzór nad standardem EMT/Paramedic), Pion Szkoleniowy (Training Bureau - Akademia SAFD), Pion Prewencji i Dochodzeń (Fire Prevention / Fire Marshal) oraz Logistykę (Support Services - serwis wozów i magazyn).",
       "W małej obsadzie serwerowej jeden oficer może łączyć kilka ról administracyjnych, ale podział obowiązków pozostaje przejrzysty i zrozumiały."
     ],
     purpose:
@@ -504,7 +504,7 @@ export const CAT01_ARTICLES = [
       title: "Podział funkcjonalny SAFD (uproszczony model USA)",
       nodes: [
         { id: "n1", type: "start", label: "Kierownictwo SAFD (Fire Chief / Deputy Chief)", detail: "Strategia, polityka departamentu, współpraca międzyagencyjna." },
-        { id: "n2", type: "process", label: "Operations Division", detail: "Stacje, bataliony, zmiany bojowe — w tym Station 18." },
+        { id: "n2", type: "process", label: "Operations Division", detail: "Stacje, bataliony, zmiany bojowe - w tym Station 18." },
         { id: "n3", type: "process", label: "EMS & Training Division", detail: "Akademia, egzaminy, nadzór nad kompetencjami medycznymi." },
         { id: "n4", type: "process", label: "Prevention & Support Services", detail: "Inspekcje ppoż., dochodzenia pożarowe, logistyka i serwis." },
         { id: "n5", type: "decision", label: "Czy sprawa wymaga decyzji operacyjnej na akcji?", yesTo: "n6", noTo: "n7" },
@@ -551,9 +551,9 @@ export const CAT01_ARTICLES = [
     },
     rpExample: {
       title: "Wykrycie usterki pompy podczas kontroli porannej",
-      dispatch: "Brak aktywnego wezwania — rutynowy przegląd w Station 18.",
+      dispatch: "Brak aktywnego wezwania - rutynowy przegląd w Station 18.",
       radio: [
-        "Engine 18 (Engineer): \"Dispatch, Engine 18 requesting temporary Out of Service for mechanical check — minor pump valve leak.\""
+        "Engine 18 (Engineer): \"Dispatch, Engine 18 requesting temporary Out of Service for mechanical check - minor pump valve leak.\""
       ],
       narrative: [
         "Podczas testu pompy kierowca-operator zauważa nieszczelność zaworu i natychmiast powiadamia Kapitana.",
@@ -579,11 +579,11 @@ export const CAT01_ARTICLES = [
     standardType: "hybrid",
     tags: ["Chain of Command", "łańcuch dowodzenia", "Unity of Command", "Span of Control", "ICS", "dowodzenie"],
     summary:
-      "Łańcuch dowodzenia (Chain of Command) określa jasną ścieżkę wydawania poleceń i raportowania — zarówno codziennie w remizie, jak i podczas akcji w ramach systemu ICS (Unity of Command i Span of Control).",
+      "Łańcuch dowodzenia (Chain of Command) określa jasną ścieżkę wydawania poleceń i raportowania - zarówno codziennie w remizie, jak i podczas akcji w ramach systemu ICS (Unity of Command i Span of Control).",
     photoId: "command_post",
     basicInfo: [
-      "W amerykańskiej straży pożarnej obowiązują dwie kluczowe zasady pochodzące z systemu NIMS/ICS (FEMA): Unity of Command (jedność dowodzenia — każdy strażak raportuje bezpośrednio tylko do jednego przełożonego) oraz Span of Control (rozpiętość kierowania — jeden dowódca powinien kierować optymalnie 3 do 7 osobami lub zespołami, idealnie 5).",
-      "Łańcuch dowodzenia w Station 18 idzie od strażaka/rekruta przez dowódcę zastępu (Company Officer — Lieutenant/Captain), Battalion Chief, aż po Assistant/Deputy Chief i Fire Chief. Na miejscu akcji obowiązuje jednak także zasada funkcji: pierwszy przybyły doświadczony strażak może pełnić rolę tymczasowego IC (Incident Commander) do czasu przekazania dowodzenia oficerowi.",
+      "W amerykańskiej straży pożarnej obowiązują dwie kluczowe zasady pochodzące z systemu NIMS/ICS (FEMA): Unity of Command (jedność dowodzenia - każdy strażak raportuje bezpośrednio tylko do jednego przełożonego) oraz Span of Control (rozpiętość kierowania - jeden dowódca powinien kierować optymalnie 3 do 7 osobami lub zespołami, idealnie 5).",
+      "Łańcuch dowodzenia w Station 18 idzie od strażaka/rekruta przez dowódcę zastępu (Company Officer - Lieutenant/Captain), Battalion Chief, aż po Assistant/Deputy Chief i Fire Chief. Na miejscu akcji obowiązuje jednak także zasada funkcji: pierwszy przybyły doświadczony strażak może pełnić rolę tymczasowego IC (Incident Commander) do czasu przekazania dowodzenia oficerowi.",
       "Zasada ta nie ma na celu tworzenia sztywnej biurokracji, lecz zapobieganie sprzecznym rozkazom w hałasie, stresie i ograniczonym czasie."
     ],
     purpose:
@@ -592,7 +592,7 @@ export const CAT01_ARTICLES = [
       "Przy przekazywaniu problemów, wniosków lub raportów w codziennej służbie (Chain of Command).",
       "Podczas każdej interwencji wymagającej koordynacji więcej niż jednej osoby lub pojazdu.",
       "W sytuacji, gdy wyższy oficer przejmuje dowodzenie (Transfer of Command) na miejscu zdarzenia.",
-      "Gdy istnieje zagrożenie bezpieczeństwa — wówczas zgłaszasz je natychmiast do najbliższego przełożonego i IC."
+      "Gdy istnieje zagrożenie bezpieczeństwa - wówczas zgłaszasz je natychmiast do najbliższego przełożonego i IC."
     ],
     equipment: [
       { name: "Tablica dowodzenia (Command Board)", note: "Śledzenie sił i przypisanych zadań na akcji" },
@@ -617,7 +617,7 @@ export const CAT01_ARTICLES = [
         desc: "Słuchaj poleceń swojego bezpośredniego dowódcy (np. Captain na Engine 18), aby nie otrzymywać sprzecznych zadań od różnych osób jednocześnie."
       },
       {
-        title: "Pilnuj Span of Control (3–7, optymalnie 5)",
+        title: "Pilnuj Span of Control (3-7, optymalnie 5)",
         desc: "Jeżeli pod jednego IC podlega zbyt wiele załóg na dużej akcji, wyznacza się grupy lub sektory (np. Fire Attack, Search, Medical, Water Supply)."
       },
       {
@@ -634,19 +634,19 @@ export const CAT01_ARTICLES = [
       title: "Wyjątek bezpieczeństwa",
       items: [
         "Chain of Command nigdy nie może blokować zgłoszenia zagrożenia typu MAYDAY, spadającej konstrukcji czy nagłego pogorszenia stanu poszkodowanego.",
-        "Na akcji unikaj wydawania poleceń bezpośrednio strażakom z innego wozu bez wiedzy ich Company Officera — zawsze komunikuj się przez dowódców lub IC."
+        "Na akcji unikaj wydawania poleceń bezpośrednio strażakom z innego wozu bez wiedzy ich Company Officera - zawsze komunikuj się przez dowódców lub IC."
       ]
     },
     rpExample: {
       title: "Przekazanie dowodzenia przy dużym pożarze",
-      dispatch: "Engine 18, Truck 18, Battalion 18 — working commercial fire, La Mesa.",
+      dispatch: "Engine 18, Truck 18, Battalion 18 - working commercial fire, La Mesa.",
       radio: [
         "Engine 18: \"Battalion 18, Engine 18 has La Mesa Command. Fire in rear warehouse, primary search underway by Truck 18.\"",
         "Battalion 18: \"Copy, Battalion 18 is assuming La Mesa Command. Engine 18, remain Fire Attack.\""
       ],
       narrative: [
         "Pierwszy na miejscu Kapitan Engine 18 objął wstępne dowodzenie i rozdzielił zadania.",
-        "Po przybyciu Battalion 18 nie przerywa pracy załóg chaotycznymi krzykami — spokojnie odbiera krótki raport sytuacyjny i formalnie przejmuje Command z wozu dowódczego."
+        "Po przybyciu Battalion 18 nie przerywa pracy załóg chaotycznymi krzykami - spokojnie odbiera krótki raport sytuacyjny i formalnie przejmuje Command z wozu dowódczego."
       ],
       rpNote: "Krótkie i jasne Transfer of Command natychmiast porządkuje nawet bardzo dynamiczną akcję z udziałem wielu graczy."
     },
@@ -669,10 +669,10 @@ export const CAT01_ARTICLES = [
     standardType: "hybrid",
     tags: ["stopnie", "ranks", "Probationary", "Firefighter", "Engineer", "Lieutenant", "Captain", "Battalion Chief", "Fire Chief"],
     summary:
-      "Hierarchia stopni w SAFD Station 18 odzwierciedla amerykański system Fire Service — od strażaka stażysty (Probationary Firefighter) po komendanta departamentu (Fire Chief), z jasnym wskazaniem różnic lokalnych w USA.",
+      "Hierarchia stopni w SAFD Station 18 odzwierciedla amerykański system Fire Service - od strażaka stażysty (Probationary Firefighter) po komendanta departamentu (Fire Chief), z jasnym wskazaniem różnic lokalnych w USA.",
     photoId: "honor_guard_ceremony",
     basicInfo: [
-      "W Stanach Zjednoczonych nazewnictwo stopni różni się między departamentami. Na przykład w dużych służbach kalifornijskich (LAFD, LACoFD) nie stosuje się stopnia Lieutenant na poziomie wozu — od razu funkcjonują Captain I i Captain II. Z kolei w wielu innych miastach USA (np. FDNY, Chicago) Lieutenant jest podstawowym dowódcą zastępu.",
+      "W Stanach Zjednoczonych nazewnictwo stopni różni się między departamentami. Na przykład w dużych służbach kalifornijskich (LAFD, LACoFD) nie stosuje się stopnia Lieutenant na poziomie wozu - od razu funkcjonują Captain I i Captain II. Z kolei w wielu innych miastach USA (np. FDNY, Chicago) Lieutenant jest podstawowym dowódcą zastępu.",
       "W SAFD Station 18 stosujemy przejrzystą hierarchię przyjazną dla FiveM RP, która obejmuje zarówno stanowiska operacyjne (Probationary Firefighter, Firefighter, Engineer), kadrę liniową (Lieutenant/Captain), jak i dowództwo wyższe (Battalion Chief, Assistant/Deputy Chief, Fire Chief).",
       "Warto pamiętać, że w USA Firefighter/EMT oraz Firefighter/Paramedic oznaczają poziom kwalifikacji medycznych (licencję EMS), który często występuje równolegle do stopnia podstawowego strażaka."
     ],
@@ -686,7 +686,7 @@ export const CAT01_ARTICLES = [
     ],
     equipment: [
       { name: "Dystynkcje na kołnierzu / pagonach (Collar Brass / Badges)", note: "Oznaczenia stopni np. trąbki (Bugles) dla oficerów" },
-      { name: "Oznaczenie kasku (Helmet Color / Shield)", note: "W wielu departamentach USA biały kask oznacza Chief Officera, czerwony/żółty — zależnie od jednostki" },
+      { name: "Oznaczenie kasku (Helmet Color / Shield)", note: "W wielu departamentach USA biały kask oznacza Chief Officera, czerwony/żółty - zależnie od jednostki" },
       { name: "Karta obsady zmiany (Station Roster)", note: "Aktualny wykaz stopni i funkcji na dyżurze" }
     ],
     flowchart: {
@@ -707,7 +707,7 @@ export const CAT01_ARTICLES = [
       },
       {
         title: "Zwracaj uwagę na symbolikę trąbek (Bugles)",
-        desc: "W amerykańskiej tradycji strażackiej oficerowie noszą skrzyżowane lub równoległe trąbki (Bugles) — tradycyjnie: 1 = Lieutenant, 2 równoległe = Captain, 2–3 skrzyżowane = Battalion/District Chief, 4–5 skrzyżowanych = Deputy/Assistant/Fire Chief."
+        desc: "W amerykańskiej tradycji strażackiej oficerowie noszą skrzyżowane lub równoległe trąbki (Bugles) - tradycyjnie: 1 = Lieutenant, 2 równoległe = Captain, 2-3 skrzyżowane = Battalion/District Chief, 4-5 skrzyżowanych = Deputy/Assistant/Fire Chief."
       },
       {
         title: "Szanuj funkcję, nie tylko naszywkę",
@@ -722,31 +722,31 @@ export const CAT01_ARTICLES = [
       caption: "Tabela stopni służbowych SAFD Station 18 (od najniższego do najwyższego)",
       headers: ["Stopień (USA)", "Polskie znaczenie", "Grupa / Typowa rola", "Uwaga (USA vs RP)"],
       rows: [
-        ["Probationary Firefighter", "Strażak stażysta („Probie”)", "Linia — szkolenie i asysta pod nadzorem", "Realny etap po ukończeniu Akademii"],
-        ["Firefighter", "Strażak", "Linia — działania gaśnicze, techniczne i wsparcie EMS", "Podstawowy stopień operacyjny"],
+        ["Probationary Firefighter", "Strażak stażysta („Probie”)", "Linia - szkolenie i asysta pod nadzorem", "Realny etap po ukończeniu Akademii"],
+        ["Firefighter", "Strażak", "Linia - działania gaśnicze, techniczne i wsparcie EMS", "Podstawowy stopień operacyjny"],
         ["Firefighter / EMT lub Paramedic", "Strażak-ratownik (BLS/ALS)", "Linia + kwalifikacje medyczne", "W USA często uprawnienie równoległe do stopnia"],
-        ["Engineer (Apparatus Operator)", "Kierowca-operator sprzętu i pompy", "Linia specjalistyczna — jazda alarmowa, pompa, woda", "W USA bardzo ceniona, oddzielna rola techniczna"],
-        ["Lieutenant", "Porucznik", "Company Officer — młodszy dowódca zastępu", "Stosowany w wielu miastach USA; w LAFD pomijany (RP opcja)"],
-        ["Captain", "Kapitan", "Company Officer — dowódca zmiany / stacji (Station 18)", "Kluczowy stopień dowódczy na wozie i w remizie"],
-        ["Battalion Chief", "Dowódca batalionu", "Chief Officer — nadzór nad kilkoma stacjami i IC dużych akcji", "Standardowy pierwszy stopień wyższego dowodzenia"],
-        ["Assistant / Deputy Chief", "Zastępca szefa departamentu", "Command Staff — zarządzanie pionami operacyjnymi", "Różne nazewnictwo szczegółowe zależnie od departamentu"],
-        ["Fire Chief", "Szef departamentu (Komendant)", "Najwyższe dowództwo — strategia i polityka SAFD", "Jeden na cały departament"]
+        ["Engineer (Apparatus Operator)", "Kierowca-operator sprzętu i pompy", "Linia specjalistyczna - jazda alarmowa, pompa, woda", "W USA bardzo ceniona, oddzielna rola techniczna"],
+        ["Lieutenant", "Porucznik", "Company Officer - młodszy dowódca zastępu", "Stosowany w wielu miastach USA; w LAFD pomijany (RP opcja)"],
+        ["Captain", "Kapitan", "Company Officer - dowódca zmiany / stacji (Station 18)", "Kluczowy stopień dowódczy na wozie i w remizie"],
+        ["Battalion Chief", "Dowódca batalionu", "Chief Officer - nadzór nad kilkoma stacjami i IC dużych akcji", "Standardowy pierwszy stopień wyższego dowodzenia"],
+        ["Assistant / Deputy Chief", "Zastępca szefa departamentu", "Command Staff - zarządzanie pionami operacyjnymi", "Różne nazewnictwo szczegółowe zależnie od departamentu"],
+        ["Fire Chief", "Szef departamentu (Komendant)", "Najwyższe dowództwo - strategia i polityka SAFD", "Jeden na cały departament"]
       ]
     },
     safety: {
       level: "info",
       title: "Dystynkcja nie zastępuje kompetencji",
       items: [
-        "W FiveM RP unikaj rozdawania stopni wyższych wyłącznie za staż na serwerze — wyższy stopień oznacza większą odpowiedzialność za bezpieczeństwo i realizm gry innych.",
+        "W FiveM RP unikaj rozdawania stopni wyższych wyłącznie za staż na serwerze - wyższy stopień oznacza większą odpowiedzialność za bezpieczeństwo i realizm gry innych.",
         "Różnice między departamentami w USA (np. brak stopnia Lieutenant w LAFD) są normalne; w SOP stosujemy model hybrydowy opisany w tabeli."
       ]
     },
     rpExample: {
       title: "Odprawa obsady w Station 18 przed zmianą",
-      dispatch: "Brak wezwania — poranny Roll Call w Station 18.",
+      dispatch: "Brak wezwania - poranny Roll Call w Station 18.",
       narrative: [
         "Captain czyta listę dyżuru: na Engine 18 jako kierowca-operator wsiada Engineer, na tylne siedzenia (Backstep) Firefighter oraz Probationary Firefighter, a sam Captain zajmuje miejsce z przodu po stronie pasażera (Officer Seat).",
-        "Rekrut nie zna jeszcze różnicy między skrzyżowanymi a równoległymi trąbkami — Engineer krótko tłumaczy mu oznaczenia oficerów, zanim ruszą na kontrolę sprzętu."
+        "Rekrut nie zna jeszcze różnicy między skrzyżowanymi a równoległymi trąbkami - Engineer krótko tłumaczy mu oznaczenia oficerów, zanim ruszą na kontrolę sprzętu."
       ],
       rpNote: "Prawidłowe rozmieszczenie załogi w pojeździe według stopni (Officer z przodu, Engineer za kierownicą, Firefighter/Probie z tyłu) natychmiast podnosi realizm w RP."
     },
@@ -769,11 +769,11 @@ export const CAT01_ARTICLES = [
     standardType: "hybrid",
     tags: ["obowiązki stopni", "role", "Engineer", "Company Officer", "Captain", "Battalion Chief", "Probie"],
     summary:
-      "Każdy stopień w SAFD odpowiada za konkretny wycinek działań — zarówno w garażu stacji, jak i po dojeździe na miejsce zdarzenia. Jasny podział ról eliminuje chaos i dublowanie czynności.",
+      "Każdy stopień w SAFD odpowiada za konkretny wycinek działań - zarówno w garażu stacji, jak i po dojeździe na miejsce zdarzenia. Jasny podział ról eliminuje chaos i dublowanie czynności.",
     photoId: "fire_crew_briefing",
     basicInfo: [
       "W dobrze zgranej załodze strażackiej nikt nie musi pytać przy każdym pożarze, kto ma otworzyć hydrant, a kto rozwinąć linię natarcia. Te obowiązki wynikają wprost ze stanowiska (Ride Position) i stopnia na danej zmianie.",
-      "Przykładowo: Engineer nie wbiega z pierwszą linią do płonącego mieszkania — jego zadaniem jest bezpieczne zaparkowanie wozu, uruchomienie pompy, pilnowanie ciśnienia i zasilania wodnego. Company Officer (Lieutenant/Captain) przeprowadza rozpoznanie (Size-Up), melduje sytuację do Dispatch i kieruje swoją załogą.",
+      "Przykładowo: Engineer nie wbiega z pierwszą linią do płonącego mieszkania - jego zadaniem jest bezpieczne zaparkowanie wozu, uruchomienie pompy, pilnowanie ciśnienia i zasilania wodnego. Company Officer (Lieutenant/Captain) przeprowadza rozpoznanie (Size-Up), melduje sytuację do Dispatch i kieruje swoją załogą.",
       "Im wyższy stopień, tym mniej pracy czysto fizycznej z prądownicą, a więcej planowania, dbania o bezpieczeństwo (Safety) i koordynacji wielu zastępów."
     ],
     purpose:
@@ -826,13 +826,13 @@ export const CAT01_ARTICLES = [
       level: "warning",
       title: "Kiedy oficer nie powinien chwytać za prądownicę?",
       items: [
-        "W miarę rozwoju akcji Company Officer i Battalion Chief muszą zachować tzw. „big picture” — obraz całej sytuacji. Gdy oficer w pełni zaangażuje się w pracę fizyczną, nikt nie pilnuje łączności, czasu pracy ani zagrożeń z zewnątrz.",
+        "W miarę rozwoju akcji Company Officer i Battalion Chief muszą zachować tzw. „big picture” - obraz całej sytuacji. Gdy oficer w pełni zaangażuje się w pracę fizyczną, nikt nie pilnuje łączności, czasu pracy ani zagrożeń z zewnątrz.",
         "Wyjątkiem są małe, 2-osobowe obsady w początkowej fazie zdarzenia w RP (tzw. working officer)."
       ]
     },
     rpExample: {
       title: "Zgrany podział ról przy pożarze domu jednorodzinnego",
-      dispatch: "Engine 18 — structure fire, single-story residence, Mirror Park.",
+      dispatch: "Engine 18 - structure fire, single-story residence, Mirror Park.",
       radio: [
         "Engine 18 (Captain): \"Engine 18 on scene, single-story residential, heavy black smoke from garage. Engine 18 assuming Mirror Park Command, investigating alpha side.\""
       ],
@@ -855,7 +855,7 @@ export const CAT01_ARTICLES = [
     id: "cat01-podzial-jednostki-stacje",
     categoryId: "cat-01",
     code: "1.10",
-    title: "Podział na jednostki i stacje (Station 18 — Beavers)",
+    title: "Podział na jednostki i stacje (Station 18 - Beavers)",
     shortTitle: "Jednostki i Station 18",
     badge: "Struktura • Station 18 Beavers",
     standardType: "rp",
@@ -865,7 +865,7 @@ export const CAT01_ARTICLES = [
     photoId: "fire_station",
     basicInfo: [
       "W amerykańskim modelu straży pożarnej stacja (Fire Station) jest budynkiem, w którym stacjonuje jedna lub więcej jednostek wyjazdowych (Companies / Apparatus). Każda jednostka otrzymuje numer stacji i typ zadania, np. Engine 18, Truck 18, Rescue 18, Squad 18 czy Brush 18.",
-      "Centralną jednostką niniejszego portalu SOP jest SAFD Station 18 (Beavers) — nasza stacja macierzysta, utrzymująca gotowość do działań miejskich, drogowych, medycznych oraz wsparcia okolicznych terenów leśnych i przemysłowych. Nazwa i maskotka „Beavers” (Bobry) symbolizują solidność, współpracę oraz skuteczne pokonywanie przeszkód terenowych i konstrukcyjnych.",
+      "Centralną jednostką niniejszego portalu SOP jest SAFD Station 18 (Beavers) - nasza stacja macierzysta, utrzymująca gotowość do działań miejskich, drogowych, medycznych oraz wsparcia okolicznych terenów leśnych i przemysłowych. Nazwa i maskotka „Beavers” (Bobry) symbolizują solidność, współpracę oraz skuteczne pokonywanie przeszkód terenowych i konstrukcyjnych.",
       "Pozostałe stacje w San Andreas (np. miejskie w Los Santos, portowe/lotniskowe, wiejskie w Sandy Shores czy górskie w Paleto Bay) współpracują ze Station 18 w ramach jednego systemu dysponowania i pomocy wzajemnej (Mutual Aid / Automatic Aid)."
     ],
     purpose:
@@ -927,13 +927,13 @@ export const CAT01_ARTICLES = [
       level: "info",
       title: "Fikcyjny charakter obsady Station 18",
       items: [
-        "W rzeczywistości rzadko wszystkie wyspecjalizowane wozy znajdują się w jednej małej remizie bez podziału na osobne bataliony — zestaw pojazdów Station 18 jest dostosowany do potrzeb serwera FiveM RP.",
-        "Nie uruchamiaj wszystkich wozów jednocześnie przy małej liczbie graczy na służbie — lepiej skompletować jedną dobrze obsadzoną załogę (np. Engine 18) niż 4 wozy po 1 osobie."
+        "W rzeczywistości rzadko wszystkie wyspecjalizowane wozy znajdują się w jednej małej remizie bez podziału na osobne bataliony - zestaw pojazdów Station 18 jest dostosowany do potrzeb serwera FiveM RP.",
+        "Nie uruchamiaj wszystkich wozów jednocześnie przy małej liczbie graczy na służbie - lepiej skompletować jedną dobrze obsadzoną załogę (np. Engine 18) niż 4 wozy po 1 osobie."
       ]
     },
     rpExample: {
       title: "Dysponowanie mieszanej załogi ze Station 18",
-      dispatch: "Station 18 — Engine 18, Truck 18, Rescue 18: respond for a reported apartment fire, Little Seoul.",
+      dispatch: "Station 18 - Engine 18, Truck 18, Rescue 18: respond for a reported apartment fire, Little Seoul.",
       radio: [
         "Engine 18: \"Engine 18 en route.\"",
         "Truck 18: \"Truck 18 en route.\"",
@@ -967,7 +967,7 @@ export const CAT01_ARTICLES = [
       "Rozpoczęcie służby w Station 18 (Shift Change) obejmuje stawienie się w umundurowaniu, odprawę, przegląd pojazdu i sprzętu (Apparatus & SCBA Check), zameldowanie obsady oraz zgłoszenie gotowości do Dispatch.",
     photoId: "fire_station",
     basicInfo: [
-      "W profesjonalnej straży pożarnej służba nie zaczyna się od kliknięcia przycisku i wyjazdu na miasto. Pierwsze minuty zmiany (Morning Check / Rig Check) decydują o tym, czy przy pożarze za pół godziny wszystko zadziała bez zarzutu — od aparatu oddechowego po pompę wody i torbę medyczną.",
+      "W profesjonalnej straży pożarnej służba nie zaczyna się od kliknięcia przycisku i wyjazdu na miasto. Pierwsze minuty zmiany (Morning Check / Rig Check) decydują o tym, czy przy pożarze za pół godziny wszystko zadziała bez zarzutu - od aparatu oddechowego po pompę wody i torbę medyczną.",
       "W USA procedura zmiany służby (Relief / Shift Change) obejmuje krótkie przekazanie informacji od ustępującej zmiany: jakie są braki w sprzęcie, które hydranty lub drogi są nieczynne, a które jednostki są Out of Service.",
       "W warunkach FiveM RP całą kontrolę wozu można wykonać zwięźle i klimatycznie w ciągu kilku minut, zanim jednostka zgłosi status Available / In Service."
     ],
@@ -1023,7 +1023,7 @@ export const CAT01_ARTICLES = [
       title: "Nie zgłaszaj gotowości bez sprawdzenia SCBA i hamulców",
       items: [
         "W realiach USA sprawdzenie aparatu oddechowego (SCBA) i alarmu PASS to absolutny priorytet przed każdym dyżurem (NFPA 1500 / 1852).",
-        "Usterka zagrażająca bezpieczeństwu (niesprawne hamulce, wyciek paliwa, uszkodzone SCBA) wyklucza wóz z wyjazdu — zawsze zgłoś Out of Service."
+        "Usterka zagrażająca bezpieczeństwu (niesprawne hamulce, wyciek paliwa, uszkodzone SCBA) wyklucza wóz z wyjazdu - zawsze zgłoś Out of Service."
       ]
     },
     rpExample: {
@@ -1036,7 +1036,7 @@ export const CAT01_ARTICLES = [
         "Strażak przychodzi do remizy, przebiera się i wita z partnerami. Krótko uzgadniają role: kto prowadzi, kto dowodzi, kto obsługuje linię.",
         "Po sprawdzeniu zbiornika wody, SCBA i torby trauma bag, kładą swoje Accountability Tags przy Engine 18 i zgłaszają gotowość na radiu."
       ],
-      rpNote: "Nawet 2–3 minuty odegranego Rig Check na początku gry budują wspaniały nawyk zespołowy i klimat amerykańskiej remizy."
+      rpNote: "Nawet 2-3 minuty odegranego Rig Check na początku gry budują wspaniały nawyk zespołowy i klimat amerykańskiej remizy."
     },
     commonMistakes: [
       "Wejście na służbę i natychmiastowe wyjechanie „na patrol” bez kontroli paliwa, wody i sprzętu.",
@@ -1094,7 +1094,7 @@ export const CAT01_ARTICLES = [
       },
       {
         title: "Odtwórz gotowość pojazdu",
-        desc: "Zatankuj wóz, uzupełnij zbiornik wody, wymień zużyte butle SCBA, uzupełnij torbę medyczną i oczyść sprzęt z sadzy lub błota (ograniczenie ekspozycji na substancje rakotwórcze — NFPA 1500)."
+        desc: "Zatankuj wóz, uzupełnij zbiornik wody, wymień zużyte butle SCBA, uzupełnij torbę medyczną i oczyść sprzęt z sadzy lub błota (ograniczenie ekspozycji na substancje rakotwórcze - NFPA 1500)."
       },
       {
         title: "Domknij raporty i zgłoś braki",
@@ -1147,9 +1147,9 @@ export const CAT01_ARTICLES = [
       "Podczas służby każdy strażak SAFD reprezentuje mundur i zaufanie społeczne. Zasady obejmują kulturę słowa, wygląd munduru, bezpieczeństwo jazdy, porządek w remizie oraz powagę na miejscu zdarzenia.",
     photoId: "fire_academy_training",
     basicInfo: [
-      "Wizerunek straży pożarnej w USA opiera się na ogromnym zaufaniu obywateli — ludzie wpuszczają strażaków do własnych domów w najgorszych chwilach życia. Dlatego standard zachowania na służbie (On-Duty Conduct) musi pozostać nienaganny przez cały czas noszenia munduru.",
+      "Wizerunek straży pożarnej w USA opiera się na ogromnym zaufaniu obywateli - ludzie wpuszczają strażaków do własnych domów w najgorszych chwilach życia. Dlatego standard zachowania na służbie (On-Duty Conduct) musi pozostać nienaganny przez cały czas noszenia munduru.",
       "W Station 18 dbamy o właściwy ubiór (brak mieszania ubrań cywilnych i elementów komicznych z mundurem), opanowany ton głosu na miejscu akcji, odpowiedzialną jazdę wozami bojowymi (nawet na sygnałach!) oraz szacunek do przestrzeni publicznej i prywatnej.",
-      "Czas bez alarmu w remizie nie jest czasem bezczynności: przeznaczamy go na treningi, konserwację, odpoczynek w gotowości i budowanie zgranego zespołu — nie na bezcelowe jeżdżenie wozem bojowym po mieście."
+      "Czas bez alarmu w remizie nie jest czasem bezczynności: przeznaczamy go na treningi, konserwację, odpoczynek w gotowości i budowanie zgranego zespołu - nie na bezcelowe jeżdżenie wozem bojowym po mieście."
     ],
     purpose:
       "Utrzymanie wysokiego poziomu kultury osobistej, dyscypliny i realizmu zachowania wszystkich strażaków Station 18.",
@@ -1172,7 +1172,7 @@ export const CAT01_ARTICLES = [
         { id: "n3", type: "process", label: "Pełen profesjonalizm publiczny", detail: "Spokojny głos, postawa, szacunek, brak prywatnych żartów przy poszkodowanych." },
         { id: "n4", type: "process", label: "Kultura pracy w zespole", detail: "Koleżeńska atmosfera bez toksyczności i lekceważenia procedur." },
         { id: "n5", type: "decision", label: "Czy pojawiła się prowokacja lub konflikt?", yesTo: "n6", noTo: "n7" },
-        { id: "n6", type: "warning", label: "Zachowaj spokój — deeskaluj i powiadom przełożonego / LEA", detail: "Nie wdawaj się w kłótnie ani bójki." },
+        { id: "n6", type: "warning", label: "Zachowaj spokój - deeskaluj i powiadom przełożonego / LEA", detail: "Nie wdawaj się w kłótnie ani bójki." },
         { id: "n7", type: "end", label: "Godny wizerunek SAFD Station 18", detail: "Zaufanie społeczne i komfort współpracy." }
       ]
     },
@@ -1191,7 +1191,7 @@ export const CAT01_ARTICLES = [
       },
       {
         title: "Reaguj spokojnie na prowokacje",
-        desc: "Jeśli obywatel jest agresywny, nie krzycz i nie odpowiadaj przemocą — wycofaj się w bezpieczne miejsce i wezwij wsparcie policji (LSPD/LSSD)."
+        desc: "Jeśli obywatel jest agresywny, nie krzycz i nie odpowiadaj przemocą - wycofaj się w bezpieczne miejsce i wezwij wsparcie policji (LSPD/LSSD)."
       }
     ],
     safety: {
@@ -1208,7 +1208,7 @@ export const CAT01_ARTICLES = [
       narrative: [
         "Zniecierpliwiony kierowca omija pachołek i krzyczy na strażaka, żeby „przestał się bawić w policjanta”.",
         "Strażak spokojnie prosi go o cofnięcie dla bezpieczeństwa ratowników i jednocześnie przez radio prosi Dispatch o wysłanie patrolu LSPD.",
-        "Nikt nie wdaje się w pyskówkę ani nie rzuca wyzwisk — profesjonalna postawa szybko studzi emocje."
+        "Nikt nie wdaje się w pyskówkę ani nie rzuca wyzwisk - profesjonalna postawa szybko studzi emocje."
       ],
       rpNote: "Spokój i deeskalacja na oczach innych graczy budują reputację SAFD znacznie lepiej niż ostra wymiana zdań."
     },
@@ -1234,8 +1234,8 @@ export const CAT01_ARTICLES = [
       "Etyka służbowa w SAFD oznacza bezstronną pomoc każdemu człowiekowi, uczciwość w raportowaniu, ochronę danych medycznych (w USA zasada poufności w duchu HIPAA) oraz odpowiedzialne reprezentowanie jednostki.",
     photoId: "honor_guard_ceremony",
     basicInfo: [
-      "Strażak i ratownik medyczny udzielają pomocy bez względu na to, kim jest poszkodowany — czy jest świadkiem, policjantem, celebrytą czy podejrzanym o przestępstwo. Wyłącznie stan medyczny i zagrożenie życia decydują o kolejności pomocy.",
-      "W Stanach Zjednoczonych ochrona danych medycznych pacjenta jest ściśle regulowana (wzorcem jest poufność danych zdrowotnych — nie rozpowiadamy szczegółów urazów, chorób ani personaliów pacjentów osobom nieuprawnionym). W FiveM RP przekłada się to na profesjonalną dyskrecję na scenie i w kanałach publicznych.",
+      "Strażak i ratownik medyczny udzielają pomocy bez względu na to, kim jest poszkodowany - czy jest świadkiem, policjantem, celebrytą czy podejrzanym o przestępstwo. Wyłącznie stan medyczny i zagrożenie życia decydują o kolejności pomocy.",
+      "W Stanach Zjednoczonych ochrona danych medycznych pacjenta jest ściśle regulowana (wzorcem jest poufność danych zdrowotnych - nie rozpowiadamy szczegółów urazów, chorób ani personaliów pacjentów osobom nieuprawnionym). W FiveM RP przekłada się to na profesjonalną dyskrecję na scenie i w kanałach publicznych.",
       "Profesjonalizm obejmuje również przyznawanie się do błędów: w kulturze bezpieczeństwa straży (Just Culture) szczere zgłoszenie pomyłki pozwala uniknąć jej powtórzenia w przyszłości."
     ],
     purpose:
@@ -1252,7 +1252,7 @@ export const CAT01_ARTICLES = [
       { name: "System zgłaszania zdarzeń poakcyjnych (AAR)", note: "Nauka z błędów zamiast ukrywania problemów" }
     ],
     flowchart: {
-      title: "Dylemat etyczny — ścieżka postępowania",
+      title: "Dylemat etyczny - ścieżka postępowania",
       nodes: [
         { id: "n1", type: "start", label: "Sytuacja rodząca wątpliwość etyczną", detail: "Presja mediów, prywatna znajomość lub błąd własny." },
         { id: "n2", type: "decision", label: "Czy sprawa dotyczy bezpośredniego bezpieczeństwa pacjenta lub tajemnicy?", yesTo: "n3", noTo: "n4" },
@@ -1319,9 +1319,9 @@ export const CAT01_ARTICLES = [
       "SAFD rzadko działa w pojedynkę. Skuteczna interwencja w San Andreas opiera się na jasnym podziale ról z Dispatch, LSPD, LSSD, SAHP, SASPR oraz szpitalami w duchu systemu Unified Command (FEMA/NIMS).",
     photoId: "fire_dispatch",
     basicInfo: [
-      "Większość poważnych zdarzeń w San Andreas — wypadki drogowe, pożary w mieście, zaginięcia w górach czy zdarzenia masowe — wymaga ścisłej współpracy kilku formacji. Każdy z partnerów ma własny obszar odpowiedzialności i własne narzędzia.",
+      "Większość poważnych zdarzeń w San Andreas - wypadki drogowe, pożary w mieście, zaginięcia w górach czy zdarzenia masowe - wymaga ścisłej współpracy kilku formacji. Każdy z partnerów ma własny obszar odpowiedzialności i własne narzędzia.",
       "W amerykańskim systemie zarządzania kryzysowego (NIMS/ICS) narzędziem do takiej współpracy jest Unified Command (Dowodzenie Zintegrowane): dowódcy poszczególnych służb stoją obok siebie w jednym miejscu (Command Post), uzgadniają wspólny cel i wydają polecenia wyłącznie własnym załogom.",
-      "Szczegółowe procedury międzyagencyjne opisuje Kategoria 14 — niniejszy artykuł stanowi podstawowe wprowadzenie dla każdego nowego członka Station 18."
+      "Szczegółowe procedury międzyagencyjne opisuje Kategoria 14 - niniejszy artykuł stanowi podstawowe wprowadzenie dla każdego nowego członka Station 18."
     ],
     purpose:
       "Wyrobienie nawyku partnerskiej, rzeczowej komunikacji z pozostałymi służbami oraz wyeliminowanie konfliktów kompetencyjnych na miejscu akcji.",
@@ -1334,7 +1334,7 @@ export const CAT01_ARTICLES = [
     equipment: [
       { name: "Wspólna łączność / kanał koordynacyjny (lub przez Dispatch)", note: "Przekazywanie kluczowych informacji bez chaosu" },
       { name: "Stanowisko dowodzenia (Unified Command Post)", note: "Wspólne miejsce rozmowy dowódców Fire i LEA" },
-      { name: "Podstawowy język jawny (Plain Text — NIMS)", note: "Unikanie kodów niezrozumiałych dla innej służby" }
+      { name: "Podstawowy język jawny (Plain Text - NIMS)", note: "Unikanie kodów niezrozumiałych dla innej służby" }
     ],
     flowchart: {
       title: "Schemat współpracy SAFD z partnerami na akcji",
@@ -1343,7 +1343,7 @@ export const CAT01_ARTICLES = [
         { id: "n2", type: "decision", label: "Czy scena jest bezpieczna taktycznie (np. brak zagrożenia bronią)?", yesTo: "n3", noTo: "n4" },
         { id: "n3", type: "process", label: "Nawiąż kontakt z dowódcą partnera (Face-to-Face / Radio)", detail: "Ustalcie wspólne priorytety i strefy." },
         { id: "n4", type: "warning", label: "Czekaj w bezpiecznej odległości (Stage Away)", detail: "Wejście dopiero po potwierdzeniu od LEA." },
-        { id: "n5", type: "process", label: "Unified Command — jasny podział ról", detail: "LEA: ruch/bezpieczeństwo; SAFD: pożar/ratownictwo/EMS." },
+        { id: "n5", type: "process", label: "Unified Command - jasny podział ról", detail: "LEA: ruch/bezpieczeństwo; SAFD: pożar/ratownictwo/EMS." },
         { id: "n6", type: "end", label: "Wspólne zakończenie i otwarcie drogi/obiektu", detail: "Krótkie podziękowanie i powrót do gotowości." }
       ]
     },
@@ -1380,13 +1380,13 @@ export const CAT01_ARTICLES = [
       level: "warning",
       title: "Wzajemne bezpieczeństwo na drodze i w sytuacjach wysokiego ryzyka",
       items: [
-        "Współpraca na autostradach wymaga wyraźnego ustawienia blokady (Blocking) i stałego kontaktu wzrokowego — nie zakładaj, że policjant widzi strażaka wychodzącego za wóz.",
+        "Współpraca na autostradach wymaga wyraźnego ustawienia blokady (Blocking) i stałego kontaktu wzrokowego - nie zakładaj, że policjant widzi strażaka wychodzącego za wóz.",
         "W przypadku zdarzeń kryminalnych nigdy nie naciskaj na policję, żeby wpuściła Cię wcześniej, niż uzna to za bezpieczne."
       ]
     },
     rpExample: {
       title: "Krótka koordynacja z SAHP na autostradzie",
-      dispatch: "Engine 18, Rescue 18, SAHP — multi-vehicle accident, Great Ocean Highway northbound.",
+      dispatch: "Engine 18, Rescue 18, SAHP - multi-vehicle accident, Great Ocean Highway northbound.",
       radio: [
         "Engine 18: \"Dispatch, Engine 18 requesting SAHP shut down northbound lanes one and two for firefighter safety.\"",
         "SAHP: \"Copy Engine 18, units moving in to close both lanes now.\""

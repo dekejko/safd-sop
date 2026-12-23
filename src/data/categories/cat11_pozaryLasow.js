@@ -14,7 +14,7 @@ export const CAT11_ARTICLES = [
     basicInfo: [
       "W przeciwieństwie do pożaru budynku, pożar roślinności rozwija się w otwartym środowisku, na ogromnej powierzchni i przy zmiennych warunkach atmosferycznych. W realiach San Andreas (Blaine County, Paleto Forest, Mount Chiliad, wzgórza Vinewood i kaniony Tongva) dominują zarośla chaparral, sucha trawa (light flashy fuels) oraz lasy iglaste w wyższych partiach.",
       "Zachowanie ognia wyznaczają trzy wzajemnie powiązane czynniki tzw. trójkąta zachowania pożaru (Wildland Fire Behavior Triangle): paliwo (ilość, wilgotność, ciągłość i układ), pogoda (temperatura, wilgotność względna powietrza, wiatr) oraz topografia (nachylenie stoku, ekspozycja słoneczna, ukształtowanie kanionów).",
-      "Paliwa lekkie (sucha trawa, liście, igliwie — tzw. 1-hour fuels) bardzo szybko reagują na zmianę wilgotności powietrza i pozwalają ogniowi błyskawicznie rozprzestrzeniać się w kierunku wiatru. Paliwa ciężkie (kłody, pnie, grube gałęzie) palą się wolniej, ale oddają ogromną energię cieplną i długo wymagają dogaszania.",
+      "Paliwa lekkie (sucha trawa, liście, igliwie - tzw. 1-hour fuels) bardzo szybko reagują na zmianę wilgotności powietrza i pozwalają ogniowi błyskawicznie rozprzestrzeniać się w kierunku wiatru. Paliwa ciężkie (kłody, pnie, grube gałęzie) palą się wolniej, ale oddają ogromną energię cieplną i długo wymagają dogaszania.",
       "Wzorcem operacyjnym dla SAFD Station 18 są realne standardy amerykańskie: California Department of Forestry and Fire Protection (CAL FIRE) oraz Incident Response Pocket Guide (IRPG) wydawany przez National Wildfire Coordinating Group (NWCG). W FiveM RP skala zdarzeń bywa zmniejszona, ale logika bezpieczeństwa i priorytety pozostają niezmienne."
     ],
     purpose:
@@ -25,7 +25,7 @@ export const CAT11_ARTICLES = [
       "Jako baza decyzyjna przed wyborem ataku bezpośredniego (direct attack) lub pośredniego (indirect attack)."
     ],
     equipment: [
-      { name: "Mundur leśny (Wildland PPE — Nomex)", note: "Odporna na żar odzież jednowarstwowa, lżejsza niż strój strukturalny" },
+      { name: "Mundur leśny (Wildland PPE - Nomex)", note: "Odporna na żar odzież jednowarstwowa, lżejsza niż strój strukturalny" },
       { name: "Radiotelefon przenośny z zapasem baterii", note: "Stały nasłuch kanału taktycznego i pogodowego" },
       { name: "NWCG IRPG (Incident Response Pocket Guide)", note: "Kieszonkowy poradnik bezpieczeństwa i tabel zachowania ognia" },
       { name: "Kompas i mapa topograficzna / GPS", note: "Orientacja w kanionach i wyznaczanie sektorów" }
@@ -48,12 +48,12 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Ocena części pożaru (Parts of a Fire)",
-        desc: "Zidentyfikuj czoło pożaru (head — najszybszy rozwój), boki (flanks), tył (heel — najbezpieczniejszy punkt startu) oraz zarzewia wtórne (spot fires) przenoszone przez wiatr.",
+        desc: "Zidentyfikuj czoło pożaru (head - najszybszy rozwój), boki (flanks), tył (heel - najbezpieczniejszy punkt startu) oraz zarzewia wtórne (spot fires) przenoszone przez wiatr.",
         checklist: [
-          "Head — kierunek głównego biegu ognia (największe zagrożenie).",
-          "Flanks — prawe i lewe skrzydło pożaru (najczęstszy punkt ataku).",
-          "Heel — tylna, najwolniejsza krawędź (Anchor Point).",
-          "Fingers / Pockets — języki ognia i zatoki grożące odcięciem załogi."
+          "Head - kierunek głównego biegu ognia (największe zagrożenie).",
+          "Flanks - prawe i lewe skrzydło pożaru (najczęstszy punkt ataku).",
+          "Heel - tylna, najwolniejsza krawędź (Anchor Point).",
+          "Fingers / Pockets - języki ognia i zatoki grożące odcięciem załogi."
         ]
       },
       {
@@ -86,16 +86,16 @@ export const CAT11_ARTICLES = [
     },
     rpExample: {
       title: "Mały pożar zarośli przy drodze w Tongva Valley",
-      dispatch: "Dispatch: Station 18, Brush 18, Engine 18 — zgłoszony pożar zarośli o powierzchni ok. pół akra przy Tongva Drive. Możliwy silny wiatr z północnego wschodu.",
+      dispatch: "Dispatch: Station 18, Brush 18, Engine 18 - zgłoszony pożar zarośli o powierzchni ok. pół akra przy Tongva Drive. Możliwy silny wiatr z północnego wschodu.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene Tongva Drive. Half-acre brush fire in heavy chaparral, moderate rate of spread uphill. Establishing Tongva Command.”",
-        "Brush 18: „Command, Brush 18 staging at asphalt turnout — good anchor point on the heel. Requesting Water Tender and additional Brush unit for flank attack.”"
+        "Brush 18: „Command, Brush 18 staging at asphalt turnout - good anchor point on the heel. Requesting Water Tender and additional Brush unit for flank attack.”"
       ],
       narrative: [
         "Dowódca Engine 18 zatrzymuje pojazd na poboczu asfaltowym (Anchor Point) od strony nawietrznej i nie wjeżdża w wąską, nieznaną ścieżkę gruntową.",
         "Zespół określa czoło, boki i tył pożaru, odnotowując ryzyko rozwoju w górę zbocza. Decyzja: atak oskrzydlający od tyłu pożaru po zabezpieczeniu LCES."
       ],
-      rpNote: "W RP nie ma potrzeby symulowania dokładnej fizyki wiatru w akrach na minutę — kluczowe jest realistyczne opisanie paliwa, nachylenia terenu oraz punktu zakotwiczenia w meldunku radiowym."
+      rpNote: "W RP nie ma potrzeby symulowania dokładnej fizyki wiatru w akrach na minutę - kluczowe jest realistyczne opisanie paliwa, nachylenia terenu oraz punktu zakotwiczenia w meldunku radiowym."
     },
     commonMistakes: [
       "Używanie pojęć z pożarów budynków (np. atak wewnętrzny) i kierowanie załogi bez LCES na czoło pożaru zarośli.",
@@ -120,7 +120,7 @@ export const CAT11_ARTICLES = [
     basicInfo: [
       "Ogień biegnący pod górę wstępnie podgrzewa i wysusza roślinność znajdującą się wyżej, ponieważ płomienie i gorące spaliny układają się bliżej zbocza. W praktyce pożarniczej przyjmuje się, że na stromych stokach tempo rozprzestrzeniania może się podwoić wraz ze znacznym wzrostem nachylenia.",
       "Ekspozycja stoku (aspect) decyduje o tym, jak wcześnie i jak mocno paliwo nagrzewa się od słońca. W Kalifornii i San Andreas stoki południowe i południowo-zachodnie są zwykle najcieplejsze, najsuchsze i mają lżejsze, szybciej palące się paliwo.",
-      "Szczególnie groźne formy terenu to kaniony pudełkowe (box canyons), żleby (chutes), wąwozy (draws) oraz przełęcze (saddles). W wąskich wcięciach terenu, jak Raton Canyon czy żleby Mount Chiliad, tworzy się tzw. efekt kominowy (chimney effect) — gorące gazy zasysają świeże powietrze z dołu i błyskawicznie popychają ogień ku górze.",
+      "Szczególnie groźne formy terenu to kaniony pudełkowe (box canyons), żleby (chutes), wąwozy (draws) oraz przełęcze (saddles). W wąskich wcięciach terenu, jak Raton Canyon czy żleby Mount Chiliad, tworzy się tzw. efekt kominowy (chimney effect) - gorące gazy zasysają świeże powietrze z dołu i błyskawicznie popychają ogień ku górze.",
       "Dodatkowym ryzykiem są staczające się płonące elementy (rolling debris): szyszki, kłody i kamienie zrzucane przez ogień mogą wzniecać nowe pożary poniżej pozycji strażaków i odcinać drogi odwrotu."
     ],
     purpose:
@@ -140,7 +140,7 @@ export const CAT11_ARTICLES = [
       nodes: [
         { id: "t1", label: "Analiza rzeźby terenu", type: "start", detail: "Sprawdź nachylenie, kształt doliny i kierunek ekspozycji." },
         { id: "t2", label: "Czy załoga ma działać powyżej pożaru w żlebie lub kanionie?", type: "decision", yesTo: "t3", noTo: "t4" },
-        { id: "t3", label: "STOP — Efekt kominowy!", type: "warning", detail: "Zakaz wejścia w oś żlebu. Wybierz bezpieczne flanki lub grań." },
+        { id: "t3", label: "STOP - Efekt kominowy!", type: "warning", detail: "Zakaz wejścia w oś żlebu. Wybierz bezpieczne flanki lub grań." },
         { id: "t4", label: "Czy teren grozi toczeniem się płonących kłód?", type: "decision", yesTo: "t5", noTo: "t6" },
         { id: "t5", label: "Utrzymaj obserwację i odstęp od podnóża", type: "process", detail: "Zabezpiecz rowy lub naturalne bariery, ostrzegaj załogi poniżej." },
         { id: "t6", label: "Prowadź działania z kontrolą LCES", type: "end", detail: "Utrzymuj stałą drogę ucieczki poza osią zbocza." }
@@ -170,14 +170,14 @@ export const CAT11_ARTICLES = [
       items: [
         "Nigdy nie schodź w dół zbocza z linią ognia bezpośrednio pod sobą (building fireline downhill) bez spełnienia ścisłych wymogów NWCG IRPG.",
         "Nie wchodź do nieznanych kanionów i żlebów w gęstym dymie oraz w porze popołudniowego nagrzania stoków.",
-        "Ścieżki na Mount Chiliad i w Raton Canyon często kończą się ślepo — zawsze weryfikuj możliwość zawrócenia pojazdu przed wjazdem."
+        "Ścieżki na Mount Chiliad i w Raton Canyon często kończą się ślepo - zawsze weryfikuj możliwość zawrócenia pojazdu przed wjazdem."
       ]
     },
     rpExample: {
       title: "Zagrożenie efektem kominowym w Raton Canyon",
       dispatch: "Dispatch: Unit 18, turyści zgłosili dym unoszący się z dna bocznego żlebu w Raton Canyon pod linią kolejową.",
       radio: [
-        "Brush 18: „Command, Brush 18 negative access into the narrow draw — steep box canyon with chimney potential. Holding on the upper ridge road.”",
+        "Brush 18: „Command, Brush 18 negative access into the narrow draw - steep box canyon with chimney potential. Holding on the upper ridge road.”",
         "Battalion 18: „Copy Brush 18. Do not place crews in the chute. Establish lookout overlooking the canyon floor and request air reconnaissance.”"
       ],
       narrative: [
@@ -204,12 +204,12 @@ export const CAT11_ARTICLES = [
     standardType: "real",
     tags: ["pogoda", "temperatura", "wilgotność", "RH", "Red Flag Warning", "susza", "crossover", "pioruny", "dry lightning"],
     summary:
-      "Pogoda (weather) jest najbardziej zmiennym elementem trójkąta zachowania pożaru. Wysoka temperatura, bardzo niska wilgotność względna (Relative Humidity — RH) oraz ogłoszony alert Red Flag Warning oznaczają krytyczne ryzyko gwałtownego rozwoju pożaru.",
+      "Pogoda (weather) jest najbardziej zmiennym elementem trójkąta zachowania pożaru. Wysoka temperatura, bardzo niska wilgotność względna (Relative Humidity - RH) oraz ogłoszony alert Red Flag Warning oznaczają krytyczne ryzyko gwałtownego rozwoju pożaru.",
     photoId: "wildfire_california",
     basicInfo: [
-      "Temperatura powietrza bezpośrednio wpływa na temperaturę paliwa roślinnego — im cieplej, tym mniej energii potrzeba do zapłonu suchej trawy i krzewów. W godzinach wczesnopopołudniowych (najwyższe nasłonecznienie) aktywność pożaru zwykle gwałtownie rośnie.",
-      "Wilgotność względna (RH) określa, jak łatwo paliwo oddaje lub pochłania wodę z powietrza. Spadek RH poniżej 20% znacząco przyspiesza wysychanie drobnych paliw, a sytuacja, gdy temperatura w °F jest równa lub wyższa niż RH w % (tzw. 'crossover condition', np. 90°F i ≤15–20% RH w ekstremalnych realiach zachodnich USA), zapowiada bardzo gwałtowne zachowanie ognia.",
-      "Red Flag Warning (ostrzeżenie czerwonej flagi wydawane przez National Weather Service w USA) informuje o jednoczesnym wystąpieniu ciepłego, bardzo suchego powietrza i silnych porywów wiatru — czyli idealnych warunków do niekontrolowanego rozwoju pożaru (explosive fire growth).",
+      "Temperatura powietrza bezpośrednio wpływa na temperaturę paliwa roślinnego - im cieplej, tym mniej energii potrzeba do zapłonu suchej trawy i krzewów. W godzinach wczesnopopołudniowych (najwyższe nasłonecznienie) aktywność pożaru zwykle gwałtownie rośnie.",
+      "Wilgotność względna (RH) określa, jak łatwo paliwo oddaje lub pochłania wodę z powietrza. Spadek RH poniżej 20% znacząco przyspiesza wysychanie drobnych paliw, a sytuacja, gdy temperatura w °F jest równa lub wyższa niż RH w % (tzw. 'crossover condition', np. 90°F i ≤15-20% RH w ekstremalnych realiach zachodnich USA), zapowiada bardzo gwałtowne zachowanie ognia.",
+      "Red Flag Warning (ostrzeżenie czerwonej flagi wydawane przez National Weather Service w USA) informuje o jednoczesnym wystąpieniu ciepłego, bardzo suchego powietrza i silnych porywów wiatru - czyli idealnych warunków do niekontrolowanego rozwoju pożaru (explosive fire growth).",
       "Szczególnym zjawiskiem jest sucha burza (dry lightning), podczas której wyładowania elektryczne zapalają suche lasy bez opadu deszczu docierającego do ziemi, a nagłe prądy zstępujące (downdrafts) rozrzucają ogień we wszystkich kierunkach."
     ],
     purpose:
@@ -217,11 +217,11 @@ export const CAT11_ARTICLES = [
     whenToUse: [
       "Podczas każdej odprawy dziennej (morning briefing) w okresie suchym.",
       "Po ogłoszeniu przez Dispatch lub NWS komunikatu Red Flag Warning albo Fire Weather Watch.",
-      "W trakcie wielogodzinnych działań gaśniczych — przed zmianą pory dnia lub przejściem frontu atmosferycznego."
+      "W trakcie wielogodzinnych działań gaśniczych - przed zmianą pory dnia lub przejściem frontu atmosferycznego."
     ],
     equipment: [
       { name: "Zestaw pomiarowy pogody (np. Kestrel / Belt Weather Kit)", note: "Pomiar temperatury, wilgotności RH, kierunku i prędkości wiatru" },
-      { name: "Karta pogodowa w radiu / meldunki NWS", note: "Aktualizacje co 1–2 godziny przy dużych pożarach" },
+      { name: "Karta pogodowa w radiu / meldunki NWS", note: "Aktualizacje co 1-2 godziny przy dużych pożarach" },
       { name: "Zapas wody pitnej i elektrolitów", note: "Profilaktyka udaru cieplnego u ratowników w wysokich temperaturach" }
     ],
     flowchart: {
@@ -256,7 +256,7 @@ export const CAT11_ARTICLES = [
       caption: "Wpływ kluczowych wskaźników pogodowych na działania Wildland",
       headers: ["Parametr / Komunikat", "Znaczenie operacyjne", "Działanie SAFD"],
       rows: [
-        ["Fire Weather Watch", "Warunki mogące wywołać ekstremalny pożar w ciągu 24–72 h", "Przegląd Brush/Water Tender, gotowość załóg"],
+        ["Fire Weather Watch", "Warunki mogące wywołać ekstremalny pożar w ciągu 24-72 h", "Przegląd Brush/Water Tender, gotowość załóg"],
         ["Red Flag Warning", "Krytyczne warunki występują teraz lub w ciągu 24 h", "Pełna gotowość, szybka eskalacja sił, rygorystyczne LCES"],
         ["Spadek RH < 20%", "Bardzo łatwy zapłon paliw lekkich i daleki spotting", "Zakaz działań w pobliżu czoła bez solidnych stref bezpieczeństwa"],
         ["Wyładowania bez deszczu", "Wielokrotne, rozproszone ogniska w trudno dostępnym terenie", "Priorytetowa ochrona WUI i wczesne wezwanie wsparcia lotniczego"]
@@ -267,15 +267,15 @@ export const CAT11_ARTICLES = [
       title: "Zasada bezpieczeństwa pogodowego",
       items: [
         "W warunkach Red Flag Warning nawet mały pożar trawy przy autostradzie traktuj jako zdarzenie o potencjale dużej katastrofy WUI.",
-        "Nie polegaj na porannej prognozie z bazy — lokalna wilgotność i wiatr w głębi kanionu mogą diametralnie różnić się od danych z lotniska.",
-        "Chroń ludzi przed stresem cieplnym (heat stress) — odwodniony i przegrzany strażak popełnia błędy przy ocenie drogi ewakuacji."
+        "Nie polegaj na porannej prognozie z bazy - lokalna wilgotność i wiatr w głębi kanionu mogą diametralnie różnić się od danych z lotniska.",
+        "Chroń ludzi przed stresem cieplnym (heat stress) - odwodniony i przegrzany strażak popełnia błędy przy ocenie drogi ewakuacji."
       ]
     },
     rpExample: {
       title: "Ogłoszenie Red Flag Warning na zmianie w Station 18",
       dispatch: "Dispatch: All SAFD units, National Weather Service has issued a Red Flag Warning for Blaine County and Vinewood Hills until 20:00 hours. Humidity dropping to 12%, gusts up to 45 mph.",
       radio: [
-        "Battalion 18: „All Station 18 crews, copy Red Flag Warning. Pre-check Brush 18, Wildland Engine and Water Tender. Increase initial wildland dispatch awareness — notify command immediately of any smoke reports.”"
+        "Battalion 18: „All Station 18 crews, copy Red Flag Warning. Pre-check Brush 18, Wildland Engine and Water Tender. Increase initial wildland dispatch awareness - notify command immediately of any smoke reports.”"
       ],
       narrative: [
         "Dowódca zmiany zarządza sprawdzenie pomp przenośnych, węży leśnych oraz zapasów wody pitnej i elektrolitów na wszystkich pojazdach.",
@@ -286,7 +286,7 @@ export const CAT11_ARTICLES = [
     commonMistakes: [
       "Ignorowanie faktu, że w godzinach popołudniowych pożar, który rano był spokojny, gwałtownie przyśpiesza.",
       "Brak przerw na nawadnianie i regenerację w strefie Rehab podczas upałów.",
-      "Traktowanie zachmurzenia jako 'bezpiecznego znaku' — chmury burzowe (cumulonimbus) zwiastują groźne szkwały."
+      "Traktowanie zachmurzenia jako 'bezpiecznego znaku' - chmury burzowe (cumulonimbus) zwiastują groźne szkwały."
     ],
     relatedIds: ["cat11-wplyw-wiatru", "cat11-bezpieczenstwo-10-18", "cat11-rozpoznanie-wildland"],
     sourceIds: ["nwcg_lces", "calfire", "safd_rp"]
@@ -338,7 +338,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Uwzględnij opóźnienie i 'ciszę przed burzą'",
-        desc: "Nagłe uspokojenie wiatru po długich porywach bardzo często poprzedza jego gwałtowny skręt o 90–180 stopni. Natychmiast ostrzeż załogi."
+        desc: "Nagłe uspokojenie wiatru po długich porywach bardzo często poprzedza jego gwałtowny skręt o 90-180 stopni. Natychmiast ostrzeż załogi."
       },
       {
         title: "Zabezpiecz się przed lotem iskier (Spotting)",
@@ -346,7 +346,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Komunikuj każdą zmianę natychmiast przez radio",
-        desc: "Używaj prostych, wyraźnych komunikatów plain text (np. 'Wind shift from north to west — all divisions prepare to reposition')."
+        desc: "Używaj prostych, wyraźnych komunikatów plain text (np. 'Wind shift from north to west - all divisions prepare to reposition')."
       }
     ],
     safety: {
@@ -362,7 +362,7 @@ export const CAT11_ARTICLES = [
       title: "Gwałtowne wiatry w stylu Santa Ana nad Vinewood Hills",
       dispatch: "Dispatch: Station 18, raportowane intensywne porywy wiatru ze wschodu na północnym obrzeżu miasta. Dym z pożaru zarośli kieruje się w stronę osiedla mieszkalnego.",
       radio: [
-        "Lookout 1: „Command, Lookout 1. Winds just shifted hard northeast, embers jumping across the road — spotting confirmed 200 yards ahead of the fire!”",
+        "Lookout 1: „Command, Lookout 1. Winds just shifted hard northeast, embers jumping across the road - spotting confirmed 200 yards ahead of the fire!”",
         "Command: „All units, urgent wind shift! Flank Division stop handline work and move immediately to Safety Zone at the paved lot. Structure Group deploy to defend homes on the west side.”"
       ],
       narrative: [
@@ -392,10 +392,10 @@ export const CAT11_ARTICLES = [
       "W zależności od warstwy paliwa, w której rozwija się spalanie, wyróżniamy pożary powierzchniowe (surface), koronowe (crown) oraz podpowierzchniowe / glebowe (ground). Każdy z nich wymaga innej taktyki i niesie odmienne zagrożenia dla załóg.",
     photoId: "wildland_air_drop",
     basicInfo: [
-      "Pożar powierzchniowy (Surface Fire) obejmuje trawę, niskie krzewy, opadłe liście i ściółkę leśną. Jest najczęstszym rodzajem pożaru — można go skutecznie powstrzymywać wodą z linii wężowych, wozami Brush oraz budową linii ogniowej (handline).",
+      "Pożar powierzchniowy (Surface Fire) obejmuje trawę, niskie krzewy, opadłe liście i ściółkę leśną. Jest najczęstszym rodzajem pożaru - można go skutecznie powstrzymywać wodą z linii wężowych, wozami Brush oraz budową linii ogniowej (handline).",
       "Pożar koronowy (Crown Fire) przenosi się po koronach drzew. Najpierw pojedyncze drzewa zapalają się od dołu (tzw. torching / candling), a przy silnym wietrze i gęstym drzewostanie ogień zaczyna biec niezależnie od korony do korony (active/independent crown fire). Jego energia uniemożliwia bezpieczny atak bezpośredni załóg naziemnych.",
       "Pożar podpowierzchniowy (Ground Fire) tli się powoli w głębokich warstwach humusu, torfu, korzeni lub zbutwiałego drewna. Często nie daje dużych płomieni, ale może przetrwać wiele dni lub tygodni i niespodziewanie rozgorzeć na nowo albo podkopać drzewa, powodując ich przewrócenie.",
-      "W Kalifornii i San Andreas często mamy do czynienia z przejściem pożaru powierzchniowego (z wysokiej trawy i krzewów tzw. ladder fuels) prosto w korony drzew sosnowych — np. w rejonie Paleto Forest."
+      "W Kalifornii i San Andreas często mamy do czynienia z przejściem pożaru powierzchniowego (z wysokiej trawy i krzewów tzw. ladder fuels) prosto w korony drzew sosnowych - np. w rejonie Paleto Forest."
     ],
     purpose:
       "Prawidłowe rozpoznanie warstwy spalania w celu dobrania właściwych środków gaśniczych i natychmiastowego wycofania załóg z bezpośredniego zasięgu pożarów koronowych.",
@@ -414,10 +414,10 @@ export const CAT11_ARTICLES = [
       nodes: [
         { id: "r1", label: "Określ warstwę spalania", type: "start", detail: "Czy płonie ściółka, korony drzew czy głęboka warstwa gruntu?" },
         { id: "r2", label: "Czy ogień wchodzi w korony drzew (Torching / Crown)?", type: "decision", yesTo: "r3", noTo: "r4" },
-        { id: "r3", label: "Wycofaj ludzi spod drzew — atak pośredni", type: "warning", detail: "Użyj dróg, stref wypalonych i wsparcia lotniczego. Ochrona WUI." },
+        { id: "r3", label: "Wycofaj ludzi spod drzew - atak pośredni", type: "warning", detail: "Użyj dróg, stref wypalonych i wsparcia lotniczego. Ochrona WUI." },
         { id: "r4", label: "Czy dym wydobywa się spod ziemi / z korzeni?", type: "decision", yesTo: "r5", noTo: "r6" },
-        { id: "r5", label: "Ground Fire — głębokie dogaszanie (Mop-Up)", type: "process", detail: "Odkop, zmocz i przemieszaj do gołej ziemi mineralnej; sprawdzaj TIC." },
-        { id: "r6", label: "Surface Fire — atak bezpośredni lub flankowy", type: "end", detail: "Buduj linię ogniową przy pełnym LCES." }
+        { id: "r5", label: "Ground Fire - głębokie dogaszanie (Mop-Up)", type: "process", detail: "Odkop, zmocz i przemieszaj do gołej ziemi mineralnej; sprawdzaj TIC." },
+        { id: "r6", label: "Surface Fire - atak bezpośredni lub flankowy", type: "end", detail: "Buduj linię ogniową przy pełnym LCES." }
       ]
     },
     steps: [
@@ -452,14 +452,14 @@ export const CAT11_ARTICLES = [
       title: "Zagrożenie podczas pożarów koronowych i tlących się korzeni",
       items: [
         "W lesie dotkniętym pożarem koronowym nigdy nie próbuj uciekać prosto pod koronami przed rozwijającym się ogniem.",
-        "Pożary podpowierzchniowe potrafią przepalić korzenie zdrowo wyglądających drzew — uwaga na cicho padające pnie (snags / hazard trees)!"
+        "Pożary podpowierzchniowe potrafią przepalić korzenie zdrowo wyglądających drzew - uwaga na cicho padające pnie (snags / hazard trees)!"
       ]
     },
     rpExample: {
       title: "Torching w Paleto Forest przy trasie leśnej",
       dispatch: "Dispatch: Station 18, raportowany słup dymu w gęstym lesie sosnowym nad Paleto Bay. Na miejscu zgłoszono płonące pojedyncze drzewa.",
       radio: [
-        "Engine 18: „Command, Engine 18 reports surface fire transitioning to passive crown fire — isolated torching observed in heavy timber. Crews pulling back to dirt road break.”",
+        "Engine 18: „Command, Engine 18 reports surface fire transitioning to passive crown fire - isolated torching observed in heavy timber. Crews pulling back to dirt road break.”",
         "Battalion 18: „Copy. Keep personnel out from under the canopy. Requesting CAL FIRE Air Tanker and Helicopter support to hold the ridge.”"
       ],
       narrative: [
@@ -489,15 +489,15 @@ export const CAT11_ARTICLES = [
       "Wildland Size-Up to szybka, ustrukturyzowana ocena sytuacji przez pierwszą jednostkę na miejscu. Pozwala przekazać Dispatch jasny obraz zagrożenia, dobrać właściwe siły oraz bezpiecznie rozpocząć działania gaśnicze.",
     photoId: "command_post",
     basicInfo: [
-      "Zgodnie ze standardem NWCG IRPG (Initial Size-Up), pierwsza jednostka musi natychmiast ocenić: wielkość pożaru (np. w akrach), rodzaj i gęstość paliwa, prędkość rozprzestrzeniania się (rate of spread — ROS), ukształtowanie terenu, lokalną pogodę, zagrożone obiekty (values at risk) oraz dostęp dla pojazdów.",
-      "Dobry meldunek wstępny nie wymaga wchodzenia na środek pożarzyska — często najlepszą ocenę daje zatrzymanie w bezpiecznej odległości od strony nawietrznej lub na wyżej położonym punkcie drogi.",
+      "Zgodnie ze standardem NWCG IRPG (Initial Size-Up), pierwsza jednostka musi natychmiast ocenić: wielkość pożaru (np. w akrach), rodzaj i gęstość paliwa, prędkość rozprzestrzeniania się (rate of spread - ROS), ukształtowanie terenu, lokalną pogodę, zagrożone obiekty (values at risk) oraz dostęp dla pojazdów.",
+      "Dobry meldunek wstępny nie wymaga wchodzenia na środek pożarzyska - często najlepszą ocenę daje zatrzymanie w bezpiecznej odległości od strony nawietrznej lub na wyżej położonym punkcie drogi.",
       "Oprócz samego ognia rozpoznanie musi od razu wskazać potencjalny punkt zakotwiczenia (Anchor Point), drogi dojazdu (Access) oraz potrzeby w zakresie zaopatrzenia wodnego (water supply) i dodatkowych służb (LSPD/LSSD/SASPR do blokady dróg i ewakuacji).",
       "Size-Up nie kończy się na jednym meldunku: jest procesem ciągłym aktualizowanym przy każdej zmianie wiatru, wejściu ognia w nowe paliwo lub zbliżeniu do zabudowań."
     ],
     purpose:
       "Ujednolicenie pierwszego rozpoznania i meldunku radiowego na pożarach lasów i zarośli, aby skrócić czas wezwania wystarczających sił i zabezpieczyć załogę.",
     whenToUse: [
-      "W pierwszych 1–3 minutach po dojeździe pierwszej jednostki SAFD do pożaru roślinności.",
+      "W pierwszych 1-3 minutach po dojeździe pierwszej jednostki SAFD do pożaru roślinności.",
       "Przy przekazaniu dowodzenia kolejnemu oficerowi (np. Battalion Chief).",
       "Po każdej istotnej zmianie warunków pogodowych lub przekroczeniu bariery przez ogień."
     ],
@@ -514,7 +514,7 @@ export const CAT11_ARTICLES = [
         { id: "s3", label: "Czy zagrożone są budynki, drogi lub ludzie?", type: "decision", yesTo: "s4", noTo: "s5" },
         { id: "s4", label: "Nadaj priorytet Life Safety / WUI", type: "warning", detail: "Żądaj wsparcia policji do ewakuacji i dodatkowych wozów Brush/Engine." },
         { id: "s5", label: "Przekaż pełny meldunek Size-Up do Dispatch", type: "process", detail: "Ustal nazwę dowodzenia, lokalizację Staging i plan taktyczny." },
-        { id: "s6", label: "Ciągła aktualizacja co 15–30 min", type: "end", detail: "Koryguj plan wraz z rozwojem pożaru." }
+        { id: "s6", label: "Ciągła aktualizacja co 15-30 min", type: "end", detail: "Koryguj plan wraz z rozwojem pożaru." }
       ]
     },
     steps: [
@@ -552,7 +552,7 @@ export const CAT11_ARTICLES = [
     },
     rpExample: {
       title: "Wzorcowy meldunek Size-Up na obrzeżach Grapeseed",
-      dispatch: "Dispatch: Engine 18, Brush 18 — zgłoszony dym na polu za stodołami przy Grapeseed Main Street.",
+      dispatch: "Dispatch: Engine 18, Brush 18 - zgłoszony dym na polu za stodołami przy Grapeseed Main Street.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene east of Grapeseed Main. Approximately 2 acres of dry grass and brush, moderate rate of spread moving north toward two wooden barns. Light wind from south. Best access via north gravel road. Establishing Grapeseed Command, requesting 2 additional Brush units, 1 Water Tender and LSSD for road closure.”"
       ],
@@ -580,18 +580,18 @@ export const CAT11_ARTICLES = [
     standardType: "hybrid",
     tags: ["ICS", "dowodzenie", "IC", "Division", "Unified Command", "Staging", "Air Operations", "Span of Control"],
     summary:
-      "Pożary lasów szybko angażują wiele jednostek i służb. System ICS (Incident Command System) pozwala utrzymać kontrolę dzięki podziałowi terenu na sektory geograficzne (Divisions), zachowaniu rozpiętości kierowania (Span of Control 3–7) oraz jasnemu wspólnemu dowództwu (Unified Command).",
+      "Pożary lasów szybko angażują wiele jednostek i służb. System ICS (Incident Command System) pozwala utrzymać kontrolę dzięki podziałowi terenu na sektory geograficzne (Divisions), zachowaniu rozpiętości kierowania (Span of Control 3-7) oraz jasnemu wspólnemu dowództwu (Unified Command).",
     photoId: "command_post",
     basicInfo: [
-      "Na małym pożarze trawy dowodzenie sprawuje dowódca pierwszego wozu (Company Officer / IC). Gdy liczba zasobów rośnie (np. kilka wozów Brush, Water Tender, lotnictwo, LSSD/SASPR), dowodzenie przejmuje wyższy oficer (np. Battalion Chief), a teren dzieli się na odcinki zwane Divisions (np. Division Alpha — czoło/lewy bok, Division Bravo — prawy bok).",
-      "Podstawową zasadą NIMS/ICS jest zachowanie rozpiętości kierowania (Span of Control): jeden przełożony powinien nadzorować optymalnie 5 (zakres 3–7) podwładnych jednostek lub grup. Chroni to przed przeciążeniem radiowym i utratą kontroli nad bezpieczeństwem ludzi.",
+      "Na małym pożarze trawy dowodzenie sprawuje dowódca pierwszego wozu (Company Officer / IC). Gdy liczba zasobów rośnie (np. kilka wozów Brush, Water Tender, lotnictwo, LSSD/SASPR), dowodzenie przejmuje wyższy oficer (np. Battalion Chief), a teren dzieli się na odcinki zwane Divisions (np. Division Alpha - czoło/lewy bok, Division Bravo - prawy bok).",
+      "Podstawową zasadą NIMS/ICS jest zachowanie rozpiętości kierowania (Span of Control): jeden przełożony powinien nadzorować optymalnie 5 (zakres 3-7) podwładnych jednostek lub grup. Chroni to przed przeciążeniem radiowym i utratą kontroli nad bezpieczeństwem ludzi.",
       "Na pożarach rozległych wprowadza się grupy funkcjonalne, np. Structure Group (obrona budynków WUI), Water Supply Group (wahadło cystern), Air Operations (koordynacja zrzutów lotniczych) oraz funkcję Safety Officer (wyłączny nadzór nad bezpieczeństwem i LCES).",
       "Jeżeli pożar wymaga ewakuacji ludności lub zamknięcia dróg stanowych, tworzy się Unified Command (wspólne dowodzenie) SAFD z lokalną policją (LSSD/LSPD/SAHP), Park Rangers (SASPR) oraz wsparciem leśnym (CAL FIRE)."
     ],
     purpose:
       "Zapewnienie przejrzystej struktury dowodzenia, dyscypliny radiowej i bezpiecznej koordynacji wieloagencyjnej podczas małych i dużych pożarów lasów.",
     whenToUse: [
-      "Gdy na pożarze roślinności działają co najmniej 2–3 jednostki lub więcej niż jedna służba.",
+      "Gdy na pożarze roślinności działają co najmniej 2-3 jednostki lub więcej niż jedna służba.",
       "W sytuacji rozciągnięcia linii gaśniczych poza bezpośredni wzrok IC.",
       "Przy konieczności wydzielenia zadań lotniczych, obrony WUI i ewakuacji."
     ],
@@ -603,7 +603,7 @@ export const CAT11_ARTICLES = [
     flowchart: {
       title: "Rozbudowa struktury ICS w miarę wzrostu pożaru",
       nodes: [
-        { id: "c1", label: "Pożar początkowy (1–2 wozy)", type: "start", detail: "Pierwszy oficer pełni funkcję IC i prowadzi działania." },
+        { id: "c1", label: "Pożar początkowy (1-2 wozy)", type: "start", detail: "Pierwszy oficer pełni funkcję IC i prowadzi działania." },
         { id: "c2", label: "Czy liczba jednostek przekracza 5 lub obejmuje wiele służb?", type: "decision", yesTo: "c3", noTo: "c4" },
         { id: "c3", label: "Rozszerz ICS: Divisions / Groups / Unified Command", type: "process", detail: "Wyznacz Safety Officer, Staging i oddzielne kanały radiowe." },
         { id: "c4", label: "Utrzymaj proste dowodzenie bezpośrednie", type: "process", detail: "Wszystkie meldunki i LCES bezpośrednio przez IC." },
@@ -619,7 +619,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Podziel pożar na przejrzyste odcinki (Divisions)",
-        desc: "Oznaczaj boki geograficznie lub literowo (Division A, B, Z — zgodnie z ruchem wskazówek zegara od Anchor Point), aby każdy dokładnie wiedział, gdzie ma pracować."
+        desc: "Oznaczaj boki geograficznie lub literowo (Division A, B, Z - zgodnie z ruchem wskazówek zegara od Anchor Point), aby każdy dokładnie wiedział, gdzie ma pracować."
       },
       {
         title: "Wyznacz Safety Officer i śledź obecność (Accountability)",
@@ -635,20 +635,20 @@ export const CAT11_ARTICLES = [
       title: "Zasada komunikacji w Wildland ICS",
       items: [
         "W przypadku braku łączności z dowódcą sektora wstrzymaj posuwanie się w nieznany teren i wróć do ostatniego bezpiecznego punktu.",
-        "Nie duplikuj rozkazów na różnych kanałach — każda jednostka słucha jednego bezpośredniego przełożonego (Unity of Command)."
+        "Nie duplikuj rozkazów na różnych kanałach - każda jednostka słucha jednego bezpośredniego przełożonego (Unity of Command)."
       ]
     },
     rpExample: {
       title: "Rozszerzenie dowodzenia na pożarze w rejonie Paleto Forest",
       dispatch: "Dispatch: Chiliad Command, w drodze są Brush 12, Engine 14, Water Tender 18, Air Unit oraz dwa patrole LSSD.",
       radio: [
-        "Battalion 18: „All units, Battalion 18 assuming Chiliad Command. ICP established at Paleto Lumber parking lot. Staging Area at Highway 1 rest stop. Brush 12 and 18 assigned Division Alpha — west flank. LSSD please link with Command for Unified Command evacuation planning.”"
+        "Battalion 18: „All units, Battalion 18 assuming Chiliad Command. ICP established at Paleto Lumber parking lot. Staging Area at Highway 1 rest stop. Brush 12 and 18 assigned Division Alpha - west flank. LSSD please link with Command for Unified Command evacuation planning.”"
       ],
       narrative: [
         "Zamiast chaosu radiowego dziesięciu osób jednocześnie, Battalion 18 tworzy prostą strukturę dwóch odcinków i wyznacza bezpieczny punkt Staging.",
         "Współpraca z LSSD przy Unified Command pozwala błyskawicznie zamknąć drogę turystyczną i utrzymać korytarz dla cysterny wahadłowej."
       ],
-      rpNote: "W realiach FiveM RP nawet przy 6–10 graczach podział na IC, jeden odcinek gaśniczy i patrol policyjny na blokadzie całkowicie porządkuje rozgrywkę."
+      rpNote: "W realiach FiveM RP nawet przy 6-10 graczach podział na IC, jeden odcinek gaśniczy i patrol policyjny na blokadzie całkowicie porządkuje rozgrywkę."
     },
     commonMistakes: [
       "Samodzielne podejmowanie akcji przez nowo przybyłe jednostki bez meldunku w Staging i przydziału od IC (tzw. freelancing).",
@@ -668,13 +668,13 @@ export const CAT11_ARTICLES = [
     standardType: "real",
     tags: ["10 Standard Firefighting Orders", "18 Watch Out Situations", "bezpieczeństwo", "NWCG", "IRPG", "safety"],
     summary:
-      "Dwa filary bezpieczeństwa w amerykańskim pożarnictwie leśnym to 10 Standardowych Rozkazów Gaśniczych (10 Standard Firefighting Orders) — zasady bezwzględnie obowiązujące — oraz 18 Sytuacji Ostrzegawczych (18 Watch Out Situations), czyli konkretne znaki alarmowe wymagające natychmiastowego złagodzenia ryzyka.",
+      "Dwa filary bezpieczeństwa w amerykańskim pożarnictwie leśnym to 10 Standardowych Rozkazów Gaśniczych (10 Standard Firefighting Orders) - zasady bezwzględnie obowiązujące - oraz 18 Sytuacji Ostrzegawczych (18 Watch Out Situations), czyli konkretne znaki alarmowe wymagające natychmiastowego złagodzenia ryzyka.",
     photoId: "wildland_crew_line",
     basicInfo: [
-      "10 Standard Firefighting Orders powstało po analizie tragicznych wypadków strażaków leśnych w USA i jest podzielone na trzy bloki: Zachowanie Pożaru (1–3), Bezpieczeństwo Linii Ogniowej (4–6) oraz Kontrola Organizacyjna (7–9) plus kluczowe podsumowanie (10: Fight fire aggressively, having provided for safety first).",
-      "18 Watch Out Situations nie jest listą rzeczy 'zakazanych na zawsze' — to konkretne sygnały ostrzegawcze (np. nieprzeprowadzone rozpoznanie, nocny teren, brak łączności, praca na zboczu pod ogniem czy nieprzewidziana zmiana pogody). Każde napotkane 'Watch Out' wymaga zatrzymania się i wdrożenia środka naprawczego (mitigation).",
+      "10 Standard Firefighting Orders powstało po analizie tragicznych wypadków strażaków leśnych w USA i jest podzielone na trzy bloki: Zachowanie Pożaru (1-3), Bezpieczeństwo Linii Ogniowej (4-6) oraz Kontrola Organizacyjna (7-9) plus kluczowe podsumowanie (10: Fight fire aggressively, having provided for safety first).",
+      "18 Watch Out Situations nie jest listą rzeczy 'zakazanych na zawsze' - to konkretne sygnały ostrzegawcze (np. nieprzeprowadzone rozpoznanie, nocny teren, brak łączności, praca na zboczu pod ogniem czy nieprzewidziana zmiana pogody). Każde napotkane 'Watch Out' wymaga zatrzymania się i wdrożenia środka naprawczego (mitigation).",
       "Jeżeli nie da się bezpiecznie rozwiązać napotkanych sytuacji ostrzegawczych, dowódca ma obowiązek wycofać załogę lub odmówić wykonania niebezpiecznego rozkazu (Turn Down Protocol wg NWCG).",
-      "W strukturze SAFD Station 18 zasady 10/18 stanowią bezpośrednie uzupełnienie systemu LCES i obowiązują każdego strażaka — od rekruta po dowódcę batalionu."
+      "W strukturze SAFD Station 18 zasady 10/18 stanowią bezpośrednie uzupełnienie systemu LCES i obowiązują każdego strażaka - od rekruta po dowódcę batalionu."
     ],
     purpose:
       "Utrwalenie kluczowych reguł przeżycia na pożarze lasu oraz nauczenie ratowników wczesnego wykrywania pułapek taktycznych i pogodowych.",
@@ -701,19 +701,19 @@ export const CAT11_ARTICLES = [
     },
     steps: [
       {
-        title: "Blok 1–3: Zachowanie pożaru (Fire Behavior)",
+        title: "Blok 1-3: Zachowanie pożaru (Fire Behavior)",
         desc: "1) Zbieraj informacje o pogodzie i prognozach. 2) Wiedz dokładnie, co robi twój pożar przez cały czas. 3) Planuj działania na podstawie obecnego i przewidywanego zachowania ognia."
       },
       {
-        title: "Blok 4–6: Bezpieczeństwo linii (Fireline Safety)",
+        title: "Blok 4-6: Bezpieczeństwo linii (Fireline Safety)",
         desc: "4) Zidentyfikuj drogi ewakuacji i strefy bezpieczeństwa (przekaż je każdemu). 5) Wystawiaj obserwatorów (Lookouts) przy potencjalnych zagrożeniach. 6) Zachowaj czujność, spokój, myśl logicznie i działaj zdecydowanie."
       },
       {
-        title: "Blok 7–10: Kontrola organizacyjna (Organizational Control)",
-        desc: "7) Utrzymuj stałą łączność z załogą, sąsiadami i przełożonymi. 8) Wydawaj jasne instrukcje i sprawdzaj, czy zostały zrozumiane. 9) Utrzymuj kontrolę nad ludźmi. 10) Walcz z ogniem agresywnie — wyłącznie po wcześniejszym zapewnieniu bezpieczeństwa!"
+        title: "Blok 7-10: Kontrola organizacyjna (Organizational Control)",
+        desc: "7) Utrzymuj stałą łączność z załogą, sąsiadami i przełożonymi. 8) Wydawaj jasne instrukcje i sprawdzaj, czy zostały zrozumiane. 9) Utrzymuj kontrolę nad ludźmi. 10) Walcz z ogniem agresywnie - wyłącznie po wcześniejszym zapewnieniu bezpieczeństwa!"
       },
       {
-        title: "Wybrane krytyczne Watch Out Situations (1–18)",
+        title: "Wybrane krytyczne Watch Out Situations (1-18)",
         desc: "Zwróć szczególną uwagę na sytuacje najbardziej typowe dla San Andreas i działań w nocy lub kanionach.",
         checklist: [
           "Fire not scouted and sized up (pożar nierozpoznany).",
@@ -733,9 +733,9 @@ export const CAT11_ARTICLES = [
       caption: "Podsumowanie 10 Standard Firefighting Orders (NWCG IRPG)",
       headers: ["Grupa", "Nr", "Zasada (skrót)", "Znaczenie praktyczne"],
       rows: [
-        ["Fire Behavior", "1–3", "Pogoda, stan ognia, przewidywanie", "Nie działaj w ciemno — zawsze wiedz, jak ogień może przyspieszyć"],
-        ["Fireline Safety", "4–6", "Drogi ewakuacji, Lookouts, spokój", "Każdy strażak musi znać wyjście i zachować jasną głowę"],
-        ["Organizational", "7–9", "Łączność, jasne rozkazy, kontrola", "Brak radia lub niezrozumiały rozkaz = natychmiastowe zatrzymanie pracy"],
+        ["Fire Behavior", "1-3", "Pogoda, stan ognia, przewidywanie", "Nie działaj w ciemno - zawsze wiedz, jak ogień może przyspieszyć"],
+        ["Fireline Safety", "4-6", "Drogi ewakuacji, Lookouts, spokój", "Każdy strażak musi znać wyjście i zachować jasną głowę"],
+        ["Organizational", "7-9", "Łączność, jasne rozkazy, kontrola", "Brak radia lub niezrozumiały rozkaz = natychmiastowe zatrzymanie pracy"],
         ["Priority", "10", "Agresywna walka po zapewnieniu bezpieczeństwa", "Najpierw życie i bezpieczeństwo załogi, dopiero potem linia ogniowa"]
       ]
     },
@@ -777,20 +777,20 @@ export const CAT11_ARTICLES = [
     standardType: "real",
     tags: ["LCES", "Lookout", "Communications", "Escape Route", "Safety Zone", "obserwator", "łączność", "droga ewakuacji", "strefa bezpieczeństwa"],
     summary:
-      "LCES to podstawowy, sprawdzony system przetrwania w pożarnictwie leśnym (opracowany przez Paula Gleasona i wdrożony w NWCG IRPG). Żadna załoga nie może podjąć pracy na linii ogniowej, dopóki wszystkie cztery filary — Lookouts, Communications, Escape Routes i Safety Zones — nie są ustanowione, sprawdzone i znane każdemu.",
+      "LCES to podstawowy, sprawdzony system przetrwania w pożarnictwie leśnym (opracowany przez Paula Gleasona i wdrożony w NWCG IRPG). Żadna załoga nie może podjąć pracy na linii ogniowej, dopóki wszystkie cztery filary - Lookouts, Communications, Escape Routes i Safety Zones - nie są ustanowione, sprawdzone i znane każdemu.",
     photoId: "wildland_crew_line",
     schematicId: "lces_wildland",
     basicInfo: [
-      "L — Lookouts (Obserwatorzy): wyznaczone, doświadczone osoby ustawione w punkcie dającym szeroką widoczność zarówno pożaru, jak i pracujących strażaków. Muszą wcześnie wykrywać wzrost aktywności ognia, spotting i zmiany wiatru.",
-      "C — Communications (Łączność): niezawodny, przetestowany kontakt radiowy między obserwatorem, dowódcą i załogą (plus sygnał zapasowy, np. gwizdek lub klakson pojazdu). Zasada: jeśli nie masz łączności, nie masz LCES.",
-      "E — Escape Routes (Drogi ewakuacji): przynajmniej dwie wyznaczone, sprawdzone trasy ucieczki prowadzące od miejsca pracy do strefy bezpieczeństwa. Muszą być znane każdemu ratownikowi, wolne od przeszkód i dostosowane do tempa najsłabszego członka zespołu.",
-      "S — Safety Zones (Strefy bezpieczeństwa): miejsca, w których ratownik może przetrwać przejście pożaru bez użycia schronu pożarowego (Fire Shelter) — wolne od paliwa, wystarczająco duże i osłonięte od promieniowania i konwekcji cieplnej."
+      "L - Lookouts (Obserwatorzy): wyznaczone, doświadczone osoby ustawione w punkcie dającym szeroką widoczność zarówno pożaru, jak i pracujących strażaków. Muszą wcześnie wykrywać wzrost aktywności ognia, spotting i zmiany wiatru.",
+      "C - Communications (Łączność): niezawodny, przetestowany kontakt radiowy między obserwatorem, dowódcą i załogą (plus sygnał zapasowy, np. gwizdek lub klakson pojazdu). Zasada: jeśli nie masz łączności, nie masz LCES.",
+      "E - Escape Routes (Drogi ewakuacji): przynajmniej dwie wyznaczone, sprawdzone trasy ucieczki prowadzące od miejsca pracy do strefy bezpieczeństwa. Muszą być znane każdemu ratownikowi, wolne od przeszkód i dostosowane do tempa najsłabszego członka zespołu.",
+      "S - Safety Zones (Strefy bezpieczeństwa): miejsca, w których ratownik może przetrwać przejście pożaru bez użycia schronu pożarowego (Fire Shelter) - wolne od paliwa, wystarczająco duże i osłonięte od promieniowania i konwekcji cieplnej."
     ],
     purpose:
       "Stworzenie nienaruszalnego systemu wczesnego ostrzegania i bezpiecznej ucieczki dla każdej załogi pracującej w terenie leśnym i WUI.",
     whenToUse: [
       "Obowiązkowo przed rozpoczęciem jakichkolwiek działań naziemnych na każdym pożarze lasu, zarośli lub trawy.",
-      "Za każdym razem, gdy załoga przemieszcza się w nowy sektor — LCES musi 'podróżować' razem z ludźmi.",
+      "Za każdym razem, gdy załoga przemieszcza się w nowy sektor - LCES musi 'podróżować' razem z ludźmi.",
       "W trakcie ochrony zabudowań (WUI), aby strażacy nie zostali uwięzieni na prywatnych posesjach."
     ],
     equipment: [
@@ -805,8 +805,8 @@ export const CAT11_ARTICLES = [
         { id: "l2", label: "Czy Lookout widzi jednocześnie ogień i załogę?", type: "decision", yesTo: "l3", noTo: "l6" },
         { id: "l3", label: "Czy łączność (C) została przetestowana na żywo?", type: "decision", yesTo: "l4", noTo: "l6" },
         { id: "l4", label: "Czy Escape Routes (E) prowadzą do potwierdzonej Safety Zone (S)?", type: "decision", yesTo: "l5", noTo: "l6" },
-        { id: "l5", label: "LCES AKTYWNE — zezwolenie na pracę", type: "end", detail: "Przekaż potwierdzenie przez radio i aktualizuj w miarę przesuwania linii." },
-        { id: "l6", label: "STOP — BRAK LCES!", type: "warning", detail: "Zakaz rozpoczęcia działań do czasu uzupełnienia brakującego filaru." }
+        { id: "l5", label: "LCES AKTYWNE - zezwolenie na pracę", type: "end", detail: "Przekaż potwierdzenie przez radio i aktualizuj w miarę przesuwania linii." },
+        { id: "l6", label: "STOP - BRAK LCES!", type: "warning", detail: "Zakaz rozpoczęcia działań do czasu uzupełnienia brakującego filaru." }
       ]
     },
     steps: [
@@ -816,7 +816,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Przetestuj łączność (Communications)",
-        desc: "Wykonaj realny test radiowy (radio check) przed wejściem w dym lub zagłębienie terenu — pamiętaj o 'martwych strefach' w kanionach (dead spots)."
+        desc: "Wykonaj realny test radiowy (radio check) przed wejściem w dym lub zagłębienie terenu - pamiętaj o 'martwych strefach' w kanionach (dead spots)."
       },
       {
         title: "Przejdź i oceń drogi ewakuacji (Escape Routes)",
@@ -824,14 +824,14 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Potwierdź strefę bezpieczeństwa (Safety Zone)",
-        desc: "Zawsze weryfikuj, że wybrane miejsce jest realnie wolne od paliwa i wystarczająco duże — parking asfaltowy, duże pole orne lub szeroki wypalony teren (black)."
+        desc: "Zawsze weryfikuj, że wybrane miejsce jest realnie wolne od paliwa i wystarczająco duże - parking asfaltowy, duże pole orne lub szeroki wypalony teren (black)."
       }
     ],
     table: {
-      caption: "Cztery filary LCES — szybka checklista przed startem",
+      caption: "Cztery filary LCES - szybka checklista przed startem",
       headers: ["Litera", "Element", "Kluczowe pytanie kontrolne", "Zasada bezpieczeństwa"],
       rows: [
-        ["L", "Lookouts", "Czy ktoś cały czas patrzy na ogień, wiatr i załogę?", "Lookout nie kopie i nie trzyma linii — jego jedyne zadanie to obserwacja"],
+        ["L", "Lookouts", "Czy ktoś cały czas patrzy na ogień, wiatr i załogę?", "Lookout nie kopie i nie trzyma linii - jego jedyne zadanie to obserwacja"],
         ["C", "Communications", "Czy każdy słyszy sygnał alarmowy za pierwszym razem?", "Brak potwierdzenia radiowego = wstrzymaj pracę"],
         ["E", "Escape Routes", "Czy mamy min. dwie znane, drożne drogi ucieczki?", "Oznacz taśmą, unikaj ścieżek pod górę do dymu"],
         ["S", "Safety Zones", "Czy przeżyjemy tam bez użycia Fire Shelter?", "Min. zasada 4× wysokość płomienia (+ poprawka na wiatr i stok!)"]
@@ -842,14 +842,14 @@ export const CAT11_ARTICLES = [
       title: "LCES musi działać jednocześnie",
       items: [
         "Posiadanie świetnej strefy bezpieczeństwa nic nie daje bez drożnej drogi ewakuacji i obserwatora, który odpowiednio wcześnie krzyknie 'uciekamy!'.",
-        "Gdy grupa przesuwa się wzdłuż linii ogniowej, poprzednie Escape Routes mogą przestać być aktualne — LCES trzeba cyklicznie odnawiać."
+        "Gdy grupa przesuwa się wzdłuż linii ogniowej, poprzednie Escape Routes mogą przestać być aktualne - LCES trzeba cyklicznie odnawiać."
       ]
     },
     rpExample: {
       title: "Potwierdzenie LCES na zboczu przed atakiem flankowym",
       dispatch: "Dispatch: Division Alpha, potwierdźcie gotowość LCES przed rozpoczęciem budowy linii ręcznej.",
       radio: [
-        "Division Alpha: „Command, LCES is in place for Division Alpha. Lookout is Firefighter Miller on the north rock outcrop with visual on fire and crew. Radio check good on Tac 2, air horn backup. Primary escape route follows the creek trail north; secondary downhill to paved turnout. Safety Zone confirmed — wide asphalt parking lot west of the highway.”"
+        "Division Alpha: „Command, LCES is in place for Division Alpha. Lookout is Firefighter Miller on the north rock outcrop with visual on fire and crew. Radio check good on Tac 2, air horn backup. Primary escape route follows the creek trail north; secondary downhill to paved turnout. Safety Zone confirmed - wide asphalt parking lot west of the highway.”"
       ],
       narrative: [
         "Każdy z członków załogi zna imię obserwatora, ma sprawdzony kanał taktyczny i wie, dokąd pobiec na wypadek nagłego skrętu wiatru.",
@@ -878,7 +878,7 @@ export const CAT11_ARTICLES = [
       "Droga ewakuacji (Escape Route) to wcześniej wyznaczona i sprawdzona trasa łącząca pozycję pracy strażaków ze strefą bezpieczeństwa. Kluczowe są: wyznaczenie punktu wyzwolenia odwrotu (Trigger Point), unikanie biegu pod górę z ciężkim sprzętem oraz stałe dostosowanie trasy do tempa marszu całej grupy.",
     photoId: "wildland_crew_line",
     basicInfo: [
-      "Zawsze staraj się mieć minimum dwie drogi ewakuacji — jedną główną (primary) i jedną zapasową (secondary) na wypadek, gdyby główną odciął ogień, spadające drzewo lub dym.",
+      "Zawsze staraj się mieć minimum dwie drogi ewakuacji - jedną główną (primary) i jedną zapasową (secondary) na wypadek, gdyby główną odciął ogień, spadające drzewo lub dym.",
       "Kluczowym pojęciem jest Trigger Point (punkt wyzwolenia decyzji): konkretny obiekt w terenie (np. zakręt drogi, rzeka, grzbiet, linia drzew), którego przekroczenie przez ogień oznacza natychmiastowe rozpoczęcie odwrotu bez czekania na dodatkowe dyskusje.",
       "Wybierając trasę ucieczki pamiętaj o realnej fizjologii: ciężki plecak, hełm, buty i zmęczenie drastycznie spowalniają tempo pod górę, w gęstym dymie i na luźnych kamieniach. Zawsze licz czas marszu z dużym zapasem bezpieczeństwa.",
       "W ekstremalnej sytuacji podczas ucieczki przed nadciągającym ogniem rozważ zrzucenie ciężkiego sprzętu (narzędzia, plecaki, ale ZACHOWAJ hełm, rękawice, radiotelefon, wodę i Fire Shelter!)."
@@ -928,21 +928,21 @@ export const CAT11_ARTICLES = [
       title: "Co zrobić, gdy trasa jest zbyt długa lub odcięta",
       items: [
         "W przypadku realnego wyprzedzenia przez ogień (entrapment risk) zrzuć piłę i ciężkie narzędzia, ale ZAWSZE zabierz Fire Shelter, radio, wodę i PPE.",
-        "Nie uruchamiaj spóźnionego odwrotu na ostatnią sekundę — bezpieczny czas wyjścia musi być ustalony wcześniej jako Trigger Point."
+        "Nie uruchamiaj spóźnionego odwrotu na ostatnią sekundę - bezpieczny czas wyjścia musi być ustalony wcześniej jako Trigger Point."
       ]
     },
     rpExample: {
       title: "Ogłoszenie Trigger Point i kontrolowany odwrót",
       dispatch: "Dispatch: Division Bravo, obserwator zgłasza dojście ognia do wyschniętego koryta rzeki.",
       radio: [
-        "Lookout 2: „Division Bravo, fire just crossed the creek bed — Trigger Point reached! Begin escape route immediately!”",
+        "Lookout 2: „Division Bravo, fire just crossed the creek bed - Trigger Point reached! Begin escape route immediately!”",
         "Division Bravo: „Copy! All crew drop hand tools, grab shelters and radios, move together down the flagged trail to the asphalt turnout. Report headcount upon arrival.”"
       ],
       narrative: [
         "Ponieważ załoga wcześniej ustaliła wyschnięte koryto jako Trigger Point, nikt nie dyskutuje ani nie traci czasu na 'jeszcze chwilę gaszenia'.",
         "Ratownicy zwartą grupą schodzą oznaczoną ścieżką do asfaltowego parkingu i natychmiast meldują kompletny stan osobowy (PAR)."
       ],
-      rpNote: "Dodanie krótkiej komendy 'PAR complete — all crew safe at Safety Zone' świetnie domyka scenę ewakuacji w RP."
+      rpNote: "Dodanie krótkiej komendy 'PAR complete - all crew safe at Safety Zone' świetnie domyka scenę ewakuacji w RP."
     },
     commonMistakes: [
       "Wyznaczanie drogi ewakuacji, której nikt z załogi nigdy wcześniej nie widział na żywo.",
@@ -962,12 +962,12 @@ export const CAT11_ARTICLES = [
     standardType: "real",
     tags: ["safety zone", "strefa bezpieczeństwa", "4x flame height", "radiant heat", "convective heat", "black", "parking", "deployment site"],
     summary:
-      "Strefa bezpieczeństwa (Safety Zone) to obszar, w którym ratownicy mogą bezpiecznie przetrwać przejście pożaru bez rozkładania schronu pożarowego (Fire Shelter). Zgodnie z NWCG IRPG podstawowym punktem odniesienia przy samym promieniowaniu cieplnym jest odstęp minimum 4× wysokość płomienia — a przy wietrze i na stoku znacznie większy!",
+      "Strefa bezpieczeństwa (Safety Zone) to obszar, w którym ratownicy mogą bezpiecznie przetrwać przejście pożaru bez rozkładania schronu pożarowego (Fire Shelter). Zgodnie z NWCG IRPG podstawowym punktem odniesienia przy samym promieniowaniu cieplnym jest odstęp minimum 4× wysokość płomienia - a przy wietrze i na stoku znacznie większy!",
     photoId: "wui_structure_protection",
     basicInfo: [
       "Zasada NWCG '4× flame height' (minimum czterokrotna wysokość płomienia jako promień odstępu od otaczającego paliwa) stanowi klasyczny punkt wyjścia dla ochrony wyłącznie przed promieniowaniem cieplnym (radiant heat) na płaskim terenie i bez silnego wiatru.",
       "Gdy jednak w grę wchodzi silny wiatr, nachylenie zbocza (slope) lub gorące prądy konwekcyjne (convective heat), bezpieczna odległość musi być znacznie większa! Dlatego współczesne wytyczne NWCG podkreślają, że w chaparralu lub w koronach drzew bezpieczne strefy muszą być naprawdę rozległe (np. duże parkingi centrów handlowych, pola orne, szerokie plaże, betonowe place bez suchej roślinności).",
-      "Najlepsze strefy bezpieczeństwa to m.in. duże utwardzone parkingi z dala od drzew i aut, szerokie, wypalone już do cna powierzchnie (the black — jeśli nie grozi ponowny zapłon), szerokie koryta wodne lub rozległe tereny pozbawione paliwa.",
+      "Najlepsze strefy bezpieczeństwa to m.in. duże utwardzone parkingi z dala od drzew i aut, szerokie, wypalone już do cna powierzchnie (the black - jeśli nie grozi ponowny zapłon), szerokie koryta wodne lub rozległe tereny pozbawione paliwa.",
       "Uwaga: strefa bezpieczeństwa to NIE jest miejsce rozłożenia schronu pożarowego (deployment site). Deployment site to rozwiązanie ostatniej szansy, gdy strefa bezpieczeństwa nie jest już osiągalna."
     ],
     purpose:
@@ -1008,16 +1008,16 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Rozważ 'The Black' jako strefę dynamiczną",
-        desc: "Często najpewniejszą strefą jest już wypalony do czysta obszar za linią ognia — pod warunkiem braku niepalonych wysp paliwa i spadających spalonych drzew."
+        desc: "Często najpewniejszą strefą jest już wypalony do czysta obszar za linią ognia - pod warunkiem braku niepalonych wysp paliwa i spadających spalonych drzew."
       }
     ],
     table: {
-      caption: "Przykładowy przelicznik minimalnego promienia Safety Zone (zasada 4× NWCG — tylko teren płaski, bez silnego wiatru!)",
+      caption: "Przykładowy przelicznik minimalnego promienia Safety Zone (zasada 4× NWCG - tylko teren płaski, bez silnego wiatru!)",
       headers: ["Typ ognia", "Szacowana wys. płomienia", "Min. odstęp (promień 4×)", "Uwaga przy wietrze / stoku"],
       rows: [
-        ["Niska trawa", "1–2 m (3–6 ft)", "4–8 m", "Przy silnym wietrze powiększ 2–3×"],
-        ["Gęsty chaparral", "6–9 m (20–30 ft)", "24–36 m", "Potrzebny duży parking / szerokie pole (śr. 60–100+ m)"],
-        ["Pożar koronowy", "15–30 m (50–100 ft)", "60–120 m", "W wąskim kanionie praktycznie niemożliwe — ewakuuj z wyprzedzeniem"]
+        ["Niska trawa", "1-2 m (3-6 ft)", "4-8 m", "Przy silnym wietrze powiększ 2-3×"],
+        ["Gęsty chaparral", "6-9 m (20-30 ft)", "24-36 m", "Potrzebny duży parking / szerokie pole (śr. 60-100+ m)"],
+        ["Pożar koronowy", "15-30 m (50-100 ft)", "60-120 m", "W wąskim kanionie praktycznie niemożliwe - ewakuuj z wyprzedzeniem"]
       ]
     },
     safety: {
@@ -1026,14 +1026,14 @@ export const CAT11_ARTICLES = [
       items: [
         "Wąska droga asfaltowa otoczona po obu stronach wysokim chaparralem nie spełnia zasady 4× wysokości płomienia.",
         "Przełęcz (saddle), ślepy kanion i szczyt żlebu to miejsca koncentracji ciepła, a nie strefy bezpieczeństwa.",
-        "Zasada 4× dotyczy WYŁĄCZNIE promieniowania cieplnego na płaskim terenie — nigdy nie zakładaj, że wystarczy na stromym stoku po stronie zawietrznej!"
+        "Zasada 4× dotyczy WYŁĄCZNIE promieniowania cieplnego na płaskim terenie - nigdy nie zakładaj, że wystarczy na stromym stoku po stronie zawietrznej!"
       ]
     },
     rpExample: {
       title: "Dobór Safety Zone podczas pożaru wzgórz nad Paleto Bay",
       dispatch: "Dispatch: Unit 18, gdzie wyznaczacie Safety Zone dla załóg z północnego odcinka?",
       radio: [
-        "Battalion 18: „Division Alpha, that dirt clearing is too small for 25-foot chaparral flames — fails the 4x rule with this wind. Relocate Safety Zone to the Paleto Supermarket asphalt lot south of the highway.”"
+        "Battalion 18: „Division Alpha, that dirt clearing is too small for 25-foot chaparral flames - fails the 4x rule with this wind. Relocate Safety Zone to the Paleto Supermarket asphalt lot south of the highway.”"
       ],
       narrative: [
         "Dowódca odrzuca niewielką leśną polanę, ponieważ wysokie płomienie z krzewów i silny wiatr z łatwością przegrzałyby jej środek.",
@@ -1062,9 +1062,9 @@ export const CAT11_ARTICLES = [
       "W Kalifornii główne działania na dużych pożarach terenów nieleśnych i leśnych wspiera lub przejmuje stanowa agencja CAL FIRE (California Department of Forestry and Fire Protection). W realiach FiveM RP San Andreas jej odpowiednikiem jest stanowe wsparcie leśne / Wildland Mutual Aid.",
     photoId: "wildland_air_drop",
     basicInfo: [
-      "CAL FIRE dysponuje wyspecjalizowanymi zasobami niedostępnymi w standardowym wyposażeniu miejskich remiz: samolotami gaśniczymi (Air Tankers zrzucającymi środek opóźniający — retardant), śmigłowcami (Helitankers), ciężkimi spychaczami (Dozers) oraz 15–20-osobowymi pieszymi brygadami leśnymi (Hand Crews).",
+      "CAL FIRE dysponuje wyspecjalizowanymi zasobami niedostępnymi w standardowym wyposażeniu miejskich remiz: samolotami gaśniczymi (Air Tankers zrzucającymi środek opóźniający - retardant), śmigłowcami (Helitankers), ciężkimi spychaczami (Dozers) oraz 15-20-osobowymi pieszymi brygadami leśnymi (Hand Crews).",
       "Współpraca na styku miejskich jednostek (jak SAFD Station 18) i sił stanowych opiera się na Unified Command oraz wspólnym standardzie ICS/NIMS. Dzięki temu nie dochodzi do dublowania rozkazów ani konfliktów radiowych.",
-      "Kluczowym elementem bezpieczeństwa podczas zrzutów lotniczych jest strefa pod zrzutem: woda lub retardant spadający z samolotu czy śmigłowca ma potężną masę — może połamać gałęzie, przewrócić ludzi i zniszczyć pojazdy.",
+      "Kluczowym elementem bezpieczeństwa podczas zrzutów lotniczych jest strefa pod zrzutem: woda lub retardant spadający z samolotu czy śmigłowca ma potężną masę - może połamać gałęzie, przewrócić ludzi i zniszczyć pojazdy.",
       "W warunkach serwera RP (gdzie graczy grających CAL FIRE może nie być lub są aktywni jako osobna frakcja/podjednostka), wsparcie lotnicze lub ciężki sprzęt można realistycznie odgrywać poprzez dyspozycję Dispatch lub koordynację z aktywnymi jednostkami stanowymi."
     ],
     purpose:
@@ -1093,7 +1093,7 @@ export const CAT11_ARTICLES = [
     steps: [
       {
         title: "Wcześnie zgłoś potrzebę wsparcia stanowego",
-        desc: "Samoloty gaśnicze i ciężkie spychacze potrzebują czasu na mobilizację i dolot — poproś o nie już w trakcie rozszerzonego Size-Up."
+        desc: "Samoloty gaśnicze i ciężkie spychacze potrzebują czasu na mobilizację i dolot - poproś o nie już w trakcie rozszerzonego Size-Up."
       },
       {
         title: "Przygotuj czytelny briefing (ICS 201)",
@@ -1113,7 +1113,7 @@ export const CAT11_ARTICLES = [
       title: "Bezpieczeństwo pod zrzutami (Retardant / Water Drops)",
       items: [
         "Bezpośrednie trafienie strumieniem wody z helikoptera lub retardantu z samolotu może spowodować ciężkie obrażenia i powalić duże drzewa.",
-        "Po zrzucie różowego retardantu nawierzchnia drogi i skały stają się bardzo śliskie — zachowaj ostrożność przy jeździe i marszu."
+        "Po zrzucie różowego retardantu nawierzchnia drogi i skały stają się bardzo śliskie - zachowaj ostrożność przy jeździe i marszu."
       ]
     },
     rpExample: {
@@ -1121,7 +1121,7 @@ export const CAT11_ARTICLES = [
       dispatch: "Dispatch: Tongva Command, CAL FIRE Air Tanker 72 oraz Helitanker 405 mają ETA 4 minuty na strefę ognia.",
       radio: [
         "Tongva Command: „Air Attack, Tongva Command. We have high-voltage power lines on the south ridge. All SAFD ground crews are clear of the west flank. Requesting retardant drop along the ridgeline above the homes.”",
-        "Air Attack (RP/Dispatch): „Copy Command, Tanker 72 inbound west-to-east for ridgeline retardant drop — keep all ground units clear.”"
+        "Air Attack (RP/Dispatch): „Copy Command, Tanker 72 inbound west-to-east for ridgeline retardant drop - keep all ground units clear.”"
       ],
       narrative: [
         "SAFD wcześnie ostrzega pilota o linii wysokiego napięcia i potwierdza wyprowadzenie ludzi z korytarza zrzutu.",
@@ -1147,7 +1147,7 @@ export const CAT11_ARTICLES = [
     standardType: "rp",
     tags: ["Park Rangers", "SASPR", "San Andreas State Park Rangers", "szlaki", "ewakuacja turystów", "regulamin serwera", "Unified Command"],
     summary:
-      "Podczas pożarów lasów na terenach parków stanowych i rezerwatów kluczowym partnerem SAFD są Park Rangers (w realiach serwera RP np. SASPR — San Andreas State Park Rangers). Zakres ich uprawnień i udziału zależy zawsze od obowiązującego regulaminu serwera RP.",
+      "Podczas pożarów lasów na terenach parków stanowych i rezerwatów kluczowym partnerem SAFD są Park Rangers (w realiach serwera RP np. SASPR - San Andreas State Park Rangers). Zakres ich uprawnień i udziału zależy zawsze od obowiązującego regulaminu serwera RP.",
     photoId: "wildland_crew_line",
     basicInfo: [
       "Park Rangers posiadają bezcenną wiedzę lokalną: znają ukryte szlaki turystyczne, kempingi, miejsca bez zasięgu, źródełka, mostki o ograniczonej nośności oraz punkty, w których mogą przebywać turyści lub myśliwi.",
@@ -1238,9 +1238,9 @@ export const CAT11_ARTICLES = [
       "Standardowe miejskie wozy Engine (Type 1) szybko grzęzną w piasku, mają słaby prześwit i nie nadają się do jazdy po bezdrożach. W działaniach leśnych SAFD wykorzystuje pojazdy terenowe o napędzie 4×4: lekkie Brush Trucks (Type 6), średnie Wildland Engines (Type 3) oraz cysterny Water Tender.",
     photoId: "veh_brush_truck",
     basicInfo: [
-      "Lekki wóz Brush Truck (NWCG Type 6 — zwykle na podwoziu pickupa 4×4 z zabudową) cechuje wysoka mobilność w wąskich kanionach i na luźnym gruncie. Posiada zbiornik ok. 150–400 galonów wody, szybkie zwijadła (hose reels), narzędzia ręczne i możliwość jazdy i gaszenia w ruchu (pump-and-roll).",
+      "Lekki wóz Brush Truck (NWCG Type 6 - zwykle na podwoziu pickupa 4×4 z zabudową) cechuje wysoka mobilność w wąskich kanionach i na luźnym gruncie. Posiada zbiornik ok. 150-400 galonów wody, szybkie zwijadła (hose reels), narzędzia ręczne i możliwość jazdy i gaszenia w ruchu (pump-and-roll).",
       "Średni wóz leśny Wildland Engine (NWCG Type 3) łączy napęd terenowy, zwiększony prześwit i ochronę termiczną ze zbiornikiem ok. 500 galonów wody oraz mocniejszą pompą. Stanowi kręgosłup ataku w terenie górzystym i w strefie WUI.",
-      "Cysterna Water Tender (tzw. Tactical lub Support Water Tender) dostarcza duże ilości wody (często 1 000–3 000+ galonów) w rejony pozbawione hydrantów, tworząc wahadło wodne (water shuttle) lub zasilając przenośne zbiorniki (porta-tank).",
+      "Cysterna Water Tender (tzw. Tactical lub Support Water Tender) dostarcza duże ilości wody (często 1 000-3 000+ galonów) w rejony pozbawione hydrantów, tworząc wahadło wodne (water shuttle) lub zasilając przenośne zbiorniki (porta-tank).",
       "Technika 'pump-and-roll' pozwala strażakowi prowadzić prąd wody idąc obok lub z bezpiecznego stanowiska w czasie powolnego przemieszczania się pojazdu wzdłuż płonącego pobocza trawy (wyłącznie w bezpiecznych warunkach terenowych!)."
     ],
     purpose:
@@ -1263,7 +1263,7 @@ export const CAT11_ARTICLES = [
         { id: "v3", label: "Wyślij Brush Truck (Type 6) / Wildland Engine (Type 3)", type: "process", detail: "Wóz Type 1 (miejski) zostaw jako punkt zasilania na asfalcie." },
         { id: "v4", label: "Czy w pobliżu brakuje hydrantów?", type: "decision", yesTo: "v5", noTo: "v6" },
         { id: "v5", label: "Wcześnie dysponuj Water Tender (wahadło wodne)", type: "warning", detail: "Zorganizuj punkt czerpania (Fill Site) i zrzutu (Dump Site)." },
-        { id: "v6", label: "Wspieraj działania z bezpiecznym ustawieniem (Nose-Out)", type: "end", detail: "Zachowaj min. 20–30% wody na samoobronę w nagłej sytuacji." }
+        { id: "v6", label: "Wspieraj działania z bezpiecznym ustawieniem (Nose-Out)", type: "end", detail: "Zachowaj min. 20-30% wody na samoobronę w nagłej sytuacji." }
       ]
     },
     steps: [
@@ -1273,7 +1273,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Zachowaj rezerwę wody na samoobronę",
-        desc: "Podczas pracy Brush Truck lub Type 3 w strefie zagrożenia zawsze zostawiaj min. ok. 20–25% zbiornika (reserve tank) na wypadek konieczności awaryjnej ochrony załogi."
+        desc: "Podczas pracy Brush Truck lub Type 3 w strefie zagrożenia zawsze zostawiaj min. ok. 20-25% zbiornika (reserve tank) na wypadek konieczności awaryjnej ochrony załogi."
       },
       {
         title: "Zorganizuj bezpieczne wahadło wodne (Water Shuttle)",
@@ -1281,23 +1281,23 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Sprawdzaj podwozie i unikaj parkowania na wysokiej suchej trawie",
-        desc: "Gorący układ wydechowy pojazdu może sam wzniecić pożar pod wozem — zawsze stawaj na żwirze, asfalcie lub już wypalonym terenie."
+        desc: "Gorący układ wydechowy pojazdu może sam wzniecić pożar pod wozem - zawsze stawaj na żwirze, asfalcie lub już wypalonym terenie."
       }
     ],
     table: {
       caption: "Porównanie głównych pojazdów Wildland SAFD (wzorzec NWCG)",
       headers: ["Typ pojazdu", "Klasa NWCG", "Zapas wody (orient.)", "Główne zadanie"],
       rows: [
-        ["Brush Truck", "Type 6 Engine", "150–400 gal", "Szybkie natarcie na trawy, wąskie kaniony, pump-and-roll"],
+        ["Brush Truck", "Type 6 Engine", "150-400 gal", "Szybkie natarcie na trawy, wąskie kaniony, pump-and-roll"],
         ["Wildland Engine", "Type 3 Engine", "500+ gal", "Teren górzysty, obrona WUI, wsparcie załóg liniowych"],
-        ["Water Tender", "Support / Tactical", "1 000–3 000+ gal", "Wahadło wodne (shuttle) poza siecią hydrantową"]
+        ["Water Tender", "Support / Tactical", "1 000-3 000+ gal", "Wahadło wodne (shuttle) poza siecią hydrantową"]
       ]
     },
     safety: {
       level: "warning",
       title: "Bezpieczeństwo jazdy i parkowania w terenie",
       items: [
-        "W gęstym dymie nie wjeżdżaj na ślepo — pieszy naprowadzacz (spotter) pomaga bezpiecznie zawrócić i uniknąć rowów.",
+        "W gęstym dymie nie wjeżdżaj na ślepo - pieszy naprowadzacz (spotter) pomaga bezpiecznie zawrócić i uniknąć rowów.",
         "Nie przewoź strażaków na otwartej pace/zderzaku na dużych prędkościach (z wyjątkiem ściśle określonych powolnych procedur pump-and-roll zgodnie z przepisami).",
         "Zawsze parkuj przodem w kierunku wyjazdu (backed in / nose out) i z niezablokowanymi drzwiami."
       ]
@@ -1306,11 +1306,11 @@ export const CAT11_ARTICLES = [
       title: "Organizacja wahadła wodnego przy pożarze w Grand Senora",
       dispatch: "Dispatch: Senora Command, zgłoszony brak hydrantów w promieniu 2 mil od pożaru zarośli.",
       radio: [
-        "Brush 18: „Command, Brush 18 down to 30% tank — holding reserve for self-protection. Heading out to Dump Site to refill.”",
+        "Brush 18: „Command, Brush 18 down to 30% tank - holding reserve for self-protection. Heading out to Dump Site to refill.”",
         "Water Tender 18: „Command, Water Tender 18 arriving at dirt turnout, deploying porta-tank with 2,500 gallons ready. Engine 18 can draft for relay.”"
       ],
       narrative: [
-        "Załoga Brush 18 nie wypompowuje zbiornika do zera w strefie zagrożenia — zachowuje bezpieczną rezerwę i wyjeżdża uzupełnić wodę.",
+        "Załoga Brush 18 nie wypompowuje zbiornika do zera w strefie zagrożenia - zachowuje bezpieczną rezerwę i wyjeżdża uzupełnić wodę.",
         "Water Tender 18 rozstawia przenośny zbiornik na twardym poboczu, zapewniając stały obieg wody bez konieczności wjazdu ciężkiego auta w piasek."
       ],
       rpNote: "Realistyczna wzmianka o rezerwie wody i wahadle z Water Tender od razu odróżnia doświadczoną załogę RP od stylu 'nieskończonego węża'."
@@ -1333,25 +1333,25 @@ export const CAT11_ARTICLES = [
     standardType: "real",
     tags: ["Pulaski", "McLeod", "Wildland PPE", "Nomex", "Fire Shelter", "handline", "sprzęt leśny", "NFPA 1977"],
     summary:
-      "W działaniach leśnych ciężki strój strukturalny i aparat SCBA zastępowane są lekkim, oddychającym wyposażeniem Wildland PPE (NFPA 1977), narzędziami ręcznymi do budowy linii ogniowej (Pulaski, McLeod) oraz schronem pożarowym Fire Shelter — środkiem absolutnie ostatniej szansy.",
+      "W działaniach leśnych ciężki strój strukturalny i aparat SCBA zastępowane są lekkim, oddychającym wyposażeniem Wildland PPE (NFPA 1977), narzędziami ręcznymi do budowy linii ogniowej (Pulaski, McLeod) oraz schronem pożarowym Fire Shelter - środkiem absolutnie ostatniej szansy.",
     photoId: "veh_wildland_engine",
     basicInfo: [
-      "Wildland PPE (zgodny z NFPA 1977) składa się z jednowarstwowej koszuli i spodni z ognioodpornej tkaniny (np. Nomex), lekkiego kasku leśnego, gogli ochronnych, rękawic skórzanych, wytrzymałych butów skórzanych (min. 8″) oraz chusty/maski osłaniającej drogi oddechowe (bandana/particulate shroud — nie chroni przed CO i toksycznymi gazami!).",
-      "Pulaski to połączenie siekiery i motyki (grub hoe) — podstawowe narzędzie do rąbania korzeni, gałęzi i kopania wąskiej linii ogniowej w trudnej glebie. McLeod łączy szerokie grabie do usuwania ściółki i ostre ostrze motyki do wyrównywania pasa gołej ziemi mineralnej.",
+      "Wildland PPE (zgodny z NFPA 1977) składa się z jednowarstwowej koszuli i spodni z ognioodpornej tkaniny (np. Nomex), lekkiego kasku leśnego, gogli ochronnych, rękawic skórzanych, wytrzymałych butów skórzanych (min. 8″) oraz chusty/maski osłaniającej drogi oddechowe (bandana/particulate shroud - nie chroni przed CO i toksycznymi gazami!).",
+      "Pulaski to połączenie siekiery i motyki (grub hoe) - podstawowe narzędzie do rąbania korzeni, gałęzi i kopania wąskiej linii ogniowej w trudnej glebie. McLeod łączy szerokie grabie do usuwania ściółki i ostre ostrze motyki do wyrównywania pasa gołej ziemi mineralnej.",
       "Do budowy ręcznej linii ogniowej (handline) używa się też łopat (forestry shovel), plecakowych hydronetek (bladder bag / Indian pump) oraz pilarek łańcuchowych (sawyer team).",
-      "Fire Shelter to lekki, składany schron z folii aluminiowej i włókna szklanego, odbijający promieniowanie cieplne i zatrzymujący niewielką ilość powietrza do oddychania. UWAGA: to NIE jest standardowa ochrona ani strefa bezpieczeństwa — to bezwzględna OSTATECZNOŚĆ (last resort) w sytuacji odcięcia i braku możliwości dotarcia do Safety Zone!"
+      "Fire Shelter to lekki, składany schron z folii aluminiowej i włókna szklanego, odbijający promieniowanie cieplne i zatrzymujący niewielką ilość powietrza do oddychania. UWAGA: to NIE jest standardowa ochrona ani strefa bezpieczeństwa - to bezwzględna OSTATECZNOŚĆ (last resort) w sytuacji odcięcia i braku możliwości dotarcia do Safety Zone!"
     ],
     purpose:
       "Zapoznanie ratowników ze specjalistycznym sprzętem Wildland, zasadami ergonomii oraz bezpieczną rolą schronu Fire Shelter.",
     whenToUse: [
       "Podczas wszystkich pożarów lasów, zarośli i traw (wymiana stroju strukturalnego na Wildland PPE w miarę dostępności i czasu).",
       "Do ręcznej budowy linii ogniowej (handline) oraz dogaszania pogorzeliska (Mop-Up).",
-      "Fire Shelter — wyłącznie w sytuacji śmiertelnego zagrożenia odcięciem (entrapment) przez nadciągający ogień."
+      "Fire Shelter - wyłącznie w sytuacji śmiertelnego zagrożenia odcięciem (entrapment) przez nadciągający ogień."
     ],
     equipment: [
       { name: "Mundur leśny Wildland PPE (NFPA 1977)", note: "Żółta koszula Nomex, ciemne spodnie, rękawice skórzane, kask z paskiem" },
       { name: "Pulaski i McLeod", note: "Podstawowy duet narzędzi do wycinania i oczyszczania pasa do mineralnej ziemi" },
-      { name: "Fire Shelter (M-2002 / New Generation)", note: "Przenoszony na pasie biodrowym w łatwo dostępnej kieszeni — kontrola przed każdą zmianą" },
+      { name: "Fire Shelter (M-2002 / New Generation)", note: "Przenoszony na pasie biodrowym w łatwo dostępnej kieszeni - kontrola przed każdą zmianą" },
       { name: "Węże leśne 1″ i 1.5″ (forestry hose)", note: "Niska waga, rozwijanie z plecaków wężowych (hose packs)" }
     ],
     flowchart: {
@@ -1360,7 +1360,7 @@ export const CAT11_ARTICLES = [
         { id: "sp1", label: "Rodzaj zdarzenia: Wildland vs Budynek/Auto", type: "start", detail: "Dym z palonych aut lub budynków wymaga SCBA!" },
         { id: "sp2", label: "Czy płoną wyłącznie materiały roślinne na otwartym terenie?", type: "decision", yesTo: "sp3", noTo: "sp4" },
         { id: "sp3", label: "Stosuj Wildland PPE + narzędzia (Pulaski/McLeod)", type: "process", detail: "Noś Fire Shelter stale na pasie." },
-        { id: "sp4", label: "Uwaga na toksyczne dymy (WUI/auta) — użyj SCBA!", type: "warning", detail: "Strój leśny nie chroni przed dymem syntetycznym ani promieniowaniem z wnętrza budynku." },
+        { id: "sp4", label: "Uwaga na toksyczne dymy (WUI/auta) - użyj SCBA!", type: "warning", detail: "Strój leśny nie chroni przed dymem syntetycznym ani promieniowaniem z wnętrza budynku." },
         { id: "sp5", label: "Ryzyko nagłego odcięcia przez ogień?", type: "decision", yesTo: "sp6", noTo: "sp7" },
         { id: "sp6", label: "Rozłóż Fire Shelter (OSTATECZNOŚĆ!)", type: "warning", detail: "Teren bez paliwa, głowa z dala od płomieni, dociśnij brzegi do ziemi." },
         { id: "sp7", label: "Praca w bezpiecznym odstępie narzędziowym (min. 10 ft)", type: "end", detail: "Zachowuj odstęp podczas marszu i rąbania." }
@@ -1377,7 +1377,7 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Buduj linię ogniową do mineralnej ziemi",
-        desc: "Szerokość pasa bez roślinności zależy od wysokości paliwa i stoku — usuń trawę, liście, próchnicę i korzenie aż do gołej, twardej ziemi (mineral soil)."
+        desc: "Szerokość pasa bez roślinności zależy od wysokości paliwa i stoku - usuń trawę, liście, próchnicę i korzenie aż do gołej, twardej ziemi (mineral soil)."
       },
       {
         title: "Pamiętaj o procedurze Fire Shelter (last resort)",
@@ -1388,14 +1388,14 @@ export const CAT11_ARTICLES = [
       level: "danger",
       title: "Krytyczne ograniczenia sprzętu Wildland",
       items: [
-        "Fire Shelter NIE daje gwarancji przeżycia przy bezpośrednim kontakcie z wysokim płomieniem — to wyłącznie środek ostatniej szansy, gdy zawiodą Escape Routes i Safety Zones!",
+        "Fire Shelter NIE daje gwarancji przeżycia przy bezpośrednim kontakcie z wysokim płomieniem - to wyłącznie środek ostatniej szansy, gdy zawiodą Escape Routes i Safety Zones!",
         "Wildland PPE nie nadaje się do gaszenia wnętrza budynków ani płonących pojazdów w strefie WUI (tam potrzebny jest strój strukturalny i aparat SCBA).",
-        "W ciężkim stroju strukturalnym podczas upału na pożarze trawy błyskawicznie rośnie ryzyko udaru cieplnego — dbaj o rotację i nawodnienie."
+        "W ciężkim stroju strukturalnym podczas upału na pożarze trawy błyskawicznie rośnie ryzyko udaru cieplnego - dbaj o rotację i nawodnienie."
       ]
     },
     rpExample: {
       title: "Budowa ręcznej linii ogniowej przy użyciu Pulaski i McLeod",
-      dispatch: "Dispatch: Division Alpha, teren jest zbyt stromy dla wozu Brush — wymagana ręczna linia ogniowa (handline).",
+      dispatch: "Dispatch: Division Alpha, teren jest zbyt stromy dla wozu Brush - wymagana ręczna linia ogniowa (handline).",
       radio: [
         "Crew Lead: „Copy Command. Crew deploying on east flank with Pulaski and McLeod tools. Spacing 10 feet apart, cutting brush down to mineral soil from the creek bed anchor point.”"
       ],
@@ -1417,19 +1417,19 @@ export const CAT11_ARTICLES = [
     id: "cat11-ochrona-zabudowan-wui",
     categoryId: "cat-11",
     code: "11.16",
-    title: "Ochrona zabudowań (WUI — Wildland-Urban Interface)",
+    title: "Ochrona zabudowań (WUI - Wildland-Urban Interface)",
     shortTitle: "Ochrona zabudowań (WUI)",
     badge: "WUI • CAL FIRE / NWCG",
     standardType: "real",
     tags: ["WUI", "Wildland-Urban Interface", "defensible space", "triage", "structure protection", "LPG", "Vinewood Hills", "Paleto Bay"],
     summary:
-      "WUI (Wildland-Urban Interface) to strefa styku dzikiej roślinności z zabudową mieszkaniową — np. Vinewood Hills, Tongva Valley czy obrzeża Paleto Bay. Kluczem skutecznej obrony jest szybka segregacja domów (structure triage), wykorzystanie przestrzeni obronnej (defensible space) oraz bezwzględny priorytet bezpieczeństwa załogi.",
+      "WUI (Wildland-Urban Interface) to strefa styku dzikiej roślinności z zabudową mieszkaniową - np. Vinewood Hills, Tongva Valley czy obrzeża Paleto Bay. Kluczem skutecznej obrony jest szybka segregacja domów (structure triage), wykorzystanie przestrzeni obronnej (defensible space) oraz bezwzględny priorytet bezpieczeństwa załogi.",
     photoId: "wui_structure_protection",
     basicInfo: [
       "W strefie WUI budynki najczęściej zapalają się nie od bezpośredniej ściany ognia, ale od milionów iskier (ember cast) niesionych wiatrem, które wpadają w rynny, na suche tarasy, pod zadaszenia lub zapalają krzewy i meble ogrodowe tuż przy elewacji.",
-      "Wzorcem CAL FIRE i NWCG jest podział budynków (Structure Triage) na trzy główne kategorie: Defensible / Low-Risk (łatwe do obrony lub bezpieczne bez załogi), Defensible / Needs Prep (wymagające prostych przygotowań i pozostawienia wozu do obrony) oraz Non-Defensible / Indefensible (zbyt niebezpieczne — nie wolno ryzykować życia załogi!).",
+      "Wzorcem CAL FIRE i NWCG jest podział budynków (Structure Triage) na trzy główne kategorie: Defensible / Low-Risk (łatwe do obrony lub bezpieczne bez załogi), Defensible / Needs Prep (wymagające prostych przygotowań i pozostawienia wozu do obrony) oraz Non-Defensible / Indefensible (zbyt niebezpieczne - nie wolno ryzykować życia załogi!).",
       "Szczególne zagrożenia na posesjach w San Andreas to: zbiorniki gazu LPG (propane tanks), drewniane ogrodzenia prowadzące ogień pod sam dom, parkujące pod drzewami pojazdy, psy/zwierzęta domowe oraz prywatne ślepe podjazdy (one way in, one way out).",
-      "Jeśli budynek jest już mocno objęty ogniem i brakuje czasu lub drogi ucieczki — załoga NIE zostaje, by go 'ratować na siłę'. Priorytetem jest życie ludzi i utrzymanie pozycji obronnej przy kolejnych, możliwych do uratowania domach."
+      "Jeśli budynek jest już mocno objęty ogniem i brakuje czasu lub drogi ucieczki - załoga NIE zostaje, by go 'ratować na siłę'. Priorytetem jest życie ludzi i utrzymanie pozycji obronnej przy kolejnych, możliwych do uratowania domach."
     ],
     purpose:
       "Skuteczna i bezpieczna ochrona mienia w strefie styku lasu z zabudowaniami poprzez szybką segregację obiektów i przygotowanie przestrzeni wokół domów.",
@@ -1451,7 +1451,7 @@ export const CAT11_ARTICLES = [
         { id: "wu3", label: "Czy dom wymaga tylko drobnego przygotowania?", type: "decision", yesTo: "wu4", noTo: "wu5" },
         { id: "wu4", label: "Defensible: przygotuj i chroń obiekt", type: "process", detail: "Odsłoń okna, odsuń meble i palne rzeczy, zakręć LPG, zwilż krzewy." },
         { id: "wu5", label: "Ustaw wóz nose-out i prowadź obronę (LCES)", type: "end", detail: "Zadbaj o rezerwę wody i obserwuj dach/rynny pod kątem iskier." },
-        { id: "wu6", label: "Non-Defensible — OZNACZ I OMIŃ!", type: "warning", detail: "Ewakuuj mieszkańców; nie trać załogi na ślepym podjeździe." }
+        { id: "wu6", label: "Non-Defensible - OZNACZ I OMIŃ!", type: "warning", detail: "Ewakuuj mieszkańców; nie trać załogi na ślepym podjeździe." }
       ]
     },
     steps: [
@@ -1466,7 +1466,7 @@ export const CAT11_ARTICLES = [
           "Close all windows, doors & garage doors.",
           "Move patio furniture & firewood away from walls.",
           "Shut off propane/LPG tank valve (poinformuj o lokalizacji).",
-          "Connect garden hoses only as secondary backup — leave gates open."
+          "Connect garden hoses only as secondary backup - leave gates open."
         ]
       },
       {
@@ -1475,23 +1475,23 @@ export const CAT11_ARTICLES = [
       },
       {
         title: "Po przejściu czoła ognia wróć i sprawdź zarzewia",
-        desc: "Najwięcej domów płonie po przejściu głównego frontu od małych iskier tlących się w rynnach, pod okapami lub w drewutniach — patroluj posesje po raz drugi (bump-and-run)."
+        desc: "Najwięcej domów płonie po przejściu głównego frontu od małych iskier tlących się w rynnach, pod okapami lub w drewutniach - patroluj posesje po raz drugi (bump-and-run)."
       }
     ],
     safety: {
       level: "danger",
       title: "Zagrożenia specyficzne dla strefy WUI",
       items: [
-        "Wąskie, kręte i ślepe podjazdy na wzgórzach (np. Vinewood Hills) to śmiertelne pułapki — jeśli nie możesz łatwo wyjechać w dymie, NIE wjeżdżaj.",
-        "Butle i przydomowe zbiorniki LPG pod wpływem ognia mogą ulec BLEVE / wyrzutowi zaworu bezpieczeństwa — zachowuj ostrożność i chłodź zbiornik z bezpiecznego kąta.",
-        "Płonący dom lub garaż produkuje skrajnie toksyczny dym — bez aparatu SCBA nie wchodź do wnętrza budynku!"
+        "Wąskie, kręte i ślepe podjazdy na wzgórzach (np. Vinewood Hills) to śmiertelne pułapki - jeśli nie możesz łatwo wyjechać w dymie, NIE wjeżdżaj.",
+        "Butle i przydomowe zbiorniki LPG pod wpływem ognia mogą ulec BLEVE / wyrzutowi zaworu bezpieczeństwa - zachowuj ostrożność i chłodź zbiornik z bezpiecznego kąta.",
+        "Płonący dom lub garaż produkuje skrajnie toksyczny dym - bez aparatu SCBA nie wchodź do wnętrza budynku!"
       ]
     },
     rpExample: {
       title: "Obrona grupy domów na skraju Tongva Hills",
       dispatch: "Dispatch: Structure Group, front ognia zmierza ku trzem drewnianym rezydencjom przy Buena Vista Road.",
       radio: [
-        "Engine 18: „Command, Engine 18 completing structure triage. Homes #1 and #2 are defensible — wide paved drive, clearing patio furniture and shutting off propane tanks. Home #3 has a narrow steep dead-end driveway overgrown with chaparral — marking Non-Defensible, evacuating residents only.”"
+        "Engine 18: „Command, Engine 18 completing structure triage. Homes #1 and #2 are defensible - wide paved drive, clearing patio furniture and shutting off propane tanks. Home #3 has a narrow steep dead-end driveway overgrown with chaparral - marking Non-Defensible, evacuating residents only.”"
       ],
       narrative: [
         "Załoga błyskawicznie segreguje domy: poświęca siły na dwa obiekty z bezpiecznym odwrotem i nie ryzykuje uwięzienia wozu na ślepym podjeździe trzeciego domu.",
@@ -1520,10 +1520,10 @@ export const CAT11_ARTICLES = [
       "Opanowanie czoła pożaru (containment) to nie koniec pracy. Mop-Up polega na dokładnym wygaszeniu i schłodzeniu wszystkich żarzących się ognisk (hot spots) przy linii ogniowej, a Cold Trailing na ostrożnym sprawdzaniu krawędzi pożaru gołą dłonią lub kamerą termowizyjną, aby zapobiec ponownemu rozgorzeniu (rekindle).",
     photoId: "wildland_crew_line",
     basicInfo: [
-      "Mop-Up to żmudny, ale absolutnie kluczowy etap po zatrzymaniu rozwoju pożaru. Zamiast bezmyślnego zalewania całego lasu, załogi skupiają się na szerokim pasie w głąb od linii kontrolnej (zwykle od kilku do kilkudziesięciu metrów — np. '100% mop-up' dla małego pożaru lub '30–100 ft in' przy dużym froncie).",
+      "Mop-Up to żmudny, ale absolutnie kluczowy etap po zatrzymaniu rozwoju pożaru. Zamiast bezmyślnego zalewania całego lasu, załogi skupiają się na szerokim pasie w głąb od linii kontrolnej (zwykle od kilku do kilkudziesięciu metrów - np. '100% mop-up' dla małego pożaru lub '30-100 ft in' przy dużym froncie).",
       "Cold Trailing to ostrożne badanie granicy spalonego i niespalonego terenu: strażak sprawdza, czy krawędź jest faktycznie zimna (bez dymu i żaru), delikatnie rozgrzebując popiół i czując temperaturę wierzchem nieuzbrojonej dłoni (w bezpiecznym miejscu bez aktywnych płomieni) lub weryfikując kamerą termowizyjną (TIC).",
       "Jednym z najczęstszych źródeł śmierci strażaków na etapie Mop-Up nie są płomienie, lecz osłabione, przepalone drzewa (snags / hazard trees), które mogą spaść bez ostrzeżenia nawet przy lekkim podmuchu wiatru, a także podziemne jamy po wypalonych korzeniach (ash pits).",
-      "Przed oficjalnym zakończeniem akcji i zwolnieniem strefy należy wyznaczyć czasowy patrol przeciwpożarowy (fire watch / patrol schedule) — szczególnie w wietrzne i suche popołudnie."
+      "Przed oficjalnym zakończeniem akcji i zwolnieniem strefy należy wyznaczyć czasowy patrol przeciwpożarowy (fire watch / patrol schedule) - szczególnie w wietrzne i suche popołudnie."
     ],
     purpose:
       "Trwałe wygaszenie zarzewi, wyeliminowanie ryzyka ponownego rozgorzenia (rekindle) oraz bezpieczne przekazanie terenu bez ofiar wtórnych.",
@@ -1570,8 +1570,8 @@ export const CAT11_ARTICLES = [
       level: "warning",
       title: "Ukryte pułapki na pogorzelisku leśnym",
       items: [
-        "Przepalone systemy korzeniowe tworzą głębokie, wypełnione gorącym popiołem jamy (ash pits) — nie stawiaj ciężkich kroków w podejrzanym białym popiele.",
-        "Zmęczenie po długiej akcji sprzyja wypadkom podczas Mop-Up — zachowuj ostrożność, rękawice i czujność na spadające gałęzie ('widowmakers').",
+        "Przepalone systemy korzeniowe tworzą głębokie, wypełnione gorącym popiołem jamy (ash pits) - nie stawiaj ciężkich kroków w podejrzanym białym popiele.",
+        "Zmęczenie po długiej akcji sprzyja wypadkom podczas Mop-Up - zachowuj ostrożność, rękawice i czujność na spadające gałęzie ('widowmakers').",
         "W przypadku pożarów WUI uważaj na zerwane przewody, ostre gwoździe i nieznane chemikalia z przydomowych garaży."
       ]
     },
@@ -1579,10 +1579,10 @@ export const CAT11_ARTICLES = [
       title: "Finalny Cold Trailing po pożarze w rejonie Paleto Forest",
       dispatch: "Dispatch: Station 18, pożar zgłoszony jako opanowany. Jaki jest status dogaszania?",
       radio: [
-        "Engine 18: „Command, Engine 18 completing cold trailing along Division Alpha perimeter. Two hot spots located with TIC inside root balls — excavated, soaked and cooled to ambient. Flagged one hazard tree (snag) near trail marker 4. Recommend morning patrol re-check.”"
+        "Engine 18: „Command, Engine 18 completing cold trailing along Division Alpha perimeter. Two hot spots located with TIC inside root balls - excavated, soaked and cooled to ambient. Flagged one hazard tree (snag) near trail marker 4. Recommend morning patrol re-check.”"
       ],
       narrative: [
-        "Strażacy nie wracają do remizy zaraz po zniknięciu wysokich płomieni — dokładnie sprawdzają obwód kamerą termowizyjną i narzędziami ręcznymi.",
+        "Strażacy nie wracają do remizy zaraz po zniknięciu wysokich płomieni - dokładnie sprawdzają obwód kamerą termowizyjną i narzędziami ręcznymi.",
         "Oznaczenie spalonego drzewa i zlecenie porannego patrolu chroni zarówno turystów, jak i inne służby przed nieprzyjemnym nawrotem pożaru."
       ],
       rpNote: "Nawet krótka scena Cold Trailing i meldunek o oznaczeniu 'hazard tree' realistycznie domyka każdy scenariusz Wildland w FiveM RP."

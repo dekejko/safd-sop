@@ -12,15 +12,15 @@ export const CAT07_ARTICLES = [
       "Procedura opisuje odbiór, weryfikację i kategoryzację zgłoszenia pożaru budynku przez Dispatch oraz przygotowanie załogi SAFD Station 18 do wyjazdu. Szybkie ustalenie typu obiektu, obecności osób w środku oraz widocznego dymu lub płomieni pozwala dobrać właściwy poziom dyspozycji już w pierwszej minucie zdarzenia.",
     photoId: "fire_smoke_column",
     basicInfo: [
-      "W amerykańskim systemie ratowniczym (np. LAFD, LACoFD) pożar budynku otrzymuje status Structure Fire — już w zgłoszeniu 911 dyspozytor rozróżnia, czy chodzi o dom jednorodzinny (Single-Family Dwelling), budynek wielorodzinny (Apartment / Multi-Family), wieżowiec (High-Rise), magazyn (Warehouse), garaż (Garage) czy obiekt przemysłowy (Industrial Facility).",
-      "Standard NFPA 1710 określa docelowe czasy reakcji zawodowej straży pożarnej: przyjęcie i zadysponowanie zgłoszenia (Alarm Handling), czas wyjazdu załogi z remizy (Turnout Time — 80 sekund dla pożaru) oraz dojazd pierwszej jednostki gaśniczej (First-Due Engine — 4 minuty w terenie miejskim).",
+      "W amerykańskim systemie ratowniczym (np. LAFD, LACoFD) pożar budynku otrzymuje status Structure Fire - już w zgłoszeniu 911 dyspozytor rozróżnia, czy chodzi o dom jednorodzinny (Single-Family Dwelling), budynek wielorodzinny (Apartment / Multi-Family), wieżowiec (High-Rise), magazyn (Warehouse), garaż (Garage) czy obiekt przemysłowy (Industrial Facility).",
+      "Standard NFPA 1710 określa docelowe czasy reakcji zawodowej straży pożarnej: przyjęcie i zadysponowanie zgłoszenia (Alarm Handling), czas wyjazdu załogi z remizy (Turnout Time - 80 sekund dla pożaru) oraz dojazd pierwszej jednostki gaśniczej (First-Due Engine - 4 minuty w terenie miejskim).",
       "Na etapie wyjazdu (En Route) załoga analizuje informacje z terminala MDT (Mobile Data Terminal): adres, najbliższe hydranty, znane zagrożenia (Pre-Incident Plan), kierunek wiatru oraz potencjalne osoby uwięzione w budynku."
     ],
     purpose:
       "Ujednolicenie przyjęcia informacji ze zgłoszenia 911, właściwe dobranie pierwszego rzutu sił (First Alarm) oraz bezpieczne przygotowanie załogi w pełnym PPE jeszcze przed dojazdem na miejsce zdarzenia.",
     whenToUse: [
       "Każde zgłoszenie dymu, ognia, wybuchu lub aktywnego alarmu pożarowego (Fire Alarm) w budynku mieszkalnym, usługowym, garażowym, magazynowym lub przemysłowym.",
-      "Zgłoszenia wielokrotne od różnych świadków (Multiple Calls) wskazujące na rozwinięty pożar — sygnał do rozważenia podniesienia alarmu jeszcze w drodze (Upgraded Response).",
+      "Zgłoszenia wielokrotne od różnych świadków (Multiple Calls) wskazujące na rozwinięty pożar - sygnał do rozważenia podniesienia alarmu jeszcze w drodze (Upgraded Response).",
       "Sytuacje, w których zgłaszający informuje o osobach uwięzionych w środku, osobach na balkonie lub o dymie na klatce schodowej."
     ],
     equipment: [
@@ -72,14 +72,14 @@ export const CAT07_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo podczas wyjazdu (Response Safety)",
       items: [
-        "Wsiadaj do wozu dopiero po założeniu spodni i butów bojowych — zapnij pas bezpieczeństwa przed ruszeniem (standard NFPA 1500).",
+        "Wsiadaj do wozu dopiero po założeniu spodni i butów bojowych - zapnij pas bezpieczeństwa przed ruszeniem (standard NFPA 1500).",
         "Nie zakładaj maski SCBA ani hełmu utrudniającego przypięcie pasów w jadącym pojeździe, jeśli nie pozwalają na to przepisy bezpieczeństwa departmentu.",
-        "Uważaj na skrzyżowaniach nawet na sygnałach uprzywilejowanych (Code 3) — zatrzymaj się lub zwolnij do pełnej widoczności („Due Regard”)."
+        "Uważaj na skrzyżowaniach nawet na sygnałach uprzywilejowanych (Code 3) - zatrzymaj się lub zwolnij do pełnej widoczności („Due Regard”)."
       ]
     },
     rpExample: {
-      title: "Alarm Structure Fire — dom mieszkalny w Davis",
-      dispatch: "Dispatch: „Attention Engine 18, Truck 18, Rescue 18, Battalion 2 — respond Code 3 to 418 Grove Street, cross street Carson Avenue, for a reported residential structure fire. Multiple 911 callers report black smoke from the roof. Possible occupant trapped. Respond on Tac 2.”",
+      title: "Alarm Structure Fire - dom mieszkalny w Davis",
+      dispatch: "Dispatch: „Attention Engine 18, Truck 18, Rescue 18, Battalion 2 - respond Code 3 to 418 Grove Street, cross street Carson Avenue, for a reported residential structure fire. Multiple 911 callers report black smoke from the roof. Possible occupant trapped. Respond on Tac 2.”",
       radio: [
         "Engine 18: „Engine 18 responding to 418 Grove Street on Tac 2.”",
         "Dispatch: „Copy Engine 18, Battalion 2 also en route. Updated caller states flames visible from the rear window.”",
@@ -93,7 +93,7 @@ export const CAT07_ARTICLES = [
     },
     commonMistakes: [
       "Wyjazd bez potwierdzenia dokładnego adresu i typu budynku (pomyłka mieszkania z domem lub magazynem).",
-      "Brak podziału ról przed dojazdem — chaos po otwarciu drzwi wozu.",
+      "Brak podziału ról przed dojazdem - chaos po otwarciu drzwi wozu.",
       "Przeoczenie kolejnych aktualizacji od Dispatch (np. informacji o osobie uwięzionej lub wybuchu gazu).",
       "Jazda bez zapiętych pasów lub wjeżdżanie na skrzyżowanie na czerwonym świetle bez upewnienia się, że auta się zatrzymały."
     ],
@@ -110,11 +110,11 @@ export const CAT07_ARTICLES = [
     standardType: "real",
     tags: ["first-due", "on scene", "arrival", "przyjazd", "receo-vs", "size-up", "command", "engine"],
     summary:
-      "Pierwsze 60–90 sekund po przyjeździe pierwszej jednostki (First-Due Unit) decyduje o przebiegu całej akcji gaśniczej. Oficer musi poprawnie ustawić wóz, nadać zwięzły meldunek wstępny (Initial Size-Up Report), objąć dowodzenie (Assume Command) i określić tryb działań.",
+      "Pierwsze 60-90 sekund po przyjeździe pierwszej jednostki (First-Due Unit) decyduje o przebiegu całej akcji gaśniczej. Oficer musi poprawnie ustawić wóz, nadać zwięzły meldunek wstępny (Initial Size-Up Report), objąć dowodzenie (Assume Command) i określić tryb działań.",
     photoId: "residential_house_fire",
     schematicId: "size_up_receo",
     basicInfo: [
-      "W taktyce USA obowiązuje zasada, że pierwsza jednostka na miejscu przejmuje dowodzenie (First-Arriving Officer Establishes Command), niezależnie od stopnia — do momentu formalnego przekazania go oficerowi wyższemu rangą (np. Battalion Chief).",
+      "W taktyce USA obowiązuje zasada, że pierwsza jednostka na miejscu przejmuje dowodzenie (First-Arriving Officer Establishes Command), niezależnie od stopnia - do momentu formalnego przekazania go oficerowi wyższemu rangą (np. Battalion Chief).",
       "Prawidłowe ustawienie wozu Engine (Apparatus Placement) powinno zostawić front budynku (Side Alpha) wolny dla drabiny mechanicznej (Truck/Ladder), która potrzebuje miejsca do rozstawienia podpór i sięgnięcia dachu lub okien wyższych kondygnacji.",
       "Meldunek wstępny powinien być krótki, konkretny i w języku jawnym (Plain Text / NIMS): adres, wysokość i typ budynku, co widać (dym/ogień i skąd), tryb działań (Investigation / Offensive / Defensive), nazwa dowództwa oraz potrzeby dodatkowych sił."
     ],
@@ -134,9 +134,9 @@ export const CAT07_ARTICLES = [
     flowchart: {
       title: "Pierwsze 60 sekund pierwszej jednostki (First-Due)",
       nodes: [
-        { id: "n1", label: "Dojazd na miejsce — zatrzymanie poza strefą zawalenia", type: "start", detail: "Zostaw front budynku (Side Alpha) dla drabiny mechanicznej; zatrzymaj się przed lub za obiektem z dobrą widocznością." },
+        { id: "n1", label: "Dojazd na miejsce - zatrzymanie poza strefą zawalenia", type: "start", detail: "Zostaw front budynku (Side Alpha) dla drabiny mechanicznej; zatrzymaj się przed lub za obiektem z dobrą widocznością." },
         { id: "n2", label: "Szybki ogląd z zewnątrz (Conditions Report)", type: "process", detail: "Określ liczbę kondygnacji, typ obiektu oraz kolor, gęstość i kierunek dymu/płomieni." },
-        { id: "n3", label: "Czy widać aktywny pożar lub zagrożenie życia?", type: "decision", yesTo: "Przejmij Command + określ tryb (Offensive / Defensive)", noTo: "Tryb Investigation — sprawdź obiekt w 2-osobowym zespole", detail: "Brak widocznego dymu nie wyklucza pożaru wewnętrznego ani zadymienia ukrytego." },
+        { id: "n3", label: "Czy widać aktywny pożar lub zagrożenie życia?", type: "decision", yesTo: "Przejmij Command + określ tryb (Offensive / Defensive)", noTo: "Tryb Investigation - sprawdź obiekt w 2-osobowym zespole", detail: "Brak widocznego dymu nie wyklucza pożaru wewnętrznego ani zadymienia ukrytego." },
         { id: "n4", label: "Nadaj Initial Radio Report (Plain Text)", type: "process", detail: "Adres, obiekt, warunki, przyjęty tryb, nazwa dowództwa (np. „Grove Street Command”) i prośba o dodatkowe zasoby." },
         { id: "n5", label: "Przeprowadź obchód Size-Up 360° i uruchom RECEO-VS", type: "process", detail: "Sprawdź tył budynku (Side Charlie), obecność piwnicy, osób na oknach oraz przyłącza mediów." },
         { id: "n6", label: "Wyznacz zadania dla drugiej jednostki i wdróż plan taktyczny", type: "end", detail: "Przekaż jasny rozkaz: zasilanie z hydrantu, linia zapasowa (RIC/RIT), przeszukanie lub wentylacja." }
@@ -169,20 +169,20 @@ export const CAT07_ARTICLES = [
       level: "warning",
       title: "Złota zasada pierwszej minuty",
       items: [
-        "Nie wbiegaj do budynku w ciemno z samą gaśnicą lub bez rozpoznania tyłu obiektu (Side Charlie) — możesz przeoczyć piwnicę lub pożar rozwijający się od tyłu.",
+        "Nie wbiegaj do budynku w ciemno z samą gaśnicą lub bez rozpoznania tyłu obiektu (Side Charlie) - możesz przeoczyć piwnicę lub pożar rozwijający się od tyłu.",
         "Nie parkuj bezpośrednio przed frontem budynku jednorodzinnego lub wieżowca, jeśli nadjeżdża drabina mechaniczna.",
         "Pamiętaj: szybkie i spokojne 30 sekund myślenia (Size-Up) oszczędza minuty chaosu i ratuje życie załogi."
       ]
     },
     rpExample: {
-      title: "Meldunek On Scene — Engine 18 jako pierwsza jednostka",
+      title: "Meldunek On Scene - Engine 18 jako pierwsza jednostka",
       dispatch: "Dispatch: „Engine 18, show you on scene at 418 Grove Street.”",
       radio: [
         "Engine 18: „Engine 18 on scene 418 Grove Street. We have a 2-story wood-frame residential dwelling, heavy dark pressurized smoke pushing from second-floor windows on Side Alpha, flames visible on Side Charlie. Engine 18 is establishing Grove Command in offensive mode after 360. Upgrading to a Working Fire.”",
         "Dispatch: „Copy Grove Command, 2-story residential, heavy smoke and fire visible, upgrading to Working Fire. Battalion 2, Engine 12, Rescue 22 and Truck 18 copying.”"
       ],
       narrative: [
-        "Kierowca Engine 18 ustawia wóz tak, aby nie zająć podjazdu przed głównym wejściem — tam wjedzie Truck 18. Kapitan wychodzi z kamerą termowizyjną i radiem, nadaje meldunek i natychmiast kieruje się na obchód dookoła domu.",
+        "Kierowca Engine 18 ustawia wóz tak, aby nie zająć podjazdu przed głównym wejściem - tam wjedzie Truck 18. Kapitan wychodzi z kamerą termowizyjną i radiem, nadaje meldunek i natychmiast kieruje się na obchód dookoła domu.",
         "Dwoje strażaków rozwija linię 1¾ cala przed drzwi wejściowe, czekając na potwierdzenie warunków z tyłu budynku i przybycie drugiej pary do spełnienia zasady 2-In/2-Out."
       ],
       rpNote: "Nawet na serwerze RP krótki, spokojny meldunek On Scene od pierwszej jednostki daje wszystkim nadjeżdżającym graczom jasny obraz sytuacji i eliminuje bezładne parkowanie."
@@ -211,10 +211,10 @@ export const CAT07_ARTICLES = [
     basicInfo: [
       "Amerykańska straż pożarna oznacza ściany budynku zgodnie z ruchem wskazówek zegara: Side Alpha (front / strona z adresem), Side Bravo (lewa patrząc od frontu), Side Charlie (tył) i Side Delta (prawa). Kondygnacje oznacza się jako Division 1 (parter), Division 2 (1. piętro) itd.",
       "Odczyt dymu (Reading Smoke) pomaga przewidzieć flashover lub backdraft: gęsty, ciemny, pulsujący i wydostający się pod ciśnieniem dym (Turbulent, Pressurized Black Smoke) świadczy o bogatym w paliwo, niedotlenionym pożarze tuż przed gwałtownym zapłonem.",
-      "W dużych budynkach (wieżowiec, rozległy magazyn, kompleks przemysłowy) pełny obchód pieszy może trwać zbyt długo — wówczas dowódca dzieli rozpoznanie (np. pierwsza jednostka sprawdza front i boki, a druga wysyła zwiad na Side Charlie)."
+      "W dużych budynkach (wieżowiec, rozległy magazyn, kompleks przemysłowy) pełny obchód pieszy może trwać zbyt długo - wówczas dowódca dzieli rozpoznanie (np. pierwsza jednostka sprawdza front i boki, a druga wysyła zwiad na Side Charlie)."
     ],
     purpose:
-      "Zdobycie pełnego obrazu rozwoju pożaru, układu kondygnacji (w tym niewidocznych od frontu piwnic — walk-out basement) oraz zagrożeń dla ratowników i cywilów przed podjęciem decyzji taktycznej.",
+      "Zdobycie pełnego obrazu rozwoju pożaru, układu kondygnacji (w tym niewidocznych od frontu piwnic - walk-out basement) oraz zagrożeń dla ratowników i cywilów przed podjęciem decyzji taktycznej.",
     whenToUse: [
       "Przed każdym wejściem do budynku objętego pożarem lub zadymieniem.",
       "Po każdej nagłej zmianie koloru dymu, wybuchu lub informacji o nowej osobie uwięzionej.",
@@ -262,7 +262,7 @@ export const CAT07_ARTICLES = [
       level: "danger",
       title: "Kiedy nie wolno lekceważyć braku pełnego 360°",
       items: [
-        "W przypadku braku możliwości fizycznego obejścia budynku (np. zablokowane przejście, zawalona ściana, duży magazyn) zamelduj otwarcie: „Incomplete 360 — unable to access Side Charlie”!",
+        "W przypadku braku możliwości fizycznego obejścia budynku (np. zablokowane przejście, zawalona ściana, duży magazyn) zamelduj otwarcie: „Incomplete 360 - unable to access Side Charlie”!",
         "NIGDY nie wchodź nad strefę pożaru piwnicy bez wcześniejszego rozpoznania i zabezpieczenia stropu.",
         "Uważaj na spadające szkło, elementy dachu oraz zerwane przewody energetyczne podczas obchodu boków budynku."
       ]
@@ -278,7 +278,7 @@ export const CAT07_ARTICLES = [
         "Na pierwszy rzut oka z ulicy budynek wygląda na mały dom parterowy z dymem w salonie. Dzięki obejściu posesji kapitan Engine 18 odkrywa jednak, że ogień hula w pełnej piwnicy widocznej dopiero od ogrodu.",
         "Ta jedna decyzja zapobiega wejściu roty na osłabioną podłogę parteru tuż nad płonącym stropem."
       ],
-      rpNote: "W FiveM RP obejście budynku dookoła zajmuje dosłownie 15–20 sekund, a pozwala dodać realistyczne zwroty akcji (pożar z tyłu, butla LPG, osoba na tarasie)."
+      rpNote: "W FiveM RP obejście budynku dookoła zajmuje dosłownie 15-20 sekund, a pozwala dodać realistyczne zwroty akcji (pożar z tyłu, butla LPG, osoba na tarasie)."
     },
     commonMistakes: [
       "Rezygnacja z obchodu 360°, mimo że dostęp dookoła budynku jest wolny.",
@@ -308,11 +308,11 @@ export const CAT07_ARTICLES = [
     purpose:
       "Wczesne rozpoznanie specyficznych zagrożeń dla danego typu obiektu, aby dostosować środki ochrony, bezpieczną odległość oraz tryb działań (Offensive vs Defensive).",
     whenToUse: [
-      "Na każdym pożarze budynku — już podczas wstępnego Size-Up oraz po otrzymaniu nowych danych od właściciela, zarządcy obiektu lub straży zakładowej.",
+      "Na każdym pożarze budynku - już podczas wstępnego Size-Up oraz po otrzymaniu nowych danych od właściciela, zarządcy obiektu lub straży zakładowej.",
       "Gdy załoga natrafia na nieoznakowane beczki, warsztat domowy, instalację fotowoltaiczną, stację ładowania EV lub znaki NFPA 704."
     ],
     equipment: [
-      { name: "Detektor wielogazowy (4-gas monitor)", note: "Pomiar CO, H2S, O2 oraz dolnej granicy wybuchowości (LEL) — szczególnie w garażach, piwnicach i zakładach." },
+      { name: "Detektor wielogazowy (4-gas monitor)", note: "Pomiar CO, H2S, O2 oraz dolnej granicy wybuchowości (LEL) - szczególnie w garażach, piwnicach i zakładach." },
       { name: "Kamera termowizyjna (TIC)", note: "Lokalizacja ukrytych ognisk w ścianach działowych, kanałach i stropach." },
       { name: "Przewodnik DOT ERG / tablice NFPA 704", note: "Szybka identyfikacja zagrożeń chemicznych w magazynach i fabrykach." },
       { name: "Lornetka / latarka inspekcyjna", note: "Bezpieczna ocena tablic, przewodów i konstrukcji dachu z dystansu." }
@@ -366,7 +366,7 @@ export const CAT07_ARTICLES = [
       title: "Rozpoznanie ukrytego zagrożenia w garażu przy domu",
       dispatch: "Dispatch: „Engine 18, caller states her husband stores welding tanks in the attached garage.”",
       radio: [
-        "Grove Command (E18): „Copy Dispatch. All units be advised — possible welding cylinders, acetylene/oxygen, inside the attached garage on Side Delta. Maintaining standoff from garage door, defensive cooling from corner until confirmed.”",
+        "Grove Command (E18): „Copy Dispatch. All units be advised - possible welding cylinders, acetylene/oxygen, inside the attached garage on Side Delta. Maintaining standoff from garage door, defensive cooling from corner until confirmed.”",
         "Battalion 2: „Battalion 2 on scene, copying acetylene hazard. Truck 18, do not force the Delta garage door yet.”"
       ],
       narrative: [
@@ -396,21 +396,21 @@ export const CAT07_ARTICLES = [
       "Wyznaczenie bezpiecznego obwodu (Perimeter) chroni cywilów przed spadającym gruzem, dymem i ruchem ciężkich wozów oraz pozwala utrzymać nieprzerwane drogi dojazdowe dla jednostek wsparcia, cystern i karetek.",
     photoId: "hero_firefighters",
     basicInfo: [
-      "W amerykańskim systemie zarządzania miejscem zdarzenia stosuje się trzy strefy: Hot Zone (strefa bezpośredniego zagrożenia — wyłącznie załoga w pełnym PPE i SCBA), Warm Zone (strefa buforowa/wsparcia — sprzęt, RIC, dekontaminacja wstępna) oraz Cold Zone (strefa bezpieczna — dowodzenie ICP, Rehab, Staging, policja i media).",
-      "Kordon bezpieczeństwa wyznacza się zawsze z uwzględnieniem strefy zawalenia ścian (Collapse Zone — co najmniej 1,5× wysokości ściany) oraz kierunku wiatru (odsuń cywilów z linii dymu — Upwind).",
+      "W amerykańskim systemie zarządzania miejscem zdarzenia stosuje się trzy strefy: Hot Zone (strefa bezpośredniego zagrożenia - wyłącznie załoga w pełnym PPE i SCBA), Warm Zone (strefa buforowa/wsparcia - sprzęt, RIC, dekontaminacja wstępna) oraz Cold Zone (strefa bezpieczna - dowodzenie ICP, Rehab, Staging, policja i media).",
+      "Kordon bezpieczeństwa wyznacza się zawsze z uwzględnieniem strefy zawalenia ścian (Collapse Zone - co najmniej 1,5× wysokości ściany) oraz kierunku wiatru (odsuń cywilów z linii dymu - Upwind).",
       "Kontrola tłumu i ruchu drogowego (Crowd & Traffic Control) nie jest głównym zadaniem strażaków gaśniczych: dowódca jak najszybciej prosi LSPD / LSSD / SAHP o przejęcie zewnętrznego kordonu, aby zwolnić ratowników do działań."
     ],
     purpose:
       "Zapobieganie obrażeniom osób postronnych, utrzymanie przejezdnych pasów dla wozów pożarniczych i EMS oraz uporządkowanie rozmieszczenia sprzętu i ludzi.",
     whenToUse: [
-      "Każdy pożar budynku — od niewielkiego pożaru kuchni w gęstej zabudowie po rozległy pożar magazynu.",
+      "Każdy pożar budynku - od niewielkiego pożaru kuchni w gęstej zabudowie po rozległy pożar magazynu.",
       "Zdarzenia przy drogach publicznych, w pobliżu szkół, centrów handlowych lub na osiedlach z dużym ruchem pieszych."
     ],
     equipment: [
       { name: "Taśma ostrzegawcza (Fire Line Tape)", note: "Wyznaczenie widocznej granicy strefy operacyjnej dla gapiów i mediów." },
       { name: "Pachołki drogowe i flary/lampy LED", note: "Zabezpieczenie pasów dojazdowych dla nadjeżdżających jednostek i węży zasilających." },
       { name: "Barierki / znaki objazdu (wsparcie PD/DOT)", note: "Długotrwałe blokowanie ulicy przy rozległych pożarach." },
-      { name: "Mostki przejazdowe (Hose Bridges) — jeśli dostępne", note: "Ochrona węży zasilających (LDH) w wyjątkowych sytuacjach; domyślnie zakaz przejazdu po wężu!" }
+      { name: "Mostki przejazdowe (Hose Bridges) - jeśli dostępne", note: "Ochrona węży zasilających (LDH) w wyjątkowych sytuacjach; domyślnie zakaz przejazdu po wężu!" }
     ],
     flowchart: {
       title: "Wyznaczanie stref bezpieczeństwa na pożarze budynku",
@@ -425,11 +425,11 @@ export const CAT07_ARTICLES = [
     steps: [
       {
         title: "Oddzielenie cywilów i gapiów",
-        desc: "Wyprowadź ewakuowanych mieszkańców i obserwatorów poza strefę dymu i potencjalnego rozprysku szkła — najlepiej po stronie nawietrznej (Upwind) i w wyznaczonym punkcie zbiórki (Assembly Point)."
+        desc: "Wyprowadź ewakuowanych mieszkańców i obserwatorów poza strefę dymu i potencjalnego rozprysku szkła - najlepiej po stronie nawietrznej (Upwind) i w wyznaczonym punkcie zbiórki (Assembly Point)."
       },
       {
         title: "Ochrona węży zasilających i dróg dojazdu",
-        desc: "Nie pozwalaj kierowcom cywilnym przejeżdżać po rozwiniętych liniach zasilających (LDH) — gwałtowny skok ciśnienia lub uszkodzenie węża może odciąć wodę pracującym w środku strażakom."
+        desc: "Nie pozwalaj kierowcom cywilnym przejeżdżać po rozwiniętych liniach zasilających (LDH) - gwałtowny skok ciśnienia lub uszkodzenie węża może odciąć wodę pracującym w środku strażakom."
       },
       {
         title: "Współpraca z organami porządkowymi",
@@ -441,7 +441,7 @@ export const CAT07_ARTICLES = [
       title: "Zasady wstępu do strefy pożaru",
       items: [
         "W strefie gorącej (Hot Zone) mogą przebywać wyłącznie ratownicy w pełnym PPE, którzy zostali wpisani w system ewidencji (Accountability).",
-        "Właściciel budynku nie może wracać po dokumenty, pieniądze czy zwierzęta do zadymionego obiektu — ratownicy odpowiadają za powstrzymanie takiej próby.",
+        "Właściciel budynku nie może wracać po dokumenty, pieniądze czy zwierzęta do zadymionego obiektu - ratownicy odpowiadają za powstrzymanie takiej próby.",
         "Gdy zerwana linia energetyczna leży na ziemi lub płocie, utrzymuj szeroki kordon bezpieczeństwa do potwierdzenia odłączenia zasilania przez energetykę."
       ]
     },
@@ -455,7 +455,7 @@ export const CAT07_ARTICLES = [
       narrative: [
         "Policjanci ustawiają radiowozy w poprzek wlotów ulicy i kierują gapiów na bezpieczny chodnik pod wiatr. Dzięki temu druga karetka oraz cysterna wodna bez problemu wjeżdżają korytarzem ratowniczym prosto do strefy Warm Zone."
       ],
-      rpNote: "W FiveM RP policjanci chętnie pomagają na pożarach — podanie im konkretnych nazw przecznic i informacji o wężu na asfalcie daje świetną kooperację między służbami."
+      rpNote: "W FiveM RP policjanci chętnie pomagają na pożarach - podanie im konkretnych nazw przecznic i informacji o wężu na asfalcie daje świetną kooperację między służbami."
     },
     commonMistakes: [
       "Pozwolenie tłumowi i pojazdom cywilnym na podjeżdżanie pod sam płonący budynek.",
@@ -476,12 +476,12 @@ export const CAT07_ARTICLES = [
     standardType: "real",
     tags: ["ewakuacja", "evacuation", "cywile", "klatka schodowa", "shelter in place", "high-rise", "mieszkanie", "panika"],
     summary:
-      "Ewakuacja ma absolutny priorytet w hierarchii RECEO-VS (litera R — Rescue). Jej sposób zależy od typu obiektu: od szybkiego wyprowadzenia domowników w domu jednorodzinnym po zarządzaną ewakuację pięter i strategię Shelter-in-Place w wieżowcach.",
+      "Ewakuacja ma absolutny priorytet w hierarchii RECEO-VS (litera R - Rescue). Jej sposób zależy od typu obiektu: od szybkiego wyprowadzenia domowników w domu jednorodzinnym po zarządzaną ewakuację pięter i strategię Shelter-in-Place w wieżowcach.",
     photoId: "highrise_fire",
     basicInfo: [
       "W domu jednorodzinnym lub małym lokalu priorytetem jest błyskawiczne wyprowadzenie wszystkich osób na zewnątrz i policzenie ich (Accountability) w bezpiecznym miejscu. Należy też wypytać mieszkańców o osoby starsze, dzieci lub zwierzęta, które mogły zostać w środku.",
-      "W budynkach wielorodzinnych i wieżowcach (High-Rise) masowa, niekontrolowana ewakuacja wszystkimi windami grozi śmiercią — windy nie służą do ewakuacji podczas pożaru. Wyznacza się jedną klatkę schodową jako klatkę natarcia (Attack Stairwell, do której wprowadza się węże), a drugą jako klatkę ewakuacyjną (Evacuation Stairwell).",
-      "W wybranych sytuacjach (np. pożar w innym mieszkaniu budynku żelbetowego z czystą klatką lub ciężkie zadymienie na korytarzu uniemożliwiające przejście) stosuje się strategię pozostania w lokalu (Shelter-in-Place) — uszczelnienie drzwi i wezwanie pomocy na okno, do czasu zabezpieczenia dróg wyjścia przez strażaków."
+      "W budynkach wielorodzinnych i wieżowcach (High-Rise) masowa, niekontrolowana ewakuacja wszystkimi windami grozi śmiercią - windy nie służą do ewakuacji podczas pożaru. Wyznacza się jedną klatkę schodową jako klatkę natarcia (Attack Stairwell, do której wprowadza się węże), a drugą jako klatkę ewakuacyjną (Evacuation Stairwell).",
+      "W wybranych sytuacjach (np. pożar w innym mieszkaniu budynku żelbetowego z czystą klatką lub ciężkie zadymienie na korytarzu uniemożliwiające przejście) stosuje się strategię pozostania w lokalu (Shelter-in-Place) - uszczelnienie drzwi i wezwanie pomocy na okno, do czasu zabezpieczenia dróg wyjścia przez strażaków."
     ],
     purpose:
       "Sprawne i kontrolowane przemieszczenie osób zagrożonych pożarem i dymem do bezpiecznej strefy przy jednoczesnym ograniczeniu paniki i kolizji ewakuowanych z wkraczającymi rotami gaśniczymi.",
@@ -516,7 +516,7 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Wsparcie ewakuacji z zewnątrz (Rescue by Ladder)",
-        desc: "Jeśli wyjście zostało odcięte, ustaw drabinę przystawną lub mechaniczną pod oknem/balkonem i prowadź poszkodowanego w dół spokojnym tempem — zawsze z asekuracją strażaka."
+        desc: "Jeśli wyjście zostało odcięte, ustaw drabinę przystawną lub mechaniczną pod oknem/balkonem i prowadź poszkodowanego w dół spokojnym tempem - zawsze z asekuracją strażaka."
       },
       {
         title: "Triage medyczny osób ewakuowanych",
@@ -527,8 +527,8 @@ export const CAT07_ARTICLES = [
       level: "warning",
       title: "Pułapki ewakuacyjne",
       items: [
-        "W wieżowcach nie otwieraj drzwi na płonącym piętrze do klatki ewakuacyjnej bez pełnego zabezpieczenia — dym wciągnięty efektem kominowym sparaliżuje ewakuację.",
-        "Osoby w panice mogą próbować wracać do mieszkań po klucze lub telefony — na wyjściu zawsze utrzymuj kontrolę (PD lub wyznaczony ratownik).",
+        "W wieżowcach nie otwieraj drzwi na płonącym piętrze do klatki ewakuacyjnej bez pełnego zabezpieczenia - dym wciągnięty efektem kominowym sparaliżuje ewakuację.",
+        "Osoby w panice mogą próbować wracać do mieszkań po klucze lub telefony - na wyjściu zawsze utrzymuj kontrolę (PD lub wyznaczony ratownik).",
         "Ewakuując ludzi z garażu podziemnego lub obiektu przemysłowego, pilnuj, aby nie kierowali się w stronę wjazdu wozów bojowych."
       ]
     },
@@ -563,7 +563,7 @@ export const CAT07_ARTICLES = [
     standardType: "real",
     tags: ["dowodzenie", "ic", "ics", "nims", "battalion chief", "transfer of command", "division", "group", "unified command"],
     summary:
-      "Skuteczne gaszenie pożaru budynku wymaga jednego dowódcy (Incident Commander — IC), jasnego podziału odcinków (Divisions / Groups) oraz kontrolowanego przekazywania dowodzenia (Transfer of Command) wraz ze wzrostem sił i środków.",
+      "Skuteczne gaszenie pożaru budynku wymaga jednego dowódcy (Incident Commander - IC), jasnego podziału odcinków (Divisions / Groups) oraz kontrolowanego przekazywania dowodzenia (Transfer of Command) wraz ze wzrostem sił i środków.",
     photoId: "hero_firefighters",
     basicInfo: [
       "Zgodnie z systemem FEMA NIMS/ICS na początku zdarzenia dowodzenie obejmuje oficer pierwszej jednostki (np. Captain z Engine 18), pracujący często w trybie mobilnym (Fast Attack Mode). Gdy na miejscu pojawia się więcej wozów lub Battalion Chief, następuje formalne przekazanie dowodzenia do stałego stanowiska (Fixed Command Post) w strefie zimnej (Cold Zone).",
@@ -588,7 +588,7 @@ export const CAT07_ARTICLES = [
         { id: "n1", label: "Pierwsza jednostka przejmuje Command (First-Due IC)", type: "start", detail: "Oficer określa nazwę incydentu, tryb działania i wydaje rozkazy pierwszej i drugiej jednostce." },
         { id: "n2", label: "Przyjazd Battalion Chief (BC) / wyższego oficera", type: "process", detail: "BC spotyka się twarzą w twarz (lub przez radio przy dynamicznej sytuacji) z aktualnym IC." },
         { id: "n3", label: "Czy przekazano pełny briefing (warunki, zadania, ryzyka, PAR)?", type: "decision", yesTo: "Ogłoś przez radio formalny Transfer of Command", noTo: "Uzupełnij brakujące informacje przed przejęciem", detail: "Przekazanie dowodzenia bez briefingu grozi dublowaniem lub pominięciem kluczowych zadań." },
-        { id: "n4", label: "Rozbuduj strukturę: Divisions, Groups, Safety Officer, RIT", type: "process", detail: "Utrzymuj Span of Control na poziomie 3–7 zespołów." },
+        { id: "n4", label: "Rozbuduj strukturę: Divisions, Groups, Safety Officer, RIT", type: "process", detail: "Utrzymuj Span of Control na poziomie 3-7 zespołów." },
         { id: "n5", label: "Utrzymuj raporty postępu (Benchmarks) do opanowania pożaru", type: "end", detail: "Zgłaszaj do Dispatch: Primary Search Clear, Fire Under Control, Loss Stopped." }
       ]
     },
@@ -612,7 +612,7 @@ export const CAT07_ARTICLES = [
       items: [
         "Na każdym pożarze wielojednostkowym IC powinien wyznaczyć Incident Safety Officer (ISO), który nie gasi ognia, lecz wyłącznie obserwuje konstrukcję, dym, PPE i zmęczenie ratowników.",
         "Safety Officer ma prawo natychmiast wstrzymać niebezpieczne działanie („Stop Action Authority”) w razie zagrożenia życia ratowników.",
-        "Dowódca (IC) po przejęciu stałego stanowiska NIE wchodzi do budynku z wężem — traci wtedy obraz całej akcji."
+        "Dowódca (IC) po przejęciu stałego stanowiska NIE wchodzi do budynku z wężem - traci wtedy obraz całej akcji."
       ]
     },
     rpExample: {
@@ -650,8 +650,8 @@ export const CAT07_ARTICLES = [
       "Skala i skład sił wysyłanych na pożar budynku zależą od rodzaju konstrukcji, wysokości, obciążenia ogniowego oraz dostępności sieci hydrantowej. Artykuł zawiera kompleksową tabelę porównującą różnice między 6 kluczowymi typami pożarów budynków.",
     photoId: "water_supply_pump",
     basicInfo: [
-      "Zasada NFPA 1710 wskazuje minimalne obsady i czasy dojazdu dla skutecznego zwalczania pożaru (Effective Response Force — ERF): inna liczba wozów i strażaków jest wymagana dla małego domu jednorodzinnego (ok. 15–17 strażaków w realnych warunkach USA), a znacznie większa dla wieżowca (High-Rise, ponad 40 osób w pierwszym rzucie).",
-      "W rozgrywce FiveM RP liczby pojazdów i załóg są naturalnie uproszczone (zwykle 2–5 pojazdów), jednak logiczny dobór typów wozów pozostaje kluczowy: Engine odpowiada za wodę i linie gaśnicze, Truck/Ladder za drabiny, wentylację i poszukiwania, Squad/Rescue za ratownictwo techniczne i wsparcie RIT, Ambulance/Rescue za EMS, Battalion Chief za dowodzenie, a Tanker/Water Tender dowozi wodę tam, gdzie brakuje hydrantów."
+      "Zasada NFPA 1710 wskazuje minimalne obsady i czasy dojazdu dla skutecznego zwalczania pożaru (Effective Response Force - ERF): inna liczba wozów i strażaków jest wymagana dla małego domu jednorodzinnego (ok. 15-17 strażaków w realnych warunkach USA), a znacznie większa dla wieżowca (High-Rise, ponad 40 osób w pierwszym rzucie).",
+      "W rozgrywce FiveM RP liczby pojazdów i załóg są naturalnie uproszczone (zwykle 2-5 pojazdów), jednak logiczny dobór typów wozów pozostaje kluczowy: Engine odpowiada za wodę i linie gaśnicze, Truck/Ladder za drabiny, wentylację i poszukiwania, Squad/Rescue za ratownictwo techniczne i wsparcie RIT, Ambulance/Rescue za EMS, Battalion Chief za dowodzenie, a Tanker/Water Tender dowozi wodę tam, gdzie brakuje hydrantów."
     ],
     purpose:
       "Właściwe dopasowanie rodzaju i liczby pojazdów do skali oraz typu budynku, bez wysyłania zbyt słabych sił (brak rezerwy RIT i wody) lub blokowania małych ulic nadmiarem wozów.",
@@ -660,7 +660,7 @@ export const CAT07_ARTICLES = [
       "Przy pożarach w rejonach bez hydrantów (Paleto Bay, obrzeża Blaine County), gdzie trzeba włączyć cysterny (Water Tender)."
     ],
     equipment: [
-      { name: "Engine Company (np. Engine 18)", note: "Pompa, zbiornik wody, węże natarcia i zasilania — rdzeń gaszenia." },
+      { name: "Engine Company (np. Engine 18)", note: "Pompa, zbiornik wody, węże natarcia i zasilania - rdzeń gaszenia." },
       { name: "Truck / Ladder Company (np. Truck 18)", note: "Drabina mechaniczna, wentylacja, wyważanie drzwi (Forcible Entry), poszukiwania." },
       { name: "Rescue / Squad Company", note: "Narzędzia specjalistyczne, wsparcie ratownicze, często rola RIT." },
       { name: "Battalion Chief / Command Unit", note: "Dowodzenie strategiczne, koordynacja ICS i bezpieczeństwo." },
@@ -679,11 +679,11 @@ export const CAT07_ARTICLES = [
     steps: [
       {
         title: "Oceń zapotrzebowanie na ludzi (Workforce), nie tylko na wodę",
-        desc: "W pożarach wieżowców i dużych magazynów ograniczeniem jest zmęczenie ratowników i czas pracy butli SCBA (ok. 20–30 minut). Dlatego na duży pożar zawsze wzywa się rezerwę (Relief Crews) oraz wóz Air/Light lub Rehab wcześniej, niż zabraknie powietrza."
+        desc: "W pożarach wieżowców i dużych magazynów ograniczeniem jest zmęczenie ratowników i czas pracy butli SCBA (ok. 20-30 minut). Dlatego na duży pożar zawsze wzywa się rezerwę (Relief Crews) oraz wóz Air/Light lub Rehab wcześniej, niż zabraknie powietrza."
       },
       {
         title: "Wykorzystaj strefę oczekiwania (Staging)",
-        desc: "Dodatkowe jednostki nie wjeżdżają na ślepo pod płonący budynek — zatrzymują się jedną przecznicę dalej (Level 1 Staging) i meldują gotowość, czekając na konkretne zadanie od IC."
+        desc: "Dodatkowe jednostki nie wjeżdżają na ślepo pod płonący budynek - zatrzymują się jedną przecznicę dalej (Level 1 Staging) i meldują gotowość, czekając na konkretne zadanie od IC."
       },
       {
         title: "Dostosuj obsadę do realiów RP",
@@ -694,12 +694,12 @@ export const CAT07_ARTICLES = [
       caption: "Kompleksowe porównanie pożarów: dom, mieszkanie, wieżowiec, magazyn, garaż i obiekt przemysłowy",
       headers: ["Typ pożaru", "Charakterystyka taktyczna", "Rekomendowane siły USA (IRL)", "Uproszczenie FiveM RP", "Główne ryzyko / Uwaga"],
       rows: [
-        ["Pożar domu (Single-Family)", "Szybki dostęp z ziemi, mały dystans węży, częste natarcie wewnętrzne (Offensive).", "3–4 Engine, 1–2 Truck, 1 Rescue/Medic, 1–2 BC (ERF ~15–17 osób).", "1–2 Engine, 1 Truck/Rescue, 1 EMS (min. 4 osoby do 2-In/2-Out).", "Pożar piwnicy (Walk-Out), lekkie kratownice dachu."],
-        ["Pożar mieszkania (Apartment)", "Wiele mieszkań w pionie, zadymione korytarze, konieczna ochrona sąsiednich lokali.", "4 Engine, 2 Truck, 1 Squad, 2 Medic, 2 BC (Working Fire).", "2 Engine, 1 Truck, 1–2 EMS, BC.", "Zadymienie klatki schodowej i rozprzestrzenianie przez szachty."],
-        ["Pożar wieżowca (High-Rise)", "Brak zasięgu drabin z zewnątrz, praca na klatkach, zasilanie przez Standpipe/FDC.", "6–10+ Engine, 3–4 Truck, Air/Light, Rehab, 3+ BC, liczne EMS.", "2–3 Engine, 1 Truck, 1 Squad (Air/RIT), 2 EMS, BC.", "Efekt kominowy, logistyka wnoszenia sprzętu, wymiana butli."],
-        ["Pożar magazynu (Warehouse)", "Ogromna powierzchnia, wysokie składowanie, bardzo duże zapotrzebowanie na wodę (GPM).", "4–6+ Engine, 2–3 Truck, Tanker (gdy brak hydrantów), Air/Light, BC.", "2 Engine, 1 Truck (Ladder Pipe), 1 Tanker (opcja), EMS, BC.", "Brak widoczności, szybkie zawalenie dachu stalowego -> Defensive."],
-        ["Pożar garażu (Garage / Workshop)", "Ciasna przestrzeń, paliwa, butle spawalnicze, ryzyko samochodów elektrycznych (EV).", "2–3 Engine, 1 Truck, 1 Squad/Rescue, 1 Medic, 1 BC.", "1–2 Engine, 1 Squad/Rescue, 1 EMS.", "Wybuchające opony/butle, pożar EV, konstrukcja podziemna."],
-        ["Obiekt przemysłowy (Industrial)", "Ryzyko chemiczne (HazMat), prąd WN, maszyny, rurociągi i zbiorniki technologiczne.", "Duży alarm + HazMat Unit, Foam Tender (piana), Technical Rescue, BC.", "2 Engine, 1 HazMat/Squad, 1 Tanker/Foam, 1–2 EMS, BC.", "Toksyczny dym i chemikalia — priorytet rozpoznania i stref HazMat."]
+        ["Pożar domu (Single-Family)", "Szybki dostęp z ziemi, mały dystans węży, częste natarcie wewnętrzne (Offensive).", "3-4 Engine, 1-2 Truck, 1 Rescue/Medic, 1-2 BC (ERF ~15-17 osób).", "1-2 Engine, 1 Truck/Rescue, 1 EMS (min. 4 osoby do 2-In/2-Out).", "Pożar piwnicy (Walk-Out), lekkie kratownice dachu."],
+        ["Pożar mieszkania (Apartment)", "Wiele mieszkań w pionie, zadymione korytarze, konieczna ochrona sąsiednich lokali.", "4 Engine, 2 Truck, 1 Squad, 2 Medic, 2 BC (Working Fire).", "2 Engine, 1 Truck, 1-2 EMS, BC.", "Zadymienie klatki schodowej i rozprzestrzenianie przez szachty."],
+        ["Pożar wieżowca (High-Rise)", "Brak zasięgu drabin z zewnątrz, praca na klatkach, zasilanie przez Standpipe/FDC.", "6-10+ Engine, 3-4 Truck, Air/Light, Rehab, 3+ BC, liczne EMS.", "2-3 Engine, 1 Truck, 1 Squad (Air/RIT), 2 EMS, BC.", "Efekt kominowy, logistyka wnoszenia sprzętu, wymiana butli."],
+        ["Pożar magazynu (Warehouse)", "Ogromna powierzchnia, wysokie składowanie, bardzo duże zapotrzebowanie na wodę (GPM).", "4-6+ Engine, 2-3 Truck, Tanker (gdy brak hydrantów), Air/Light, BC.", "2 Engine, 1 Truck (Ladder Pipe), 1 Tanker (opcja), EMS, BC.", "Brak widoczności, szybkie zawalenie dachu stalowego -> Defensive."],
+        ["Pożar garażu (Garage / Workshop)", "Ciasna przestrzeń, paliwa, butle spawalnicze, ryzyko samochodów elektrycznych (EV).", "2-3 Engine, 1 Truck, 1 Squad/Rescue, 1 Medic, 1 BC.", "1-2 Engine, 1 Squad/Rescue, 1 EMS.", "Wybuchające opony/butle, pożar EV, konstrukcja podziemna."],
+        ["Obiekt przemysłowy (Industrial)", "Ryzyko chemiczne (HazMat), prąd WN, maszyny, rurociągi i zbiorniki technologiczne.", "Duży alarm + HazMat Unit, Foam Tender (piana), Technical Rescue, BC.", "2 Engine, 1 HazMat/Squad, 1 Tanker/Foam, 1-2 EMS, BC.", "Toksyczny dym i chemikalia - priorytet rozpoznania i stref HazMat."]
       ]
     },
     safety: {
@@ -707,14 +707,14 @@ export const CAT07_ARTICLES = [
       title: "Ryzyko niedoszacowania zasobów",
       items: [
         "Wysłanie jednego wozu bez rezerwy i wejście całą załogą do płonącego budynku łamie zasadę OSHA 2-In/2-Out i pozostawia ratowników bez zabezpieczenia.",
-        "Nie czekaj z wezwaniem wsparcia (2nd Alarm) do chwili, gdy pożar obejmie już sąsiedni budynek — dodatkowe wozy potrzebują czasu na dojazd."
+        "Nie czekaj z wezwaniem wsparcia (2nd Alarm) do chwili, gdy pożar obejmie już sąsiedni budynek - dodatkowe wozy potrzebują czasu na dojazd."
       ]
     },
     rpExample: {
       title: "Podniesienie alarmu przy pożarze magazynu w Cypress Flats",
-      dispatch: "Dispatch: „Engine 18 on scene at 1200 Signal Street — reported commercial warehouse fire.”",
+      dispatch: "Dispatch: „Engine 18 on scene at 1200 Signal Street - reported commercial warehouse fire.”",
       radio: [
-        "Signal Command (E18): „Signal Command on scene large single-story commercial warehouse, heavy black smoke and flame showing through the roof. Setting up defensive mode — upgrade to Second Alarm! Requesting additional Engine companies for master streams, Truck 18 for aerial pipe, HazMat assessment, and Air/Light unit.”",
+        "Signal Command (E18): „Signal Command on scene large single-story commercial warehouse, heavy black smoke and flame showing through the roof. Setting up defensive mode - upgrade to Second Alarm! Requesting additional Engine companies for master streams, Truck 18 for aerial pipe, HazMat assessment, and Air/Light unit.”",
         "Dispatch: „Copy Signal Command, upgrading to Second Alarm for warehouse fire.”"
       ],
       narrative: [
@@ -741,10 +741,10 @@ export const CAT07_ARTICLES = [
     standardType: "real",
     tags: ["woda", "hydrant", "ldh", "supply line", "standpipe", "fdc", "tanker", "shuttle", "pompa"],
     summary:
-      "Zbiornik wozu gaśniczego Engine wystarcza zazwyczaj jedynie na pierwsze 2–4 minuty intensywnego gaszenia. Niezawodne zasilanie ciągłe (Hydrant, Relay Pumping, Water Tender Shuttle lub przyłącze FDC w wieżowcach) jest warunkiem bezpiecznego wejścia do budynku.",
+      "Zbiornik wozu gaśniczego Engine wystarcza zazwyczaj jedynie na pierwsze 2-4 minuty intensywnego gaszenia. Niezawodne zasilanie ciągłe (Hydrant, Relay Pumping, Water Tender Shuttle lub przyłącze FDC w wieżowcach) jest warunkiem bezpiecznego wejścia do budynku.",
     photoId: "fire_hydrant",
     basicInfo: [
-      "Standardowy amerykański Engine przewozi 500–750 galonów wody (ok. 1900–2800 l). Przy jednej linii natarcia 1¾ cala (150–180 GPM / ~570–680 l/min) woda kończy się błyskawicznie — dlatego priorytetem drugiej jednostki lub pierwszego kierowcy jest zasilenie wozu z hydrantu za pomocą węża dużej średnicy LDH (Large Diameter Hose, 4 lub 5 cali).",
+      "Standardowy amerykański Engine przewozi 500-750 galonów wody (ok. 1900-2800 l). Przy jednej linii natarcia 1¾ cala (150-180 GPM / ~570-680 l/min) woda kończy się błyskawicznie - dlatego priorytetem drugiej jednostki lub pierwszego kierowcy jest zasilenie wozu z hydrantu za pomocą węża dużej średnicy LDH (Large Diameter Hose, 4 lub 5 cali).",
       "W taktyce USA stosuje się dwie klasyczne techniki: Forward Lay (pierwszy Engine jedzie od hydrantu do pożaru, rozwijając za sobą wąż LDH) oraz Reverse Lay (rozwijanie od pożaru do hydrantu).",
       "W wieżowcach i dużych obiektach wyposażonych w suchy lub mokry pion (Standpipe System) wozy łączą się z przyłączem zewnętrznym FDC (Fire Department Connection) dwoma liniami wężowymi i podają zwiększone ciśnienie, aby załoga na wysokim piętrze miała odpowiedni przepływ z szafki hydrantowej."
     ],
@@ -752,11 +752,11 @@ export const CAT07_ARTICLES = [
       "Zapewnienie nieprzerwanej dostawy wody o odpowiednim wydatku i ciśnieniu przez cały czas trwania natarcia lub obrony.",
     whenToUse: [
       "Każdy pożar budynku większy niż drobny incydent ugaszony gaśnicą lub szybkim natarciem (Booster Line).",
-      "Pożary magazynów, przemysłowe i wielopiętrowe wymagające działek wodnych (Master Streams — 500–1000+ GPM).",
-      "Zdarzenia pozamiejskie (Sandy Shores, Grapeseed, Mount Chiliad) bez hydrantów — system wahadła cystern (Tanker Shuttle)."
+      "Pożary magazynów, przemysłowe i wielopiętrowe wymagające działek wodnych (Master Streams - 500-1000+ GPM).",
+      "Zdarzenia pozamiejskie (Sandy Shores, Grapeseed, Mount Chiliad) bez hydrantów - system wahadła cystern (Tanker Shuttle)."
     ],
     equipment: [
-      { name: "Wąż zasilający LDH (4\" lub 5\") i klucz hydrantowy", note: "Podstawowe połączenie hydrant–autopompa." },
+      { name: "Wąż zasilający LDH (4\" lub 5\") i klucz hydrantowy", note: "Podstawowe połączenie hydrant-autopompa." },
       { name: "Zawór kulowy / Hydrant Gate Valve", note: "Umożliwia szybkie otwarcie lub zamknięcie dopływu bez zatrzymywania pompy." },
       { name: "Pakiety klatkowe (High-Rise Pack / Standpipe Kit)", note: "Wąż 2½\" lub 1¾\" z manometrem i kluczem do przyłącza na piętrze." },
       { name: "Przenośny zbiornik wodny (Dump / Portable Tank)", note: "Podstawa systemu wahadłowego cystern poza siecią hydrantową." }
@@ -800,7 +800,7 @@ export const CAT07_ARTICLES = [
       radio: [
         "Command: „Engine 12, pick up the hydrant at Carson and Grove, lay 5-inch supply line to Engine 18, then assist pumping the FDC at the front corner.”",
         "Engine 12 Engineer: „Copy Command, picking up hydrant at Carson, establishing water supply to Engine 18 now.”",
-        "Engine 12 Engineer: „Command, water supply established — 150 PSI to the FDC.”"
+        "Engine 12 Engineer: „Command, water supply established - 150 PSI to the FDC.”"
       ],
       narrative: [
         "Kierowca Engine 12 podpina wąż LDH pod hydrant na skrzyżowaniu, przepuszcza pierwsze ciśnienie do wozu Engine 18, a następnie podaje drugą nitkę wprost do przyłącza FDC, zasilając piony w budynku."
@@ -831,7 +831,7 @@ export const CAT07_ARTICLES = [
     basicInfo: [
       "W amerykańskiej taktyce istnieje fundamentalna zasada: „Risk a lot to save a lot (savable lives), risk a little to save a little (savable property), risk nothing to save what is already lost”. Gdy cały obiekt jest objęty ogniem lub nie ma realnej szansy przeżycia w środku, dowódca przechodzi na tryb Defensive.",
       "Główne narzędzia taktyki obronnej to prądy dużej wydajności (Master Streams): działko dachowe na wozie (Deck Gun), przenośne działko wodne (Portable Monitor / Blitzfire) oraz działko z drabiny mechanicznej (Aerial Ladder Pipe).",
-      "Podstawowym celem nie jest już uratowanie spalonej bryły budynku, lecz ochrona sąsiednich zagrożonych obiektów (Exposure Protection — np. przyległego domu lub sąsiedniej hali magazynowej) i ograniczenie pożaru w granicach jednego obiektu."
+      "Podstawowym celem nie jest już uratowanie spalonej bryły budynku, lecz ochrona sąsiednich zagrożonych obiektów (Exposure Protection - np. przyległego domu lub sąsiedniej hali magazynowej) i ograniczenie pożaru w granicach jednego obiektu."
     ],
     purpose:
       "Zatrzymanie rozprzestrzeniania pożaru i ochrona sąsiednich budynków przy maksymalnym bezpieczeństwie strażaków poza strefą zawalenia.",
@@ -841,7 +841,7 @@ export const CAT07_ARTICLES = [
       "W przypadku niewystarczającej liczby ludzi/wody do bezpiecznego natarcia wewnętrznego lub po nagłym wycofaniu rot (Emergency Evacuation)."
     ],
     equipment: [
-      { name: "Działko dachowe (Deck Gun) / Przenośny Monitor (Blitzfire)", note: "Wysoka wydajność 500–1200 GPM na duży dystans." },
+      { name: "Działko dachowe (Deck Gun) / Przenośny Monitor (Blitzfire)", note: "Wysoka wydajność 500-1200 GPM na duży dystans." },
       { name: "Drabina mechaniczna z działkiem (Ladder Pipe)", note: "Podawanie wody z góry prosto przez otwarty dach lub górne kondygnacje." },
       { name: "Linie 2½\" (Exposure Lines)", note: "Chłodzenie ścian i dachów sąsiednich budynków narażonych na promieniowanie cieplne." },
       { name: "Węże zasilające LDH i dodatkowe Engine/Tanker", note: "Działka obronne błyskawicznie pochłaniają ogromne ilości wody." }
@@ -849,7 +849,7 @@ export const CAT07_ARTICLES = [
     flowchart: {
       title: "Przebieg operacji obronnej (Defensive Operations)",
       nodes: [
-        { id: "n1", label: "Decyzja dowódcy: „Defensive Mode — No Interior Operations”", type: "start", detail: "Wyraźnie ogłoś przez radio i upewnij się, że NIKT nie jest w środku (PAR!)." },
+        { id: "n1", label: "Decyzja dowódcy: „Defensive Mode - No Interior Operations”", type: "start", detail: "Wyraźnie ogłoś przez radio i upewnij się, że NIKT nie jest w środku (PAR!)." },
         { id: "n2", label: "Wycofaj personel poza strefę zawalenia (Collapse Zone)", type: "warning", detail: "Minimalna odległość = 1,5× wysokości ściany zagrożonego budynku." },
         { id: "n3", label: "Ustaw kurtyny i linie ochrony sąsiednich obiektów (Exposures)", type: "process", detail: "Najpierw chroń nieobjęte ogniem budynki po stronie zawietrznej (Downwind)." },
         { id: "n4", label: "Czy zaopatrzenie wodne utrzymuje ciśnienie dla Master Streams?", type: "decision", yesTo: "Uruchom działka Deck Gun / Ladder Pipe", noTo: "Wezwij dodatkowe Tankery / Engine i ogranicz liczbę linii", detail: "Ograniczona woda powinna iść w pierwszej kolejności na obronę sąsiadów." },
@@ -863,7 +863,7 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Ochrona sąsiednich obiektów (Exposures)",
-        desc: "Ustaw linie 2½\" lub działka wodne pomiędzy płonącym obiektem a sąsiednimi ścianami, lasem lub zaparkowanymi pojazdami — sprawdzaj kamerą TIC okna i okapy sąsiadów."
+        desc: "Ustaw linie 2½\" lub działka wodne pomiędzy płonącym obiektem a sąsiednimi ścianami, lasem lub zaparkowanymi pojazdami - sprawdzaj kamerą TIC okna i okapy sąsiadów."
       },
       {
         title: "Prądy dużej wydajności (Master Streams)",
@@ -889,7 +889,7 @@ export const CAT07_ARTICLES = [
       narrative: [
         "Gdy stalowy dach magazynu zaczyna się uginać, dowódca nie ryzykuje życia załogi dla pustej hali. Zamiast tego woda z drabiny mechanicznej i dwóch linii bocznych skutecznie chroni sąsiednią hurtownię oddaloną o zaledwie 8 metrów."
       ],
-      rpNote: "Tryb Defensive w FiveM RP bywa równie widowiskowy jak wejście do środka — pozwala pięknie wykorzystać działko na dachu Truck/Engine i zgrać zaopatrzenie wodne."
+      rpNote: "Tryb Defensive w FiveM RP bywa równie widowiskowy jak wejście do środka - pozwala pięknie wykorzystać działko na dachu Truck/Engine i zgrać zaopatrzenie wodne."
     },
     commonMistakes: [
       "Uruchomienie działka wodnego podczas gdy inna rota wciąż znajduje się w budynku.",
@@ -904,7 +904,7 @@ export const CAT07_ARTICLES = [
     id: "cat07-dzialania-wewnetrzne",
     categoryId: "cat-07",
     code: "7.11",
-    title: "Działania wewnętrzne (Offensive / Interior Attack — 2-In/2-Out)",
+    title: "Działania wewnętrzne (Offensive / Interior Attack - 2-In/2-Out)",
     shortTitle: "Działania wewnętrzne",
     badge: "Natarcie • OSHA 2-In/2-Out",
     standardType: "real",
@@ -916,8 +916,8 @@ export const CAT07_ARTICLES = [
     photoId: "fire_nozzle",
     basicInfo: [
       "Zgodnie z federalną regulacją OSHA 29 CFR 1910.134(g)(4) podczas pożaru w atmosferze IDLH (Immediately Dangerous to Life or Health) w budynku muszą przebywać co najmniej 2 strażaków utrzymujących stały kontakt wzrokowy lub głosowy („2-In”), podczas gdy na zewnątrz czeka minimum 2 przeszkolonych i wyposażonych strażaków w gotowości ratunkowej („2-Out”).",
-      "Jedynym wyjątkiem od zasady czekania na „2-Out” przed wejściem jest potwierdzona sytuacja bezpośredniego ratowania ludzkiego życia (Known Savable Life — np. słychać krzyk dziecka w pokoju), lecz dowódca musi niezwłocznie wezwać kolejne siły.",
-      "Nowoczesna taktyka (np. badania NIST/UL FSRI) promuje również Transitional Attack (natarcie przejściowe): krótkie, 15–30-sekundowe zbicie największych płomieni z zewnątrz przez okno lub drzwi przed wejściem roty, co drastycznie obniża temperaturę i ryzyko flashover (nie zastępuje wejścia — ułatwia je!)."
+      "Jedynym wyjątkiem od zasady czekania na „2-Out” przed wejściem jest potwierdzona sytuacja bezpośredniego ratowania ludzkiego życia (Known Savable Life - np. słychać krzyk dziecka w pokoju), lecz dowódca musi niezwłocznie wezwać kolejne siły.",
+      "Nowoczesna taktyka (np. badania NIST/UL FSRI) promuje również Transitional Attack (natarcie przejściowe): krótkie, 15-30-sekundowe zbicie największych płomieni z zewnątrz przez okno lub drzwi przed wejściem roty, co drastycznie obniża temperaturę i ryzyko flashover (nie zastępuje wejścia - ułatwia je!)."
     ],
     purpose:
       "Szybkie opanowanie ogniska pożaru od wewnątrz, stworzenie bezpiecznych warunków do poszukiwania poszkodowanych oraz zatrzymanie strat materialnych.",
@@ -926,8 +926,8 @@ export const CAT07_ARTICLES = [
       "Sytuacje, w których potwierdzono możliwość uratowania osób wewnątrz, a załoga dysponuje pełnym sprzętem SCBA, wodą i wsparciem 2-In/2-Out."
     ],
     equipment: [
-      { name: "Pełne PPE (NFPA 1971) + SCBA + aktywowany alarm PASS", note: "Całkowite zapięcie kaptura, rękawic i kołnierza — zero odsłoniętej skóry." },
-      { name: "Linia natarcia 1¾\" (Attack Line) + prądownica", note: "Przepływ 150–180 GPM; napełniona i odpowietrzona przed wejściem!" },
+      { name: "Pełne PPE (NFPA 1971) + SCBA + aktywowany alarm PASS", note: "Całkowite zapięcie kaptura, rękawic i kołnierza - zero odsłoniętej skóry." },
+      { name: "Linia natarcia 1¾\" (Attack Line) + prądownica", note: "Przepływ 150-180 GPM; napełniona i odpowietrzona przed wejściem!" },
       { name: "Kamera termowizyjna (TIC) i narzędzie Halligan", note: "Nawigacja w zerowej widoczności oraz szybkie otwieranie drzwi." },
       { name: "Radiostacja taktyczna (dla każdego członka lub dowódcy roty)", note: "Utrzymywanie łączności i meldunków CAN." },
       { name: "Zapasowa linia gaśnicza i zespół 2-Out / RIT", note: "Gotowy na zewnątrz przed wejściem roty natarcia." }
@@ -936,7 +936,7 @@ export const CAT07_ARTICLES = [
       title: "Procedura wejścia wewnętrznego (OSHA 2-In/2-Out)",
       nodes: [
         { id: "n1", label: "Zakończony Size-Up 360° i ciągłe zasilanie wodne", type: "start" },
-        { id: "n2", label: "Czy na miejscu są 2 strażacy na zewnątrz (2-Out / RIT)?", type: "decision", yesTo: "Kontynuuj — wejście zgodne z OSHA", noTo: "Sprawdź wyjątek ratowania życia (Known Rescue)!", detail: "Brak 2-Out bez zagrożenia życia = czekaj na drugą jednostkę lub wykonaj Transitional Attack z zewnątrz." },
+        { id: "n2", label: "Czy na miejscu są 2 strażacy na zewnątrz (2-Out / RIT)?", type: "decision", yesTo: "Kontynuuj - wejście zgodne z OSHA", noTo: "Sprawdź wyjątek ratowania życia (Known Rescue)!", detail: "Brak 2-Out bez zagrożenia życia = czekaj na drugą jednostkę lub wykonaj Transitional Attack z zewnątrz." },
         { id: "n3", label: "Sprawdź drzwi (Door Control), napełnij wąż, wejdź nisko", type: "process", detail: "Przed wejściem przetestuj prądownicę (Bleed the Line) i użyj techniki chłodzenia gazów (Gas Cooling)." },
         { id: "n4", label: "Dotrzyj do ogniska pożaru, zwalcz ogień i zamelduj CAN", type: "process", detail: "CAN = Conditions (warunki), Actions (działania), Needs (potrzeby)." },
         { id: "n5", label: "Czy rośnie temperatura/ciśnienie lub spada powietrze w butli?", type: "decision", yesTo: "Natychmiastowy odwrót lub ogłoszenie MAYDAY!", noTo: "Kontynuuj dogaszanie ukrytych ognisk", detail: "Zostaw zapas powietrza na bezpieczne wyjście (nie czekaj na pustą butlę!)." },
@@ -958,14 +958,14 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Zarządzanie powietrzem (Air Management)",
-        desc: "Kontroluj manometr SCBA co kilka minut. Kiedy uruchamia się alarm niskiego ciśnienia (Vibralert / Low-Air Alarm, ok. 25–33% butli zależnie od normy NFPA), cała rota MUSI być już w drodze na zewnątrz lub w strefie czystego powietrza."
+        desc: "Kontroluj manometr SCBA co kilka minut. Kiedy uruchamia się alarm niskiego ciśnienia (Vibralert / Low-Air Alarm, ok. 25-33% butli zależnie od normy NFPA), cała rota MUSI być już w drodze na zewnątrz lub w strefie czystego powietrza."
       }
     ],
     safety: {
       level: "danger",
       title: "Żelazne zasady bezpieczeństwa w środku (Interior Survival)",
       items: [
-        "Rota NIGDY się nie rozdziela (Crew Integrity) — strażak bez partnera traci ochronę.",
+        "Rota NIGDY się nie rozdziela (Crew Integrity) - strażak bez partnera traci ochronę.",
         "Nie stój w świetle drzwi ani nie otwieraj okien tuż przed natarciem bez uzgodnienia z dowódcą (nagły dopływ powietrza może wywołać Flashover / Flow Path!).",
         "W przypadku zgubienia się, odcięcia lub uwięzienia natychmiast aktywuj ręczny przycisk PASS i nadaj przez radio MAYDAY (z formułą LUNAR)."
       ]
@@ -981,11 +981,11 @@ export const CAT07_ARTICLES = [
       narrative: [
         "Dwaj strażacy z Engine 18 wchodzą nisko w korytarz dopiero wtedy, gdy Engine 12 ustawia się przy drzwiach jako gotowy zespół 2-Out z własną linią. Krótkie impulsy wody chłodzą sufit, a główny prąd szybko tłumi płonącą kanapę."
       ],
-      rpNote: "Na serwerze RP wystarczy odegrać na radiu lub `/me` czekanie na 2-Out (chyba że ratujecie gracza w środku!), kontrolę drzwi i krótki raport CAN — daje to niesamowity klimat prawdziwej amerykańskiej straży."
+      rpNote: "Na serwerze RP wystarczy odegrać na radiu lub `/me` czekanie na 2-Out (chyba że ratujecie gracza w środku!), kontrolę drzwi i krótki raport CAN - daje to niesamowity klimat prawdziwej amerykańskiej straży."
     },
     commonMistakes: [
       "Wejście pojedynczego strażaka (Freelancing) do płonącego budynku bez partnera.",
-      "Wejście na sucho — bez odpowietrzenia i napełnienia węża przed przekroczeniem progu.",
+      "Wejście na sucho - bez odpowietrzenia i napełnienia węża przed przekroczeniem progu.",
       "Wchodzenie na stojąco prosto w najgorętszą warstwę dymu.",
       "Otwarcie na oścież drzwi/okien i spowodowanie gwałtownego rozwoju ognia w stronę roty.",
       "Ignorowanie alarmu niskiego powietrza w butli SCBA."
@@ -1013,8 +1013,8 @@ export const CAT07_ARTICLES = [
     purpose:
       "Maksymalnie szybkie odnalezienie i ewakuacja nieprzytomnych lub uwięzionych osób oraz formalne potwierdzenie, że budynek jest pusty.",
     whenToUse: [
-      "Każdy pożar budynku zamieszkanego lub publicznego — nawet jeśli sąsiedzi twierdzą, że „chyba nikogo nie ma w domu” (dopóki nie sprawdzono środka, zakładamy obecność ludzi!).",
-      "Sytuacje zgłoszenia zaginionego mieszkańca, dziecka lub pracownika (najwyższy priorytet — rozważenie techniki VES: Vent-Enter-Isolate-Search z okna sypialni po odpowiednim przeszkoleniu)."
+      "Każdy pożar budynku zamieszkanego lub publicznego - nawet jeśli sąsiedzi twierdzą, że „chyba nikogo nie ma w domu” (dopóki nie sprawdzono środka, zakładamy obecność ludzi!).",
+      "Sytuacje zgłoszenia zaginionego mieszkańca, dziecka lub pracownika (najwyższy priorytet - rozważenie techniki VES: Vent-Enter-Isolate-Search z okna sypialni po odpowiednim przeszkoleniu)."
     ],
     equipment: [
       { name: "Kamera termowizyjna (TIC)", note: "Umożliwia szybkie skanowanie łóżek, podłogi i zakamarków w gęstym dymie." },
@@ -1028,7 +1028,7 @@ export const CAT07_ARTICLES = [
         { id: "n1", label: "Wejście zespołu Search (min. 2 osoby) pod osłoną / przy ścianie", type: "start", detail: "Wyznacz kierunek przeszukiwania: Left-Hand lub Right-Hand (np. trzymaj zawsze lewą rękę na ścianie)." },
         { id: "n2", label: "Przeszukuj systematycznie: podłoga, łóżka, szafy, łazienki", type: "process", detail: "Zamykaj drzwi od pomieszczeń już sprawdzonych (ochrona przed dymem i jasny sygnał „sprawdzone”)." },
         { id: "n3", label: "Czy znaleziono poszkodowanego?", type: "decision", yesTo: "Natychmiast zamelduj „Victim Found” i ewakuuj", noTo: "Kontynuuj do zakończenia piętra", detail: "Upewnij się, że nie pominiesz pomieszczenia zamkniętego na klucz." },
-        { id: "n4", label: "Zamelduj: „Primary Search All Clear — [Division]”", type: "process", detail: "Podaj dokładnie, którego piętra dotyczy meldunek (np. Division 1, nie „cały dom” jeśli nie sprawdzono piwnicy!)." },
+        { id: "n4", label: "Zamelduj: „Primary Search All Clear - [Division]”", type: "process", detail: "Podaj dokładnie, którego piętra dotyczy meldunek (np. Division 1, nie „cały dom” jeśli nie sprawdzono piwnicy!)." },
         { id: "n5", label: "Po opanowaniu ognia wykonaj Secondary Search inną rotą", type: "end", detail: "Dopiero wtedy ogłasza się „Secondary Search All Clear”." }
       ]
     },
@@ -1039,7 +1039,7 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Sprawdzanie miejsc typowych dla ofiar",
-        desc: "Nieprzytomne osoby najczęściej leżą blisko drzwi wyjściowych lub okien. Dzieci często chowają się pod łóżkami, w szafach lub w wannach. Zawsze sprawdzaj ręką (Sweep) całą przestrzeń pod kołdrą i materacem — TIC może nie przebić grubych tkanin!"
+        desc: "Nieprzytomne osoby najczęściej leżą blisko drzwi wyjściowych lub okien. Dzieci często chowają się pod łóżkami, w szafach lub w wannach. Zawsze sprawdzaj ręką (Sweep) całą przestrzeń pod kołdrą i materacem - TIC może nie przebić grubych tkanin!"
       },
       {
         title: "Wydobycie poszkodowanego i przekazanie do EMS",
@@ -1051,15 +1051,15 @@ export const CAT07_ARTICLES = [
       title: "Bezpieczeństwo zespołów poszukiwawczych",
       items: [
         "W miarę możliwości prowadź przeszukanie pod osłoną linii gaśniczej (Attack Line), szczególnie w drodze między pokojami a ogniskiem pożaru.",
-        "Nie polegaj wyłącznie na kamerze TIC — gorące przedmioty lub mokre ubranie potrafią maskować sylwetkę człowieka.",
-        "Zawsze zamykaj drzwi do niezapalonego pokoju, jeśli prowadzisz działania blisko okna — ograniczysz rozwój pożaru."
+        "Nie polegaj wyłącznie na kamerze TIC - gorące przedmioty lub mokre ubranie potrafią maskować sylwetkę człowieka.",
+        "Zawsze zamykaj drzwi do niezapalonego pokoju, jeśli prowadzisz działania blisko okna - ograniczysz rozwój pożaru."
       ]
     },
     rpExample: {
       title: "Odnalezienie nieprzytomnego lokatora na piętrze",
       dispatch: "Dispatch: „Grove Command, caller confirms her elderly father sleeps in the front bedroom on floor 2.”",
       radio: [
-        "Truck 18 Search: „Command, Truck 18 Search — we have a victim found! Unresponsive adult male near the window in Division 2 front bedroom. Bringing him down the interior stairs now, request EMS at Alpha door.”",
+        "Truck 18 Search: „Command, Truck 18 Search - we have a victim found! Unresponsive adult male near the window in Division 2 front bedroom. Bringing him down the interior stairs now, request EMS at Alpha door.”",
         "Rescue 18: „Copy, EMS team standing by with stretcher and O2 at Side Alpha.”",
         "Truck 18 Search (po wyjściu): „Victim transferred to Rescue 18. Returning inside to complete Primary Search on Division 2.”"
       ],
@@ -1090,9 +1090,9 @@ export const CAT07_ARTICLES = [
       "Wentylacja pożarowa usuwa gorące gazy, dym i parę wodną, poprawiając widoczność i warunki dla uwięzionych osób. Najważniejsza zasada nowoczesnego strażactwa brzmi: wentylacja musi być ściśle skoordynowana z podawaniem wody!",
     photoId: "fire_ventilation_roof",
     basicInfo: [
-      "Wyróżnia się trzy główne rodzaje wentylacji: pozioma (Horizontal — otwieranie okien i drzwi zgodnie z wiatrem), pionowa (Vertical — wykonanie otworu w najwyższym punkcie dachu lub otwarcie świetlika nad ogniskiem pożaru) oraz mechaniczna nadciśnieniowa (PPV — Positive Pressure Ventilation za pomocą wentylatora dużej mocy ustawionego przed wejściem).",
+      "Wyróżnia się trzy główne rodzaje wentylacji: pozioma (Horizontal - otwieranie okien i drzwi zgodnie z wiatrem), pionowa (Vertical - wykonanie otworu w najwyższym punkcie dachu lub otwarcie świetlika nad ogniskiem pożaru) oraz mechaniczna nadciśnieniowa (PPV - Positive Pressure Ventilation za pomocą wentylatora dużej mocy ustawionego przed wejściem).",
       "Badania UL FSRI / NIST jednoznacznie wykazały, że niekontrolowane wybicie okien lub dziury w dachu PRZED gotowością roty z wodą dostarcza tlen do niedotlenionego pożaru (Ventilation-Limited Fire) i może błyskawicznie wywołać Flashover lub gwałtowne przemieszczenie płomieni (Flow Path) prosto na ratowników.",
-      "Wentylacja pionowa na dachu jest zadaniem wysokiego ryzyka (zwykle realizowanym przez wyszkoloną załogę Truck/Ladder) — nigdy nie wykonuje się jej na kruchych dachach o lekkiej konstrukcji objętej już ogniem."
+      "Wentylacja pionowa na dachu jest zadaniem wysokiego ryzyka (zwykle realizowanym przez wyszkoloną załogę Truck/Ladder) - nigdy nie wykonuje się jej na kruchych dachach o lekkiej konstrukcji objętej już ogniem."
     ],
     purpose:
       "Bezpieczne odprowadzenie ciepła i toksycznego dymu z budynku, ułatwienie poszukiwań oraz szybsze ugaszenie pożaru poprzez kontrolę przepływu powietrza.",
@@ -1110,8 +1110,8 @@ export const CAT07_ARTICLES = [
       title: "Zasady bezpiecznej koordynacji wentylacji",
       nodes: [
         { id: "n1", label: "Potrzeba poprawy widoczności lub usunięcia dymu", type: "start" },
-        { id: "n2", label: "Czy rota natarcia jest na pozycji z gotową wodą lub ogień jest opanowany?", type: "decision", yesTo: "Przejdź do wyboru metody wentylacji", noTo: "STOP — nie otwieraj okien ani dachu! Zastosuj Door Control", detail: "Wentylacja bez wody podsyca ogień jak miech w kuźni." },
-        { id: "n3", label: "Wybierz metodę: Horizontal / Vertical / PPV", type: "process", detail: "PPV stosuj ostrożnie — nie używaj jej w aktywnym, niezlokalizowanym pożarze w ścianach lub na poddaszu." },
+        { id: "n2", label: "Czy rota natarcia jest na pozycji z gotową wodą lub ogień jest opanowany?", type: "decision", yesTo: "Przejdź do wyboru metody wentylacji", noTo: "STOP - nie otwieraj okien ani dachu! Zastosuj Door Control", detail: "Wentylacja bez wody podsyca ogień jak miech w kuźni." },
+        { id: "n3", label: "Wybierz metodę: Horizontal / Vertical / PPV", type: "process", detail: "PPV stosuj ostrożnie - nie używaj jej w aktywnym, niezlokalizowanym pożarze w ścianach lub na poddaszu." },
         { id: "n4", label: "Wyznacz otwór wylotowy po stronie zawietrznej (Leeward/Downwind)", type: "process", detail: "Dla wentylacji poziomej nie wprowadzaj wiatru z tyłu prosto w plecy roty." },
         { id: "n5", label: "Ogłoś przez radio: „Ventilation open” i obserwuj kolor dymu", type: "end", detail: "Przejście dymu w biały (para) potwierdza skuteczne gaszenie; ciemny/szybki = eskalacja ognia!" }
       ]
@@ -1127,10 +1127,10 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Wentylacja mechaniczna PPV (po Knockdown lub z jasnym planem)",
-        desc: "Ustaw wentylator ok. 1,8–2,5 m przed drzwiami, tak aby stożek powietrza wypełnił cały otwór drzwiowy (Seal the Doorway). Otwórz jedno dobrze dobrane okno wylotowe w strefie dymu (nie wszystko naraz!)."
+        desc: "Ustaw wentylator ok. 1,8-2,5 m przed drzwiami, tak aby stożek powietrza wypełnił cały otwór drzwiowy (Seal the Doorway). Otwórz jedno dobrze dobrane okno wylotowe w strefie dymu (nie wszystko naraz!)."
       },
       {
-        title: "Wentylacja pionowa (Vertical — Truck Company)",
+        title: "Wentylacja pionowa (Vertical - Truck Company)",
         desc: "Przed wejściem na dach sprawdź stabilność (Sound the Roof) bosakiem lub toporkiem, zawsze miej drugą drogę ucieczki (druga drabina) i wytnij otwór w bezpiecznej strefie nad pożarem, nigdy bezpośrednio na uginającym się miejscu."
       }
     ],
@@ -1138,9 +1138,9 @@ export const CAT07_ARTICLES = [
       level: "danger",
       title: "Kiedy NIE WOLNO wykonywać wentylacji pionowej na dachu",
       items: [
-        "Dach miękki, „gąbczasty” pod nogami lub wyginający się — natychmiastowa ewakuacja z dachu!",
+        "Dach miękki, „gąbczasty” pod nogami lub wyginający się - natychmiastowa ewakuacja z dachu!",
         "Lekka kratownica dachowa (Lightweight Truss) objęta pożarem na poddaszu dłużej niż kilka minut.",
-        "Brak uzgodnienia z dowódcą (IC) i rotą gaśniczą w środku — samowolne wybicie okna (Freelance Ventilation) zabija kolegów."
+        "Brak uzgodnienia z dowódcą (IC) i rotą gaśniczą w środku - samowolne wybicie okna (Freelance Ventilation) zabija kolegów."
       ]
     },
     rpExample: {
@@ -1178,14 +1178,14 @@ export const CAT07_ARTICLES = [
       "Współczesne budynki często wykorzystują lekkie kratownice drewniane (Lightweight Wood Truss) oraz cienkościenne profile stalowe, które pod wpływem ognia mogą zawalić się znacznie szybciej niż stare belki lite. Rozpoznanie typu konstrukcji i wyznaczenie Collapse Zone ratuje życie załogi.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "Amerykańska straż pożarna dzieli konstrukcje na pięć klas (Type I Fire-Resistive do Type V Wood-Frame). Najbardziej podstępne podczas pożaru są dachy i stropy oparte na lekkiej kratownicy (Lightweight Truss) łączonej stalowymi płytkami kolczastymi (Gusset Plates) — po nagrzaniu płytki wypadają i cały dach potrafi runąć nagle bez ostrzeżenia.",
+      "Amerykańska straż pożarna dzieli konstrukcje na pięć klas (Type I Fire-Resistive do Type V Wood-Frame). Najbardziej podstępne podczas pożaru są dachy i stropy oparte na lekkiej kratownicy (Lightweight Truss) łączonej stalowymi płytkami kolczastymi (Gusset Plates) - po nagrzaniu płytki wypadają i cały dach potrafi runąć nagle bez ostrzeżenia.",
       "Strefa zawalenia (Collapse Zone) powinna mieć głębokość co najmniej 1,5 raza wysokości ściany zewnętrznej. W niej nie wolno parkować wozów (poza ściśle kontrolowanym stanowiskiem od narożnika budynku) ani ustawiać stanowisk obserwacyjnych.",
-      "Szczególnie groźne są również niezbrojone ściany murowane (Unreinforced Masonry — częste w starszych magazynach i warsztatach Kalifornii) oraz stalowe dźwigary w halach (Open-Web Steel Joists), które wydłużają się i wypychają ściany nośne."
+      "Szczególnie groźne są również niezbrojone ściany murowane (Unreinforced Masonry - częste w starszych magazynach i warsztatach Kalifornii) oraz stalowe dźwigary w halach (Open-Web Steel Joists), które wydłużają się i wypychają ściany nośne."
     ],
     purpose:
       "Wczesne rozpoznanie symptomów osłabienia konstrukcji i szybkie wycofanie ratowników z wnętrza oraz spod zagrożonych ścian przed zawaleniem.",
     whenToUse: [
-      "Każdy pożar budynku trwający dłużej niż 10–15 minut w fazie rozwiniętej.",
+      "Każdy pożar budynku trwający dłużej niż 10-15 minut w fazie rozwiniętej.",
       "Pożary dachów, poddaszy, piwnic (spód stropu), pustostanów, starych cegielni oraz hal stalowych."
     ],
     equipment: [
@@ -1197,8 +1197,8 @@ export const CAT07_ARTICLES = [
     flowchart: {
       title: "Ocena ryzyka zawalenia konstrukcji",
       nodes: [
-        { id: "n1", label: "Rozpoznaj typ konstrukcji (Type I–V) i czas trwania pożaru", type: "start" },
-        { id: "n2", label: "Czy występują lekkie kratownice (Truss) lub ogień w poddaszu/piwnicy?", type: "decision", yesTo: "Skryty pożar skraca czas do zawalenia — wzmożony nadzór!", noTo: "Standardowe monitorowanie przez Safety Officer", detail: "Ogień w niechronionej przestrzeni nad sufitem może uszkodzić nośność w kilka minut." },
+        { id: "n1", label: "Rozpoznaj typ konstrukcji (Type I-V) i czas trwania pożaru", type: "start" },
+        { id: "n2", label: "Czy występują lekkie kratownice (Truss) lub ogień w poddaszu/piwnicy?", type: "decision", yesTo: "Skryty pożar skraca czas do zawalenia - wzmożony nadzór!", noTo: "Standardowe monitorowanie przez Safety Officer", detail: "Ogień w niechronionej przestrzeni nad sufitem może uszkodzić nośność w kilka minut." },
         { id: "n3", label: "Czy pojawiły się znaki ostrzegawcze (trzaski, wybrzuszenia, dym ze spoin)?", type: "decision", yesTo: "ALARM! Natychmiastowa ewakuacja wszystkich z budynku", noTo: "Kontynuuj nadzór z zewnątrz", detail: "Wybrzuszona ściana (Bowing Wall), miękki dach lub spadający tynk to ostatnie ostrzeżenie." },
         { id: "n4", label: "Oznacz Collapse Zone (min. 1,5× wysokość ściany)", type: "process", detail: "Przesuń załogi i sprzęt na narożniki budynku (Corner Safety)." },
         { id: "n5", label: "Przejdź na tryb Defensive i wykonaj PAR", type: "end", detail: "Potwierdź wyjście każdego strażaka!" }
@@ -1215,7 +1215,7 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Sygnał ewakuacji awaryjnej (Evacuation Tone)",
-        desc: "Gdy Safety Officer lub dowódca uzna ryzyko zawalenia za krytyczne, nadaje przez radio komunikat „EMERGENCY TRAFFIC — ALL PERSONNEL EVACUATE THE STRUCTURE” wsparty serią długich sygnałów Air Horn z wozu, a następnie przeprowadza pełny PAR."
+        desc: "Gdy Safety Officer lub dowódca uzna ryzyko zawalenia za krytyczne, nadaje przez radio komunikat „EMERGENCY TRAFFIC - ALL PERSONNEL EVACUATE THE STRUCTURE” wsparty serią długich sygnałów Air Horn z wozu, a następnie przeprowadza pełny PAR."
       }
     ],
     safety: {
@@ -1223,8 +1223,8 @@ export const CAT07_ARTICLES = [
       title: "Dlaczego lekkie konstrukcje są tak niebezpieczne",
       items: [
         "W przeciwieństwie do grubych belek, które stopniowo się zwęglają, lekkie kratownice drewniane i stalowe nie dają długiego ostrzeżenia przed nagłym załamaniem.",
-        "Pożar w garażu pod częścią mieszkalną lub w piwnicy uderza bezpośrednio w nośne belki podłogi nad głowami strażaków — zawsze sprawdzaj strop kamerą TIC i z zewnątrz!",
-        "Woda podawana bez odpływu zwiększa masę na suficie/dachu — na płaskich dachach magazynów potrafi wywołać zawalenie nawet po zgaszeniu ognia."
+        "Pożar w garażu pod częścią mieszkalną lub w piwnicy uderza bezpośrednio w nośne belki podłogi nad głowami strażaków - zawsze sprawdzaj strop kamerą TIC i z zewnątrz!",
+        "Woda podawana bez odpływu zwiększa masę na suficie/dachu - na płaskich dachach magazynów potrafi wywołać zawalenie nawet po zgaszeniu ognia."
       ]
     },
     rpExample: {
@@ -1262,9 +1262,9 @@ export const CAT07_ARTICLES = [
       "System bezpieczeństwa ratowników obejmuje trzy filary: ewidencję załóg (Accountability / PAR), dedykowany zespół szybkiej interwencji dla uwięzionych strażaków (RIT / RIC) oraz rotację i odnowę biologiczną (Rehab) z wymianą butli SCBA.",
     photoId: "hero_firefighters",
     basicInfo: [
-      "Gdy początkowy zespół „2-Out” zostaje rozbudowany o dedykowaną załogę wyposażoną w zestaw ratunkowy RIT Pack (zapasowa butla z przedłużaczem i maską), narzędzia do wyważania, linę, kamerę TIC i nosze, powstaje RIT (Rapid Intervention Team — znany też jako RIC w Kalifornii/LAFD).",
-      "System Accountability (np. tablice Passport/Tag) pozwala dowódcy w każdej sekundzie wiedzieć, kto znajduje się w strefie gorącej. Na kluczowe punkty kontrolne (zmiana trybu Offensive→Defensive, po 15–20 minutach, po wybuchu lub na hasło MAYDAY) przeprowadza się PAR (Personnel Accountability Report).",
-      "Strefa Rehab (Rehabilitation) w strefie zimnej (Cold Zone) jest obowiązkowa w upalnym klimacie Kalifornii / San Andreas po zużyciu 1–2 butli SCBA: strażacy zdejmują kurtki, nawadniają się, mierzone jest im tętno i temperatura oraz wymienia się puste butle powietrza."
+      "Gdy początkowy zespół „2-Out” zostaje rozbudowany o dedykowaną załogę wyposażoną w zestaw ratunkowy RIT Pack (zapasowa butla z przedłużaczem i maską), narzędzia do wyważania, linę, kamerę TIC i nosze, powstaje RIT (Rapid Intervention Team - znany też jako RIC w Kalifornii/LAFD).",
+      "System Accountability (np. tablice Passport/Tag) pozwala dowódcy w każdej sekundzie wiedzieć, kto znajduje się w strefie gorącej. Na kluczowe punkty kontrolne (zmiana trybu Offensive→Defensive, po 15-20 minutach, po wybuchu lub na hasło MAYDAY) przeprowadza się PAR (Personnel Accountability Report).",
+      "Strefa Rehab (Rehabilitation) w strefie zimnej (Cold Zone) jest obowiązkowa w upalnym klimacie Kalifornii / San Andreas po zużyciu 1-2 butli SCBA: strażacy zdejmują kurtki, nawadniają się, mierzone jest im tętno i temperatura oraz wymienia się puste butle powietrza."
     ],
     purpose:
       "Zapobieganie śmierci i obrażeniom strażaków poprzez stałą wiedzę o miejscu pobytu każdej osoby, gotowość ratunkową na wypadek MAYDAY oraz przeciwdziałanie wyczerpaniu cieplnemu.",
@@ -1303,7 +1303,7 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Rotacja i Rehab",
-        desc: "Po ciężkiej pracy w cieple i dymie skieruj załogę do strefy Rehab co najmniej na 10–20 minut. EMS mierzy podstawowe parametry życiowe (tętno, saturacja, ciśnienie) i decyduje o powrocie do akcji."
+        desc: "Po ciężkiej pracy w cieple i dymie skieruj załogę do strefy Rehab co najmniej na 10-20 minut. EMS mierzy podstawowe parametry życiowe (tętno, saturacja, ciśnienie) i decyduje o powrocie do akcji."
       }
     ],
     safety: {
@@ -1319,8 +1319,8 @@ export const CAT07_ARTICLES = [
       dispatch: "Dispatch: „Battalion 2, 15-minute benchmark timer elapsed.”",
       radio: [
         "Battalion 2 (Command): „All units on Tac 2, conducting PAR. Engine 18?”",
-        "Engine 18: „Engine 18 PAR 4, all accounted for — 2 interior Division 1, 2 exterior.”",
-        "Truck 18: „Truck 18 PAR 4, all accounted for — roof clear, staging at Alpha.”",
+        "Engine 18: „Engine 18 PAR 4, all accounted for - 2 interior Division 1, 2 exterior.”",
+        "Truck 18: „Truck 18 PAR 4, all accounted for - roof clear, staging at Alpha.”",
         "Squad 18 (RIC): „Squad 18 RIC PAR 3, standing by at Side Alpha with RIT Pack and rotary saw.”"
       ],
       narrative: [
@@ -1433,7 +1433,7 @@ export const CAT07_ARTICLES = [
     photoId: "fire_overhaul",
     basicInfo: [
       "W statystykach USA ponowne rozgorzenie (Rekindle) po wyjeździe straży należy do najbardziej kosztownych błędów operacyjnych. Materiały takie jak watolina w materacach, pianka tapicerska, płyty wiórowe i celulozowa izolacja potrafią tlić się przez wiele godzin.",
-      "Faza Overhaul jest również największym źródłem długofalowego narażenia strażaków na toksyczne gazy i cząsteczki rakotwórcze (sadza, dioksyny, WWA, azbest w starszych domach) — dlatego nowoczesne wytyczne NFPA 1500 i NIOSH nakazują utrzymywanie SCBA do czasu potwierdzenia bezpiecznych odczytów z detektora wielogazowego.",
+      "Faza Overhaul jest również największym źródłem długofalowego narażenia strażaków na toksyczne gazy i cząsteczki rakotwórcze (sadza, dioksyny, WWA, azbest w starszych domach) - dlatego nowoczesne wytyczne NFPA 1500 i NIOSH nakazują utrzymywanie SCBA do czasu potwierdzenia bezpiecznych odczytów z detektora wielogazowego.",
       "W obiektach z podejrzeniem podpalenia rozbiórka odbywa się dopiero po dokumentacji fotograficznej i zgodzie Fire Investigator."
     ],
     purpose:
@@ -1461,7 +1461,7 @@ export const CAT07_ARTICLES = [
     steps: [
       {
         title: "Systematyczna inspekcja kamerą termowizyjną",
-        desc: "Przeskanuj każdą ścianę, sufit, przestrzeń przy kominie, gniazdka elektryczne i ościeżnice drzwiowe. Pamiętaj, że chłodna płyta gipsowo-kartonowa potrafi ukrywać żar w środku — w razie wątpliwości otwórz ją kontrolowanym nacięciem bosakiem."
+        desc: "Przeskanuj każdą ścianę, sufit, przestrzeń przy kominie, gniazdka elektryczne i ościeżnice drzwiowe. Pamiętaj, że chłodna płyta gipsowo-kartonowa potrafi ukrywać żar w środku - w razie wątpliwości otwórz ją kontrolowanym nacięciem bosakiem."
       },
       {
         title: "Kontrola materiałów głębokich",
@@ -1469,14 +1469,14 @@ export const CAT07_ARTICLES = [
       },
       {
         title: "Ochrona przed cząstkami rakotwórczymi (Clean Cab Concept)",
-        desc: "Zgodnie z nowoczesną profilaktyką nowotworową strażaków (NFPA 1500 / NIOSH) po zakończeniu Overhaul zmyj gruby brud i sadzę wodą na zewnątrz (Gross Decon), przetrzyj skórę twarzy i szyi chusteczkami, a silnie zabrudzone ubrania bojowe zapakuj do worka — nie wkładaj ich do kabiny wozu."
+        desc: "Zgodnie z nowoczesną profilaktyką nowotworową strażaków (NFPA 1500 / NIOSH) po zakończeniu Overhaul zmyj gruby brud i sadzę wodą na zewnątrz (Gross Decon), przetrzyj skórę twarzy i szyi chusteczkami, a silnie zabrudzone ubrania bojowe zapakuj do worka - nie wkładaj ich do kabiny wozu."
       }
     ],
     safety: {
       level: "danger",
       title: "Główne zagrożenia podczas dogaszania",
       items: [
-        "Wdychanie toksycznego powietrza bez maski SCBA — największy cichy zabójca strażaków po pożarze.",
+        "Wdychanie toksycznego powietrza bez maski SCBA - największy cichy zabójca strażaków po pożarze.",
         "Urazy mechaniczne: gwoździe w deskach, potłuczone szkło, ostre blachy, poślizgnięcia na mokrych gruzach.",
         "Nieoczekiwane zawalenie nasiąkniętego wodą sufitu podwieszanego podczas pracy bosakiem."
       ]
@@ -1558,7 +1558,7 @@ export const CAT07_ARTICLES = [
       level: "info",
       title: "Higiena i gotowość po ciężkim pożarze",
       items: [
-        "Wóz pożarniczy wracający z pożaru jest „brudny” — najpierw umyj sprzęt i ubrania bojowe (nie susz ich w strefie sypialnej lub kuchni w remizie!).",
+        "Wóz pożarniczy wracający z pożaru jest „brudny” - najpierw umyj sprzęt i ubrania bojowe (nie susz ich w strefie sypialnej lub kuchni w remizie!).",
         "Jeśli w trakcie akcji załoga straciła lub uszkodziła wąż, prądownicę lub butlę SCBA, natychmiast zgłoś to w raporcie i wyłącz element z użycia."
       ]
     },
@@ -1577,7 +1577,7 @@ export const CAT07_ARTICLES = [
     commonMistakes: [
       "Odjazd bez sprawdzenia, czy właściciel wie o zakazie samodzielnego włączania odciętych mediów.",
       "Pozostawienie narzędzi lub węży w ogrodzie albo piwnicy.",
-      "Brak wymiany butli SCBA i zatankowania wody po powrocie — niespodzianka przy następnym alarmie!",
+      "Brak wymiany butli SCBA i zatankowania wody po powrocie - niespodzianka przy następnym alarmie!",
       "Pominięcie dokumentacji końcowej (czasów, danych poszkodowanych, przyczyny)."
     ],
     relatedIds: ["cat07-kontrola-pogorzeliska", "cat07-po-opanowaniu-pozaru", "cat07-organizacja-dowodzenia"],

@@ -1,8 +1,8 @@
 /**
- * Kategoria 04 — Pojazdy SAFD (16 pojazdów, kody 4.1–4.16)
+ * Kategoria 04 - Pojazdy SAFD (16 pojazdów, kody 4.1-4.16)
  * Jednolity kontrakt danych zgodny z src/data/articleSchema.js
  * Uwaga merytoryczna: opisy odpowiadają ogólnym kategoriom aparatury pożarniczej w USA
- * (NFPA 1901/1900, NFPA 1710, LAFD/LACoFD) — bez wymyślania dokładnych pojemności GPM/galonów
+ * (NFPA 1901/1900, NFPA 1710, LAFD/LACoFD) - bez wymyślania dokładnych pojemności GPM/galonów
  * dla nieistniejących modeli wozów Station 18.
  */
 
@@ -23,16 +23,16 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Gaśniczy",
       callsignExample: "Engine 18",
-      crew: "Zazwyczaj 3–4 osoby (standard NFPA 1710 dąży do min. 4 w obsadzie; zależnie od departamentu i RP)",
+      crew: "Zazwyczaj 3-4 osoby (standard NFPA 1710 dąży do min. 4 w obsadzie; zależnie od departamentu i RP)",
       primaryRole: "Wytwarzanie ciśnienia wody, rozwijanie linii gaśniczych i natarcie bezpośrednie na ogień oraz pierwsze zabezpieczenie medyczne (BLS).",
       differences: [
         "W przeciwieństwie do Ladder Truck posiada wbudowaną pompę pożarniczą, zbiornik wody oraz duży zapas węży zasilających i natarciowych.",
-        "Nie ma wysięgnika drabinowego (aerial ladder) — zabiera jedynie krótsze drabiny przenośne.",
+        "Nie ma wysięgnika drabinowego (aerial ladder) - zabiera jedynie krótsze drabiny przenośne.",
         "W porównaniu do Wildland Engine / Type 3 ma niższą zdolność terenową, ale większą pojemność roboczą do gaszenia pożarów budynków w mieście."
       ],
       limitations: [
         "Słaba dzielność terenowa w stromych górach, głębokim piasku i na wąskich szlakach leśnych.",
-        "Ograniczony zapas wody własnej — przy większym pożarze wymaga szybkiego podłączenia do hydrantu lub wsparcia Water Tender.",
+        "Ograniczony zapas wody własnej - przy większym pożarze wymaga szybkiego podłączenia do hydrantu lub wsparcia Water Tender.",
         "Mniejszy zasób ciężkiego sprzętu do wyważania, wentylacji dachowej i ratownictwa technicznego niż Truck lub Heavy Rescue."
       ],
       typicalTasks: [
@@ -48,9 +48,9 @@ export const CAT04_ARTICLES = [
       ]
     },
     basicInfo: [
-      "Fire Engine to fundament amerykańskich jednostek miejskich. W języku taktycznym USA określa się go jako 'Pump, Water, Hose' — ponieważ zawsze łączy w sobie te trzy kluczowe elementy: wydajną pompę pożarniczą, pokładowy zbiornik wody (wielkość zależy od konkretnej konfiguracji wg NFPA 1901/1900 i polityki miasta) oraz zapas węży zasilających i linii natarciowych.",
+      "Fire Engine to fundament amerykańskich jednostek miejskich. W języku taktycznym USA określa się go jako 'Pump, Water, Hose' - ponieważ zawsze łączy w sobie te trzy kluczowe elementy: wydajną pompę pożarniczą, pokładowy zbiornik wody (wielkość zależy od konkretnej konfiguracji wg NFPA 1901/1900 i polityki miasta) oraz zapas węży zasilających i linii natarciowych.",
       "Na czele obsady stoi Company Officer (Captain lub Lieutenant), pojazdem i pompą steruje Driver / Engineer (Apparatus Operator), a z przodu działa rota strażaków (Nozzleman / Firefighter). W realiach dużych aglomeracji takich jak LAFD czy LACoFD Engine bardzo często stanowi jednocześnie pierwszą pomoc medyczną BLS.",
-      "W systemie FiveM RP Engine 18 jest głównym koniem roboczym stacji — to od niego zaczyna się większość interwencji pożarowych, komunikacyjnych i medycznych."
+      "W systemie FiveM RP Engine 18 jest głównym koniem roboczym stacji - to od niego zaczyna się większość interwencji pożarowych, komunikacyjnych i medycznych."
     ],
     purpose:
       "Natychmiastowe dostarczenie sił gaśniczych, budowa zaopatrzenia wodnego, rozwinięcie linii gaśniczych oraz pierwsza interwencja ratowniczo-medyczna.",
@@ -61,7 +61,7 @@ export const CAT04_ARTICLES = [
       "Alarmy automatyczne, wycieki gazu i zdarzenia lokalne wymagające pierwszej oceny (Size-Up)."
     ],
     equipment: [
-      { name: "Wbudowana pompa pożarnicza oraz zbiornik wody (wg specyfikacji departamentu)", note: "Nie podajemy zmyślonych liczb GPM/galonów — konfiguracja zależy od normy NFPA 1901/1900." },
+      { name: "Wbudowana pompa pożarnicza oraz zbiornik wody (wg specyfikacji departamentu)", note: "Nie podajemy zmyślonych liczb GPM/galonów - konfiguracja zależy od normy NFPA 1901/1900." },
       { name: "Linie natarcia i węże zasilające (Crosslays, LDH / Supply Hose)", note: "Do szybkiego natarcia i zasilania z hydrantu." },
       { name: "Kompletne aparaty SCBA dla załogi", linkId: "cat03-scba" },
       { name: "Zestaw 'The Irons' i narzędzia ręczne", linkId: "cat03-halligan-tool" },
@@ -71,7 +71,7 @@ export const CAT04_ARTICLES = [
     flowchart: {
       title: "Standardowe rozmieszczenie Fire Engine przy pożarze budynku",
       nodes: [
-        { id: "fe1", label: "Dyspozycja na pożar obiektu — wyjazd Engine 18", type: "start" },
+        { id: "fe1", label: "Dyspozycja na pożar obiektu - wyjazd Engine 18", type: "start" },
         { id: "fe2", label: "Dojazd do zdarzenia i wstępny Size-Up", type: "process", detail: "Przekaż typ budynku, widoczny dym/ogień i załóż tymczasowe dowodzenie." },
         { id: "fe3", label: "Czy pożar przekracza możliwości samego zbiornika pokładowego?", type: "decision", yesTo: "fe4", noTo: "fe5" },
         { id: "fe4", label: "Zapewnij zasilanie z hydrantu (Forward / Reverse Lay) lub Water Tender", type: "warning" },
@@ -119,14 +119,14 @@ export const CAT04_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo pracy przy Fire Engine",
       items: [
-        "Wąż pod ciśnieniem może uderzyć lub przewrócić strażaka podczas nagłego otwarcia prądownicy — zawsze trzymaj linię stabilnie.",
+        "Wąż pod ciśnieniem może uderzyć lub przewrócić strażaka podczas nagłego otwarcia prądownicy - zawsze trzymaj linię stabilnie.",
         "Nie blokuj całego frontu płonącego budynku, jeśli spodziewasz się dojazdu Ladder Truck potrzebującego miejsca na podpory.",
-        "Zbiornik własny wystarcza jedynie na ograniczony czas intensywnego podawania wody — w większych pożarach zawsze zabezpiecz stałe zasilanie!"
+        "Zbiornik własny wystarcza jedynie na ograniczony czas intensywnego podawania wody - w większych pożarach zawsze zabezpiecz stałe zasilanie!"
       ]
     },
     rpExample: {
       title: "Pierwszy dojazd Engine 18 na pożar domu",
-      dispatch: "Dispatch: Engine 18, Truck 18, Battalion 1 — reported residential structure fire.",
+      dispatch: "Dispatch: Engine 18, Truck 18, Battalion 1 - reported residential structure fire.",
       radio: [
         "Engine 18: Engine 18 on scene, two-story wood frame, heavy black smoke from garage. Establishing temporary Command, pulling attack line from tank."
       ],
@@ -134,7 +134,7 @@ export const CAT04_ARTICLES = [
         "Kierowca mija środek fasady, zostawiając miejsce dla nadjeżdżającego Truck 18, i zatrzymuje się w bezpiecznej strefie.",
         "Engineer włącza pompę przy wozie, podczas gdy kapitan ze strażakiem w pełnym PPE/SCBA rozciągają linię gaśniczą i zabezpieczają hydrant."
       ],
-      rpNote: "Unikaj wymyślania konkretnych liczb typu 'mam 1250 galonów i 2000 GPM' w RP, jeśli nie masz takiej specyfikacji serwera — skup się na realnym zarządzaniu zasilaniem z hydrantu."
+      rpNote: "Unikaj wymyślania konkretnych liczb typu 'mam 1250 galonów i 2000 GPM' w RP, jeśli nie masz takiej specyfikacji serwera - skup się na realnym zarządzaniu zasilaniem z hydrantu."
     },
     commonMistakes: [
       "Parkowanie Engine 18 dokładnie na wprost drzwi i blokowanie dojazdu dla drabiny mechanicznej.",
@@ -169,13 +169,13 @@ export const CAT04_ARTICLES = [
       ],
       limitations: [
         "Wymaga twardego, płaskiego podłoża i znacznej szerokości do rozłożenia podpór (outriggers).",
-        "Duża masa i wymiary — nie nadaje się do wąskich szlaków leśnych, miękkiej ziemi ani niskich wiaduktów.",
+        "Duża masa i wymiary - nie nadaje się do wąskich szlaków leśnych, miękkiej ziemi ani niskich wiaduktów.",
         "Niebezpieczeństwo kontaktu wysięgnika z napowietrznymi liniami energetycznymi!"
       ],
       typicalTasks: [
         "Rozkładanie drabiny do okien i dachów płonących budynków wielopiętrowych.",
         "Ewakuacja uwięzionych mieszkańców z wyższych pięter (Aerial Rescue).",
-        "Tworzenie stanowiska dla działka wodnego z góry (Elevated Master Stream — zasilane przez wóz Engine!).",
+        "Tworzenie stanowiska dla działka wodnego z góry (Elevated Master Stream - zasilane przez wóz Engine!).",
         "Wsparcie oświetleniem sceny oraz ciężkim sprzętem do cięcia i wyważania."
       ],
       useExamples: [
@@ -186,7 +186,7 @@ export const CAT04_ARTICLES = [
     },
     basicInfo: [
       "Ladder Truck to największy i najdłuższy pojazd liniowy w miejskim garnizonie pożarniczym. Został zaprojektowany przede wszystkim z myślą o dostępie powyżej zasięgu drabin przenośnych, ewakuacji osób oraz bezpiecznej pracy na dachach.",
-      "Do bezpiecznej pracy wysięgnika konieczne jest wypoziomowanie pojazdu na wysuwanych podporach hydraulicznych (outriggers/stabilizers). Zasięg i udźwig drabiny zawsze zależą od konkretnego modelu (dane producenta oraz NFPA 1901/1900) — nigdy nie wolno przekraczać kątów pracy ani dopuszczalnego obciążenia przęsła.",
+      "Do bezpiecznej pracy wysięgnika konieczne jest wypoziomowanie pojazdu na wysuwanych podporach hydraulicznych (outriggers/stabilizers). Zasięg i udźwig drabiny zawsze zależą od konkretnego modelu (dane producenta oraz NFPA 1901/1900) - nigdy nie wolno przekraczać kątów pracy ani dopuszczalnego obciążenia przęsła.",
       "Zasilanie działka wodnego zamontowanego na końcu drabiny (Elevated Master Stream) zapewnia współpracujący wóz Engine poprzez podpięte linie zasilające."
     ],
     purpose:
@@ -212,7 +212,7 @@ export const CAT04_ARTICLES = [
         { id: "lt3", label: "Czy jest twarde, wolne od przeszkód miejsce na podpory (outriggers)?", type: "decision", yesTo: "lt4", noTo: "lt5" },
         { id: "lt4", label: "Zaciągnij hamulce, podłóż podkładki i rozłóż podpory do pełna", type: "process" },
         { id: "lt5", label: "Zmień pozycję pojazdu lub użyj drabin przenośnych (Ground Ladders)", type: "process" },
-        { id: "lt6", label: "Wysuń drabinę do celu — zachowaj bezpieczną odległość od kabli i ognia", type: "process" },
+        { id: "lt6", label: "Wysuń drabinę do celu - zachowaj bezpieczną odległość od kabli i ognia", type: "process" },
         { id: "lt7", label: "Bezpieczna ewakuacja / dostęp na dach / Elevated Master Stream", type: "end" }
       ]
     },
@@ -238,7 +238,7 @@ export const CAT04_ARTICLES = [
         desc: "Unikaj gwałtownego zatrzymywania pod obciążeniem i nigdy nie opieraj przęsła o krawędź budynku w sposób nieprzewidziany dla typu konstrukcji.",
         checklist: [
           "Operator utrzymuje stały kontakt wzrokowy i radiowy z załogą na końcu drabiny.",
-          "W razie użycia wody — potwierdzone zasilanie z Engine."
+          "W razie użycia wody - potwierdzone zasilanie z Engine."
         ]
       }
     ],
@@ -248,14 +248,14 @@ export const CAT04_ARTICLES = [
       items: [
         "Kontakt lub łuk elektryczny z przewodami wysokiego napięcia błyskawicznie zabija operatora i załogę na drabinie!",
         "Stawianie podpór na krawędzi studzienki lub miękkim poboczu grozi przewróceniem całego pojazdu.",
-        "Nie używaj działka z drabiny nad nieewakuowanymi ratownikami wewnątrz — woda może przyspieszyć zawalenie dachu."
+        "Nie używaj działka z drabiny nad nieewakuowanymi ratownikami wewnątrz - woda może przyspieszyć zawalenie dachu."
       ]
     },
     rpExample: {
       title: "Rozłożenie drabiny do okna na 3. piętrze",
       dispatch: "Dispatch: Truck 18, report of occupant trapped at third-floor window.",
       radio: [
-        "Truck 18: Truck 18 taking the front of the building, checking overhead wires — setting outriggers for aerial rescue."
+        "Truck 18: Truck 18 taking the front of the building, checking overhead wires - setting outriggers for aerial rescue."
       ],
       narrative: [
         "Kierowca korzysta z miejsca pozostawionego przez Engine 18 przed fasadą. Obserwuje przewody uliczne i ostrożnie rozstawia podpory na twardym asfalcie.",
@@ -290,19 +290,19 @@ export const CAT04_ARTICLES = [
       crew: "Zazwyczaj 4 osoby (z podziałem na pary: Inside Team i Outside Team / Roof Team)",
       primaryRole: "Tworzenie warunków do skutecznego gaszenia i przetrwania (wyszukiwanie, wentylacja, dostęp, oświetlenie, kontrola mediów).",
       differences: [
-        "W przeciwieństwie do 'Engine Company' (który walczy z ogniem głównie wodą), 'Truck Company' wykonuje tzw. 'dry work' — prace bez linii gaśniczej.",
-        "Może korzystać z wozu Ladder Truck, Tower Ladder, Tiller lub Quint — o jej statusie decyduje wyszkolenie i przydzielone funkcje.",
+        "W przeciwieństwie do 'Engine Company' (który walczy z ogniem głównie wodą), 'Truck Company' wykonuje tzw. 'dry work' - prace bez linii gaśniczej.",
+        "Może korzystać z wozu Ladder Truck, Tower Ladder, Tiller lub Quint - o jej statusie decyduje wyszkolenie i przydzielone funkcje.",
         "W porównaniu do Heavy Rescue koncentruje się przede wszystkim na pożarach budynków i klasycznym Truck Work, a nie ekstremalnym ratownictwie USAR."
       ],
       limitations: [
-        "Nie zastępuje w pełni linii wodnej Engine — wejście do ognia musi być skoordynowane z gotowością wody.",
+        "Nie zastępuje w pełni linii wodnej Engine - wejście do ognia musi być skoordynowane z gotowością wody.",
         "W rozbudowanych pożarach wymaga wyraźnego nadzoru IC nad wentylacją, aby nie pogorszyć warunków dla załogi wewnętrznej."
       ],
       typicalTasks: [
-        "Forcible Entry — otwarcie wejścia dla Engine Company.",
-        "Primary & Secondary Search — szybkie przeszukiwanie zadymionych pomieszczeń.",
-        "Ventilation (pozioma i pionowa) — uwalnianie dymu i ciepła na polecenie IC.",
-        "Utilities & Ladders — zakręcanie gazu/prądu, stawianie drabin ewakuacyjnych (Ground Ladders) i rozbiórka (Overhaul)."
+        "Forcible Entry - otwarcie wejścia dla Engine Company.",
+        "Primary & Secondary Search - szybkie przeszukiwanie zadymionych pomieszczeń.",
+        "Ventilation (pozioma i pionowa) - uwalnianie dymu i ciepła na polecenie IC.",
+        "Utilities & Ladders - zakręcanie gazu/prądu, stawianie drabin ewakuacyjnych (Ground Ladders) i rozbiórka (Overhaul)."
       ],
       useExamples: [
         "Para Inside Team wchodzi w ślad za Engine, aby sprawdzić sypialnie pod kątem obecności dzieci.",
@@ -373,15 +373,15 @@ export const CAT04_ARTICLES = [
       title: "Zasady bezpieczeństwa dla Truck Work",
       items: [
         "Praca bez linii wodnej wymaga jeszcze ściślejszego przestrzegania zasady zamykania drzwi i kontroli drogi ucieczki.",
-        "Nie wybijaj okien 'samowolnie' bez uzgodnienia z IC i rotą wewnętrzną — zmiana przepływu powietrza potrafi zabić kolegów w korytarzu!",
+        "Nie wybijaj okien 'samowolnie' bez uzgodnienia z IC i rotą wewnętrzną - zmiana przepływu powietrza potrafi zabić kolegów w korytarzu!",
         "Zawsze zapewniaj dwa niezależne sposoby zejścia z płonącego dachu (np. drabinę na dwóch bokach budynku)."
       ]
     },
     rpExample: {
       title: "Równoczesna praca Engine 18 i Truck 18",
-      dispatch: "Dispatch: Working structure fire — Engine 18 and Truck 18 assigned.",
+      dispatch: "Dispatch: Working structure fire - Engine 18 and Truck 18 assigned.",
       radio: [
-        "Truck 18: Command, Truck 18 on scene. Splitting crews — Inside Team for primary search floor 2, Outside Team securing gas and setting ground ladders Side Charlie.",
+        "Truck 18: Command, Truck 18 on scene. Splitting crews - Inside Team for primary search floor 2, Outside Team securing gas and setting ground ladders Side Charlie.",
         "Command: Copy Truck 18. Hold vertical ventilation until Engine 18 confirms water on the seat of fire."
       ],
       narrative: [
@@ -414,7 +414,7 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Specjalistyczny / Ratowniczy",
       callsignExample: "Rescue 18 / Squad 18",
-      crew: "Zazwyczaj 2–4 osoby (często przeszkolone w ratownictwie technicznym i EMS)",
+      crew: "Zazwyczaj 2-4 osoby (często przeszkolone w ratownictwie technicznym i EMS)",
       primaryRole: "Ratownictwo techniczne w ruchu drogowym, wsparcie zespołów RIT/RIC oraz szybkie dostarczenie specjalistycznych narzędzi bez zajmowania dużej przestrzeni.",
       differences: [
         "W przeciwieństwie do Fire Engine zazwyczaj nie posiada dużej pompy pożarniczej ani dużego zapasu węży gaśniczych.",
@@ -501,13 +501,13 @@ export const CAT04_ARTICLES = [
       title: "Bezpieczeństwo załogi Rescue Truck",
       items: [
         "W przypadku kolizji zawsze wymagaj wozu osłonowego (Engine / policja) chroniącego przed ruchem drogowym.",
-        "Zespół RIT nie może 'pomagać przy noszeniu węża' — w razie MAYDAY musi być wypoczęty i natychmiast gotowy do wejścia.",
+        "Zespół RIT nie może 'pomagać przy noszeniu węża' - w razie MAYDAY musi być wypoczęty i natychmiast gotowy do wejścia.",
         "Nie myl nazwy Rescue Truck z ambulansem transportowym podczas zgłaszania jednostek na radiu."
       ]
     },
     rpExample: {
       title: "Wypadek z zakleszczonym kierowcą i rolą RIT",
-      dispatch: "Dispatch: Engine 18, Rescue 18, Ambulance 18 — collision with entrapment.",
+      dispatch: "Dispatch: Engine 18, Rescue 18, Ambulance 18 - collision with entrapment.",
       radio: [
         "Rescue 18: On scene, confirming one occupant pinned in driver seat. Stabilizing vehicle and setting up hydraulic spreaders."
       ],
@@ -541,7 +541,7 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Specjalistyczny / USAR",
       callsignExample: "Heavy Rescue 18",
-      crew: "Zazwyczaj 4–6 wyspecjalizowanych ratowników (Technician level)",
+      crew: "Zazwyczaj 4-6 wyspecjalizowanych ratowników (Technician level)",
       primaryRole: "Wykonywanie najbardziej skomplikowanych operacji ratownictwa technicznego, ciężkiej stabilizacji i akcji USAR (Urban Search and Rescue).",
       differences: [
         "W porównaniu do lekkiego Rescue Truck ma wielokrotnie większą przestrzeń magazynową, ciężkie podpory pneumatyczne/hydrauliczne, drewno do stempli (shoring), generatory i systemy łączności.",
@@ -550,7 +550,7 @@ export const CAT04_ARTICLES = [
       ],
       limitations: [
         "Duży ciężar i rozmiary ograniczają dojazd w bardzo wąskie uliczki i miękkie tereny poza drogami.",
-        "Jest to zasób rzadki i cenny w całym mieście/hrabstwie — nie wysyła się go do błahych kolizji czy zwykłych otwarć mieszkań.",
+        "Jest to zasób rzadki i cenny w całym mieście/hrabstwie - nie wysyła się go do błahych kolizji czy zwykłych otwarć mieszkań.",
         "Sama obecność pojazdu nie wystarcza bez przeszkolonej załogi i wsparcia inżynierów/dźwigów przy dużych katastrofach."
       ],
       typicalTasks: [
@@ -608,7 +608,7 @@ export const CAT04_ARTICLES = [
       },
       {
         title: "Podnoszenie kontrolowane zasadą 'Lift an Inch, Crib an Inch'",
-        desc: "Nigdy nie polegaj wyłącznie na ciśnieniu powietrza w poduszkach lub hydraulice — każdą podniesioną partię ciężaru natychmiast podpieraj drewnianym lub mechanicznym klinowaniem (Cribbing).",
+        desc: "Nigdy nie polegaj wyłącznie na ciśnieniu powietrza w poduszkach lub hydraulice - każdą podniesioną partię ciężaru natychmiast podpieraj drewnianym lub mechanicznym klinowaniem (Cribbing).",
         checklist: [
           "Żaden ratownik nie wkłada kończyn pod niepodparty ładunek.",
           "Jedna osoba dowodzi podnoszeniem (komendy głośne i jednoznaczne)."
@@ -627,14 +627,14 @@ export const CAT04_ARTICLES = [
       level: "danger",
       title: "Zagrożenia najwyższego stopnia w akcjach USAR",
       items: [
-        "Wtórne zawalenie może zasypać ratowników bez ostrzeżenia — zawsze wyznacz obserwatora (Safety/Lookout) i utrzymuj drogę odwrotu.",
+        "Wtórne zawalenie może zasypać ratowników bez ostrzeżenia - zawsze wyznacz obserwatora (Safety/Lookout) i utrzymuj drogę odwrotu.",
         "Naruszenie zasady 'Lift an Inch, Crib an Inch' przy podnoszeniu ciężarówki lub ściany grozi śmiertelnym zmiażdżeniem.",
-        "Wyczerpanie ratowników w działaniach kilkugodzinnych jest równie groźne jak sam wypadek — wymuszaj rotację."
+        "Wyczerpanie ratowników w działaniach kilkugodzinnych jest równie groźne jak sam wypadek - wymuszaj rotację."
       ]
     },
     rpExample: {
       title: "Przewrócony autobus na autostradzie międzystanowej",
-      dispatch: "Dispatch: Heavy Rescue 18 requested to assist Engine 18 and Rescue 18 — overturned transit bus with multiple pinned.",
+      dispatch: "Dispatch: Heavy Rescue 18 requested to assist Engine 18 and Rescue 18 - overturned transit bus with multiple pinned.",
       radio: [
         "Heavy Rescue 18: Heavy Rescue 18 on scene, reporting to Command. Bringing air bags and heavy stabilization struts."
       ],
@@ -642,13 +642,13 @@ export const CAT04_ARTICLES = [
         "Zwykłe wozy zabezpieczają wyciek i segregują rannych (triage), natomiast załoga Heavy Rescue 18 buduje profesjonalną stabilizację ciężkiego pojazdu.",
         "Ratownicy podnoszą bok autobusu małymi etapami, stale podkładając kliny ('Lift an inch, crib an inch'), umożliwiając bezpieczne wydobycie pasażerów."
       ],
-      rpNote: "Nie używaj Heavy Rescue jako taksówki na drobne kolizje — zarezerwowanie go na poważne wypadki, zawalenia i akcje specjalne wzmacnia realizm serwera."
+      rpNote: "Nie używaj Heavy Rescue jako taksówki na drobne kolizje - zarezerwowanie go na poważne wypadki, zawalenia i akcje specjalne wzmacnia realizm serwera."
     },
     commonMistakes: [
       "Dysponowanie Heavy Rescue do zwykłych kolizji i otwierania prostych drzwi.",
       "Praca pod ładunkiem podniesionym wyłącznie na poduszce pneumatycznej bez stabilizacji klinami.",
       "Brak wyznaczonego sygnału ewakuacji przy działaniach na gruzowisku.",
-      "Ignorowanie kompetencji — zaawansowany USAR wymaga specjalistycznego wyszkolenia."
+      "Ignorowanie kompetencji - zaawansowany USAR wymaga specjalistycznego wyszkolenia."
     ],
     relatedIds: ["cat04-rescue-truck", "cat04-command-vehicle", "cat04-air-light-unit", "cat03-hydraulic-rescue-tools"],
     sourceIds: ["nfpa_1901", "nfpa_1670", "fema_nims", "lafd"]
@@ -668,15 +668,15 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Dowódczy",
       callsignExample: "Battalion 1 / BC 18",
-      crew: "Zazwyczaj 1–2 osoby (Battalion Chief oraz opcjonalnie Driver/Aide / Incident Tech)",
+      crew: "Zazwyczaj 1-2 osoby (Battalion Chief oraz opcjonalnie Driver/Aide / Incident Tech)",
       primaryRole: "Przejęcie dowodzenia operacyjnego (IC), ocena sytuacji strategicznej, przydział zadań (Assignments) oraz nadzór nad bezpieczeństwem wszystkich jednostek batalionu.",
       differences: [
-        "Nie jest to pojazd gaśniczy ani medyczny — nie posiada pompy, dużych drabin ani miejsca na nosze.",
+        "Nie jest to pojazd gaśniczy ani medyczny - nie posiada pompy, dużych drabin ani miejsca na nosze.",
         "Od dużego Command Vehicle (Mobile Command Post) różni się mobilnością i szybkością: służy do natychmiastowego objęcia dowodzenia w pierwszych minutach akcji.",
         "Na wyposażeniu ma wysuwaną tablicę taktyczną (Command Board), radiostacje wielopasmowe, dokumentację obiektów i sprzęt Accountability."
       ],
       limitations: [
-        "Ograniczona przestrzeń w środku — podczas bardzo dużych katastrof wieloagencyjnych wymaga wsparcia dużego Command Vehicle.",
+        "Ograniczona przestrzeń w środku - podczas bardzo dużych katastrof wieloagencyjnych wymaga wsparcia dużego Command Vehicle.",
         "Mały zapas sprzętu fizycznego (najwyżej podstawowy zestaw medyczny, mała gaśnica, SCBA do inspekcji i megafon)."
       ],
       typicalTasks: [
@@ -687,13 +687,13 @@ export const CAT04_ARTICLES = [
       ],
       useExamples: [
         "Zorganizowanie stanowiska dowodzenia (Command Post) przed płonącym blokiem mieszkalnym.",
-        "Nadzorowanie pracy 4–6 wozów podczas wypadku wielopojazdowego na autostradzie.",
+        "Nadzorowanie pracy 4-6 wozów podczas wypadku wielopojazdowego na autostradzie.",
         "Codzienna inspekcja i nadzór nad gotowością podległych remiz w batalionie."
       ]
     },
     basicInfo: [
       "Pojazd Battalion Chief (potocznie nazywany 'Buggy') jest mobilnym biurem taktycznym na kołach. W tylnej części pojazdu (Command Box) zamontowana jest wysuwana tablica z magnesami/arkuszami ICS, systemem śledzenia załóg (Accountability Board / Passport Tags), zestawem radiostacji na różne kanały (Dispatch, Command, Tactical, Air-to-Ground) oraz ekranem MDT z planami budynków i hydrantów.",
-      "Battalion Chief nie chwyta za prądownicę ani za Halligana — jego zadaniem jest 'zobaczyć cały obraz' (Big Picture), zarządzać ryzykiem i upewnić się, że nikt nie zostanie zapomniany w strefie zagrożenia.",
+      "Battalion Chief nie chwyta za prądownicę ani za Halligana - jego zadaniem jest 'zobaczyć cały obraz' (Big Picture), zarządzać ryzykiem i upewnić się, że nikt nie zostanie zapomniany w strefie zagrożenia.",
       "Zazwyczaj jest oznaczony specjalnym białym hełmem i migającym zielonym lub białym światłem identyfikującym stanowisko dowodzenia (ICP)."
     ],
     purpose:
@@ -744,7 +744,7 @@ export const CAT04_ARTICLES = [
         title: "Utrzymanie kontroli strategicznej",
         desc: "Śledź czas pracy rot, planuj wymianę butli, przypisz zespół RIT i w razie rozrostu incydentu wyznacz dowódców sektorów (Divisions/Groups) lub poproś o większy Command Vehicle.",
         checklist: [
-          "Zasada span of control (nie więcej niż 3–7 podwładnych na osobę).",
+          "Zasada span of control (nie więcej niż 3-7 podwładnych na osobę).",
           "Regularne raporty czasowe (PAR check przy zmianie strategii)."
         ]
       }
@@ -753,17 +753,17 @@ export const CAT04_ARTICLES = [
       level: "info",
       title: "Złota zasada dowódcy na akcji",
       items: [
-        "Battalion Chief nie może 'zgubić się w szczegółach' (tunnel vision) ani osobiście biegać z wężem — gdy dowódca gasi, nikt nie dowodzi!",
+        "Battalion Chief nie może 'zgubić się w szczegółach' (tunnel vision) ani osobiście biegać z wężem - gdy dowódca gasi, nikt nie dowodzi!",
         "Zawsze włączaj światło lub flagę identyfikacyjną stanowiska dowodzenia (ICP), aby nowe służby od razu wiedziały, gdzie się zameldować.",
-        "Utrzymuj ścisłą łączność ze strażakami wewnątrz — natychmiastowe przejście na tryb defensywny przy oznakach zawalenia ratuje życie."
+        "Utrzymuj ścisłą łączność ze strażakami wewnątrz - natychmiastowe przejście na tryb defensywny przy oznakach zawalenia ratuje życie."
       ]
     },
     rpExample: {
       title: "Przejęcie dowodzenia przy pożarze sklepu",
-      dispatch: "Dispatch: Structure fire upgraded to working fire — Battalion 1 en route.",
+      dispatch: "Dispatch: Structure fire upgraded to working fire - Battalion 1 en route.",
       radio: [
         "Battalion 1: Battalion 1 on scene, side Alpha, assuming Strawberry Command. Engine 18, give me a brief transfer report.",
-        "Engine 18: Copy Command, heavy fire in rear storage, one line inside, primary search underway, no hydrant yet — Truck 18 setting up aerial."
+        "Engine 18: Copy Command, heavy fire in rear storage, one line inside, primary search underway, no hydrant yet - Truck 18 setting up aerial."
       ],
       narrative: [
         "Battalion Chief staje w swoim SUV-ie z dala od płomieni, otwiera tylny Command Box i rozstawia magnetyczne oznaczenia wozów na tablicy.",
@@ -800,7 +800,7 @@ export const CAT04_ARTICLES = [
       differences: [
         "W przeciwieństwie do małego SUV-a Battalion Chief pozwala jednocześnie pracować kilkunastu osobom ze wszystkich służb (SAFD, LSPD, LSSD, SAHP, zarządzanie kryzysowe).",
         "Wyposażony jest w agregat prądotwórczy, maszty antenowe/łączność satelitarną, drukarki, mapy GIS i stanowiska dyspozytorskie.",
-        "Nie służy jako pojazd pierwszego kontaktu — wysyła się go, gdy akcja rozrasta się czasowo lub terytorialnie."
+        "Nie służy jako pojazd pierwszego kontaktu - wysyła się go, gdy akcja rozrasta się czasowo lub terytorialnie."
       ],
       limitations: [
         "Dłuższy czas mobilizacji i gorsza zwrotność w gęstej zabudowie oraz na leśnych zboczach.",
@@ -809,7 +809,7 @@ export const CAT04_ARTICLES = [
       typicalTasks: [
         "Organizacja Unified Command (połączenie dowódców straży, policji i innych agencji).",
         "Obsługa łączności dalekiego zasięgu i koordynacja zasobów przy 2nd/3rd Alarm, pożarach lasów i MCI.",
-        "Prowadzenie dokumentacji ICS (np. formularzy ICS 201–214), mapowanie stref i zarządzanie logistyką.",
+        "Prowadzenie dokumentacji ICS (np. formularzy ICS 201-214), mapowanie stref i zarządzanie logistyką.",
         "Punkt komunikacji ze sztabem medialnym (PIO) z bezpiecznej odległości."
       ],
       useExamples: [
@@ -819,7 +819,7 @@ export const CAT04_ARTICLES = [
       ]
     },
     basicInfo: [
-      "Gdy akcja trwa dłużej niż kilkadziesiąt minut i angażuje wiele agencji, maska samochodu lub bagażnik Battalion Chief przestają wystarczać. Wtedy uruchamiany jest Command Vehicle — mobilne centrum dowodzenia będące terenowym odpowiednikiem dyspozytorni i sztabu kryzysowego.",
+      "Gdy akcja trwa dłużej niż kilkadziesiąt minut i angażuje wiele agencji, maska samochodu lub bagażnik Battalion Chief przestają wystarczać. Wtedy uruchamiany jest Command Vehicle - mobilne centrum dowodzenia będące terenowym odpowiednikiem dyspozytorni i sztabu kryzysowego.",
       "Wewnątrz znajdują się zazwyczaj wydzielone stanowiska komputerowe i radiowe (interoperacyjność między częstotliwościami różnych departamentów), duża strefa konferencyjna do odpraw Unified Command, zaplecze zasilania oraz dostęp do bieżących danych pogodowych i map.",
       "Pojazd ten zawsze parkuje w strefie zimnej (Cold Zone), pod wiatr od zagrożenia dymowego czy chemicznego i z wygodnym parkingiem dla samochodów oficerów łącznikowych."
     ],
@@ -833,14 +833,14 @@ export const CAT04_ARTICLES = [
     ],
     equipment: [
       { name: "Wielozakresowe konsole radiowe i anteny masztowe", note: "Interoperacyjność między służbami." },
-      { name: "Stanowiska komputerowe, mapy GIS i tablice ICS", note: "Wsparcie planowania (ICS 201–214)." },
+      { name: "Stanowiska komputerowe, mapy GIS i tablice ICS", note: "Wsparcie planowania (ICS 201-214)." },
       { name: "Wbudowany agregat prądotwórczy i klimatyzacja", note: "Praca wielogodzinna niezależnie od sieci." },
       { name: "Zestaw kamizelek ICS i identyfikatorów ról", linkId: "cat04-battalion-chief-vehicle" }
     ],
     flowchart: {
       title: "Uruchomienie i praca mobilnego centrum Command Vehicle",
       nodes: [
-        { id: "cv1", label: "Rozrost zdarzenia — IC wnioskuje o Command Vehicle", type: "start" },
+        { id: "cv1", label: "Rozrost zdarzenia - IC wnioskuje o Command Vehicle", type: "start" },
         { id: "cv2", label: "Wybierz płaski, bezpieczny teren w strefie zimnej (pod wiatr)", type: "process" },
         { id: "cv3", label: "Czy jest miejsce na anteny, agregat i auta innych służb?", type: "decision", yesTo: "cv4", noTo: "cv5" },
         { id: "cv4", label: "Rozstaw maszt, uruchom zasilanie i przenieś stanowisko ICP", type: "process" },
@@ -868,7 +868,7 @@ export const CAT04_ARTICLES = [
       },
       {
         title: "Ograniczenie dostępu (Access Control)",
-        desc: "Wewnątrz centrum dowodzenia przebywają wyłącznie wyznaczone osoby sztabowe — zbędny tłum utrudnia podejmowanie decyzji i podnosi hałas.",
+        desc: "Wewnątrz centrum dowodzenia przebywają wyłącznie wyznaczone osoby sztabowe - zbędny tłum utrudnia podejmowanie decyzji i podnosi hałas.",
         checklist: [
           "Wyznaczone oddzielne miejsce dla briefingu medialnego (PIO).",
           "Przerwy i wymiana operatorów przy długich akcjach."
@@ -886,7 +886,7 @@ export const CAT04_ARTICLES = [
     },
     rpExample: {
       title: "Unified Command przy pożarze lasów i ewakuacji miasteczka",
-      dispatch: "Dispatch: Wildland fire expanding near Paleto Bay — Mobile Command Post requested.",
+      dispatch: "Dispatch: Wildland fire expanding near Paleto Bay - Mobile Command Post requested.",
       radio: [
         "Command 18: Command 18 established at Paleto Bay High School parking lot. Unified Command active with LSSD and SAHP."
       ],
@@ -894,7 +894,7 @@ export const CAT04_ARTICLES = [
         "Podczas wielogodzinnego pożaru wzgórz za miasteczkiem w klimatyzowanym wnętrzu Command 18 spotykają się dowódca straży, szef operacji szeryfa oraz oficer drogówki.",
         "Na jednej mapie nanoszą odcinki zamkniętych dróg, strefy ewakuacji mieszkańców i sektory obrony zabudowań."
       ],
-      rpNote: "W FiveM RP używaj Command Vehicle wyłącznie przy naprawdę dużych eventach i akcjach wieloagencyjnych — wtedy robi największe wrażenie i spełnia swą realną rolę."
+      rpNote: "W FiveM RP używaj Command Vehicle wyłącznie przy naprawdę dużych eventach i akcjach wieloagencyjnych - wtedy robi największe wrażenie i spełnia swą realną rolę."
     },
     commonMistakes: [
       "Wysyłanie ciężkiego Command Vehicle do małego pożaru śmietnika lub pojedynczego auta.",
@@ -920,15 +920,15 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Leśny (Wildland)",
       callsignExample: "Brush 18 / Patrol 18",
-      crew: "Zazwyczaj 2–3 osoby (przeszkolone w taktyce Wildland)",
+      crew: "Zazwyczaj 2-3 osoby (przeszkolone w taktyce Wildland)",
       primaryRole: "Szybkie dotarcie po wąskich i stromych trasach terenowych do pożarów traw, zarośli oraz początkowych stadiów pożarów lasów (Initial Attack).",
       differences: [
-        "W przeciwieństwie do miejskiego Fire Engine ma wysoki prześwit, napęd 4x4 i jest dużo węższy — wjedzie tam, gdzie duży wóz utknie.",
+        "W przeciwieństwie do miejskiego Fire Engine ma wysoki prześwit, napęd 4x4 i jest dużo węższy - wjedzie tam, gdzie duży wóz utknie.",
         "Od większego Wildland Fire Engine (Type 3) różni się mniejszą pojemnością wody, mniejszą załogą i jeszcze większą zwinnością w trudnym terenie.",
         "Umożliwia technikę 'Pump-and-Roll' (gaszenie podczas powolnej jazdy wzdłuż linii ognia)."
       ],
       limitations: [
-        "Niewielki zapas wody własnej — szybko się kończy przy rozbudowanym ogniu.",
+        "Niewielki zapas wody własnej - szybko się kończy przy rozbudowanym ogniu.",
         "Nie służy do gaszenia dużych pożarów budynków wielopiętrowych ani do ratownictwa technicznego.",
         "Otwarte stanowiska tylne lub strome zjazdy wymagają dużej ostrożności przy prowadzeniu."
       ],
@@ -947,7 +947,7 @@ export const CAT04_ARTICLES = [
     basicInfo: [
       "W realiach południowej Kalifornii i stanu San Andreas Brush Truck (zbliżony do klasy NWCG Type 6 Engine) jest jednym z najważniejszych pojazdów sezonu letnio-jesiennego. Jego największą zaletą jest mobilność w terenie, w którym typowe miejskie wozy gaśnicze nie mają żadnych szans.",
       "Na zabudowie skrzyniowej znajduje się kompaktowy zbiornik z wodą i niezależny agregat pompowy (skid unit), krótkie odcinki lekkich węży leśnych oraz zestaw narzędzi ręcznych do kopania linii mineralnych (Pulaski, McLeod, łopaty, plecakowe opryskiwacze wodne).",
-      "Załoga musi działać w lżejszym ubraniu ochronnym typu Wildland (żółta koszula Nomex, spodnie ochronne, skórzane sznurowane buty i gogle — NIGDY ciężkie miejskie Bunker Gear w upale i marszu!)."
+      "Załoga musi działać w lżejszym ubraniu ochronnym typu Wildland (żółta koszula Nomex, spodnie ochronne, skórzane sznurowane buty i gogle - NIGDY ciężkie miejskie Bunker Gear w upale i marszu!)."
     ],
     purpose:
       "Szybkie opanowanie małych i początkowych pożarów traw, krzaków oraz terenów górskich w miejscach niedostępnych dla ciężkich pojazdów miejskich.",
@@ -971,7 +971,7 @@ export const CAT04_ARTICLES = [
         { id: "br3", label: "Czy droga zapewnia zawrócenie i nie grozi odcięciem przez ogień?", type: "decision", yesTo: "br4", noTo: "br5" },
         { id: "br4", label: "Zaatakuj z bezpiecznej flanki (Anchor & Flank) lub Pump-and-Roll", type: "process" },
         { id: "br5", label: "Zatrzymaj pojazd przodem do wyjazdu i działaj pieszo z linią/narzędziami", type: "warning" },
-        { id: "br6", label: "Jeśli kończy się woda — wezwij Wildland Engine lub Water Tender", type: "process" },
+        { id: "br6", label: "Jeśli kończy się woda - wezwij Wildland Engine lub Water Tender", type: "process" },
         { id: "br7", label: "Mop-Up i potwierdzenie braku zarzewi na pogorzelisku", type: "end" }
       ]
     },
@@ -1007,12 +1007,12 @@ export const CAT04_ARTICLES = [
       items: [
         "Wjazd w wąski kanion bez wyznaczonej drogi ucieczki (Escape Route) może skończyć się uwięzieniem pojazdu przez wiatr i płomienie!",
         "Stanie w wysokich suchych trawach pod autem grozi podpaleniem samego wozu od gorącego układu wydechowego.",
-        "Nie wolno jechać w ciężkim miejskim Bunker Gear — prowadzi to do szybkiego wyczerpania i udaru cieplnego."
+        "Nie wolno jechać w ciężkim miejskim Bunker Gear - prowadzi to do szybkiego wyczerpania i udaru cieplnego."
       ]
     },
     rpExample: {
       title: "Szybkie powstrzymanie pożaru traw przy drodze górskiej",
-      dispatch: "Dispatch: Brush 18, Wildland Engine 18 — vegetation fire off Route 68.",
+      dispatch: "Dispatch: Brush 18, Wildland Engine 18 - vegetation fire off Route 68.",
       radio: [
         "Brush 18: On scene, approx half-acre light grass burning uphill in moderate wind. Anchoring on the left flank, requesting Wildland Engine 18 for water support."
       ],
@@ -1041,12 +1041,12 @@ export const CAT04_ARTICLES = [
     standardType: "real",
     tags: ["Wildland Engine", "Type 3", "Model 34", "CAL FIRE", "pożar lasu", "WUI", "ochrona domów", "pump-and-roll"],
     summary:
-      "Pełnowymiarowy terenowy wóz gaśniczy zaprojektowany do długotrwałej walki z pożarami lasów i ochrony zabudowań na styku miasta z lasem (WUI — Wildland-Urban Interface). Łączy napęd 4x4 i prześwit terenowy ze znacznie większym zapasem wody, węży i załogą niż lekki Brush Truck.",
+      "Pełnowymiarowy terenowy wóz gaśniczy zaprojektowany do długotrwałej walki z pożarami lasów i ochrony zabudowań na styku miasta z lasem (WUI - Wildland-Urban Interface). Łączy napęd 4x4 i prześwit terenowy ze znacznie większym zapasem wody, węży i załogą niż lekki Brush Truck.",
     photoId: "veh_wildland_engine",
     vehicleMeta: {
       category: "Leśny (Wildland)",
       callsignExample: "Engine 318 / Wildland 18",
-      crew: "Zazwyczaj 3–4 osoby (standardowy zespół Wildland/CAL FIRE)",
+      crew: "Zazwyczaj 3-4 osoby (standardowy zespół Wildland/CAL FIRE)",
       primaryRole: "Główne natarcie naziemne na pożary lasów, budowa długich linii gaśniczych (Progressive Hose Lay) oraz obrona domów w strefie WUI.",
       differences: [
         "Od lekkiego Brush Truck (Type 6) różni się większym podwoziem, większym zbiornikiem wody, bogatszym zapasem węży i lepszą ochroną załogi (np. systemy zraszaczy kabiny w niektórych modelach).",
@@ -1054,7 +1054,7 @@ export const CAT04_ARTICLES = [
         "Nie ma drabiny mechanicznej ani ciężkiego wyposażenia do wypadków drogowych klasy Heavy Rescue."
       ],
       limitations: [
-        "Większy i cięższy od Brush Truck — może nie zmieścić się na bardzo wąskich ścieżkach górskich.",
+        "Większy i cięższy od Brush Truck - może nie zmieścić się na bardzo wąskich ścieżkach górskich.",
         "W gęstej zabudowie miejskiej mniej pojemny i wyspecjalizowany niż miejski Engine Type 1 przy dużych pożarach budynków.",
         "Wymaga stałego planu uzupełniania wody (Water Tender / hydrant / zbiornik przenośny)."
       ],
@@ -1096,9 +1096,9 @@ export const CAT04_ARTICLES = [
         { id: "we2", label: "Ocena budynku wg zasad Triage (Do obrony / Wymaga przygotowania / Nie do obrony)", type: "process" },
         { id: "we3", label: "Czy załoga ma czystą strefę bezpieczeństwa i drogę ucieczki (LCES)?", type: "decision", yesTo: "we4", noTo: "we5" },
         { id: "we4", label: "Ustaw wóz przodem do ucieczki, zamknij okna i przygotuj linie obronne", type: "process" },
-        { id: "we5", label: "Zagrożenie krytyczne — natychmiast wycofaj się do strefy bezpieczeństwa!", type: "warning" },
+        { id: "we5", label: "Zagrożenie krytyczne - natychmiast wycofaj się do strefy bezpieczeństwa!", type: "warning" },
         { id: "we6", label: "Współpracuj z Water Tender i obserwuj przerzuty żaru (Embers)", type: "process" },
-        { id: "we7", label: "Przejście ognia — gaszenie małych zapłonów wokół domu (Mop-Up)", type: "end" }
+        { id: "we7", label: "Przejście ognia - gaszenie małych zapłonów wokół domu (Mop-Up)", type: "end" }
       ]
     },
     steps: [
@@ -1120,7 +1120,7 @@ export const CAT04_ARTICLES = [
       },
       {
         title: "Monitorowanie pogody i rotacja",
-        desc: "Śledź każdą zmianę kierunku lub siły wiatru — w pożarach Kalifornii i San Andreas wiatr potrafi w kilka minut całkowicie odwrócić front ognia.",
+        desc: "Śledź każdą zmianę kierunku lub siły wiatru - w pożarach Kalifornii i San Andreas wiatr potrafi w kilka minut całkowicie odwrócić front ognia.",
         checklist: [
           "Melduj o nagłych podmuchach lub nowych przerzutach (spot fires).",
           "Uzupełniaj płyny i elektrolity załogi."
@@ -1138,7 +1138,7 @@ export const CAT04_ARTICLES = [
     },
     rpExample: {
       title: "Ochrona osiedla w pobliżu Grapeseed",
-      dispatch: "Dispatch: Wildland Engine 18, Water Tender 18 — WUI structure defense near Grapeseed hills.",
+      dispatch: "Dispatch: Wildland Engine 18, Water Tender 18 - WUI structure defense near Grapeseed hills.",
       radio: [
         "Wildland Engine 18: Set up at Ridge Road residence, escape route clear south. Clearing patio combustibles and holding tank reserve until Water Tender arrives."
       ],
@@ -1172,15 +1172,15 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Wsparcia / Gaśniczy",
       callsignExample: "Water Tender 18",
-      crew: "Zazwyczaj 1–2 osoby (kierowca/operator pompy)",
+      crew: "Zazwyczaj 1-2 osoby (kierowca/operator pompy)",
       primaryRole: "Utrzymanie ciągłości dostarczania wody metodą wahadłową (Water Shuttle) lub bezpośredniego zasilania wozów Engine i Wildland.",
       differences: [
         "W przeciwieństwie do Fire Engine posiada znacznie większy zbiornik wody kosztem mniejszej liczby węży natarciowych i małej obsady.",
-        "Na zachodzie USA konsekwentnie używa się nazwy 'Water Tender' (nie 'Tanker' — bo 'Tanker' w języku CAL FIRE oznacza samolot gaśniczy!).",
+        "Na zachodzie USA konsekwentnie używa się nazwy 'Water Tender' (nie 'Tanker' - bo 'Tanker' w języku CAL FIRE oznacza samolot gaśniczy!).",
         "Wyposażony jest w szybkie zawory zrzutowe (dump valves) do opróżniania wody do składanych basenów (Porta-Tank / Drop Tank)."
       ],
       limitations: [
-        "Bardzo duża masa przy pełnym zbiorniku — długa droga hamowania, większe ryzyko wywrócenia na zakrętach i miękkich poboczach.",
+        "Bardzo duża masa przy pełnym zbiorniku - długa droga hamowania, większe ryzyko wywrócenia na zakrętach i miękkich poboczach.",
         "Brak licznej załogi do wejścia do budynku czy samodzielnego natarcia wewnętrznego.",
         "Czasochłonne nawroty w wąskich uliczkach i na stromych drogach szutrowych."
       ],
@@ -1197,9 +1197,9 @@ export const CAT04_ARTICLES = [
       ]
     },
     basicInfo: [
-      "Na terenach wiejskich, pustynnych i leśnych (jak spora część Blaine County w San Andreas) sieć hydrantów często nie istnieje albo ma bardzo niską wydajność. To właśnie tam kluczową rolę odgrywa Water Tender — ogromna ruchoma 'rura wodna' na kołach.",
+      "Na terenach wiejskich, pustynnych i leśnych (jak spora część Blaine County w San Andreas) sieć hydrantów często nie istnieje albo ma bardzo niską wydajność. To właśnie tam kluczową rolę odgrywa Water Tender - ogromna ruchoma 'rura wodna' na kołach.",
       "W profesjonalnej operacji 'Water Shuttle' wyznacza się dwa miejsca: Fill Site (np. odległy hydrant lub rzeka, gdzie Water Tender szybko się tankuje) oraz Dump Site (gdzie zrzuca wodę do rozkładanego basenu Porta-Tank). Wóz Engine stoi stale przy basenie i zasila linie gaśnicze, podczas gdy Water Tender krąży w kółko.",
-      "Woda przemieszczająca się w zbiorniku podczas jazdy (slosh effect) powoduje bardzo niebezpieczne przesunięcia środka ciężkości — dlatego kierowca musi prowadzić płynnie i unikać gwałtownych skrętów."
+      "Woda przemieszczająca się w zbiorniku podczas jazdy (slosh effect) powoduje bardzo niebezpieczne przesunięcia środka ciężkości - dlatego kierowca musi prowadzić płynnie i unikać gwałtownych skrętów."
     ],
     purpose:
       "Zapewnienie niezawodnego, ciągłego źródła wody gaśniczej wszędzie tam, gdzie brakuje sprawnych hydrantów.",
@@ -1218,12 +1218,12 @@ export const CAT04_ARTICLES = [
     flowchart: {
       title: "Schemat wahadłowego dowozu wody (Water Shuttle)",
       nodes: [
-        { id: "wt1", label: "Pożar poza siecią hydrantów — dyspozycja Water Tender", type: "start" },
+        { id: "wt1", label: "Pożar poza siecią hydrantów - dyspozycja Water Tender", type: "start" },
         { id: "wt2", label: "Wyznacz Fill Site (hydrant/rzeka) i Dump Site (przy pożarze)", type: "process" },
         { id: "wt3", label: "Czy można bezpiecznie rozłożyć basen (Porta-Tank) i zapewnić pętlę przejazdu?", type: "decision", yesTo: "wt4", noTo: "wt5" },
         { id: "wt4", label: "Zrzut wody do basenu + stałe ssanie przez wóz Engine", type: "process" },
         { id: "wt5", label: "Bezpośrednie przepompowanie (nurse tanking) z zachowaniem bezpiecznego postoju", type: "process" },
-        { id: "wt6", label: "Powrót do Fill Site — jazda płynna i bez gwałtownego hamowania!", type: "warning" },
+        { id: "wt6", label: "Powrót do Fill Site - jazda płynna i bez gwałtownego hamowania!", type: "warning" },
         { id: "wt7", label: "Powtarzaj cykl do zakończenia pożaru i odwołania przez IC", type: "end" }
       ]
     },
@@ -1257,14 +1257,14 @@ export const CAT04_ARTICLES = [
       level: "danger",
       title: "Zagrożenia przy obsłudze Water Tender",
       items: [
-        "Wypadki z udziałem Water Tender należą statystycznie (wg USFA/NIOSH) do najgroźniejszych wypadków drogowych w straży — głównie przez wywrócenie przy zjeździe na miękkie pobocze!",
+        "Wypadki z udziałem Water Tender należą statystycznie (wg USFA/NIOSH) do najgroźniejszych wypadków drogowych w straży - głównie przez wywrócenie przy zjeździe na miękkie pobocze!",
         "Cofanie ciężką cysterną bez obserwatora (spottera) stwarza śmiertelne ryzyko potrącenia strażaków pracujących przy wężach.",
         "Nie przekraczaj prędkości na zakrętach z częściowo napełnionym zbiornikiem (efekt fali wody)."
       ]
     },
     rpExample: {
       title: "Dowóz wody przy pożarze magazynu w Sandy Shores",
-      dispatch: "Dispatch: Engine 18, Wildland 18, Water Tender 18 — barn fire, no hydrants available.",
+      dispatch: "Dispatch: Engine 18, Wildland 18, Water Tender 18 - barn fire, no hydrants available.",
       radio: [
         "Water Tender 18: On scene at dump site, offloading into portable tank. Will cycle back to Grapeseed hydrant fill site."
       ],
@@ -1302,9 +1302,9 @@ export const CAT04_ARTICLES = [
       crew: "Zazwyczaj 2 osoby (np. 2× EMT w BLS lub EMT + Paramedic / 2× Paramedic w ALS)",
       primaryRole: "Ocena pacjenta, zaopatrzenie stanu nagłego w przedziale medycznym oraz bezpieczny transport do odpowiedniego szpitala.",
       differences: [
-        "W przeciwieństwie do Fire Engine i Rescue Truck głównym celem jest opieka nad chorym i jego przewóz — pojazd nie ma sprzętu gaśniczego ani ciężkiej hydrauliki.",
+        "W przeciwieństwie do Fire Engine i Rescue Truck głównym celem jest opieka nad chorym i jego przewóz - pojazd nie ma sprzętu gaśniczego ani ciężkiej hydrauliki.",
         "Od jednostki Paramedic Unit (np. nie-transportowego SUV-a 'Fly Car' / Sprint Unit) różni się posiadaniem przedziału z noszami do transportu pacjenta.",
-        "W systemach jak LAFD karetka strażacka nosi tradycyjną nazwę 'Rescue Ambulance (RA)' — nie należy mylić jej z wozem technicznym Rescue Truck."
+        "W systemach jak LAFD karetka strażacka nosi tradycyjną nazwę 'Rescue Ambulance (RA)' - nie należy mylić jej z wozem technicznym Rescue Truck."
       ],
       limitations: [
         "Brak ochrony przeciwpożarowej, aparatów SCBA do wchodzenia w ogień i sprzętu do wyważania.",
@@ -1344,7 +1344,7 @@ export const CAT04_ARTICLES = [
     flowchart: {
       title: "Standardowa praca Ambulance na miejscu zdarzenia",
       nodes: [
-        { id: "am1", label: "Dyspozycja medyczna — dojazd Ambulance", type: "start" },
+        { id: "am1", label: "Dyspozycja medyczna - dojazd Ambulance", type: "start" },
         { id: "am2", label: "Czy scena jest bezpieczna (ruch / zagrożenia / zgoda policji)?", type: "decision", yesTo: "am3", noTo: "am4" },
         { id: "am3", label: "Zaparkuj przodem do wyjazdu i wejdź ze sprzętem i rękawicami BSI", type: "process" },
         { id: "am4", label: "Czekaj w bezpiecznym miejscu (Stage) do sygnału 'Scene Secure'!", type: "warning" },
@@ -1384,14 +1384,14 @@ export const CAT04_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo załogi medycznej",
       items: [
-        "W przypadku zgłoszeń przemocy, broni lub agresji NIGDY nie wjeżdżaj przed policję — czekaj na hasło 'Scene Secure'.",
+        "W przypadku zgłoszeń przemocy, broni lub agresji NIGDY nie wjeżdżaj przed policję - czekaj na hasło 'Scene Secure'.",
         "Niezapięte pasy w przedziale medycznym i gwałtowna jazda na sygnale są jedną z głównych przyczyn ciężkich urazów ratowników medycznych.",
-        "Nie wchodź do zadymionego budynku po pacjenta — strażacy w SCBA muszą najpierw ewakuować go do strefy bezpiecznej."
+        "Nie wchodź do zadymionego budynku po pacjenta - strażacy w SCBA muszą najpierw ewakuować go do strefy bezpiecznej."
       ]
     },
     rpExample: {
       title: "Przejęcie pacjenta od Engine 18",
-      dispatch: "Dispatch: Ambulance 18, upgrade to priority response — cardiac arrest in progress.",
+      dispatch: "Dispatch: Ambulance 18, upgrade to priority response - cardiac arrest in progress.",
       radio: [
         "Ambulance 18: Ambulance 18 on scene, staging behind Engine 18. Ready to accept patient handoff."
       ],
@@ -1426,7 +1426,7 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Medyczny (ALS)",
       callsignExample: "Medic 18 / Paramedic Squad 18",
-      crew: "Zazwyczaj 1–2 certyfikowanych Paramedików (ALS)",
+      crew: "Zazwyczaj 1-2 certyfikowanych Paramedików (ALS)",
       primaryRole: "Najszybsze dotarcie z kompetencjami Advanced Life Support (ALS) w stanach krytycznego zagrożenia życia.",
       differences: [
         "W przeciwieństwie do zwykłej karetki (Ambulance) jednostka typu Fly Car nie posiada noszy i NIE transportuje samodzielnie pacjentów (Paramedic jedzie z pacjentem w karetce BLS, podnosząc ją do poziomu ALS).",
@@ -1512,13 +1512,13 @@ export const CAT04_ARTICLES = [
       title: "Zasady bezpieczeństwa i ograniczeń prawnych ALS",
       items: [
         "Wykonywanie procedur ALS (leki, defibrylacja manualna, intubacja) przez osobę bez uprawnień Paramedic jest poważnym naruszeniem standardów i prawa (NHTSA).",
-        "Paramedic Unit nie jest pojazdem transportowym — nie przewoź w nim pacjenta na siedzeniu pasażera!",
+        "Paramedic Unit nie jest pojazdem transportowym - nie przewoź w nim pacjenta na siedzeniu pasażera!",
         "Obowiązuje ta sama zasada bezpieczeństwa sceny co przy ambulansach: brak wjazdu na aktywną strzelaninę czy do płonącego budynku."
       ]
     },
     rpExample: {
       title: "Wsparcie ALS przy zatrzymaniu krążenia",
-      dispatch: "Dispatch: Engine 18, Medic 18, Ambulance 18 — CPR in progress at Mirror Park.",
+      dispatch: "Dispatch: Engine 18, Medic 18, Ambulance 18 - CPR in progress at Mirror Park.",
       radio: [
         "Medic 18: Medic 18 on scene, assuming patient care from Engine 18. Placing patient on cardiac monitor, upgrading Ambulance 18 to ALS transport."
       ],
@@ -1562,7 +1562,7 @@ export const CAT04_ARTICLES = [
       ],
       limitations: [
         "Bardzo długi czas przygotowania wejścia (ubieranie kombinezonów, badanie ciśnienia, budowa Decon).",
-        "Zasób rzadki na skalę miasta/hrabstwa — nie wysyła się go do zwykłych małych wycieków oleju silnikowego z auta.",
+        "Zasób rzadki na skalę miasta/hrabstwa - nie wysyła się go do zwykłych małych wycieków oleju silnikowego z auta.",
         "Żaden zwykły strażak bez kwalifikacji HazMat Technician nie ma prawa wchodzić w głąb strefy gorącej!"
       ],
       typicalTasks: [
@@ -1579,8 +1579,8 @@ export const CAT04_ARTICLES = [
     },
     basicInfo: [
       "HazMat Unit jest 'laboratorium i warsztatem naprawczym' dla zdarzeń chemicznych, biologicznych i radiologicznych. Obsługiwany jest zgodnie z federalnymi wymogami OSHA 29 CFR 1910.120 (HAZWOPER), które ściśle oddzielają zadania pierwszych przybyłych strażaków (First Responder Operations) od zadań techników HazMat (Technician).",
-      "Pierwszy na miejscu Engine 18 NIE podchodzi do nieznanego obłoku ani kałuży — stosuje zasadę izolacji, oceny z daleka (lornetka + przewodnik DOT ERG), ustawienia pod wiatr i pod górę (uphill & upwind) oraz wezwania HazMat Unit.",
-      "Na wyposażeniu wozu znajdują się między innymi kombinezony hermetyczne (Level A — z SCBA wewnątrz), zestawy neutralizujące i uszczelniające (korki, obejmy, zestawy Chlorine Kit), spektrometry, mierniki wielogazowe i radiometry."
+      "Pierwszy na miejscu Engine 18 NIE podchodzi do nieznanego obłoku ani kałuży - stosuje zasadę izolacji, oceny z daleka (lornetka + przewodnik DOT ERG), ustawienia pod wiatr i pod górę (uphill & upwind) oraz wezwania HazMat Unit.",
+      "Na wyposażeniu wozu znajdują się między innymi kombinezony hermetyczne (Level A - z SCBA wewnątrz), zestawy neutralizujące i uszczelniające (korki, obejmy, zestawy Chlorine Kit), spektrometry, mierniki wielogazowe i radiometry."
     ],
     purpose:
       "Bezpieczna identyfikacja, kontrola, ograniczanie wycieków oraz neutralizacja zagrożeń chemicznych i dekontaminacja poszkodowanych oraz ratowników.",
@@ -1605,7 +1605,7 @@ export const CAT04_ARTICLES = [
         { id: "hm3", label: "Wyznacz strefy: Hot Zone / Warm Zone (Decon) / Cold Zone", type: "process" },
         { id: "hm4", label: "Czy gotowy jest korytarz Decon oraz zespół wsparcia (backup)?", type: "decision", yesTo: "hm5", noTo: "hm4b" },
         { id: "hm4b", label: "Wstrzymaj wejście! Najpierw rozstaw Decon i backup", type: "warning" },
-        { id: "hm5", label: "Wejście techników HazMat w dobranym stroju (Level A/B/C) — identyfikacja i tamowanie", type: "process" },
+        { id: "hm5", label: "Wejście techników HazMat w dobranym stroju (Level A/B/C) - identyfikacja i tamowanie", type: "process" },
         { id: "hm6", label: "Pełna dekontaminacja po wyjściu i przekazanie terenu firmie specjalistycznej", type: "end" }
       ]
     },
@@ -1640,13 +1640,13 @@ export const CAT04_ARTICLES = [
       title: "Bezwzględne zakazy w działaniach HazMat",
       items: [
         "Zwykłe ubranie bojowe (Turnout Gear) NIE jest strojem chemicznym i nie chroni przed przenikaniem toksycznych par i kwasów!",
-        "Nigdy nie podchodź z 'nosem' do kałuży, by 'powąchać co to jest' — zasada kciuka (Rule of Thumb).",
+        "Nigdy nie podchodź z 'nosem' do kałuży, by 'powąchać co to jest' - zasada kciuka (Rule of Thumb).",
         "W atmosferze potencjalnie wybuchowej zakaz używania zwykłych silników, iskrzących narzędzi i telefonów bez certyfikatu."
       ]
     },
     rpExample: {
       title: "Rozbicie ciężarówki z beczkami na autostradzie",
-      dispatch: "Dispatch: Engine 18, Battalion 1, HazMat 18 — overturned cargo truck leaking yellow vapor.",
+      dispatch: "Dispatch: Engine 18, Battalion 1, HazMat 18 - overturned cargo truck leaking yellow vapor.",
       radio: [
         "Engine 18: Stopping uphill and upwind, approx 300 feet out. Reading placard via binoculars, referencing ERG. Holding back traffic, waiting for HazMat 18."
       ],
@@ -1680,19 +1680,19 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Wsparcia / Logistyczny",
       callsignExample: "Utility 18",
-      crew: "Zazwyczaj 1–2 osoby",
+      crew: "Zazwyczaj 1-2 osoby",
       primaryRole: "Transport sprzętu zapasowego, logistyka stacyjna, wsparcie blokady ruchu i zaopatrzenie na miejscu długotrwałych interwencji.",
       differences: [
         "W przeciwieństwie do Brush Truck nie posiada modułu gaśniczego z pompą ani zbiornika wody.",
         "Od pojazdu Battalion Chief różni się brakiem funkcji sztabowego dowodzenia i tablic ICS.",
-        "Od Support Vehicle bywa mniejszy i prostszy — przeznaczony głównie do szybkich zadań ładunkowych i gospodarczych."
+        "Od Support Vehicle bywa mniejszy i prostszy - przeznaczony głównie do szybkich zadań ładunkowych i gospodarczych."
       ],
       limitations: [
         "Brak zdolności gaśniczych, ratownictwa technicznego i transportu chorych.",
         "Nie jest głównym pojazdem pierwszej linii w pożarach budynków ani w działaniach ratowniczych."
       ],
       typicalTasks: [
-        "Dowożenie brudnego lub mokrego sprzętu po pożarze (koncepcja Clean Cab — by nie wozić sadzy w kabinie Engine!).",
+        "Dowożenie brudnego lub mokrego sprzętu po pożarze (koncepcja Clean Cab - by nie wozić sadzy w kabinie Engine!).",
         "Transport pachołków, znaków drogowych, sorbentu i zapasowych węży.",
         "Ciągnięcie lekkich przyczep (łódź ratownicza, przyczepa z pianą, UTV/ATV).",
         "Codzienne sprawy techniczne, transport zaopatrzenia i szkolenia poligonowe."
@@ -1744,7 +1744,7 @@ export const CAT04_ARTICLES = [
       },
       {
         title: "Ustawienie w strefie wsparcia (Staging)",
-        desc: "Na miejscu aktywnego zdarzenia nie pchaj się pod sam front pożaru — zaparkuj w miejscu wskazanym przez IC/Logistics, zostawiając przestrzeń wozom bojowym.",
+        desc: "Na miejscu aktywnego zdarzenia nie pchaj się pod sam front pożaru - zaparkuj w miejscu wskazanym przez IC/Logistics, zostawiając przestrzeń wozom bojowym.",
         checklist: [
           "Światła ostrzegawcze używane adekwatnie do sytuacji.",
           "Melduj przybycie do IC lub Logistics."
@@ -1764,7 +1764,7 @@ export const CAT04_ARTICLES = [
       title: "Bezpieczeństwo jazdy i transportu",
       items: [
         "Przewożenie strażaków na otwartej skrzyni ładunkowej (pace) jest niedopuszczalne i śmiertelnie niebezpieczne!",
-        "Utility Vehicle nie zastępuje wozu bojowego — nie wysyłaj go w bezpośredni środek pożaru budynku.",
+        "Utility Vehicle nie zastępuje wozu bojowego - nie wysyłaj go w bezpośredni środek pożaru budynku.",
         "Zawsze sprawdzaj zabezpieczenie zaczepu, łańcuchów bezpieczeństwa i świateł podczas holowania przyczepy."
       ]
     },
@@ -1804,12 +1804,12 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Wsparcia / Logistyczny",
       callsignExample: "Support 18 / Rehab 18",
-      crew: "Zazwyczaj 1–2 osoby wsparcia logistycznego (często z podstawowym przeszkoleniem EMS do kontroli Rehab)",
+      crew: "Zazwyczaj 1-2 osoby wsparcia logistycznego (często z podstawowym przeszkoleniem EMS do kontroli Rehab)",
       primaryRole: "Utrzymanie sprawności fizycznej i moralnej ratowników (Rehab: woda, cień, odpoczynek, monitoring) oraz logistyka dużych zdarzeń.",
       differences: [
         "W przeciwieństwie do małego Utility Vehicle ma zamkniętą, pojemną zabudowę pozwalającą przewozić namioty, ławki, chłodnice, zapasy piany, sorbentu i suche ubrania.",
         "Od Air and Light Unit różni się brakiem głównej sprężarki do napełniania butli SCBA i masztów oświetleniowych (choć często współpracują obok siebie!).",
-        "Od Ambulance różni się funkcją — zapewnia odpoczynek i regenerację strażakom, nie transportuje krytycznych pacjentów do szpitala."
+        "Od Ambulance różni się funkcją - zapewnia odpoczynek i regenerację strażakom, nie transportuje krytycznych pacjentów do szpitala."
       ],
       limitations: [
         "Nie bierze udziału w bezpośredniej walce z ogniem ani w ratownictwie technicznym.",
@@ -1824,18 +1824,18 @@ export const CAT04_ARTICLES = [
       useExamples: [
         "Długotrwały pożar magazynu trwający ponad 2 godziny w upalnym słońcu.",
         "Wielodniowa akcja leśna w okolicach Mount Chiliad.",
-        "Zimne noce podczas powodzi lub poszukiwań w górach — zapewnienie ogrzewania i ciepłych napojów."
+        "Zimne noce podczas powodzi lub poszukiwań w górach - zapewnienie ogrzewania i ciepłych napojów."
       ]
     },
     basicInfo: [
-      "Strażak wyczerpany cieplnie i odwodniony popełnia błędy, traci koncentrację i jest podatny na zawał serca — statystycznie najczęstszą przyczynę zgonów strażaków w USA (USFA/NIOSH). Z tego powodu nowoczesne standardy NFPA 1500/1584 kładą ogromny nacisk na organizację punktu Rehab (Rehabilitation).",
+      "Strażak wyczerpany cieplnie i odwodniony popełnia błędy, traci koncentrację i jest podatny na zawał serca - statystycznie najczęstszą przyczynę zgonów strażaków w USA (USFA/NIOSH). Z tego powodu nowoczesne standardy NFPA 1500/1584 kładą ogromny nacisk na organizację punktu Rehab (Rehabilitation).",
       "Support Vehicle dowozi na miejsce zdarzenia wszystko, czego nie ma w pierwszych wozach: składane namioty dające cień, krzesła, ogromne termosy z wodą i elektrolitami, wentylatory chłodzące lub nagrzewnice, chusteczki dekontaminacyjne, czyste ręczniki, a także zapasowe ubrania na zmianę.",
       "W dużych akcjach Support Vehicle działa w strefie zimnej (Cold Zone), zawsze blisko Air and Light Unit, tworząc sprawny hub logistyczny do rotacji rot."
     ],
     purpose:
       "Ochrona zdrowia i wydolności ratowników podczas wymagających i długotrwałych interwencji oraz zapewnienie ciągłości dostaw materiałów wspierających.",
     whenToUse: [
-      "Każdy pożar trwający dłużej niż zużycie 1–2 butli SCBA przez załogi lub w ekstremalnych temperaturach.",
+      "Każdy pożar trwający dłużej niż zużycie 1-2 butli SCBA przez załogi lub w ekstremalnych temperaturach.",
       "Pożary wieloalarmowe, akcje Wildland, poszukiwania w terenie i katastrofy budowlane.",
       "Zdarzenia wymagające dużych ilości sorbentu, wody pitnej, paliwa lub namiotów."
     ],
@@ -1849,10 +1849,10 @@ export const CAT04_ARTICLES = [
     flowchart: {
       title: "Funkcjonowanie stanowiska Rehab (Support Vehicle)",
       nodes: [
-        { id: "sv1", label: "Długotrwała akcja — IC aktywuje Support Vehicle / Rehab", type: "start" },
+        { id: "sv1", label: "Długotrwała akcja - IC aktywuje Support Vehicle / Rehab", type: "start" },
         { id: "sv2", label: "Ustaw pojazd w strefie zimnej (pod wiatr, z dala od spalin!)", type: "process" },
         { id: "sv3", label: "Rozstaw namiot, wodę, chusteczki Decon i siedzenia", type: "process" },
-        { id: "sv4", label: "Rota wychodzi po 2 butlach lub ciężkiej pracy — przechodzi do Rehab", type: "process" },
+        { id: "sv4", label: "Rota wychodzi po 2 butlach lub ciężkiej pracy - przechodzi do Rehab", type: "process" },
         { id: "sv5", label: "Czy ratownik ma objawy wyczerpania cieplnego / złe parametry?", type: "decision", yesTo: "sv6", noTo: "sv7" },
         { id: "sv6", label: "Natychmiastowe przekazanie pod opiekę EMS i wyłączenie z akcji!", type: "warning" },
         { id: "sv7", label: "Nawodnienie, odpoczynek i zgoda na powrót do Staging / rotacji", type: "end" }
@@ -1869,10 +1869,10 @@ export const CAT04_ARTICLES = [
       },
       {
         title: "Obowiązkowy cykl w Rehab (Clean Hands Before Drinking)",
-        desc: "Zanim ratownik sięgnie po wodę lub przekąskę, musi umyć lub dokładnie wytrzeć ręce i twarz chusteczkami — nigdy nie jedz i nie pij bezpośrednio z sadzą na dłoniach!",
+        desc: "Zanim ratownik sięgnie po wodę lub przekąskę, musi umyć lub dokładnie wytrzeć ręce i twarz chusteczkami - nigdy nie jedz i nie pij bezpośrednio z sadzą na dłoniach!",
         checklist: [
           "Dostępne chusteczki dekontaminacyjne przy wejściu.",
-          "Co najmniej 15–20 minut realnego odpoczynku i zdjęcia kurtki (wg potrzeb)."
+          "Co najmniej 15-20 minut realnego odpoczynku i zdjęcia kurtki (wg potrzeb)."
         ]
       },
       {
@@ -1889,7 +1889,7 @@ export const CAT04_ARTICLES = [
       title: "Profilaktyka zawałów i udaru cieplnego",
       items: [
         "Zignorowanie odpoczynku i odwodnienia to jedna z głównych przyczyn nagłych zgonów strażaków w trakcie akcji w USA.",
-        "Nie jedz ani nie pij w brudnym sprzęcie i bez umycia rąk — wchłanianie toksyn przez usta gwałtownie zwiększa ryzyko chorób.",
+        "Nie jedz ani nie pij w brudnym sprzęcie i bez umycia rąk - wchłanianie toksyn przez usta gwałtownie zwiększa ryzyko chorób.",
         "Umieszczanie punktu Rehab w pobliżu spalin generatorów lub wozów niweczy cały sens odpoczynku."
       ]
     },
@@ -1903,7 +1903,7 @@ export const CAT04_ARTICLES = [
         "Zmęczona załoga Engine 18 po dwóch butlach schodzi z linii, zdejmuje kurtki, dokładnie wyciera ręce i karki chusteczkami.",
         "Przez kilkanaście minut siedzą w cieniu z wodą elektrolitową i rozmawiają spokojnie z ratownikiem medycznym, po czym odzyskują pełną gotowość do powrotu."
       ],
-      rpNote: "Nawet krótka scena 'przerwy na wodę i Rehab' pokazuje świetne zrozumienie ludzkiej wytrzymałości — w dobrym RP strażacy nie są robotami!"
+      rpNote: "Nawet krótka scena 'przerwy na wodę i Rehab' pokazuje świetne zrozumienie ludzkiej wytrzymałości - w dobrym RP strażacy nie są robotami!"
     },
     commonMistakes: [
       "Odgrywanie wielogodzinnej akcji w upale bez żadnej rotacji ani wody.",
@@ -1929,16 +1929,16 @@ export const CAT04_ARTICLES = [
     vehicleMeta: {
       category: "Wsparcia / Techniczny",
       callsignExample: "Air & Light 18 / Air Utility 18",
-      crew: "Zazwyczaj 1–2 osoby (przeszkolony operator systemu napełniania i generatora)",
+      crew: "Zazwyczaj 1-2 osoby (przeszkolony operator systemu napełniania i generatora)",
       primaryRole: "Uzupełnianie powietrza w butlach SCBA na miejscu zdarzenia, dostarczanie zapasowych butli oraz oświetlanie dużych scen w nocy.",
       differences: [
         "W przeciwieństwie do zwykłego Support Vehicle (który dba o wodę pitną i namiot Rehab) Air & Light skupia się na technicznym zapleczu powietrznym (SCBA) i energetyczno-oświetleniowym.",
-        "Nie ma pompy wodnej ani drabin — jego miejsce jest zawsze w bezpiecznej strefie zimnej (Cold Zone).",
+        "Nie ma pompy wodnej ani drabin - jego miejsce jest zawsze w bezpiecznej strefie zimnej (Cold Zone).",
         "Dzięki stacji napełniania (Containment Fill Station) umożliwia bezpieczne ładowanie pustych butli kompozytowych bez powrotu do remizy."
       ],
       limitations: [
-        "Zasób rzadki — wzywa się go na większe pożary, zdarzenia HazMat i akcje nocne.",
-        "Musi pracować wyłącznie w CZYSTYM powietrzu — wlot sprężarki w dymie lub spalinach może zatruć wszystkie napełniane butle!"
+        "Zasób rzadki - wzywa się go na większe pożary, zdarzenia HazMat i akcje nocne.",
+        "Musi pracować wyłącznie w CZYSTYM powietrzu - wlot sprężarki w dymie lub spalinach może zatruć wszystkie napełniane butle!"
       ],
       typicalTasks: [
         "Wymiana pustych butli SCBA na pełne i ładowanie ich w osłoniętej komorze (Containment Fill Station).",
@@ -1953,7 +1953,7 @@ export const CAT04_ARTICLES = [
       ]
     },
     basicInfo: [
-      "W dużych pożarach budynków powietrze w butlach SCBA kończy się znacznie szybciej, niż się wydaje — każda pracująca rota zużywa po jednej lub dwie butle w kilkadziesiąt minut. Bez pojazdu Air and Light Unit wozy bardzo szybko zostałyby bez pełnych aparatów oddechowych.",
+      "W dużych pożarach budynków powietrze w butlach SCBA kończy się znacznie szybciej, niż się wydaje - każda pracująca rota zużywa po jednej lub dwie butle w kilkadziesiąt minut. Bez pojazdu Air and Light Unit wozy bardzo szybko zostałyby bez pełnych aparatów oddechowych.",
       "System kaskadowy i sprężarka wysokociśnieniowa umożliwiają uzupełnianie butli bezpośrednio w zamkniętej, pancernej szafie ładującej (Containment Fill Station) chroniącej operatora w razie ewentualnego rozerwania uszkodzonej butli. Powietrze musi być filtrowane i regularnie badane laboratoryjnie!",
       "Drugim filarem wozu jest duży generator i rozsuwany maszt oświetleniowy (Light Tower) rozjaśniający całą strefę pracy, bezpieczne przejścia, drabiny i strefę wypadkową w całkowitych ciemnościach."
     ],
@@ -1975,9 +1975,9 @@ export const CAT04_ARTICLES = [
       nodes: [
         { id: "al1", label: "Wezwanie Air and Light Unit na miejsce pożaru", type: "start" },
         { id: "al2", label: "Ustaw wóz pod wiatr (upwind), daleko od dymu i spalin diesla!", type: "warning", detail: "Wlot sprężarki musi zasysać WYŁĄCZNIE czyste powietrze!" },
-        { id: "al3", label: "Odbierz puste butle od rot — wykonaj oględziny wzrokowe", type: "process" },
+        { id: "al3", label: "Odbierz puste butle od rot - wykonaj oględziny wzrokowe", type: "process" },
         { id: "al4", label: "Czy butla ma widoczne uszkodzenia, przypalenie lub nieważną próbę?", type: "decision", yesTo: "al5", noTo: "al6" },
-        { id: "al5", label: "Odrzuć butlę i oznacz 'OUT OF SERVICE' — ZAKAZ ładowania!", type: "warning" },
+        { id: "al5", label: "Odrzuć butlę i oznacz 'OUT OF SERVICE' - ZAKAZ ładowania!", type: "warning" },
         { id: "al6", label: "Ładuj powoli w zamkniętej komorze (Containment Fill Station)", type: "process" },
         { id: "al7", label: "Wydaj pełne butle + monitoruj oświetlenie sceny", type: "end" }
       ]
@@ -2013,13 +2013,13 @@ export const CAT04_ARTICLES = [
       title: "Krytyczne zasady bezpieczeństwa dla powietrza i prądu",
       items: [
         "Praca sprężarki w dymie lub spalinach może wprowadzić śmiertelny tlenek węgla (CO) do butli oddechowych wszystkich strażaków!",
-        "Nigdy nie ładuj butli uszkodzonej, nadpalonej lub bez ważnej próby ciśnieniowej — grozi rozerwaniem pod ogromnym ciśnieniem.",
+        "Nigdy nie ładuj butli uszkodzonej, nadpalonej lub bez ważnej próby ciśnieniowej - grozi rozerwaniem pod ogromnym ciśnieniem.",
         "Przed podniesieniem masztu oświetleniowego zawsze sprawdź, czy nad wozem nie biegną linie energetyczne."
       ]
     },
     rpExample: {
       title: "Nocny pożar magazynu i masowa wymiana butli",
-      dispatch: "Dispatch: Air & Light 18 requested for 2nd Alarm night fire — staging upwind.",
+      dispatch: "Dispatch: Air & Light 18 requested for 2nd Alarm night fire - staging upwind.",
       radio: [
         "Air & Light 18: Set up in cold zone upwind of smoke, light tower raised on side Bravo, air fill station active."
       ],
@@ -2027,7 +2027,7 @@ export const CAT04_ARTICLES = [
         "Ciemny plac przed płonącym magazynem szybko rozjaśnia światło masztu, ułatwiając ratownikom bezpieczną pracę.",
         "Operator oddziela puste butle od pełnych na dwóch matach i sprawdza każdą z nich wzrokowo, zanim włoży do komory ładującej."
       ],
-      rpNote: "Nawet drobny detal — rozdzielenie butli 'Full / Empty' oraz ustawienie wlotu sprężarki pod wiatr — buduje ogromny autentyzm w dużych akcjach RP."
+      rpNote: "Nawet drobny detal - rozdzielenie butli 'Full / Empty' oraz ustawienie wlotu sprężarki pod wiatr - buduje ogromny autentyzm w dużych akcjach RP."
     },
     commonMistakes: [
       "Ustawianie pojazdu Air & Light w chmurze dymu lub przy wydechach ciężkich silników.",

@@ -41,7 +41,7 @@ export default function ArticleView({
   const handleCopyLink = () => {
     const url = `${window.location.origin}${window.location.pathname}#${article.id}`;
     navigator.clipboard?.writeText(url).catch(() => {});
-    onShowToast?.(`Skopiowano link: ${article.code} — ${article.shortTitle || article.title}`);
+    onShowToast?.(`Skopiowano link: ${article.code} - ${article.shortTitle || article.title}`);
   };
 
   const secId = (num) => `${article.id}-sec-${num}`;
@@ -172,7 +172,7 @@ export default function ArticleView({
           <div className={`rounded-2xl border p-4 sm:p-5 space-y-4 ${isDark ? "bg-red-950/20 border-red-500/25" : "bg-red-50/70 border-red-200"}`}>
             <div className="flex items-center gap-2 text-xs font-mono font-black uppercase tracking-wider text-[#e5c158]">
               <Truck className="w-4 h-4" />
-              <span>Karta Pojazdu — {article.vehicleMeta.category}</span>
+              <span>Karta Pojazdu - {article.vehicleMeta.category}</span>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
               <div className="safd-glass-callout p-3 rounded-xl">
@@ -215,7 +215,7 @@ export default function ArticleView({
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="flex items-center gap-2 text-xs font-mono font-black uppercase tracking-wider text-[#e5c158]">
                 <Users className="w-4 h-4" />
-                Karta Scenariusza RP — {article.scenarioMeta.incidentType}
+                Karta Scenariusza RP - {article.scenarioMeta.incidentType}
               </span>
               <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-mono font-bold ${
                 article.scenarioMeta.priority === "Krytyczny"
@@ -281,7 +281,7 @@ export default function ArticleView({
 
         {/* SECTION 2: WHEN TO USE */}
         <section id={secId(2)} className={`pt-6 border-t scroll-mt-28 space-y-3 ${isDark ? "border-white/10" : "border-slate-200"}`}>
-          <SectionHeader num="2" title="Zastosowanie — kiedy stosujemy" isDark={isDark} />
+          <SectionHeader num="2" title="Zastosowanie - kiedy stosujemy" isDark={isDark} />
           <ul className="space-y-2">
             {(article.whenToUse || []).map((item, i) => (
               <li key={i} className="flex items-start gap-2.5">

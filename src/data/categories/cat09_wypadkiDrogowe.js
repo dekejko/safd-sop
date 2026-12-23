@@ -1,7 +1,7 @@
 /**
  * Kategoria 09: Wypadki drogowe (Motor Vehicle Collisions / MVC)
  * Standard: NFPA 1500, NFPA 1670/2500, NFPA 1001, FEMA NIMS/ICS, USFA
- * SAFD Station 18 — Dokumentacja SOP (FiveM RP / realia USA)
+ * SAFD Station 18 - Dokumentacja SOP (FiveM RP / realia USA)
  */
 
 export const CAT09_ARTICLES = [
@@ -18,7 +18,7 @@ export const CAT09_ARTICLES = [
       "Procedura przyjęcia alarmu o wypadku drogowym (Motor Vehicle Collision, MVC), wstępnej analizy informacji z Dispatch i doboru sił oraz środków przed wyjazdem ze Station 18. Rzetelna ocena zgłoszenia skraca czas dotarcia do poszkodowanych i eliminuje niedobór sprzętu ratownictwa technicznego.",
     photoId: "highway_crash_blocking",
     basicInfo: [
-      "W amerykańskiej straży pożarnej kolizje i wypadki drogowe określa się skrótem MVC (Motor Vehicle Collision) lub TC (Traffic Collision — termin powszechny m.in. w Kalifornii i w realiach San Andreas). Zgłoszenie z centrum alarmowego (911 Dispatch / PSAP) często zawiera niepełne lub sprzeczne informacje przekazywane przez zestresowanych świadków.",
+      "W amerykańskiej straży pożarnej kolizje i wypadki drogowe określa się skrótem MVC (Motor Vehicle Collision) lub TC (Traffic Collision - termin powszechny m.in. w Kalifornii i w realiach San Andreas). Zgłoszenie z centrum alarmowego (911 Dispatch / PSAP) często zawiera niepełne lub sprzeczne informacje przekazywane przez zestresowanych świadków.",
       "Kluczowym zadaniem dowódcy pierwszego wyjazdu (Company Officer / Captain lub Lieutenant) jeszcze przed opuszczeniem remizy jest rozróżnienie między drobną kolizją (Property Damage Only / Minor TC) a wypadkiem z osobami uwięzionymi (Extrication / Pin-In), pożarem pojazdu, wyciekiem paliwa lub udziałem pojazdu ciężkiego (Heavy Rescue, Semi-Truck, Bus, EV).",
       "Na terenie jurysdykcji SAFD Station 18 (autostrady międzystanowe, drogi górskie Blaine County oraz gęste skrzyżowania Los Santos) każdy wyjazd na MVC klasyfikowany jest jako zdarzenie podwyższonego ryzyka ze względu na wtórne potrącenia przez ruch uliczny.",
     ],
@@ -71,9 +71,9 @@ export const CAT09_ARTICLES = [
       caption: "Klasyfikacja zgłoszeń MVC i typowy dobór sił w SAFD Station 18",
       headers: ["Poziom zgłoszenia", "Przykładowe informacje z 911", "Typowe siły SAFD (USA / RP)", "Kluczowy priorytet"],
       rows: [
-        ["Minor TC / Kolizja", "Stłuczka, 1–2 auta, wszyscy wyszli, brak dymu", "1x Engine + 1x Rescue Ambulance (BLS)", "Zabezpieczenie pasa, ocena medyczna"],
+        ["Minor TC / Kolizja", "Stłuczka, 1-2 auta, wszyscy wyszli, brak dymu", "1x Engine + 1x Rescue Ambulance (BLS)", "Zabezpieczenie pasa, ocena medyczna"],
         ["TC z obrażeniami", "Uderzenie boczne, poduszki wystrzelone, ranni w autach", "1x Engine + 1x Medic (ALS) + LSPD/SAHP", "Blocking, szybki dostęp i EMS"],
-        ["TC Extrication / Pin-In", "Osoba zakleszczona, dachowanie, auto w rowie", "1x Engine + 1x Heavy Rescue/Truck + 1–2x Medic + BC", "Stabilizacja, cięcie, kontrola zagrożeń"],
+        ["TC Extrication / Pin-In", "Osoba zakleszczona, dachowanie, auto w rowie", "1x Engine + 1x Heavy Rescue/Truck + 1-2x Medic + BC", "Stabilizacja, cięcie, kontrola zagrożeń"],
         ["Major / MCI / Heavy", "Autobus, ciężarówka, karambol, pożar EV, HazMat", "2+ Engine, Heavy Rescue, Ladder, 3+ Medic, BC, HazMat", "ICS, segregacja START, Unified Command"],
       ],
     },
@@ -122,7 +122,7 @@ export const CAT09_ARTICLES = [
       "Zasady bezpiecznego dojazdu jednostek SAFD do miejsca wypadku drogowego, wyboru kierunku natarcia, unikania pułapek terenowych i ustawienia wozu w sposób chroniący ratowników oraz ułatwiający pracę kolejnych zastępów.",
     photoId: "highway_crash_blocking",
     basicInfo: [
-      "Statystyki U.S. Fire Administration oraz NIOSH wskazują, że dojazd na zdarzenie i potrącenia na drogach należą do najczęstszych przyczyn śmierci strażaków na służbie w USA. Sama jazda alarmowa (Lights & Sirens — Code 3) wymaga pełnego poszanowania zasady „Due Regard” — należy ustępować pierwszeństwa na skrzyżowaniach i upewniać się, że inni kierowcy nas widzą.",
+      "Statystyki U.S. Fire Administration oraz NIOSH wskazują, że dojazd na zdarzenie i potrącenia na drogach należą do najczęstszych przyczyn śmierci strażaków na służbie w USA. Sama jazda alarmowa (Lights & Sirens - Code 3) wymaga pełnego poszanowania zasady „Due Regard” - należy ustępować pierwszeństwa na skrzyżowaniach i upewniać się, że inni kierowcy nas widzą.",
       "Podczas zbliżania się do MVC zmniejsz prędkość wcześniej niż zwykle: na jezdni mogą znajdować się odłamki szkła, wycieki oleju, nieoświetleni świadkowie, osoby w szoku spacerujące po pasach ruchu lub poszkodowani wyrzuceni z kabiny.",
       "Pierwszy przybyły wóz (najczęściej Engine) powinien ustawić się pod kątem ochronnym przed miejscem wypadku (tzw. Fend-Off / Blocking Position), podczas gdy ambulans (Medic) parkuje za miejscem zdarzenia (downstream), aby mieć wolną drogę odjazdu do szpitala.",
     ],
@@ -144,7 +144,7 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "Zbliżanie się do strefy wypadku (ostatnie 500 m)", type: "start", detail: "Redukuj prędkość, obserwuj korek, odłamki i pieszych na jezdni" },
         { id: "n2", label: "Czy na miejscu jest już pierwszy wóz blokujący (Engine/Truck)?", type: "decision", yesTo: "n4", noTo: "n3" },
-        { id: "n3", label: "Zajmij pozycję Blocking (Fend-Off pod kątem 20°–30°)", type: "warning", detail: "Minimum 15–30 m przed wrakami (upstream); koła skręcone od strefy pracy" },
+        { id: "n3", label: "Zajmij pozycję Blocking (Fend-Off pod kątem 20°-30°)", type: "warning", detail: "Minimum 15-30 m przed wrakami (upstream); koła skręcone od strefy pracy" },
         { id: "n4", label: "Czy jesteś ambulansem (Medic/RA)?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n5", label: "Zaparkuj za zdarzeniem (Downstream) z wolną drogą wyjazdu", type: "process", detail: "Ułatwia załadunek noszy i szybki transport bez zawracania" },
         { id: "n6", label: "Zaparkuj poza pasem ewakuacji / strefa Staging", type: "process", detail: "Oczekuj na dyspozycję IC, zachowaj przejezdny pas ratunkowy" },
@@ -158,15 +158,15 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Skanowanie strefy dojazdu (Windshield Size-Up)",
-        desc: "Z odległości ok. 150–300 m obserwuj: gdzie dokładnie leżą pojazdy, czy nie ma słupów/przewodów na asfalcie, czy nie krążą piesi w szoku oraz jak kierowcy reagują na korek.",
+        desc: "Z odległości ok. 150-300 m obserwuj: gdzie dokładnie leżą pojazdy, czy nie ma słupów/przewodów na asfalcie, czy nie krążą piesi w szoku oraz jak kierowcy reagują na korek.",
       },
       {
         title: "Ustawienie wozu blokującego (First-Due Blocking)",
-        desc: "Ustaw ciężki pojazd gaśniczy (Engine/Truck) skośnie pod kątem 20–30° w stronę sąsiedniego pasa, w odległości ok. 15–30 m (50–100 stóp) przed wypadkiem (większy dystans na autostradzie). Przednie koła skręć W PRZECIWNYM kierunku niż strefa pracy ratowników.",
+        desc: "Ustaw ciężki pojazd gaśniczy (Engine/Truck) skośnie pod kątem 20-30° w stronę sąsiedniego pasa, w odległości ok. 15-30 m (50-100 stóp) przed wypadkiem (większy dystans na autostradzie). Przednie koła skręć W PRZECIWNYM kierunku niż strefa pracy ratowników.",
       },
       {
         title: "Oświetlenie i bezpieczne opuszczenie kabiny",
-        desc: "Włącz strzałkę kierunkową (Arrow Stick), ale w nocy wyłącz oślepiające przednie światła drogowe/stroboskopy skierowane w nadjeżdżające auta (tzw. Moth Effect — efekt ćmy przyciągający pijanych lub zmęczonych kierowców). W miarę możliwości wysiadaj drzwiami od strony pobocza (non-traffic side).",
+        desc: "Włącz strzałkę kierunkową (Arrow Stick), ale w nocy wyłącz oślepiające przednie światła drogowe/stroboskopy skierowane w nadjeżdżające auta (tzw. Moth Effect - efekt ćmy przyciągający pijanych lub zmęczonych kierowców). W miarę możliwości wysiadaj drzwiami od strony pobocza (non-traffic side).",
       },
     ],
     safety: {
@@ -175,7 +175,7 @@ export const CAT09_ARTICLES = [
       items: [
         "W przypadku uderzenia w stojący wóz od tyłu skręcone koła skierują go poza strefę pracy ratowników, a nie prosto na nich.",
         "Nadmierne białe światła robocze i nieprzyciemnione stroboskopy w nocy oślepiają nadjeżdżających kierowców i drastycznie zwiększają ryzyko wtórnej kolizji.",
-        "Nigdy nie parkuj karetki ani wozu dowódcy (BC) bezpośrednio przed wrakiem jako jedynej osłony — tę rolę pełni wyłącznie ciężki wóz gaśniczy lub ratowniczy.",
+        "Nigdy nie parkuj karetki ani wozu dowódcy (BC) bezpośrednio przed wrakiem jako jedynej osłony - tę rolę pełni wyłącznie ciężki wóz gaśniczy lub ratowniczy.",
       ],
     },
     rpExample: {
@@ -192,7 +192,7 @@ export const CAT09_ARTICLES = [
       rpNote: "W grze FiveM RP poprawne ustawienie wozu pod kątem (z włączonymi światłami awaryjnymi i bez blokowania wyjazdu dla EMS) od razu wyróżnia zorganizowany oddział SAFD.",
     },
     commonMistakes: [
-      "Parkowanie tuż za wrakiem (brak strefy buforowej — w razie uderzenia w wóz, ten wpada na ratowników).",
+      "Parkowanie tuż za wrakiem (brak strefy buforowej - w razie uderzenia w wóz, ten wpada na ratowników).",
       "Zablokowanie drogi ucieczki karetki (EMS nie może opuścić miejsca wypadku do szpitala).",
       "Wysiadanie z kabiny wprost na czynny pas ruchu bez spojrzenia w lusterko i bez kamizelki odblaskowej.",
       "Parkowanie wszystkich wozów w jednej linii na tym samym pasie co wypadek bez zabezpieczenia pasa sąsiedniego.",
@@ -215,19 +215,19 @@ export const CAT09_ARTICLES = [
     photoId: "multi_agency_scene",
     basicInfo: [
       "Każde miejsce wypadku drogowego jest środowiskiem dynamicznym i nieprzewidywalnym. Nawet jeśli na pierwszy rzut oka widać jedno uszkodzone auto, w trakcie obejścia 360° można wykryć przerwane linie wysokiego napięcia, wyciek benzyny pod sąsiednim pojazdem, drugą ofiarę w zaroślach lub niestabilny ładunek.",
-      "W standardzie amerykańskim pierwszy etap oceny nazywa się Scene Safety & Scene Size-Up. Żaden ratownik — ani strażak, ani EMT/Paramedic — nie podchodzi do poszkodowanego, dopóki miejsce zdarzenia nie zostanie uznane za bezpieczne do wejścia (Scene is Safe).",
-      "Ocena bezpieczeństwa nie jest jednorazowa — powtarza się ją przy każdej zmianie warunków (pogoda, zapadający zmrok, przyjazd nowych jednostek, wycięcie elementu konstrukcyjnego, nagły zapach gazu lub dymu).",
+      "W standardzie amerykańskim pierwszy etap oceny nazywa się Scene Safety & Scene Size-Up. Żaden ratownik - ani strażak, ani EMT/Paramedic - nie podchodzi do poszkodowanego, dopóki miejsce zdarzenia nie zostanie uznane za bezpieczne do wejścia (Scene is Safe).",
+      "Ocena bezpieczeństwa nie jest jednorazowa - powtarza się ją przy każdej zmianie warunków (pogoda, zapadający zmrok, przyjazd nowych jednostek, wycięcie elementu konstrukcyjnego, nagły zapach gazu lub dymu).",
     ],
     purpose:
       "Zidentyfikowanie wszystkich zagrożeń bezpośrednich i wtórnych (ruch, pożar, elektryczność, niestabilność, chemia, agresja/broń) przed rozpoczęciem kontaktu z poszkodowanymi i ratownictwa technicznego.",
     whenToUse: [
-      "Natychmiast po zatrzymaniu pierwszego zastępu na każdym MVC — bez wyjątku.",
+      "Natychmiast po zatrzymaniu pierwszego zastępu na każdym MVC - bez wyjątku.",
       "Po każdej nagłej zmianie sytuacji (np. nowy dym z maski, przemieszczenie pojazdu, deszcz zmywający paliwo).",
       "Po przejęciu dowodzenia przez wyższego rangą oficera (Battalion Chief Transfer of Command).",
     ],
     equipment: [
       { name: "Kompletne PPE (Turnout Gear / Rescue Gear) + rękawice i okulary ochronne", note: "Podstawa ochrony przed odłamkami szkła, ostrymi krawędziami i ogniem" },
-      { name: "Kamizelka odblaskowa ANSI/ISEA 107/207 (klasa II/III)", note: "Nie używaj przy bezpośrednim gaszeniu ognia — topnieje w wysokiej temperaturze" },
+      { name: "Kamizelka odblaskowa ANSI/ISEA 107/207 (klasa II/III)", note: "Nie używaj przy bezpośrednim gaszeniu ognia - topnieje w wysokiej temperaturze" },
       { name: "Kamera termowizyjna (TIC)", note: "Do szybkiego sprawdzenia przegrzewającej się baterii EV, silnika i poszukiwania wyrzuconych osób w nocy" },
       { name: "Detektor wielogazowy (4-gas monitor)", note: "W razie wycieku gazu LPG/CNG lub niezidentyfikowanych oparów" },
     ],
@@ -273,7 +273,7 @@ export const CAT09_ARTICLES = [
       title: "Obejście 360° po zderzeniu na skrzyżowaniu w Rockford Hills",
       dispatch: "Engine 18 na miejscu kolizji sedana z dostawczakiem. Wstępne zgłoszenie mówi o jednej osobie lekko rannej.",
       radio: [
-        "Engine 18 Captain: „Engine 18 completing 360. We have a two-vehicle T-bone, moderate intrusion on passenger side. Active radiator leak, no fire. Negative downed power lines. Second patient located on sidewalk near planter — requesting a second ambulance.”",
+        "Engine 18 Captain: „Engine 18 completing 360. We have a two-vehicle T-bone, moderate intrusion on passenger side. Active radiator leak, no fire. Negative downed power lines. Second patient located on sidewalk near planter - requesting a second ambulance.”",
       ],
       narrative: [
         "Dowódca Engine 18 nie pozwala ratownikom od razu podbiec do drzwi kierowcy, lecz w 30 sekund obchodzi oba pojazdy i sprawdza teren za żywopłotem.",
@@ -282,7 +282,7 @@ export const CAT09_ARTICLES = [
       rpNote: "Obejście 360° (użycie narracji `/me obchodzi oba pojazdy, sprawdza podwozie, słupy i pobocze`) to świetna praktyka w RP, która pokazuje profesjonalizm i pozwala Game Masterowi / graczom ujawnić ukryte zagrożenia.",
     },
     commonMistakes: [
-      "„Widzenie tunelowe” (Tunnel Vision) — rzucenie się do pierwszego widocznego pacjenta bez sprawdzenia prądu, wycieków czy ruchu.",
+      "„Widzenie tunelowe” (Tunnel Vision) - rzucenie się do pierwszego widocznego pacjenta bez sprawdzenia prądu, wycieków czy ruchu.",
       "Brak sprawdzenia fotelików dziecięcych i otoczenia w promieniu kilkunastu metrów od wraku.",
       "Stanie plecami do aktywnego ruchu drogowego podczas oceny szkód.",
       "Praca w niepełnym PPE (np. brak gogli ochronnych i rękawic ratowniczych przy odłamkach szkła).",
@@ -306,26 +306,26 @@ export const CAT09_ARTICLES = [
     photoId: "highway_crash_blocking",
     basicInfo: [
       "Zasady Traffic Incident Management (TIM) opracowane przez FHWA i przyjmowane przez departamenty straży pożarnej oraz policję w USA dzielą miejsce wypadku na cztery logiczne obszary: strefę ostrzegania (Advance Warning Area), strefę przejściową/skos (Transition Area / Taper), strefę buforową i roboczą (Buffer & Incident Space) oraz strefę wyjazdu/powrotu do ruchu (Termination Area).",
-      "Najważniejszą fizyczną barierą dla strażaków jest wóz blokujący (Blocking Apparatus — Engine lub Heavy Rescue), ustawiony przed strefą pracy (upstream) o jedną szerokość pasa więcej niż zajmują uszkodzone pojazdy (Lane+1), pod kątem 20–30° i z kołami skręconymi od strefy działań.",
-      "Na drogach szybkiego ruchu i autostradach San Andreas samo postawienie kilku pachołków 5 metrów przed wrakiem jest nieskuteczne — przy prędkości 65–70 mph (ok. 105–112 km/h) samochód pokonuje 30 metrów w jedną sekundę!",
+      "Najważniejszą fizyczną barierą dla strażaków jest wóz blokujący (Blocking Apparatus - Engine lub Heavy Rescue), ustawiony przed strefą pracy (upstream) o jedną szerokość pasa więcej niż zajmują uszkodzone pojazdy (Lane+1), pod kątem 20-30° i z kołami skręconymi od strefy działań.",
+      "Na drogach szybkiego ruchu i autostradach San Andreas samo postawienie kilku pachołków 5 metrów przed wrakiem jest nieskuteczne - przy prędkości 65-70 mph (ok. 105-112 km/h) samochód pokonuje 30 metrów w jedną sekundę!",
     ],
     purpose:
       "Odgrodzenie ratowników i poszkodowanych od czynnego ruchu drogowego, płynne skierowanie kierowców na otwarte pasy i zapobieganie wypadkom wtórnym (Secondary Crashes).",
     whenToUse: [
-      "Każdy wypadek na drodze publicznej — niezależnie od pory dnia i natężenia ruchu.",
+      "Każdy wypadek na drodze publicznej - niezależnie od pory dnia i natężenia ruchu.",
       "Zdarzenia na autostradach, mostach, w tunelach oraz za zakrętami (wymagane wydłużone ostrzeganie przed łukiem).",
       "Wspólne operacje SAFD z SAHP / LSSD / LSPD oraz służbą drogową (DOT / Caltrans).",
     ],
     equipment: [
       { name: "Ciężki wóz blokujący (Engine / Rescue) z tablicą Arrow Stick", note: "Podstawowa tarcza fizyczna w strefie buforowej" },
-      { name: "Pachołki odblaskowe min. 28–36 cali (Traffic Cones)", note: "Standard MUTCD dla autostrad wymaga wysokich pachołków z podwójnym paskiem" },
+      { name: "Pachołki odblaskowe min. 28-36 cali (Traffic Cones)", note: "Standard MUTCD dla autostrad wymaga wysokich pachołków z podwójnym paskiem" },
       { name: "Dyski LED (Sequential LED Flares) / znaki ostrzegawcze", note: "Bezpieczna alternatywa dla flar pirotechnicznych przy wyciekach paliwa" },
       { name: "Kamizelki odblaskowe ANSI/ISEA 107/207 + latarki z nakładką", note: "Obowiązkowe dla każdego strażaka wystawiającego pachołki" },
     ],
     flowchart: {
       title: "Schemat 9.4: Budowa strefy zabezpieczenia drogi (TIM / MUTCD)",
       nodes: [
-        { id: "n1", label: "Zajmij Blocking Position (Lane + 1, kąt 20°–30°)", type: "start", detail: "Wyłącz białe reflektory, włącz Arrow Stick kierujący w otwarty pas" },
+        { id: "n1", label: "Zajmij Blocking Position (Lane + 1, kąt 20°-30°)", type: "start", detail: "Wyłącz białe reflektory, włącz Arrow Stick kierujący w otwarty pas" },
         { id: "n2", label: "Czy na miejscu jest wyciek paliwa, gaz lub sucha trawa?", type: "decision", yesTo: "n3", noTo: "n4" },
         { id: "n3", label: "Stosuj WYŁĄCZNIE dyski LED i pachołki (ZAKAZ flar ogniowych!)", type: "warning", detail: "Flara pirotechniczna może zapalić opary paliwa lub zarośla" },
         { id: "n4", label: "Wystaw skos (Taper) z pachołków i/lub flar", type: "process", detail: "Rozstawiaj idąc TWARZĄ do nadjeżdżającego ruchu (lub za osłoną wozu)" },
@@ -335,12 +335,12 @@ export const CAT09_ARTICLES = [
     },
     steps: [
       {
-        title: "Ustawienie wozu blokującego (Zero-Buffer Rule? Nie — Shadow/Buffer!)",
-        desc: "Ustaw Engine przed wypadkiem w odległości ok. 15–30 m na drodze miejskiej oraz 30–45 m na autostradzie (w miarę możliwości i geometrii drogi). Jeśli wóz ma tylko 1 pas do obrony, zajmij dodatkowo kawałek pasa sąsiedniego („Lane + 1”), by zapewnić bezpieczną strefę drzwiową.",
+        title: "Ustawienie wozu blokującego (Zero-Buffer Rule? Nie - Shadow/Buffer!)",
+        desc: "Ustaw Engine przed wypadkiem w odległości ok. 15-30 m na drodze miejskiej oraz 30-45 m na autostradzie (w miarę możliwości i geometrii drogi). Jeśli wóz ma tylko 1 pas do obrony, zajmij dodatkowo kawałek pasa sąsiedniego („Lane + 1”), by zapewnić bezpieczną strefę drzwiową.",
       },
       {
         title: "Wyznaczenie skosu naprowadzającego (Taper)",
-        desc: "Jeden strażak (często przy asekuracji wzrokowej drugiego — Spottera) idzie za osłoną pasa lub patrząc cały czas na nadjeżdżające auta i rozstawia pachołki ukośnie od krawędzi pasa zablokowanego ku pasowi otwartemu.",
+        desc: "Jeden strażak (często przy asekuracji wzrokowej drugiego - Spottera) idzie za osłoną pasa lub patrząc cały czas na nadjeżdżające auta i rozstawia pachołki ukośnie od krawędzi pasa zablokowanego ku pasowi otwartemu.",
       },
       {
         title: "Oznakowanie nocne i zakaz flar przy paliwie",
@@ -366,7 +366,7 @@ export const CAT09_ARTICLES = [
       level: "danger",
       title: "Zasady przetrwania na autostradzie (TIM Safety)",
       items: [
-        "W strefie buforowej (Buffer Space) między wozem blokującym a wrakiem nie przebywa żaden strażak ani sprzęt — to strefa zgniotu.",
+        "W strefie buforowej (Buffer Space) między wozem blokującym a wrakiem nie przebywa żaden strażak ani sprzęt - to strefa zgniotu.",
         "Podczas ustawiania i zbierania pachołków zawsze idź twarzą do nadjeżdżającego ruchu (never turn your back to traffic).",
         "Przy bardzo dużym natężeniu ruchu lub ograniczonej widoczności poproś policję o całkowite zatrzymanie ruchu (Full Freeway Closure / Rolling Roadblock).",
       ],
@@ -375,7 +375,7 @@ export const CAT09_ARTICLES = [
       title: "Zabezpieczenie prawego pasa na Del Perro Freeway",
       dispatch: "Wypadek trzech pojazdów na Del Perro Freeway WB przed zjazdem Morningwood. Ruch bardzo gęsty.",
       radio: [
-        "Engine 18: „Highway Command to SAHP on scene — we are keeping lanes 3 and 4 shut down with Engine 18 blocking upstream. Requesting your patrol unit 200 yards behind us for Advance Warning.”",
+        "Engine 18: „Highway Command to SAHP on scene - we are keeping lanes 3 and 4 shut down with Engine 18 blocking upstream. Requesting your patrol unit 200 yards behind us for Advance Warning.”",
         "SAHP: „Copy Highway Command, 4-Adam-12 relocating upstream with rear amber lights and flares away from spill zone.”",
       ],
       narrative: [
@@ -409,7 +409,7 @@ export const CAT09_ARTICLES = [
     basicInfo: [
       "Nawet przy stosunkowo prostym wypadku dwóch samochodów brak jasnej struktury dowodzenia prowadzi do chaosu: pięciu ratowników jednocześnie próbuje rozmawiać z kierowcą, nikt nie pilnuje węża gaśniczego, a sprzęt leży pod kołami karetki.",
       "W systemie ICS (Incident Command System) pierwszy oficer na miejscu (zwykle kapitan pierwszego Engine) zakłada dowodzenie (establishes Command) i nadaje zdarzeniu czytelną nazwę (np. „Route 68 Command”). Przy większym zdarzeniu z wieloma pojazdami dowodzenie przejmuje Battalion Chief.",
-      "W ratownictwie technicznym powszechnie stosuje się koncepcję koncentrycznych kręgów (Concentric Circles): krąg wewnętrzny (Inner Circle / Action Circle — ok. 3–5 m od wraku) przeznaczony jest wyłącznie dla zespołu tnącego i ratowników bezpośrednio przy pacjencie; krąg zewnętrzny (Outer Circle / Staging Area) służy do składowania sprzętu (Tool Staging) i grupowania zasobów.",
+      "W ratownictwie technicznym powszechnie stosuje się koncepcję koncentrycznych kręgów (Concentric Circles): krąg wewnętrzny (Inner Circle / Action Circle - ok. 3-5 m od wraku) przeznaczony jest wyłącznie dla zespołu tnącego i ratowników bezpośrednio przy pacjencie; krąg zewnętrzny (Outer Circle / Staging Area) służy do składowania sprzętu (Tool Staging) i grupowania zasobów.",
     ],
     purpose:
       "Utrzymanie porządku taktycznego, wykluczenie tłoku przy wraku (congestion) i zapewnienie jednoznacznej odpowiedzialności (Accountability) za każdego strażaka i każdy etap operacji.",
@@ -442,11 +442,11 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Wyznaczenie Action Circle (Inner Zone) i Tool Staging",
-        desc: "W odległości ok. 5 m od wraku wyznacz strefę wewnętrzną wyłącznie dla osób pracujących przy pojeździe. Rozłóż plandekę (Tool Staging) między wozem ratowniczym a wrakiem — tam wracają nieużywane nożyce, rozpory i kliny.",
+        desc: "W odległości ok. 5 m od wraku wyznacz strefę wewnętrzną wyłącznie dla osób pracujących przy pojeździe. Rozłóż plandekę (Tool Staging) między wozem ratowniczym a wrakiem - tam wracają nieużywane nożyce, rozpory i kliny.",
       },
       {
         title: "Strefa odpadów i zdemontowanych elementów (Debris Dump / Salvage Pile)",
-        desc: "Wyznacz jedno miejsce (najlepiej na poboczu poza drogą ewakuacji noszy), gdzie będą odkładane zdjęte drzwi, fragmenty dachu i zderzaki — nikt się o nie nie potknie.",
+        desc: "Wyznacz jedno miejsce (najlepiej na poboczu poza drogą ewakuacji noszy), gdzie będą odkładane zdjęte drzwi, fragmenty dachu i zderzaki - nikt się o nie nie potknie.",
       },
       {
         title: "Wydzielenie grup funkcjonalnych przy dużym zdarzeniu",
@@ -457,7 +457,7 @@ export const CAT09_ARTICLES = [
       level: "warning",
       title: "Zasada jednego dowódcy w strefie cięcia",
       items: [
-        "W jednym czasie tylko jeden dowódca (Extrication Officer) wydaje polecenia operatorom narzędzi hydraulicznych — podwójne komendy prowadzą do błędnego cięcia przy pacjencie.",
+        "W jednym czasie tylko jeden dowódca (Extrication Officer) wydaje polecenia operatorom narzędzi hydraulicznych - podwójne komendy prowadzą do błędnego cięcia przy pacjencie.",
         "Narzędzia rzucone luzem na asfalt stwarzają ryzyko potknięcia i uszkodzenia węży hydraulicznych lub przewodów elektrycznych.",
         "Wszyscy obserwatorzy, policjanci niebiorący udziału w akcji i świadkowie muszą pozostać poza kręgiem zewnętrznym.",
       ],
@@ -470,7 +470,7 @@ export const CAT09_ARTICLES = [
         "Engine 18 Captain: „Copy, assuming Extrication Group. Rescue 18 setting up Tool Staging on passenger side tarp.”",
       ],
       narrative: [
-        "Ratownicy nie tłoczą się wokół wraku — jeden rozkłada plandekę sprzętową w kręgu zewnętrznym, drugi zabezpiecza linię wodną/gaśnicę, a dwóch strażaków stabilizuje auto.",
+        "Ratownicy nie tłoczą się wokół wraku - jeden rozkłada plandekę sprzętową w kręgu zewnętrznym, drugi zabezpiecza linię wodną/gaśnicę, a dwóch strażaków stabilizuje auto.",
         "Po odcięciu drzwi strażacy przenoszą je natychmiast na wydzielone miejsce składowania na poboczu, utrzymując czyste przejście dla noszy Medic 18.",
       ],
       rpNote: "Nawet na małym serwerze FiveM wprowadzenie pojęć `Action Circle`, `Tool Staging` i `Salvage Pile` porządkuje scenę i daje każdej osobie konkretną rolę do odegrania.",
@@ -495,12 +495,12 @@ export const CAT09_ARTICLES = [
     standardType: "real",
     tags: ["poszkodowani", "patient count", "ejected", "fotelik", "dziecko", "wyrzucenie", "poszukiwanie", "mci", "tic"],
     summary:
-      "Procedura dokładnego ustalenia liczby poszkodowanych na miejscu wypadku drogowego — zarówno wewnątrz pojazdów, jak i poza nimi (osoby wyrzucone z pojazdu, piesi, pasażerowie w szoku oddalający się z miejsca zdarzenia).",
+      "Procedura dokładnego ustalenia liczby poszkodowanych na miejscu wypadku drogowego - zarówno wewnątrz pojazdów, jak i poza nimi (osoby wyrzucone z pojazdu, piesi, pasażerowie w szoku oddalający się z miejsca zdarzenia).",
     photoId: "ems_triage_drill",
     basicInfo: [
-      "Jednym z najgroźniejszych błędów na miejscu MVC jest przyjęcie liczby podanej w zgłoszeniu 911 za ostateczną. W silnych zderzeniach bocznych, czołowych i dachowaniach niezapięci pasażerowie (zwłaszcza dzieci) mogą zostać wyrzuceni z kabiny na kilkanaście–kilkadziesiąt metrów lub wpaść w zarośla, kanał odpływowy czy pod inne auto.",
-      "Nawet jeśli świadkowie twierdzą, że „w aucie był tylko kierowca”, należy przeprowadzić celowane poszukiwanie wtórne wokół miejsca zdarzenia — szczególnie po zmroku, w deszczu, na terenach zalesionych (Blaine County, Paleto Forest) oraz wtedy, gdy w kabinie widoczne są ślady obecności innych osób (plecaki, torebki, buty dziecięce, foteliki, wiele telefonów, zgnieciony pas).",
-      "Jeśli liczba poszkodowanych przekracza możliwości przybyłych karetek lub są ciężko ranni, dowódca niezwłocznie ogłasza wypadek masowy (MCI — Mass Casualty Incident) i uruchamia segregację START.",
+      "Jednym z najgroźniejszych błędów na miejscu MVC jest przyjęcie liczby podanej w zgłoszeniu 911 za ostateczną. W silnych zderzeniach bocznych, czołowych i dachowaniach niezapięci pasażerowie (zwłaszcza dzieci) mogą zostać wyrzuceni z kabiny na kilkanaście-kilkadziesiąt metrów lub wpaść w zarośla, kanał odpływowy czy pod inne auto.",
+      "Nawet jeśli świadkowie twierdzą, że „w aucie był tylko kierowca”, należy przeprowadzić celowane poszukiwanie wtórne wokół miejsca zdarzenia - szczególnie po zmroku, w deszczu, na terenach zalesionych (Blaine County, Paleto Forest) oraz wtedy, gdy w kabinie widoczne są ślady obecności innych osób (plecaki, torebki, buty dziecięce, foteliki, wiele telefonów, zgnieciony pas).",
+      "Jeśli liczba poszkodowanych przekracza możliwości przybyłych karetek lub są ciężko ranni, dowódca niezwłocznie ogłasza wypadek masowy (MCI - Mass Casualty Incident) i uruchamia segregację START.",
     ],
     purpose:
       "Wykrycie wszystkich poszkodowanych w najkrótszym możliwym czasie i precyzyjne zamówienie wystarczającej liczby karetek BLS/ALS oraz ewentualnego śmigłowca (Air Ambulance).",
@@ -519,7 +519,7 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "Zlicz widocznych poszkodowanych wewnątrz pojazdów", type: "start", detail: "Sprawdź wszystkie rzędy siedzeń, bagażnik (SUV/hatchback) i przestrzeń na nogi" },
         { id: "n2", label: "Czy występują przesłanki dodatkowych osób (foteliki, bagaże, wybite szyby)?", type: "decision", yesTo: "n3", noTo: "n4" },
-        { id: "n3", label: "Przeszukaj teren w promieniu min. 15–30 m (krzaki, rowy, pod wrakami)", type: "warning", detail: "Użyj kamery termowizyjnej (TIC) i latarek; uwzględnij kierunek wyrzutu" },
+        { id: "n3", label: "Przeszukaj teren w promieniu min. 15-30 m (krzaki, rowy, pod wrakami)", type: "warning", detail: "Użyj kamery termowizyjnej (TIC) i latarek; uwzględnij kierunek wyrzutu" },
         { id: "n4", label: "Przepytaj świadków i chodzących poszkodowanych (Walking Wounded)", type: "process", detail: "Zweryfikuj, czy nikt nie odszedł z miejsca w szoku" },
         { id: "n5", label: "Czy liczba rannych przekracza możliwości przybyłych karetek?", type: "decision", yesTo: "n6", noTo: "n7" },
         { id: "n6", label: "Ogłoś MCI i rozpocznij segregację START + zamów dodatkowe Medic/Air", type: "warning", detail: "Kieruj się do procedury 10.21" },
@@ -533,11 +533,11 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Poszukiwanie wskazówek (Clue Search)",
-        desc: "Szukaj: fotelików dziecięcych, wózków, dodatkowych kurtek, telefonów, otwartych schowków, pęknięć na przedniej szybie (pajęczynka przed miejscem pasażera — Spidering) i zapiętych/rozerwanych pasów.",
+        desc: "Szukaj: fotelików dziecięcych, wózków, dodatkowych kurtek, telefonów, otwartych schowków, pęknięć na przedniej szybie (pajęczynka przed miejscem pasażera - Spidering) i zapiętych/rozerwanych pasów.",
       },
       {
         title: "Przeszukanie obszaru wokół wraku (Ejection Radius)",
-        desc: "Przy dachowaniu lub wybitych szybach przeszukaj rów, krzaki, teren za barierą energochłonną i przestrzeń pod pojazdem w promieniu minimum 15–30 m. W nocy bezwzględnie użyj kamery termowizyjnej.",
+        desc: "Przy dachowaniu lub wybitych szybach przeszukaj rów, krzaki, teren za barierą energochłonną i przestrzeń pod pojazdem w promieniu minimum 15-30 m. W nocy bezwzględnie użyj kamery termowizyjnej.",
       },
       {
         title: "Meldunek i korekta zasobów",
@@ -549,7 +549,7 @@ export const CAT09_ARTICLES = [
       title: "Pamiętaj o osobach w szoku (Altered Mental Status)",
       items: [
         "Poszkodowani z urazem głowy lub w silnym stresie mogą odejść dziesiątki metrów od wraku, położyć się w rowie i stracić przytomność.",
-        "Pusty fotelik dziecięcy wymaga weryfikacji: czy dziecko zostało odebrane wcześniej, czy wypadło z pojazdu — nigdy nie zakładaj tego bez potwierdzenia!",
+        "Pusty fotelik dziecięcy wymaga weryfikacji: czy dziecko zostało odebrane wcześniej, czy wypadło z pojazdu - nigdy nie zakładaj tego bez potwierdzenia!",
         "Sprawdzając teren wzdłuż drogi, zawsze pozostawaj za osłoną lub pod nadzorem obserwatora ruchu.",
       ],
     },
@@ -557,13 +557,13 @@ export const CAT09_ARTICLES = [
       title: "Pusty fotelik dziecięcy po dachowaniu SUV-a w Blaine County",
       dispatch: "Engine 18 na miejscu dachowania SUV-a w rowie przy Cassidy Creek. Kierowca twierdzi, że jest sam, ale jest splątany.",
       radio: [
-        "Engine 18: „Command to Dispatch — upgrading to 2 patients! Found an empty infant car seat in the rear and open side window. Crew sweeping drainage ditch with thermal camera. Medic 18 stand by, requesting Rescue 18 and second ambulance.”",
+        "Engine 18: „Command to Dispatch - upgrading to 2 patients! Found an empty infant car seat in the rear and open side window. Crew sweeping drainage ditch with thermal camera. Medic 18 stand by, requesting Rescue 18 and second ambulance.”",
       ],
       narrative: [
         "Strażak zaglądający przez wybitą tylną szybę zauważa odpięty fotelik dziecięcy oraz dziecięcą zabawkę na błocie obok pojazdu.",
         "Ratownik z TIC przeczesuje zarośla 20 metrów w kierunku lotu pojazdu i odnajduje poszkodowane dziecko, podczas gdy inny sprawdza, czy nie doszło do wyrzucenia w drugą stronę.",
       ],
-      rpNote: "Tego typu wątek jest doskonałym testem czujności w FiveM RP — sprawdzenie wnętrza i otoczenia daje pełny realizm i pozwala uniknąć przeoczenia ukrytej ofiary.",
+      rpNote: "Tego typu wątek jest doskonałym testem czujności w FiveM RP - sprawdzenie wnętrza i otoczenia daje pełny realizm i pozwala uniknąć przeoczenia ukrytej ofiary.",
     },
     commonMistakes: [
       "Uwierzenie w pierwszym momencie osobie w szoku, która mówi „jechałem sam”.",
@@ -588,9 +588,9 @@ export const CAT09_ARTICLES = [
       "Szczegółowa identyfikacja i neutralizacja typowych zagrożeń wtórnych w wypadkach drogowych: wycieków paliwa i płynów, nieodpalonych poduszek powietrznych i napinaczy (SRS), instalacji 12 V / LPG / CNG, zerwanych linii energetycznych oraz ładunków HazMat.",
     photoId: "ev_fire_hazard",
     basicInfo: [
-      "Nowoczesny samochód nie jest już prostą metalową skorupą — to skomplikowany zespół zbiorników paliwa, instalacji 12 V (oraz wysokiego napięcia w EV/HEV), gazowych siłowników maski/bagażnika, pirotechnicznych ładunków poduszek powietrznych (SRS — Supplemental Restraint System) oraz materiałów kompozytowych.",
+      "Nowoczesny samochód nie jest już prostą metalową skorupą - to skomplikowany zespół zbiorników paliwa, instalacji 12 V (oraz wysokiego napięcia w EV/HEV), gazowych siłowników maski/bagażnika, pirotechnicznych ładunków poduszek powietrznych (SRS - Supplemental Restraint System) oraz materiałów kompozytowych.",
       "Każde z tych źródeł energii stanowi śmiertelne zagrożenie dla ratownika i poszkodowanego podczas cięcia karoserii lub podnoszenia pojazdu. Wystarczy przecięcie ukrytego generatora poduszki kurtynowej lub iskra przy wyciekającej benzynie.",
-      "W USA podstawową zasadą przygotowania wraku jest „Peel and Peek” — przed cięciem każdego słupka (A, B, C, D) zdejmujemy plastikowe osłony wnętrza, aby sprawdzić, gdzie znajdują się ukryte ładunki pirotechniczne, kable wysokiego napięcia oraz wzmocnienia ze stali borowej.",
+      "W USA podstawową zasadą przygotowania wraku jest „Peel and Peek” - przed cięciem każdego słupka (A, B, C, D) zdejmujemy plastikowe osłony wnętrza, aby sprawdzić, gdzie znajdują się ukryte ładunki pirotechniczne, kable wysokiego napięcia oraz wzmocnienia ze stali borowej.",
     ],
     purpose:
       "Rozpoznanie i wyeliminowanie (lub odizolowanie) źródeł ognia, eksplozji, porażenia prądem oraz niekontrolowanego wystrzału poduszek zanim rozpoczną się działania hydrauliczne.",
@@ -615,7 +615,7 @@ export const CAT09_ARTICLES = [
         { id: "n4", label: "Czy wycieka paliwo lub wydobywa się dym?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n5", label: "Zabezpiecz naładowaną linię wodną/pianową + sorbent (bez flar!)", type: "process", detail: "Priorytet: ochrona pacjenta i zapobieganie zapłonowi" },
         { id: "n6", label: "Odłącz zasilanie 12 V (minus pierwszy) i sprawdź SRS (Peel & Peek)", type: "process", detail: "Pamiętaj o kondensatorze SRS (może podtrzymywać napięcie do kilkunastu minut)" },
-        { id: "n7", label: "Zagrożenia zabezpieczone — dopuść do cięcia i dostępu", type: "end", detail: "Utrzymuj stałą gotowość gaśniczą (Fire Standby)" },
+        { id: "n7", label: "Zagrożenia zabezpieczone - dopuść do cięcia i dostępu", type: "end", detail: "Utrzymuj stałą gotowość gaśniczą (Fire Standby)" },
       ],
     },
     steps: [
@@ -625,7 +625,7 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Odłączenie akumulatora 12 V (z uwzględnieniem komfortu pacjenta!)",
-        desc: "Najpierw wyłącz zapłon i otwórz elektryczne szyby/drzwi, jeśli jeszcze działają (może to ułatwić dostęp!). Następnie przetnij lub odkręć najpierw biegun ujemny (–), potem dodatni (+), zabezpieczając końcówki przed stykiem z masą.",
+        desc: "Najpierw wyłącz zapłon i otwórz elektryczne szyby/drzwi, jeśli jeszcze działają (może to ułatwić dostęp!). Następnie przetnij lub odkręć najpierw biegun ujemny (-), potem dodatni (+), zabezpieczając końcówki przed stykiem z masą.",
       },
       {
         title: "Neutralizacja ryzyka poduszek powietrznych (SRS / Rule of 5-10-20)",
@@ -640,7 +640,7 @@ export const CAT09_ARTICLES = [
       caption: "Najczęstsze zagrożenia w MVC i wymagana reakcja SAFD",
       headers: ["Zagrożenie", "Jak rozpoznać", "Czego NIE robić", "Prawidłowe działanie"],
       rows: [
-        ["Zerwana linia WN", "Kabel na aucie, iskry, łuk, palący się asfalt", "Nie dotykać auta ani ziemi w pobliżu; nie polewać wodą", "Izolacja, Utility Co., jeśli pacjent musi wyjść — skok obunóż"],
+        ["Zerwana linia WN", "Kabel na aucie, iskry, łuk, palący się asfalt", "Nie dotykać auta ani ziemi w pobliżu; nie polewać wodą", "Izolacja, Utility Co., jeśli pacjent musi wyjść - skok obunóż"],
         ["Wyciek benzyny / oleju", "Zapach, kałuża pod zbiornikiem, tęczowa plama", "Brak flar ogniowych i narzędzi iskrzących", "Naładowana linia pianowa/wodna, sorbent, odcięcie 12 V"],
         ["Nieodpalona poduszka SRS", "Napis AIRBAG/SRS na kierownicy, desce, słupkach", "Nie cięcie w strefie generatora gazu, nie wkładanie głowy przed nią", "Odłącz 12 V, Peel & Peek, zasada 5-10-20"],
         ["LPG / CNG / EV", "Naklejki na szybie/wlewie, pomarańczowe przewody (EV)", "Nie ciąć pomarańczowych kabli ani zbiornika gazu", "Monitor gazowy / procedura EV (9.18)"],
@@ -651,15 +651,15 @@ export const CAT09_ARTICLES = [
       level: "danger",
       title: "Zasada Peel & Peek i opóźnione zadziałanie SRS",
       items: [
-        "Odłączenie akumulatora 12 V nie rozładowuje natychmiast kondensatora systemu poduszek powietrznych — w zależności od marki może on podtrzymywać energię od kilku sekund do nawet 15–30 minut.",
-        "Nie przecinaj nigdy pojemników pod ciśnieniem (siłowniki maski, klapy bagażnika, amortyzatory zderzaka, cylindry napinaczy pasów) — mogą wystrzelić jak pocisk.",
+        "Odłączenie akumulatora 12 V nie rozładowuje natychmiast kondensatora systemu poduszek powietrznych - w zależności od marki może on podtrzymywać energię od kilku sekund do nawet 15-30 minut.",
+        "Nie przecinaj nigdy pojemników pod ciśnieniem (siłowniki maski, klapy bagażnika, amortyzatory zderzaka, cylindry napinaczy pasów) - mogą wystrzelić jak pocisk.",
       ],
     },
     rpExample: {
       title: "Zabezpieczenie wraku z nieodpaloną poduszką kurtynową przed cięciem słupka B",
       dispatch: "Uderzenie boczne, pacjent uwięziony. Poduszka czołowa nie wystrzeliła.",
       radio: [
-        "Rescue 18 FF: „Extrication Lead, battery negative is cut and secured. Caution — driver front airbag and side curtain are still live. Performing Peel and Peek on B-pillar.”",
+        "Rescue 18 FF: „Extrication Lead, battery negative is cut and secured. Caution - driver front airbag and side curtain are still live. Performing Peel and Peek on B-pillar.”",
         "Engine 18 FF: „Copy, charged 1.75 line standing by on passenger side for fire protection.”",
       ],
       narrative: [
@@ -670,7 +670,7 @@ export const CAT09_ARTICLES = [
     },
     commonMistakes: [
       "Natychmiastowe cięcie słupka B bez zdjęcia tapicerki (ryzyko przecięcia generatora kurtyny powietrznej!).",
-      "Odłączenie najpierw klemy dodatniej (+) metalowym kluczem — ryzyko zwarcia do karoserii.",
+      "Odłączenie najpierw klemy dodatniej (+) metalowym kluczem - ryzyko zwarcia do karoserii.",
       "Brak strażaka z gotową linią wodną / gaśnicą przy wycieku paliwa.",
       "Stawianie flar ogniowych w pobliżu rozlanego paliwa.",
     ],
@@ -682,7 +682,7 @@ export const CAT09_ARTICLES = [
     id: "cat09-wspolpraca-z-ems",
     categoryId: "cat-09",
     code: "9.8",
-    title: "Współpraca z EMS (Fire–EMS Coordination at MVC)",
+    title: "Współpraca z EMS (Fire-EMS Coordination at MVC)",
     shortTitle: "Współpraca z EMS",
     badge: "Koordynacja • Unified Patient Care",
     standardType: "hybrid",
@@ -692,11 +692,11 @@ export const CAT09_ARTICLES = [
     photoId: "veh_ambulance",
     basicInfo: [
       "W systemach straży pożarnej w USA (takich jak LAFD czy LACoFD) zdecydowana większość strażaków posiada jednocześnie uprawnienia EMT, a część jest paramedykami (Firefighter/Paramedic). Mimo to na miejscu wypadku role muszą być rozdzielone: zespół techniczny skupia się na stabilizacji i cięciu stali, podczas gdy zespół medyczny skupia się na ocenie i stabilizacji pacjenta.",
-      "Najważniejszym pytaniem, jakie dowódca extrication zadaje ratownikowi medycznemu zaraz po uzyskaniu pierwszego kontaktu z poszkodowanym (First Contact / Patient Access), jest: „Czy to pacjent stabilny (Controlled Extrication — ok. 15–25 min), czy niestabilny/krytyczny (Rapid/Crash Extrication — natychmiastowe wyciągnięcie)?”.",
+      "Najważniejszym pytaniem, jakie dowódca extrication zadaje ratownikowi medycznemu zaraz po uzyskaniu pierwszego kontaktu z poszkodowanym (First Contact / Patient Access), jest: „Czy to pacjent stabilny (Controlled Extrication - ok. 15-25 min), czy niestabilny/krytyczny (Rapid/Crash Extrication - natychmiastowe wyciągnięcie)?”.",
       "Bezpieczeństwo zawsze jest wspólne: żaden ratownik EMS nie wchodzi do niestabilnego auta bez zgody zespołu technicznego, a żaden strażak nie tnie blachy bez założenia ochrony na pacjenta (Hard/Soft Protection) i potwierdzenia od ratownika w środku.",
     ],
     purpose:
-      "Zapewnienie maksymalnej jakości opieki medycznej podczas uwalniania poszkodowanego i skrócenie czasu od zdarzenia do przekazania pacjenta w centrum urazowym (Trauma Center — koncepcja „Golden Period”).",
+      "Zapewnienie maksymalnej jakości opieki medycznej podczas uwalniania poszkodowanego i skrócenie czasu od zdarzenia do przekazania pacjenta w centrum urazowym (Trauma Center - koncepcja „Golden Period”).",
     whenToUse: [
       "Każdy wypadek drogowy, w którym występują osoby ranne lub uwięzione i zaangażowany jest ambulans (BLS/ALS).",
       "Sytuacje wymagające podjęcia decyzji o szybkim wydobyciu (np. masywne krwawienie, NZK, pogarszający się oddech lub nadciągający pożar).",
@@ -714,8 +714,8 @@ export const CAT09_ARTICLES = [
         { id: "n1", label: "Stabilizacja pojazdu i pierwsze otwarcie drogi dostępu", type: "start", detail: "Wyznaczenie jednego ratownika (Internal Medic) do wejścia przy pacjencie" },
         { id: "n2", label: "Szybka ocena XABCDE / stanu pacjenta przez EMS", type: "process", detail: "Zatrzymaj masywne krwawienie, uspokajaj pacjenta, chroń drogi oddechowe" },
         { id: "n3", label: "Czy pacjent jest krytyczny (niestabilny) lub rośnie zagrożenie pożarem?", type: "decision", yesTo: "n4", noTo: "n5" },
-        { id: "n4", label: "RAPID EXTRICATION — minimalna ilość cięć, natychmiastowe wydobycie", type: "warning", detail: "Priorytet to życie, nie perfekcyjne zachowanie kręgosłupa podczas pożaru/NZK" },
-        { id: "n5", label: "CONTROLLED EXTRICATION — planowane zdjęcie drzwi/dachu", type: "process", detail: "Komfortowa przestrzeń do ewakuacji ze Spinal Motion Restriction (SMR)" },
+        { id: "n4", label: "RAPID EXTRICATION - minimalna ilość cięć, natychmiastowe wydobycie", type: "warning", detail: "Priorytet to życie, nie perfekcyjne zachowanie kręgosłupa podczas pożaru/NZK" },
+        { id: "n5", label: "CONTROLLED EXTRICATION - planowane zdjęcie drzwi/dachu", type: "process", detail: "Komfortowa przestrzeń do ewakuacji ze Spinal Motion Restriction (SMR)" },
         { id: "n6", label: "Załóż osłonę pacjenta (Hard/Soft) przed każdym cięciem i zbiciem szyby", type: "process", detail: "Zapowiedz głośno: „Glass breaking!” / „Spreading!”" },
         { id: "n7", label: "Wspólna ewakuacja na nosze i przekazanie MIST do zespołu transportowego", type: "end", detail: "Poinformuj o mechanizmie urazu i deformacji kabiny (intrusion)" },
       ],
@@ -734,7 +734,7 @@ export const CAT09_ARTICLES = [
         desc: "Przed każdym zbiciem szyby lub cięciem słupka operator mówi głośno komendę (np. „Szkło!” / „Tniemy słupek A!”), a ratownik w środku zakłada pacjentowi twardą tarczę (Hard Shield) lub koc i zasłania jego oczy i drogi oddechowe.",
       },
       {
-        title: "Informacja o mechanizmie urazu (Mechanism of Injury — MOI)",
+        title: "Informacja o mechanizmie urazu (Mechanism of Injury - MOI)",
         desc: "Ratownik techniczny przekazuje do ambulansu szczegóły ważne dla szpitala: czy kierownica była zgięta, jaka była głębokość wgniecenia (intrusion), czy pasy były zapięte i czy szybę zbiła głowa pacjenta.",
       },
     ],
@@ -743,7 +743,7 @@ export const CAT09_ARTICLES = [
       title: "Granica kompetencji i ochrona ratownika w kabinie",
       items: [
         "Wchodząc do wraku, ratownik EMS/EMT musi mieć pełne PPE strażackie lub odpowiednie zabezpieczenie przed szkłem i ostrym metalem (kask, okulary, rękawice ochronne na medycznych).",
-        "W razie nagłego zatrzymania krążenia lub pożaru pojazdu NIE czekaj na idealne usunięcie dachu — przejdź do Rapid Extrication.",
+        "W razie nagłego zatrzymania krążenia lub pożaru pojazdu NIE czekaj na idealne usunięcie dachu - przejdź do Rapid Extrication.",
         "Tylko Paramedic (ALS) wykonuje procedury inwazyjne (wkłucia IV/IO, zaawansowane drogi oddechowe, leki ACLS). Firefighter/EMT realizuje wyłącznie czynności BLS.",
       ],
     },
@@ -751,8 +751,8 @@ export const CAT09_ARTICLES = [
       title: "Wspólne ustalenie Rapid Extrication z Medic 18",
       dispatch: "Uderzenie w drzewo na Baytree Canyon Rd. Kierowca uwięziony za nogi, dym wydobywa się spod maski.",
       radio: [
-        "Medic 18 (Paramedic): „Extrication Lead, patient is altered with heavy bleeding from left thigh and agonal breathing. Requesting Rapid Extrication now — we can’t wait for full roof removal!”",
-        "Engine 18 Captain: „Copy, switching to Rapid. Rescue 18 dash roll on driver side only — Engine 18 keep hose ready on hood!”",
+        "Medic 18 (Paramedic): „Extrication Lead, patient is altered with heavy bleeding from left thigh and agonal breathing. Requesting Rapid Extrication now - we can’t wait for full roof removal!”",
+        "Engine 18 Captain: „Copy, switching to Rapid. Rescue 18 dash roll on driver side only - Engine 18 keep hose ready on hood!”",
       ],
       narrative: [
         "Zespół techniczny rezygnuje z estetycznego zdjęcia całego dachu i wykonuje jedno szybkie otwarcie drzwi oraz odciągnięcie deski (Dash Roll), aby Medic 18 mogło wyciągnąć pacjenta.",
@@ -783,9 +783,9 @@ export const CAT09_ARTICLES = [
       "Podział kompetencji oraz zasady współpracy straży pożarnej z organami ścigania (SAHP na autostradach, LSPD w mieście, LSSD w hrabstwie). Policja odpowiada za ruch drogowy, porządek publiczny i dochodzenie; SAFD odpowiada za ratowanie życia, gaszenie i ratownictwo techniczne.",
     photoId: "multi_agency_scene",
     basicInfo: [
-      "Na większości poważnych wypadków drogowych SAFD współpracuje ramię w ramię z policją (Law Enforcement — w San Andreas: SAHP, LSPD, LSSD). Na drogach szybkiego ruchu i autostradach za zarządzanie ruchem i śledztwo po wypadku odpowiada zazwyczaj patrol autostradowy (odpowiednik kalifornijskiego CHP — SAHP).",
+      "Na większości poważnych wypadków drogowych SAFD współpracuje ramię w ramię z policją (Law Enforcement - w San Andreas: SAHP, LSPD, LSSD). Na drogach szybkiego ruchu i autostradach za zarządzanie ruchem i śledztwo po wypadku odpowiada zazwyczaj patrol autostradowy (odpowiednik kalifornijskiego CHP - SAHP).",
       "Podział ról opiera się na modelu Unified Command (Zjednoczone Dowodzenie): dowódca straży kieruje działaniami ratowniczo-gaśniczymi i bezpieczeństwem technicznym (Life Safety & Incident Stabilization), natomiast dowódca policji odpowiada za kierowanie ruchem, zamykanie pasów, zabezpieczenie świadków, ochronę dowodów oraz bezpieczeństwo w przypadku osób agresywnych lub pod wpływem środków odurzających.",
-      "Ważnym elementem profesjonalnej współpracy jest poszanowanie śladów kryminalistycznych (wypadek śmiertelny, ucieczka z miejsca zdarzenia — Hit & Run, pościg). Oczywiście ratowanie życia ma zawsze bezwzględne pierwszeństwo nad zabezpieczeniem dowodów.",
+      "Ważnym elementem profesjonalnej współpracy jest poszanowanie śladów kryminalistycznych (wypadek śmiertelny, ucieczka z miejsca zdarzenia - Hit & Run, pościg). Oczywiście ratowanie życia ma zawsze bezwzględne pierwszeństwo nad zabezpieczeniem dowodów.",
     ],
     purpose:
       "Usprawnienie koordynacji na scenie, zapobieganie konfliktom kompetencyjnym, bezpieczne zamykanie pasów ruchu oraz ochrona strażaków przed agresywnymi uczestnikami zdarzenia.",
@@ -802,7 +802,7 @@ export const CAT09_ARTICLES = [
     flowchart: {
       title: "Schemat 9.9: Podział zadań SAFD i Policji (Unified Command)",
       nodes: [
-        { id: "n1", label: "Przybycie obu służb — szybki kontakt Face-to-Face oficerów", type: "start", detail: "Przedstawienie się i ustalenie osoby dowodzącej (Unified Command)" },
+        { id: "n1", label: "Przybycie obu służb - szybki kontakt Face-to-Face oficerów", type: "start", detail: "Przedstawienie się i ustalenie osoby dowodzącej (Unified Command)" },
         { id: "n2", label: "Czy na miejscu występuje agresor, broń lub aktywne zagrożenie kryminalne?", type: "decision", yesTo: "n3", noTo: "n4" },
         { id: "n3", label: "Stage Away! SAFD czeka w bezpiecznej odległości do „Scene Secure” od policji", type: "warning", detail: "Nigdy nie wchodź na miejsce niezabezpieczone taktycznie!" },
         { id: "n4", label: "Podziel zadania: SAFD=Ratowanie/Pożar; LE=Ruch/Świadkowie/Dowody", type: "process", detail: "Policja zamyka pasy za wozem blokującym SAFD (Advance Warning)" },
@@ -834,7 +834,7 @@ export const CAT09_ARTICLES = [
       title: "Bezpieczeństwo przy zdarzeniach kryminalnych i pościgach",
       items: [
         "Wypadek po pościgu policyjnym lub zgłoszenie z użyciem broni wymaga wyczekiwania w bezpiecznym punkcie (Staging) aż policja potwierdzi przez radio: „Scene is secure for Fire/EMS”.",
-        "Jeśli w trakcie ratowania poszkodowanego znajdziesz przy nim broń palną lub podejrzany przedmiot — nie dotykaj go! Spokojnie poinformuj najbliższego policjanta.",
+        "Jeśli w trakcie ratowania poszkodowanego znajdziesz przy nim broń palną lub podejrzany przedmiot - nie dotykaj go! Spokojnie poinformuj najbliższego policjanta.",
         "Nie przesuwaj pojazdu po wypadku śmiertelnym ani nie zacieraj śladów opon, jeśli nie jest to konieczne do uratowania życia.",
       ],
     },
@@ -842,7 +842,7 @@ export const CAT09_ARTICLES = [
       title: "Współpraca SAFD z SAHP po karambolu na autostradzie",
       dispatch: "Wypadek po krótkim pościgu na Route 68. Policja prosi o wsparcie Fire/EMS po potwierdzeniu zabezpieczenia podejrzanego.",
       radio: [
-        "SAHP: „SAHP 4-Adam-12 to Fire — suspect is in custody, weapon secured. Scene is safe for SAFD entry. Two lanes blocked westbound.”",
+        "SAHP: „SAHP 4-Adam-12 to Fire - suspect is in custody, weapon secured. Scene is safe for SAFD entry. Two lanes blocked westbound.”",
         "Engine 18: „Copy, Engine 18 moving in from Staging. Requesting your patrol unit hold traffic on the Harmony on-ramp until extrication clears.”",
       ],
       narrative: [
@@ -853,7 +853,7 @@ export const CAT09_ARTICLES = [
     },
     commonMistakes: [
       "Wjazd straży wprost na miejsce wypadku po pościgu lub strzelaninie przed komunikatem „Scene Secure”.",
-      "Brak rozmowy dowódców — policja otwiera pas ruchu zanim strażacy schowają narzędzia.",
+      "Brak rozmowy dowódców - policja otwiera pas ruchu zanim strażacy schowają narzędzia.",
       "Bezmyślne deptanie lub wrzucanie przedmiotów do strefy dowodowej w wypadku śmiertelnym.",
       "Wdawanie się w kłótnie z agresywnym kierowcą zamiast wycofania się i wezwania wsparcia LE.",
     ],
@@ -874,7 +874,7 @@ export const CAT09_ARTICLES = [
       "Techniki unieruchomienia uszkodzonych pojazdów przed wejściem ratowników i rozpoczęciem cięcia: na kołach (Four-Point Cribbing), na boku (Side-Resting z podporami/struts) oraz na dachu (Roof-Resting). Stabilizacja chroni pacjenta przed wtórnym urazem i ratowników przed zmiażdżeniem.",
     photoId: "vehicle_stabilization",
     basicInfo: [
-      "Każdy pojazd stojący na kołach jest w rzeczywistości niestabilny — jego zawieszenie ugina się przy każdym ruchu ratownika w środku i może gwałtownie osiąść po przebiciu opony lub obciążeniu. Pojazd leżący na boku może przewrócić się na ratowników jednym silnym szarpnięciem drzwi.",
+      "Każdy pojazd stojący na kołach jest w rzeczywistości niestabilny - jego zawieszenie ugina się przy każdym ruchu ratownika w środku i może gwałtownie osiąść po przebiciu opony lub obciążeniu. Pojazd leżący na boku może przewrócić się na ratowników jednym silnym szarpnięciem drzwi.",
       "Zasada w ratownictwie technicznym brzmi: „Stabilize Before You Enter”. Najpierw blokujemy koła i podpieramy progi/konstrukcję (tzw. 4-point stabilization lub box/step cribbing), tworząc sztywną więź z podłożem. Nawet przy małej kolizji pamiętaj o przestawieniu biegu w pozycję PARK (P), zaciągnięciu hamulca ręcznego i wyłączeniu zapłonu.",
       "Do stabilizacji aut na boku i na dachu stosuje się rozpieracze/podpory ratownicze (Stabilization Struts, np. Res-Q-Jack / Paratech) spięte pasami napinającymi (ratchet straps) oraz schodkowe kliny (Step Chocks). Nigdy nie wchodzimy pod nieustabilizowany samochód!",
     ],
@@ -887,7 +887,7 @@ export const CAT09_ARTICLES = [
       "Pojazd zawieszony na barierze, innym samochodzie lub na krawędzi skarpy (dodatkowe kotwiczenie linowe/wyciągarką).",
     ],
     equipment: [
-      { name: "Kliny schodkowe (Step Chocks) i klocki drewniane/kompozytowe (Cribbing)", note: "Standardowo po 2–4 szt. pod każdy samochód osobowy" },
+      { name: "Kliny schodkowe (Step Chocks) i klocki drewniane/kompozytowe (Cribbing)", note: "Standardowo po 2-4 szt. pod każdy samochód osobowy" },
       { name: "Kliny pod koła (Wheel Chocks)", note: "Blokują toczenie się pojazdu do przodu i do tyłu" },
       { name: "Podpory stabilizacyjne (Stabilization Struts / Paratech)", note: "System trójkąta stabilizacyjnego dla aut na boku i dachu" },
       { name: "Pasy z napinaczem (Ratchet Straps) i łańcuchy/haki", note: "Kotwiczenie podstaw podpór oraz zabezpieczenie na skarpie" },
@@ -915,11 +915,11 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Stabilizacja pojazdu na dachu (Roof-Resting)",
-        desc: "Zwróć uwagę na pustą przestrzeń między maską/klapą bagażnika a słupkami — tam wsuń kliny schodkowe i drewniane klocki (cribbing), aby pojazd nie kołysał się na owalnym dachu. Jeśli słupki są zgniecione, dodaj skośne podpory (Struts) zapobiegające zapadnięciu.",
+        desc: "Zwróć uwagę na pustą przestrzeń między maską/klapą bagażnika a słupkami - tam wsuń kliny schodkowe i drewniane klocki (cribbing), aby pojazd nie kołysał się na owalnym dachu. Jeśli słupki są zgniecione, dodaj skośne podpory (Struts) zapobiegające zapadnięciu.",
       },
       {
         title: "Zasada „Shake Test” i korygowanie klinów (Chock Monitoring)",
-        desc: "Po założeniu stabilizacji wykonaj lekkie sprawdzenie stabilności (Shake Test). Podczas wycinania drzwi, dachu czy wyjścia pacjenta ciężar auta się zmienia — wyznacz strażaka odpowiedzialnego za bieżące dobijanie klinów (Capture the Progress).",
+        desc: "Po założeniu stabilizacji wykonaj lekkie sprawdzenie stabilności (Shake Test). Podczas wycinania drzwi, dachu czy wyjścia pacjenta ciężar auta się zmienia - wyznacz strażaka odpowiedzialnego za bieżące dobijanie klinów (Capture the Progress).",
       },
     ],
     table: {
@@ -936,8 +936,8 @@ export const CAT09_ARTICLES = [
       level: "danger",
       title: "Zasady bezpieczeństwa przy stabilizacji",
       items: [
-        "W pojazdach elektrycznych (EV) i hybrydowych kategorycznie nie wkładaj klinów ani podnośników pod obudowę akumulatora wysokiego napięcia w podłodze — opieraj je wyłącznie o wzmocnione progi (lift points).",
-        "Przebijanie opon (deflating tires) wykonuj tylko po podparciu auta klinami i wyłącznie z boku, z dala od zaworu — nigdy jako jedyną metodę stabilizacji.",
+        "W pojazdach elektrycznych (EV) i hybrydowych kategorycznie nie wkładaj klinów ani podnośników pod obudowę akumulatora wysokiego napięcia w podłodze - opieraj je wyłącznie o wzmocnione progi (lift points).",
+        "Przebijanie opon (deflating tires) wykonuj tylko po podparciu auta klinami i wyłącznie z boku, z dala od zaworu - nigdy jako jedyną metodę stabilizacji.",
         "Podczas stabilizacji pojazdu na skarpie zawsze używaj dwóch niezależnych linii zabezpieczających (lina robocza + lina asekuracyjna).",
       ],
     },
@@ -950,7 +950,7 @@ export const CAT09_ARTICLES = [
       ],
       narrative: [
         "Strażacy ustawiają się po bezpiecznych końcach auta (od strony maski i bagażnika), klinują dół konstrukcji i rozkładają po dwie podpory teleskopowe spięte pasami.",
-        "Po wykonaniu krótkiego testu drgań (`Shake Test`) oficer ogłasza „Stabilizacja zakończona — dostęp dozwolony” i ratownik EMS wchodzi przez tylną klapę lub wycięty dach.",
+        "Po wykonaniu krótkiego testu drgań (`Shake Test`) oficer ogłasza „Stabilizacja zakończona - dostęp dozwolony” i ratownik EMS wchodzi przez tylną klapę lub wycięty dach.",
       ],
       rpNote: "Opisywanie w RP rozkładania podpór `Struts`, spinania ich pasami (`ratchet straps`) i blokowania kół przed podejściem pacjenta bardzo podnosi autentyzm akcji.",
     },
@@ -968,7 +968,7 @@ export const CAT09_ARTICLES = [
     id: "cat09-ratownictwo-techniczne",
     categoryId: "cat-09",
     code: "9.11",
-    title: "Ratownictwo techniczne — przegląd procesu (Extrication Overview)",
+    title: "Ratownictwo techniczne - przegląd procesu (Extrication Overview)",
     shortTitle: "Ratownictwo techniczne",
     badge: "Extrication • NFPA 1670 / 2500",
     standardType: "real",
@@ -999,7 +999,7 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "1. Scene Safety & 360° Size-Up", type: "start", detail: "Ruch, prąd, paliwo, liczba rannych, decyzja IC" },
         { id: "n2", label: "2. Stabilizacja + 3. Kontrola zagrożeń (12V, SRS, Fire Standby)", type: "process", detail: "Pamiętaj: „Stabilize before you enter”" },
-        { id: "n3", label: "4. Try Before You Pry — czy zwykłe drzwi otwierają się bez narzędzi?", type: "decision", yesTo: "n6", noTo: "n4" },
+        { id: "n3", label: "4. Try Before You Pry - czy zwykłe drzwi otwierają się bez narzędzi?", type: "decision", yesTo: "n6", noTo: "n4" },
         { id: "n4", label: "5. Glass Management + Peel & Peek + Cięcie/Rozpieranie", type: "warning", detail: "Usunięcie drzwi, słupka B, dachu lub Dash Roll (wg stanu EMS)" },
         { id: "n5", label: "Ochrona pacjenta podczas każdego cięcia i kontrola stabilizacji", type: "process", detail: "Komunikacja z EMS na pokładzie" },
         { id: "n6", label: "6. Ewakuacja z udziałem EMS i przekazanie na nosze", type: "end", detail: "Następnie zbiórka sprzętu i kontrola miejsca" },
@@ -1008,11 +1008,11 @@ export const CAT09_ARTICLES = [
     steps: [
       {
         title: "Plan A i Plan B (Always Have a Backup)",
-        desc: "Oficer extrication formułuje od razu dwa plany: np. Plan A — zdjęcie drzwi kierowcy i pełne odsunięcie boku (Sidewall Removal), Plan B — zdjęcie dachu (Roof Removal) w przypadku zablokowanych obu boków. Jeśli stan pacjenta nagle się pogorszy, przechodzisz natychmiast do szybkiego wyciągnięcia (Rapid).",
+        desc: "Oficer extrication formułuje od razu dwa plany: np. Plan A - zdjęcie drzwi kierowcy i pełne odsunięcie boku (Sidewall Removal), Plan B - zdjęcie dachu (Roof Removal) w przypadku zablokowanych obu boków. Jeśli stan pacjenta nagle się pogorszy, przechodzisz natychmiast do szybkiego wyciągnięcia (Rapid).",
       },
       {
         title: "Try Before You Pry i Glass Management",
-        desc: "Zawsze najpierw pociągnij za klamkę drzwi (również z drugiej strony!). Dopiero jeśli to zawiedzie, usuwaj przeszkadzające szyby — hartowane (boczne) zabezpiecz taśmą lub zbić punktakiem na zewnątrz, a klejoną przednią (laminated) wytnij piłą ręczną (Glass Master) z ochroną oczu i dróg oddechowych pacjenta.",
+        desc: "Zawsze najpierw pociągnij za klamkę drzwi (również z drugiej strony!). Dopiero jeśli to zawiedzie, usuwaj przeszkadzające szyby - hartowane (boczne) zabezpiecz taśmą lub zbić punktakiem na zewnątrz, a klejoną przednią (laminated) wytnij piłą ręczną (Glass Master) z ochroną oczu i dróg oddechowych pacjenta.",
       },
       {
         title: "Tworzenie przestrzeni (Space Creation / Disentanglement)",
@@ -1027,19 +1027,19 @@ export const CAT09_ARTICLES = [
       level: "warning",
       title: "Dlaczego chronimy pył szklany i ostre krawędzie?",
       items: [
-        "Cięcie klejonej szyby przedniej (laminated windshield) uwalnia drobny pył szklany — wszyscy w strefie muszą mieć okulary ochronne, a pacjent powinien mieć zakryte usta/oczy.",
-        "Nie przecinaj wzmocnionych słupków ze stali borowej/UHSS byle czym — oceniaj grubość i wykorzystuj odpowiednie miejsca cięcia zgodnie z kartami ratowniczymi (Rescue Sheet).",
-        "Stale utrzymuj ochronę krawędzi cięcia (Edge Guards) — świeżo przecięty słupek potrafi rozciąć skafander, rękawicę i skórę pacjenta.",
+        "Cięcie klejonej szyby przedniej (laminated windshield) uwalnia drobny pył szklany - wszyscy w strefie muszą mieć okulary ochronne, a pacjent powinien mieć zakryte usta/oczy.",
+        "Nie przecinaj wzmocnionych słupków ze stali borowej/UHSS byle czym - oceniaj grubość i wykorzystuj odpowiednie miejsca cięcia zgodnie z kartami ratowniczymi (Rescue Sheet).",
+        "Stale utrzymuj ochronę krawędzi cięcia (Edge Guards) - świeżo przecięty słupek potrafi rozciąć skafander, rękawicę i skórę pacjenta.",
       ],
     },
     rpExample: {
       title: "Plan A i Plan B przy zgniecionym boku po zderzeniu na autostradzie",
       dispatch: "Uwięziony kierowca po uderzeniu w bok pojazdu. Drzwi kierowcy całkowicie wgniecione.",
       radio: [
-        "Engine 18 Captain: „Extrication Plan A is driver-side wall removal — doors and B-pillar off. Plan B is total roof flap if dash intrusion stops patient movement. Crew executing Try Before You Pry on passenger side first.”",
+        "Engine 18 Captain: „Extrication Plan A is driver-side wall removal - doors and B-pillar off. Plan B is total roof flap if dash intrusion stops patient movement. Crew executing Try Before You Pry on passenger side first.”",
       ],
       narrative: [
-        "Strażak z Rescue 18 sprawdza klamkę od strony pasażera — drzwi otwierają się bez problemu! Dzięki temu ratownik EMS natychmiast wchodzi środkiem do pacjenta (Immediate Access), podczas gdy zespół techniczny tnie zgniecione drzwi kierowcy.",
+        "Strażak z Rescue 18 sprawdza klamkę od strony pasażera - drzwi otwierają się bez problemu! Dzięki temu ratownik EMS natychmiast wchodzi środkiem do pacjenta (Immediate Access), podczas gdy zespół techniczny tnie zgniecione drzwi kierowcy.",
         "Po cięciu słupków na wszystkie ostre krawędzie zakładane są żółte osłony (Edge Guards).",
       ],
       rpNote: "Zasada `Try Before You Pry` oraz zabezpieczanie ostrych krawędzi to detale, które natychmiast odróżniają przemyślany opis akcji od przypadkowego „tniemy wszystko naraz”.",
@@ -1058,18 +1058,18 @@ export const CAT09_ARTICLES = [
     id: "cat09-sprzet-hydrauliczny",
     categoryId: "cat-09",
     code: "9.12",
-    title: "Sprzęt hydrauliczny (Hydraulic Rescue Tools — „Jaws of Life”)",
+    title: "Sprzęt hydrauliczny (Hydraulic Rescue Tools - „Jaws of Life”)",
     shortTitle: "Sprzęt hydrauliczny",
     badge: "Narzędzia • NFPA 1936",
     standardType: "real",
     tags: ["hydraulika", "jaws of life", "nożyce", "cutter", "rozpieracz", "spreader", "ram", "cylinder", "combi", "holmatro", "hurst"],
     summary:
-      "Budowa, zastosowanie i zasady bezpiecznej obsługi ciężkiego sprzętu hydraulicznego (nożyce, rozpieracze, cylindry/ramy, narzędzia Combi — systemy przewodowe i akumulatorowe eDRAULIC). Prawidłowa technika cięcia pod kątem 90° zapobiega uszkodzeniu ostrzy i zagrożeniu dla ratownika.",
+      "Budowa, zastosowanie i zasady bezpiecznej obsługi ciężkiego sprzętu hydraulicznego (nożyce, rozpieracze, cylindry/ramy, narzędzia Combi - systemy przewodowe i akumulatorowe eDRAULIC). Prawidłowa technika cięcia pod kątem 90° zapobiega uszkodzeniu ostrzy i zagrożeniu dla ratownika.",
     photoId: "hydraulic_rescue_tool",
     basicInfo: [
       "W amerykańskiej straży pożarnej potoczną nazwą zestawu hydraulicznego jest „Jaws of Life” (szczęki życia), choć technicznie obejmuje on cztery odrębne narzędzia zgodne ze standardem NFPA 1936: nożyce (Cutters), rozpieracz (Spreaders), rozpieracz kolumnowy/cylinder (Telescoping Ram) oraz narzędzie kombinowane (Combi Tool).",
       "Coraz więcej nowoczesnych jednostek (również w Kalifornii i w realiach Station 18) wykorzystuje narzędzia akumulatorowe (eDRAULIC / Cordless Battery Rescue Tools), które nie wymagają ciągnięcia węży od agregatu i pozwalają szybko pracować na skarpie lub z dala od wozu. W starszych lub najcięższych zestawach wciąż stosuje się pompy hydrauliczne z przewodami wysokiego ciśnienia.",
-      "Nowoczesne samochody mają wzmocnienia z ultrawytrzymałej stali borowej (UHSS / Boron Steel) w słupkach A/B i progach — dlatego kluczowy jest prawidłowy kąt cięcia (90° do materiału) oraz obserwacja, czy ostrza nie zaczynają się skręcać (twisting).",
+      "Nowoczesne samochody mają wzmocnienia z ultrawytrzymałej stali borowej (UHSS / Boron Steel) w słupkach A/B i progach - dlatego kluczowy jest prawidłowy kąt cięcia (90° do materiału) oraz obserwacja, czy ostrza nie zaczynają się skręcać (twisting).",
     ],
     purpose:
       "Bezpieczne i skuteczne wykorzystanie narzędzi hydraulicznych do otwierania drzwi, usuwania dachu oraz odpychania deski rozdzielczej bez ryzyka poślizgu, uszkodzenia sprzętu lub zranienia pacjenta.",
@@ -1079,9 +1079,9 @@ export const CAT09_ARTICLES = [
       "Uwalnianie osób przygniecionych przez ciężkie elementy pojazdu (wspólnie z poduszkami pneumatycznymi i klinami).",
     ],
     equipment: [
-      { name: "Nożyce hydrauliczne (Cutter)", note: "Tną słupki, zawiasy i rurki — wyłącznie pod kątem 90°" },
+      { name: "Nożyce hydrauliczne (Cutter)", note: "Tną słupki, zawiasy i rurki - wyłącznie pod kątem 90°" },
       { name: "Rozpieracz (Spreader)", note: "Do otwierania szczelin, wyrywania zamków (popping locks) i podnoszenia" },
-      { name: "Cylinder rozpierający (Hydraulic Ram)", note: "Do odpychania deski rozdzielczej (Dash Roll) — wymaga stabilnego podparcia!" },
+      { name: "Cylinder rozpierający (Hydraulic Ram)", note: "Do odpychania deski rozdzielczej (Dash Roll) - wymaga stabilnego podparcia!" },
       { name: "Narzędzie Combi + piła szablasta (Reciprocating Saw)", note: "Wszechstronne narzędzie do ciasnych miejsc i stali" },
       { name: "Agregat / baterie zapasowe + pełne PPE (kask z przyłbicą)", note: "Zawsze miej co najmniej jedną zapasową baterię na plandece" },
     ],
@@ -1090,7 +1090,7 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "Wybierz narzędzie (Cutter / Spreader / Ram / Combi)", type: "start", detail: "Sprawdź sprawność, ciśnienie/baterię i pełne PPE operatora" },
         { id: "n2", label: "Wykonaj „Peel & Peek” + sprawdź osłonę pacjenta (Hard Shield)", type: "warning", detail: "Upewnij się, że nie tniesz generatora SRS, baterii ani kabla HV" },
-        { id: "n3", label: "Ustaw ostrza pod kątem 90° do ciętego elementu (głęboko w gardle nożyc)", type: "process", detail: "Stań z boku narzędzia — nigdy między narzędziem a wrakiem!" },
+        { id: "n3", label: "Ustaw ostrza pod kątem 90° do ciętego elementu (głęboko w gardle nożyc)", type: "process", detail: "Stań z boku narzędzia - nigdy między narzędziem a wrakiem!" },
         { id: "n4", label: "Czy narzędzie zaczyna się skręcać (twisting) lub zsuwać?", type: "decision", yesTo: "n5", noTo: "n6" },
         { id: "n5", label: "NATYCHMIAST PRZERWIJ, cofnij szczęki, przestaw kąt lub zmień miejsce", type: "warning", detail: "Skręcone ostrza mogą pęknąć i wyrzucić odłamki jak szrapnel!" },
         { id: "n6", label: "Kontroluj ruch odciętej blachy (nie pozwól jej opaść na pacjenta)", type: "process", detail: "Drugi strażak stabilizuje drzwi lub dach" },
@@ -1099,16 +1099,16 @@ export const CAT09_ARTICLES = [
     },
     steps: [
       {
-        title: "Obsługa nożyc (Cutter) — zasada 90 stopni",
-        desc: "Wprowadzaj metal jak najgłębiej w gardło ostrzy (nie tnij samymi końcówkami — tip cutting osłabia narzędzie). Ustaw narzędzie idealnie prostopadle (90°). Kiedy słupek zaczyna pękać, nie siłuj się z narzędziem — jeśli ostrza się przekrzywiają, natychmiast rozewrzyj i ustaw od nowa.",
+        title: "Obsługa nożyc (Cutter) - zasada 90 stopni",
+        desc: "Wprowadzaj metal jak najgłębiej w gardło ostrzy (nie tnij samymi końcówkami - tip cutting osłabia narzędzie). Ustaw narzędzie idealnie prostopadle (90°). Kiedy słupek zaczyna pękać, nie siłuj się z narzędziem - jeśli ostrza się przekrzywiają, natychmiast rozewrzyj i ustaw od nowa.",
       },
       {
-        title: "Obsługa rozpieracza (Spreader) — Purchase Point",
+        title: "Obsługa rozpieracza (Spreader) - Purchase Point",
         desc: "Aby otworzyć zakleszczone drzwi, najpierw utwórz punkt zaczepienia (Purchase Point), np. zaginając krawędź błotnika lub wsuwając końcówki w szczelinę przy zamku/zawiasach. Nie chwytaj palcami między szczękami a blachą (zawsze trzymaj za uchwyt i pałąk).",
       },
       {
-        title: "Obsługa cylindra (Ram) — mocne oparcie podstawy",
-        desc: "Podczas odpychania deski (Dash Roll) podstawa cylindra musi być solidnie oparta o wzmocniony próg (Rocker Panel / B-Pillar Base) — używaj wsporników (Ram Support). Zawsze sprawdzaj na bieżąco, czy podstawa nie wgniata się w miękką podłogę i czy głowica nie zsuwa się w stronę pacjenta.",
+        title: "Obsługa cylindra (Ram) - mocne oparcie podstawy",
+        desc: "Podczas odpychania deski (Dash Roll) podstawa cylindra musi być solidnie oparta o wzmocniony próg (Rocker Panel / B-Pillar Base) - używaj wsporników (Ram Support). Zawsze sprawdzaj na bieżąco, czy podstawa nie wgniata się w miękką podłogę i czy głowica nie zsuwa się w stronę pacjenta.",
       },
       {
         title: "Odkładanie narzędzi i higiena pracy",
@@ -1129,23 +1129,23 @@ export const CAT09_ARTICLES = [
       level: "danger",
       title: "Niebezpieczeństwo wysokiego ciśnienia i pękających ostrzy",
       items: [
-        "Przewodowe narzędzia hydrauliczne pracują pod ogromnym ciśnieniem (często ok. 700 bar / 10 000 psi). Przeciek węża może wstrzyknąć płyn pod skórę (ciężki uraz!) — nigdy nie sprawdzaj wycieku gołą ręką!",
-        "Stal borowa w nowoczesnych autach potrafi gwałtownie strzelić (snap) — noś opuszczoną przyłbicę lub gogle ochronne.",
-        "Nie stawaj między narzędziem a blachą (Crush Zone) — w razie uślizgu narzędzie gwałtownie odbija w stronę operatora.",
+        "Przewodowe narzędzia hydrauliczne pracują pod ogromnym ciśnieniem (często ok. 700 bar / 10 000 psi). Przeciek węża może wstrzyknąć płyn pod skórę (ciężki uraz!) - nigdy nie sprawdzaj wycieku gołą ręką!",
+        "Stal borowa w nowoczesnych autach potrafi gwałtownie strzelić (snap) - noś opuszczoną przyłbicę lub gogle ochronne.",
+        "Nie stawaj między narzędziem a blachą (Crush Zone) - w razie uślizgu narzędzie gwałtownie odbija w stronę operatora.",
       ],
     },
     rpExample: {
       title: "Bezpieczne odcięcie drzwi kierowcy nożycami eDRAULIC",
       dispatch: "Drzwi zakleszczone po uderzeniu w bok. Zespół Rescue 18 pracuje narzędziami akumulatorowymi.",
       radio: [
-        "Rescue 18 FF: „Tools hot on driver side. Cutting lower hinge — hard shield on patient!”",
+        "Rescue 18 FF: „Tools hot on driver side. Cutting lower hinge - hard shield on patient!”",
         "Rescue 18 FF2: „Holding door weight, clear to cut.”",
       ],
       narrative: [
         "Operator ustawia akumulatorowe nożyce prostopadle do dolnego zawiasu, głęboko w szczękach. Kiedy zauważa lekkie skręcenie ostrza, natychmiast zwalnia spust i poprawia kąt.",
         "Drugi strażak podtrzymuje ciężkie drzwi, by po przecięciu nie opadły na nogi operatora, po czym odnosi je do strefy Salvage Pile.",
       ],
-      rpNote: "Nawet drobny realizm — np. nazwanie nożyc `Cutter`, wspomnienie baterii zapasowej czy komendy `Tools hot!` — sprawia, że scena w FiveM RP brzmi jak prawdziwa relacja z LAFD.",
+      rpNote: "Nawet drobny realizm - np. nazwanie nożyc `Cutter`, wspomnienie baterii zapasowej czy komendy `Tools hot!` - sprawia, że scena w FiveM RP brzmi jak prawdziwa relacja z LAFD.",
     },
     commonMistakes: [
       "Cięcie „na siłę” gdy nożyce zaczynają się skręcać i zsuwać po słupku.",
@@ -1170,9 +1170,9 @@ export const CAT09_ARTICLES = [
       "Przegląd najczęstszych technik uzyskiwania szybkiego i bezpiecznego dostępu do poszkodowanego: od prostego otwarcia drzwi i wybicia tylnej szyby po usunięcie boku (Sidewall Removal), konwersję „trzecich drzwi”, zdjęcie dachu (Roof Removal) oraz odciągnięcie deski rozdzielczej (Dash Roll).",
     photoId: "traffic_accident_extrication",
     basicInfo: [
-      "Dostęp do poszkodowanego dzieli się na dwa etapy: szybki dostęp medyczny (Rapid Access — często wystarczą nieuszkodzone drzwi przeciwne lub tylne okno, by ratownik EMT wszedł i ocenił XABCDE) oraz dostęp ewakuacyjny (Space Creation — wystarczająco duże okno robocze, by bezpiecznie wyciągnąć pacjenta bez wyginania jego kręgosłupa).",
+      "Dostęp do poszkodowanego dzieli się na dwa etapy: szybki dostęp medyczny (Rapid Access - często wystarczą nieuszkodzone drzwi przeciwne lub tylne okno, by ratownik EMT wszedł i ocenił XABCDE) oraz dostęp ewakuacyjny (Space Creation - wystarczająco duże okno robocze, by bezpiecznie wyciągnąć pacjenta bez wyginania jego kręgosłupa).",
       "Wybór techniki zależy od rodzaju deformacji, typu pojazdu (2-drzwiowe coupe, sedan, SUV, van) oraz decyzji EMS (Controlled vs Rapid Extrication). Nowoczesne słupki B i dachy wymagają zaplanowania kolejności cięć jeszcze przed przyłożeniem narzędzi.",
-      "W samochodach 2-drzwiowych bez tylnych drzwi często stosuje się tzw. Third Door Conversion — wycięcie tylnego boku zaraz za słupkiem B, aby ratownik EMS miał wygodne miejsce za fotelem pacjenta do utrzymania osi głowy (C-spine) i wyjęcia go po desce.",
+      "W samochodach 2-drzwiowych bez tylnych drzwi często stosuje się tzw. Third Door Conversion - wycięcie tylnego boku zaraz za słupkiem B, aby ratownik EMS miał wygodne miejsce za fotelem pacjenta do utrzymania osi głowy (C-spine) i wyjęcia go po desce.",
     ],
     purpose:
       "Stworzenie możliwie szerokiego i bezpiecznego otworu do zaopatrzenia oraz wydobycia pacjenta przy minimalnej liczbie ryzykownych cięć.",
@@ -1210,7 +1210,7 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Roof Removal / Roof Flap (zdjęcie lub odchylenie dachu)",
-        desc: "Wykonaj Glass Management (szyba przednia i tylna), przetnij pasy bezpieczeństwa, sprawdź SRS w słupkach i odetnij słupki A, B, C (i D w SUV). Przy Roof Flap nie tniesz tylnych słupków — robisz nacięcie w dachu i odchylasz go do tyłu, zabezpieczając pasem.",
+        desc: "Wykonaj Glass Management (szyba przednia i tylna), przetnij pasy bezpieczeństwa, sprawdź SRS w słupkach i odetnij słupki A, B, C (i D w SUV). Przy Roof Flap nie tniesz tylnych słupków - robisz nacięcie w dachu i odchylasz go do tyłu, zabezpieczając pasem.",
       },
       {
         title: "Dash Lift / Dash Roll (odpychanie deski rozdzielczej)",
@@ -1222,8 +1222,8 @@ export const CAT09_ARTICLES = [
       title: "Pułapki przy dostępie",
       items: [
         "W przypadku pasażera uwięzionego za nogi (Dash Entrapment) sprawdź wcześniej, czy naciśnięcie pedału lub ruch kolumny nie przygniecie stopy podczas odpychania deski.",
-        "Nie przecinaj nigdy zapiętego pasa bezpieczeństwa nad wiszącym do góry nogami pacjentem (dachowanie) — najpierw podeprzyj pacjenta od spodu (2 ratowników lub deska)!",
-        "Uważaj na elementy dachowe w samochodach z szyberdachem i kurtynami powietrznymi — zawsze Peel & Peek.",
+        "Nie przecinaj nigdy zapiętego pasa bezpieczeństwa nad wiszącym do góry nogami pacjentem (dachowanie) - najpierw podeprzyj pacjenta od spodu (2 ratowników lub deska)!",
+        "Uważaj na elementy dachowe w samochodach z szyberdachem i kurtynami powietrznymi - zawsze Peel & Peek.",
       ],
     },
     rpExample: {
@@ -1234,7 +1234,7 @@ export const CAT09_ARTICLES = [
       ],
       narrative: [
         "Ratownicy najpierw zdejmują drzwi kierowcy i wykonują cięcie uwalniające u dołu słupka A. Następnie zakładają Ram Support na próg i powoli wypychają deskę o kilkanaście centymetrów do przodu.",
-        "Medic 18 informuje, że nogi pacjenta są już całkowicie wolne — zespół zatrzymuje cylinder, zakłada Edge Guards i rozpoczyna ewakuację.",
+        "Medic 18 informuje, że nogi pacjenta są już całkowicie wolne - zespół zatrzymuje cylinder, zakłada Edge Guards i rozpoczyna ewakuację.",
       ],
       rpNote: "Opis `Relief Cut` + `Dash Roll` za pomocą `Hydraulic Ram` to złoty standard RP dla wypadków czołowych.",
     },
@@ -1262,20 +1262,20 @@ export const CAT09_ARTICLES = [
     photoId: "emt_paramedic_care",
     basicInfo: [
       "Moment wyjęcia poszkodowanego z wraku jest chwilą podwyższonego ryzyka: ratownicy są zmęczeni cięciem, emocje rosną, a pacjent często odczuwa silny ból lub zawroty głowy. Nieskoordynowane szarpnięcie potrafi pogłębić uraz kręgosłupa, miednicy lub odnowić masywne krwawienie.",
-      "Współczesne wytyczne EMS w USA odchodzą od rutynowego unieruchamiania każdego uczestnika kolizji na twardej desce ortopedycznej na rzecz SMR (Spinal Motion Restriction — ograniczenie ruchu kręgosłupa za pomocą kołnierza, delikatnego przeniesienia i miękkiego materaca noszy). Twarda deska (Long Backboard / LSB) lub nosze podbierakowe (Scoop Stretcher) służą przede wszystkim jako narzędzie do samego wydobycia (Extrication Device).",
-      "Każde przeniesienie wymaga jednego dowodzącego (zwykle ratownika trzymającego głowę pacjenta — Head Person), który wydaje jasne komendy w ustalonym rytmie (np. „Na trzy: raz, dwa, trzy — ruch!”).",
+      "Współczesne wytyczne EMS w USA odchodzą od rutynowego unieruchamiania każdego uczestnika kolizji na twardej desce ortopedycznej na rzecz SMR (Spinal Motion Restriction - ograniczenie ruchu kręgosłupa za pomocą kołnierza, delikatnego przeniesienia i miękkiego materaca noszy). Twarda deska (Long Backboard / LSB) lub nosze podbierakowe (Scoop Stretcher) służą przede wszystkim jako narzędzie do samego wydobycia (Extrication Device).",
+      "Każde przeniesienie wymaga jednego dowodzącego (zwykle ratownika trzymającego głowę pacjenta - Head Person), który wydaje jasne komendy w ustalonym rytmie (np. „Na trzy: raz, dwa, trzy - ruch!”).",
     ],
     purpose:
       "Przeniesienie poszkodowanego ze zdeformowanego pojazdu na nosze transportowe w sposób płynny, skoordynowany i chroniący jego głowę, kręgosłup oraz drożność dróg oddechowych.",
     whenToUse: [
       "Po zakończeniu etapu tworzenia przestrzeni (Controlled Extrication) dla każdego rannego wymagającego asysty.",
-      "Natychmiastowe wyjęcie w sytuacji bezpośredniego zagrożenia życia (pożar, NZK, gwałtownie pogarszający się wstrząs — Rapid Extrication).",
+      "Natychmiastowe wyjęcie w sytuacji bezpośredniego zagrożenia życia (pożar, NZK, gwałtownie pogarszający się wstrząs - Rapid Extrication).",
       "Pacjenci z podejrzeniem urazu kręgosłupa, miednicy, kości udowych lub zaburzeniami świadomości.",
     ],
     equipment: [
       { name: "Kołnierz ortopedyczny (C-Collar) dopasowany do rozmiaru", note: "Stabilizacja odcinka szyjnego zgodnie z protokołem SMR" },
       { name: "Deska ortopedyczna (LSB) lub nosze podbierakowe (Scoop Stretcher)", note: "Ułatwia wysunięcie pacjenta z fotela; patrz art. 10.19" },
-      { name: "Koc termiczny (Space Blanket) / koc bawełniany", note: "Ochrona przed hipotermią — nawet w ciepłym klimacie Los Santos!" },
+      { name: "Koc termiczny (Space Blanket) / koc bawełniany", note: "Ochrona przed hipotermią - nawet w ciepłym klimacie Los Santos!" },
       { name: "Nosze transportowe ambulansu (Power-Load Stretcher)", note: "Ustawione jak najbliżej otworu po usunięciu odłamków" },
     ],
     flowchart: {
@@ -1283,9 +1283,9 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "Potwierdź gotowość drogi ewakuacji (Edge Guards, czyste podłoże)", type: "start", detail: "Nosze ambulansu ustawione stabilnie tuż przy otworze" },
         { id: "n2", label: "Czy wymagana jest natychmiastowa ewakuacja (ogień/NZK/krytyczny stan)?", type: "decision", yesTo: "n3", noTo: "n4" },
-        { id: "n3", label: "RAPID EXTRICATION — chwyć za korpus/ramiona, ostrożnie na deskę i odwrót", type: "warning", detail: "Przenieś jak najszybciej do strefy bezpiecznej (Dead/Safe Zone)" },
-        { id: "n4", label: "Załóż kołnierz, pochyl oparcie fotela (jeśli działa) i wsuń deskę/Scoop", type: "process", detail: "Wykonaj „Inline slide” wzdłuż osi ciała — zero skręcania kręgosłupa" },
-        { id: "n5", label: "Head Person wydaje komendę ruchu (np. „Move on three: 1, 2, 3!”)", type: "process", detail: "3–4 ratowników równomiernie przenosi ciężar na nosze" },
+        { id: "n3", label: "RAPID EXTRICATION - chwyć za korpus/ramiona, ostrożnie na deskę i odwrót", type: "warning", detail: "Przenieś jak najszybciej do strefy bezpiecznej (Dead/Safe Zone)" },
+        { id: "n4", label: "Załóż kołnierz, pochyl oparcie fotela (jeśli działa) i wsuń deskę/Scoop", type: "process", detail: "Wykonaj „Inline slide” wzdłuż osi ciała - zero skręcania kręgosłupa" },
+        { id: "n5", label: "Head Person wydaje komendę ruchu (np. „Move on three: 1, 2, 3!”)", type: "process", detail: "3-4 ratowników równomiernie przenosi ciężar na nosze" },
         { id: "n6", label: "Zabezpiecz pasami, okryj kocem i przekaż do ambulansu", type: "end", detail: "Pamiętaj o ocenie wtórnej (Secondary Assessment) i MIST" },
       ],
     },
@@ -1300,18 +1300,18 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Ochrona przed wstrząsem i wychłodzeniem (Hypothermia)",
-        desc: "Każdego pacjenta po urazie natychmiast przykryj kocem termicznym lub wełnianym — nawet w słoneczny dzień w San Andreas ranny szybko traci ciepło, co pogarsza krzepnięcie krwi („śmiertelna triada” urazu).",
+        desc: "Każdego pacjenta po urazie natychmiast przykryj kocem termicznym lub wełnianym - nawet w słoneczny dzień w San Andreas ranny szybko traci ciepło, co pogarsza krzepnięcie krwi („śmiertelna triada” urazu).",
       },
       {
         title: "Gdy pacjent wychodzi o własnych siłach (Self-Extrication)",
-        desc: "Jeśli pacjent jest w pełni przytomny (GCS 15), nie ma bólu szyi/pleców ani ciężkich urazów i potrafi sam się wydostać po konsultacji z EMS — pozwól mu wyjść powoli pod kontrolą ratowników na nosze (często generuje to mniejsze siły na kręgosłup niż siłowe wyciąganie!).",
+        desc: "Jeśli pacjent jest w pełni przytomny (GCS 15), nie ma bólu szyi/pleców ani ciężkich urazów i potrafi sam się wydostać po konsultacji z EMS - pozwól mu wyjść powoli pod kontrolą ratowników na nosze (często generuje to mniejsze siły na kręgosłup niż siłowe wyciąganie!).",
       },
     ],
     safety: {
       level: "warning",
       title: "Jeden głos, jedna komenda",
       items: [
-        "Podczas podnoszenia lub przesuwania pacjenta mówi wyłącznie osoba przy głowie (Head Person) — chaos komunikacyjny grozi upuszczeniem deski.",
+        "Podczas podnoszenia lub przesuwania pacjenta mówi wyłącznie osoba przy głowie (Head Person) - chaos komunikacyjny grozi upuszczeniem deski.",
         "Nie ciągnij poszkodowanego za ręce ani pod pachy przy podejrzeniu urazu klatki piersiowej, miednicy lub kręgosłupa (chyba że ratujesz go z płonącego wraku).",
         "Stosuj ergonomiczną technikę podnoszenia (proste plecy, praca nogami, 4 ratowników do cięższego pacjenta).",
       ],
@@ -1323,7 +1323,7 @@ export const CAT09_ARTICLES = [
         "Medic 18: „EMS ready for patient transfer to cot. Engine 18, please take legs and feet.”",
       ],
       narrative: [
-        "Ratownik medyczny trzymający głowę pacjenta sprawdza gotowość wszystkich czterech osób i wydaje komendę: „Na trzy przesuwamy w osi na deskę — raz, dwa, trzy!”.",
+        "Ratownik medyczny trzymający głowę pacjenta sprawdza gotowość wszystkich czterech osób i wydaje komendę: „Na trzy przesuwamy w osi na deskę - raz, dwa, trzy!”.",
         "Pacjent płynnie ląduje na noszach, zostaje okryty kocem ratunkowym i natychmiast przeniesiony do wnętrza Medic 18 w celu dalszej diagnostyki.",
       ],
       rpNote: "Odstąpienie od siłowego szarpania i wyraźne wyznaczenie `Head Person` odliczającego ruch to bardzo czytelny i profesjonalny element sceny RP.",
@@ -1372,10 +1372,10 @@ export const CAT09_ARTICLES = [
       title: "Schemat 9.15: Organizacja karambolu wielopojazdowego (MCI)",
       nodes: [
         { id: "n1", label: "Zatrzymaj ruch (Full Closure Request) + Blocking upstream", type: "start", detail: "Chroń strefę przed wtórnym wjechaniem kolejnych aut" },
-        { id: "n2", label: "Zamelduj skalę i ogłoś MCI (np. „Level 2 MCI — approx 8 vehicles”)", type: "warning", detail: "Natychmiast zamów posiłki (Task Force, Medic, BC, Air)" },
-        { id: "n3", label: "Utwórz sektory (np. Sector North/South) i wyznacz Staging Area", type: "process", detail: "Kieruj kolejne wozy na punkt koncentracji — nie na ślepo w korek!" },
+        { id: "n2", label: "Zamelduj skalę i ogłoś MCI (np. „Level 2 MCI - approx 8 vehicles”)", type: "warning", detail: "Natychmiast zamów posiłki (Task Force, Medic, BC, Air)" },
+        { id: "n3", label: "Utwórz sektory (np. Sector North/South) i wyznacz Staging Area", type: "process", detail: "Kieruj kolejne wozy na punkt koncentracji - nie na ślepo w korek!" },
         { id: "n4", label: "Przejdź systematycznie i oznacz każde auto (V1, V2… / Clear / Trapped)", type: "process", detail: "Pasażerów chodzących skieruj w jedno bezpieczne miejsce (Green Area)" },
-        { id: "n5", label: "Prowadź segregację START (Red / Yellow / Green / Black) — art. 10.21", type: "process", detail: "Nie rozpoczynaj długiego extrication jednego auta zanim sprawdzisz wszystkie!" },
+        { id: "n5", label: "Prowadź segregację START (Red / Yellow / Green / Black) - art. 10.21", type: "process", detail: "Nie rozpoczynaj długiego extrication jednego auta zanim sprawdzisz wszystkie!" },
         { id: "n6", label: "Transportuj według priorytetu (Red → Yellow) i prowadź ewidencję szpitali", type: "end", detail: "Stała współpraca z Medical Transportation Officer" },
       ],
     },
@@ -1390,7 +1390,7 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Separacja „Walking Wounded” i szybki START Triage",
-        desc: "Osoby mogące chodzić (Green) wyprowadź w jedno bezpieczne miejsce za barierą poza autostradą — zmniejsza to chaos i pozwala skupić się na uwięzionych i nieprzytomnych. Zawsze najpierw wykonaj szybki przegląd wszystkich rannych (Rapid Triage) zanim zaangażujesz 10 osób w jedno trudne cięcie.",
+        desc: "Osoby mogące chodzić (Green) wyprowadź w jedno bezpieczne miejsce za barierą poza autostradą - zmniejsza to chaos i pozwala skupić się na uwięzionych i nieprzytomnych. Zawsze najpierw wykonaj szybki przegląd wszystkich rannych (Rapid Triage) zanim zaangażujesz 10 osób w jedno trudne cięcie.",
       },
       {
         title: "Koordynacja transportu (Transportation Group)",
@@ -1402,7 +1402,7 @@ export const CAT09_ARTICLES = [
       title: "Pułapka tunelowania na pierwszym pojeździe",
       items: [
         "W karambolu największym grzechem jest utknięcie całej pierwszej załogi przy pierwszym uszkodzonym aucie, podczas gdy 100 metrów dalej w busie płonie silnik albo leży nieprzytomne dziecko.",
-        "Upewnij się, że za końcem karambolu nie nadjeżdżają nadal pojazdy we mgle — w takich warunkach wymagana jest natychmiastowa blokada autostrady przez policję daleko przed sceną.",
+        "Upewnij się, że za końcem karambolu nie nadjeżdżają nadal pojazdy we mgle - w takich warunkach wymagana jest natychmiastowa blokada autostrady przez policję daleko przed sceną.",
       ],
     },
     rpExample: {
@@ -1412,10 +1412,10 @@ export const CAT09_ARTICLES = [
         "Engine 18: „Engine 18 on scene, establishing Senora MCI Command. Six to eight vehicles involved in heavy fog. Requesting Full Freeway Closure from SAHP, 2 additional Engines, Heavy Rescue, 4 ambulances, and Battalion Chief. Establishing Staging at the Harmony exit ramp.”",
       ],
       narrative: [
-        "Zamiast biec z nożycami do najbliższego auta, dwóch strażaków przechodzi wzdłuż wszystkich wraków i kredą oznacza je V1–V7 oraz wpisuje raport do notatnika IC.",
+        "Zamiast biec z nożycami do najbliższego auta, dwóch strażaków przechodzi wzdłuż wszystkich wraków i kredą oznacza je V1-V7 oraz wpisuje raport do notatnika IC.",
         "Chodzący kierowcy zostają przeprowadzeni za barierę energochłonną (Green Collection Point), dzięki czemu jezdnia staje się przejrzysta dla zespołów START i noszy.",
       ],
-      rpNote: "Numeracja pojazdów (`V1–V7`) i rozdział na `Green Collection Point` to kluczowe techniki prawdziwych ćwiczeń MCI — świetne do wykorzystania w dużych eventach serwerowych FiveM.",
+      rpNote: "Numeracja pojazdów (`V1-V7`) i rozdział na `Green Collection Point` to kluczowe techniki prawdziwych ćwiczeń MCI - świetne do wykorzystania w dużych eventach serwerowych FiveM.",
     },
     commonMistakes: [
       "Brak ogłoszenia MCI i proszenie o pojedyncze posiłki co 3 minuty zamiast jednej pełnej fali.",
@@ -1440,9 +1440,9 @@ export const CAT09_ARTICLES = [
       "Specyfika wypadków ciężarówek (Semi-Truck / Tractor-Trailer / Box Truck): gigantyczna masa, podwójne zbiorniki oleju napędowego, zawieszenie pneumatyczne, hamulce powietrzne (Air Brakes), ryzyko ładunków HazMat oraz konieczność użycia specjalistycznego sprzętu Heavy Rescue i ciężkich poduszek podnoszących.",
     photoId: "truck_bus_fire",
     basicInfo: [
-      "Wypadek ciężarówki (Semi-Truck / Big Rig) jest jakościowo innym zdarzeniem niż kolizja auta osobowego. Masa zestawu sięga 36 ton (80 000 lbs w USA), kabina kierowcy znajduje się wysoko nad ziemią, a pod nią znajdują się potężne ramy stalowe, podwójne zbiorniki paliwa (Saddle Tanks — po 100–150 galonów oleju napędowego każdy), akumulatory 12/24 V oraz układy wysokiego ciśnienia powietrza.",
+      "Wypadek ciężarówki (Semi-Truck / Big Rig) jest jakościowo innym zdarzeniem niż kolizja auta osobowego. Masa zestawu sięga 36 ton (80 000 lbs w USA), kabina kierowcy znajduje się wysoko nad ziemią, a pod nią znajdują się potężne ramy stalowe, podwójne zbiorniki paliwa (Saddle Tanks - po 100-150 galonów oleju napędowego każdy), akumulatory 12/24 V oraz układy wysokiego ciśnienia powietrza.",
       "Zawsze jako pierwsze sprawdź z bezpiecznej odległości (lornetką!) oznakowanie naczepy i dokumenty przewozowe (Shipping Papers / Bill of Lading), czy nie jest to ładunek HazMat. W USA podstawową pomocą identyfikacyjną jest poradnik Emergency Response Guidebook (ERG).",
-      "W przypadku przewrócenia się ciągnika lub naczepy nie podchodź nigdy pod zawieszenie pneumatyczne — pęknięcie miecha potrafi gwałtownie opuścić wielotonową masę o kilkanaście–kilkadziesiąt centymetrów! Używaj ciężkiego sprzętu (Heavy Rescue), klocków (cribbing) o dużej nośności i dźwigów/holowników ciężkich (Rotator Wrecker).",
+      "W przypadku przewrócenia się ciągnika lub naczepy nie podchodź nigdy pod zawieszenie pneumatyczne - pęknięcie miecha potrafi gwałtownie opuścić wielotonową masę o kilkanaście-kilkadziesiąt centymetrów! Używaj ciężkiego sprzętu (Heavy Rescue), klocków (cribbing) o dużej nośności i dźwigów/holowników ciężkich (Rotator Wrecker).",
     ],
     purpose:
       "Zapewnienie bezpieczeństwa przed ładunkami niebezpiecznymi, potężną masą i dużymi wyciekami paliwa podczas ratownictwa kierowcy lub osób przygniecionych przez ciężarówkę.",
@@ -1453,7 +1453,7 @@ export const CAT09_ARTICLES = [
     ],
     equipment: [
       { name: "Poradnik DOT ERG + lornetka", note: "Sprawdzenie tablic UN / HazMat przed podejściem" },
-      { name: "Zestaw do tamowania wycieków paliwa (Spill Containment / Berms)", note: "Paliwo do 300 galonów — chroń kanalizację burzową" },
+      { name: "Zestaw do tamowania wycieków paliwa (Spill Containment / Berms)", note: "Paliwo do 300 galonów - chroń kanalizację burzową" },
       { name: "Heavy Rescue / Rotator + ciężkie kliny (Box Cribbing) i poduszki (Airbags)", note: "Standardowe narzędzia osobowe często są za słabe" },
       { name: "Drabina hakowa / składana lub platforma robocza", note: "Bezpieczny dostęp do wysoko położonej kabiny ciągnika" },
     ],
@@ -1471,7 +1471,7 @@ export const CAT09_ARTICLES = [
     steps: [
       {
         title: "Rozpoznanie ładunku (Placard & Shipping Paper Check)",
-        desc: "Zanim podejdziesz do kabiny, wypatruj z daleka kolorowych rombów (Placards) na bokach, przodzie i tyle naczepy. Jeśli kierowca jest przytomny, zapytaj o list przewozowy (Bill of Lading). Jeśli coś cieknie bez jasnego oznaczenia — traktuj jak nieznane HazMat.",
+        desc: "Zanim podejdziesz do kabiny, wypatruj z daleka kolorowych rombów (Placards) na bokach, przodzie i tyle naczepy. Jeśli kierowca jest przytomny, zapytaj o list przewozowy (Bill of Lading). Jeśli coś cieknie bez jasnego oznaczenia - traktuj jak nieznane HazMat.",
       },
       {
         title: "Wyciek paliwa i ochrona środowiska",
@@ -1479,7 +1479,7 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Uwaga na układ hamulcowy i kabinę przechylną",
-        desc: "Zaciągnij żółty/czerwony zawór hamulca postojowego w kabinie (jeśli dostępny) i zaklinuj wszystkie koła naczepy oraz ciągnika. W kabinach typu Cab-Over nie uruchamiaj przypadkowo mechanizmu podnoszenia — sprawdź blokadę.",
+        desc: "Zaciągnij żółty/czerwony zawór hamulca postojowego w kabinie (jeśli dostępny) i zaklinuj wszystkie koła naczepy oraz ciągnika. W kabinach typu Cab-Over nie uruchamiaj przypadkowo mechanizmu podnoszenia - sprawdź blokadę.",
       },
       {
         title: "Praca z wysokości i heavy extrication",
@@ -1490,8 +1490,8 @@ export const CAT09_ARTICLES = [
       level: "danger",
       title: "Pułapki ciężkiego transportu",
       items: [
-        "Nie przecinaj przewodów ciśnieniowych powietrza (Air Brake Lines) — nagła utrata powietrza potrafi zmienić zachowanie blokad lub uruchomić hamulce w trakcie podnoszenia.",
-        "Nie wchodź między ciągnik a naczepę w trakcie stabilizacji (niebezpieczeństwo tzw. Jackknife — złamania zestawu).",
+        "Nie przecinaj przewodów ciśnieniowych powietrza (Air Brake Lines) - nagła utrata powietrza potrafi zmienić zachowanie blokad lub uruchomić hamulce w trakcie podnoszenia.",
+        "Nie wchodź między ciągnik a naczepę w trakcie stabilizacji (niebezpieczeństwo tzw. Jackknife - złamania zestawu).",
         "Wysoka temperatura silnika diesla i tarcz hamulcowych w połączeniu z rozlanym olejem napędowym może wywołać pożar wtórny.",
       ],
     },
@@ -1499,7 +1499,7 @@ export const CAT09_ARTICLES = [
       title: "Przewrócony ciągnik siodłowy z naczepą na Route 1 w Paleto",
       dispatch: "Semi-truck na boku, blokuje oba pasy południowe. Możliwy wyciek z bocznego zbiornika.",
       radio: [
-        "Engine 18: „Engine 18 stopping 200 feet upwind. Scanning trailer with binoculars — no DOT placards visible, looks like dry cargo. Diesel leaking from right saddle tank. Requesting Heavy Rescue, HazMat Engine for spill control, and DOT/Wrecker.”",
+        "Engine 18: „Engine 18 stopping 200 feet upwind. Scanning trailer with binoculars - no DOT placards visible, looks like dry cargo. Diesel leaking from right saddle tank. Requesting Heavy Rescue, HazMat Engine for spill control, and DOT/Wrecker.”",
       ],
       narrative: [
         "Przed podejściem kapitan skanuje wszystkie strony naczepy lornetką i upewnia się, że nie jest to przewóz chemikaliów.",
@@ -1530,7 +1530,7 @@ export const CAT09_ARTICLES = [
       "Postępowanie podczas wypadków autobusów miejskich, dalekobieżnych i szkolnych: natychmiastowe uruchomienie procedury MCI, kontrola zagrożeń (CNG/EV/diesel), ewakuacja przez wyjścia awaryjne, wsparcie emocjonalne dla dzieci (w przypadku School Bus) oraz rygorystyczna segregacja START.",
     photoId: "truck_bus_fire",
     basicInfo: [
-      "Każdy poważniejszy wypadek autobusu z pasażerami automatycznie kwalifikuje się jako potencjalny wypadek masowy (MCI — Mass Casualty Incident), nawet jeśli z zewnątrz autobus wygląda na lekko uszkodzony. We wnętrzu mogło znajdować się 20–60 niezapiętych pasażerów, którzy doznali urazów od uderzenia o twarde poręcze i fotele.",
+      "Każdy poważniejszy wypadek autobusu z pasażerami automatycznie kwalifikuje się jako potencjalny wypadek masowy (MCI - Mass Casualty Incident), nawet jeśli z zewnątrz autobus wygląda na lekko uszkodzony. We wnętrzu mogło znajdować się 20-60 niezapiętych pasażerów, którzy doznali urazów od uderzenia o twarde poręcze i fotele.",
       "Nowoczesne autobusy miejskie w aglomeracjach takich jak Los Angeles (Los Santos Transit) bardzo często mają napęd CNG (sprężony gaz ziemny w butlach na dachu!) lub elektryczny (baterie dachowe/podłogowe). Przy uszkodzeniu dachu sprawdź oznaczenia CNG/EV i użyj detektora wielogazowego.",
       "W przypadku autobusu szkolnego (School Bus) dochodzi silny czynnik emocjonalny oraz prawny: dzieci mogą być w panice, rozbiegać się po jezdni lub nie potrafić precyzyjnie opisać bólu. Konieczne jest wydzielenie bezpiecznego miejsca zbiórki (Safe Collection Area) z nadzorem policji/nauczyciela oraz nieoddawanie dzieci przypadkowym osobom bez weryfikacji szkoły/policji.",
     ],
@@ -1551,7 +1551,7 @@ export const CAT09_ARTICLES = [
       nodes: [
         { id: "n1", label: "Zatrzymaj ruch + automatyczne ogłoszenie MCI + duży dispatch EMS", type: "start", detail: "Wezwij BC, Heavy Rescue, 4+ Medic, policję i ewentualny autobus zastępczy" },
         { id: "n2", label: "Sprawdź napęd autobusu (Diesel / CNG / EV) i stabilizację", type: "warning", detail: "Przy CNG/EV zbadaj zbiorniki na dachu; wyłącz główny wyłącznik akumulatora" },
-        { id: "n3", label: "Otwórz bezpieczne wyjścia awaryjne (drzwi, luki dachowe, okna)", type: "process", detail: "Uruchom instrukcję głosową — wyprowadź chodzących (Green)" },
+        { id: "n3", label: "Otwórz bezpieczne wyjścia awaryjne (drzwi, luki dachowe, okna)", type: "process", detail: "Uruchom instrukcję głosową - wyprowadź chodzących (Green)" },
         { id: "n4", label: "Wydziel strefę zbiórki (Green Area) z dala od jezdni", type: "process", detail: "W School Bus zapewnij opiekę policji/opiekuna i spis nazwisk" },
         { id: "n5", label: "Dwóch ratowników wykonuje szybki START/JumpSTART wewnątrz autobusu", type: "process", detail: "Oznaczaj kolejno od przodu do tyłu (Red / Yellow / Black)" },
         { id: "n6", label: "Ewakuuj najpierw Red, potem Yellow; dokumentuj każdy transport", type: "end", detail: "Użyj transportu zbiorowego / busa EMS dla pacjentów Green bez urazów" },
@@ -1560,7 +1560,7 @@ export const CAT09_ARTICLES = [
     steps: [
       {
         title: "Stabilizacja i kontrola napędu (CNG / EV / Diesel)",
-        desc: "Jeśli autobus leży na boku, traktuj go jak niestabilną ścianę — przed wejściem wykonaj Heavy Stabilization z obu stron. Sprawdź naklejki napędu (niebieski romb CNG lub symbole EV) i poproś kierowcę o wskazanie głównego wyłącznika prądu/zaworu gazu.",
+        desc: "Jeśli autobus leży na boku, traktuj go jak niestabilną ścianę - przed wejściem wykonaj Heavy Stabilization z obu stron. Sprawdź naklejki napędu (niebieski romb CNG lub symbole EV) i poproś kierowcę o wskazanie głównego wyłącznika prądu/zaworu gazu.",
       },
       {
         title: "Zarządzanie wyjściem i redukcja tłoku w przejściu",
@@ -1579,8 +1579,8 @@ export const CAT09_ARTICLES = [
       level: "warning",
       title: "Ryzyko CNG, szyb i paniki pasażerów",
       items: [
-        "W autobusach CNG zbiorniki wysokociśnieniowe znajdują się często na dachu — w razie pożaru lub syczenia gazu wyznacz ogromną strefę bezpieczeństwa.",
-        "Nie wybijaj okien, kiedy pasażerowie wciąż siedzą bezpośrednio przy nich bez osłony — lepiej najpierw uruchomić fabryczną klamkę wyjścia awaryjnego.",
+        "W autobusach CNG zbiorniki wysokociśnieniowe znajdują się często na dachu - w razie pożaru lub syczenia gazu wyznacz ogromną strefę bezpieczeństwa.",
+        "Nie wybijaj okien, kiedy pasażerowie wciąż siedzą bezpośrednio przy nich bez osłony - lepiej najpierw uruchomić fabryczną klamkę wyjścia awaryjnego.",
         "Dzieci z wypadku School Bus często nie mają obrażeń fizycznych, ale muszą być dokładnie spisane i przekazane upoważnionym opiekunom we współpracy z policją.",
       ],
     },
@@ -1588,7 +1588,7 @@ export const CAT09_ARTICLES = [
       title: "Zderzenie autobusu miejskiego z samochodem osobowym w centrum Los Santos",
       dispatch: "Autobus linii miejskiej (napęd CNG) po zderzeniu z SUV-em. Na pokładzie ok. 25 pasażerów, kilka osób rannych.",
       radio: [
-        "Engine 18: „Establishing Downtown MCI Command — Transit bus vs SUV, approx 25 occupants, CNG placard noted on roof. Upgrading to Level 2 MCI. Requesting Heavy Rescue, Battalion Chief, 4 ambulances, and HazMat monitor check.”",
+        "Engine 18: „Establishing Downtown MCI Command - Transit bus vs SUV, approx 25 occupants, CNG placard noted on roof. Upgrading to Level 2 MCI. Requesting Heavy Rescue, Battalion Chief, 4 ambulances, and HazMat monitor check.”",
       ],
       narrative: [
         "Strażak szybko sprawdza detektorem wielogazowym okolicę dachu (brak wycieku CNG), podczas gdy inny otwiera przednie i tylne drzwi awaryjne.",
@@ -1612,15 +1612,15 @@ export const CAT09_ARTICLES = [
     code: "9.18",
     title: "Wypadki pojazdów elektrycznych (EV / Hybrid High-Voltage Safety)",
     shortTitle: "Pojazdy elektryczne (EV)",
-    badge: "Wysokie napięcie • 400–800 V DC",
+    badge: "Wysokie napięcie • 400-800 V DC",
     standardType: "real",
     tags: ["ev", "elektryczny", "hybryda", "pomarańczowe kable", "high voltage", "bateria", "thermal runaway", "tesla", "izolacja"],
     summary:
-      "Bezwzględne zasady bezpieczeństwa przy wypadkach pojazdów elektrycznych (BEV) i hybrydowych (HEV/PHEV): identyfikacja napędu, unieruchomienie napędu (auto może ruszyć bezgłośnie!), izolacja wysokiego napięcia (400–800 V DC), ZAKAZ cięcia pomarańczowych kabli oraz monitoring termiczny baterii.",
+      "Bezwzględne zasady bezpieczeństwa przy wypadkach pojazdów elektrycznych (BEV) i hybrydowych (HEV/PHEV): identyfikacja napędu, unieruchomienie napędu (auto może ruszyć bezgłośnie!), izolacja wysokiego napięcia (400-800 V DC), ZAKAZ cięcia pomarańczowych kabli oraz monitoring termiczny baterii.",
     photoId: "ev_fire_hazard",
     basicInfo: [
-      "Pojazdy elektryczne (Battery Electric Vehicles, BEV) oraz hybrydowe (HEV/PHEV) posiadają obok standardowej instalacji 12 V układ wysokiego napięcia (HV — zwykle 400 V do 800 V DC), który potrafi zabić natychmiast po uszkodzeniu izolacji. Wszystkie przewody wysokiego napięcia są oznaczane na świecie jednolitym JASKRAWOPOMARAŃCZOWYM kolorem (czasami spotyka się też niebieskie/żółte w starszych hybrydach — zawsze sprawdź kartę ratowniczą!).",
-      "Najczęstszymi pułapkami EV na miejscu wypadku są: 1) brak dźwięku silnika — pojazd w trybie „READY” jest wciąż aktywny i po naciśnięciu gazu może bezgłośnie ruszyć!, 2) brak możliwości bezpiecznego przebicia podłogi — bateria trakcyjna znajduje się pod niemal całą powierzchnią podwozia, 3) zjawisko ucieczki termicznej (Thermal Runaway) mogące wybuchnąć ogniem lub toksycznymi gazami nawet wiele godzin po wypadku!",
+      "Pojazdy elektryczne (Battery Electric Vehicles, BEV) oraz hybrydowe (HEV/PHEV) posiadają obok standardowej instalacji 12 V układ wysokiego napięcia (HV - zwykle 400 V do 800 V DC), który potrafi zabić natychmiast po uszkodzeniu izolacji. Wszystkie przewody wysokiego napięcia są oznaczane na świecie jednolitym JASKRAWOPOMARAŃCZOWYM kolorem (czasami spotyka się też niebieskie/żółte w starszych hybrydach - zawsze sprawdź kartę ratowniczą!).",
+      "Najczęstszymi pułapkami EV na miejscu wypadku są: 1) brak dźwięku silnika - pojazd w trybie „READY” jest wciąż aktywny i po naciśnięciu gazu może bezgłośnie ruszyć!, 2) brak możliwości bezpiecznego przebicia podłogi - bateria trakcyjna znajduje się pod niemal całą powierzchnią podwozia, 3) zjawisko ucieczki termicznej (Thermal Runaway) mogące wybuchnąć ogniem lub toksycznymi gazami nawet wiele godzin po wypadku!",
       "Uwaga: odcięcie akumulatora 12 V lub pętli ratowniczej (Emergency Cut Loop) wyłącza styczniki (Contactors) i odcina energię idącą do przodu pojazdu, ale SAMA bateria trakcyjna wewnątrz obudowy nadal pozostaje w pełni naładowana!",
     ],
     purpose:
@@ -1655,42 +1655,42 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Identyfikacja i wyłączenie systemu HV (wg karty ratowniczej)",
-        desc: "Skorzystaj z karty ratowniczej danego modelu. Wykonaj wyłącznie zalecane wyłączenie (wyciągnięcie First Responder Loop lub podwójne przecięcie pętli w wyznaczonym punkcie — nigdy nie tnij losowych przewodów!). Pamiętaj, że po odłączeniu zasilania układ HV w falowniku rozładowuje się dopiero po ok. 5–10 minutach.",
+        desc: "Skorzystaj z karty ratowniczej danego modelu. Wykonaj wyłącznie zalecane wyłączenie (wyciągnięcie First Responder Loop lub podwójne przecięcie pętli w wyznaczonym punkcie - nigdy nie tnij losowych przewodów!). Pamiętaj, że po odłączeniu zasilania układ HV w falowniku rozładowuje się dopiero po ok. 5-10 minutach.",
       },
       {
         title: "Zasada bezwzględna: ZAKAZ cięcia pomarańczowych kabli!",
-        desc: "Nigdy nie przecinaj, nie przekłuwaj ani nie zgniataj grubych pomarańczowych przewodów wysokiego napięcia ani obudowy baterii w podłodze. Przed cięciem słupków i progów dokładnie stosuj Peel & Peek — niektóre EV prowadzą kable HV właśnie w pobliżu progów lub dachu.",
+        desc: "Nigdy nie przecinaj, nie przekłuwaj ani nie zgniataj grubych pomarańczowych przewodów wysokiego napięcia ani obudowy baterii w podłodze. Przed cięciem słupków i progów dokładnie stosuj Peel & Peek - niektóre EV prowadzą kable HV właśnie w pobliżu progów lub dachu.",
       },
       {
         title: "Monitoring Thermal Runaway i przekazanie wraku",
-        desc: "Sprawdzaj temperaturę baterii kamerą termowizyjną (TIC) przez całą akcję. Biały dym lub syczenie oznaczają ucieczkę termiczną — wyprowadź wszystkich, załóż pełne SCBA i użyj ogromnej ilości wody do chłodzenia. Po wypadku poinformuj firmę holowniczą i parking (wrecker yard), że pojazd jest EV z uszkodzonym podwoziem i wymaga izolacji (ponowny zapłon możliwy nawet po 24–72 h!).",
+        desc: "Sprawdzaj temperaturę baterii kamerą termowizyjną (TIC) przez całą akcję. Biały dym lub syczenie oznaczają ucieczkę termiczną - wyprowadź wszystkich, załóż pełne SCBA i użyj ogromnej ilości wody do chłodzenia. Po wypadku poinformuj firmę holowniczą i parking (wrecker yard), że pojazd jest EV z uszkodzonym podwoziem i wymaga izolacji (ponowny zapłon możliwy nawet po 24-72 h!).",
       },
     ],
     table: {
       caption: "Porównanie zagrożeń: Pojazd spalinowy (ICE) vs Elektryczny (EV/HEV)",
       headers: ["Aspekt", "Pojazd spalinowy (ICE)", "Pojazd elektryczny (EV/HEV)"],
       rows: [
-        ["Oznaka działania", "Dźwięk silnika, wibracje, spaliny", "Całkowita cisza — sprawdź ekran „READY”!"],
-        ["Główna instalacja", "12 V DC (niskie napięcie)", "12 V + 400–800 V DC (pomarańczowe kable!)"],
-        ["Punkt stabilizacji", "Progi / rama pojazdu", "Tylko wzmocnione progi — NIE pod obudowę baterii!"],
+        ["Oznaka działania", "Dźwięk silnika, wibracje, spaliny", "Całkowita cisza - sprawdź ekran „READY”!"],
+        ["Główna instalacja", "12 V DC (niskie napięcie)", "12 V + 400-800 V DC (pomarańczowe kable!)"],
+        ["Punkt stabilizacji", "Progi / rama pojazdu", "Tylko wzmocnione progi - NIE pod obudowę baterii!"],
         ["Pożar / energia", "Paliwo ciekłe; gaśnie po odcięciu tlenu", "Thermal Runaway; wymaga chłodzenia tysiącami litrów wody"],
-        ["Po zakończeniu akcji", "Zwykły transport na lawetę", "Ryzyko wtórnego zapłonu (24–72 h) — izolacja na placu!"],
+        ["Po zakończeniu akcji", "Zwykły transport na lawetę", "Ryzyko wtórnego zapłonu (24-72 h) - izolacja na placu!"],
       ],
     },
     safety: {
       level: "danger",
       title: "Żelazna reguła EV: NIE TNIJ POMARAŃCZOWYCH KABLI",
       items: [
-        "Przewody wysokiego napięcia w kolorze pomarańczowym niosą 400–800 V DC — kontakt lub przecięcie może spowodować natychmiastową śmierć lub potężny łuk elektryczny.",
-        "Opary uwalniane podczas ucieczki termicznej (Thermal Runaway) zawierają m.in. fluorowodór (HF) i tlenek węgla (CO) — wymagają pełnej ochrony dróg oddechowych (SCBA).",
-        "Pojazd EV na lawecie należy stawiać z dala od innych samochodów, garaży i budynków (tzw. Quarantine Zone — zalecenia dot. odstępu ok. 15 m / 50 stóp od innych obiektów).",
+        "Przewody wysokiego napięcia w kolorze pomarańczowym niosą 400-800 V DC - kontakt lub przecięcie może spowodować natychmiastową śmierć lub potężny łuk elektryczny.",
+        "Opary uwalniane podczas ucieczki termicznej (Thermal Runaway) zawierają m.in. fluorowodór (HF) i tlenek węgla (CO) - wymagają pełnej ochrony dróg oddechowych (SCBA).",
+        "Pojazd EV na lawecie należy stawiać z dala od innych samochodów, garaży i budynków (tzw. Quarantine Zone - zalecenia dot. odstępu ok. 15 m / 50 stóp od innych obiektów).",
       ],
     },
     rpExample: {
       title: "Wypadek sedana elektrycznego z uszkodzonym podwoziem na Del Perro",
       dispatch: "Czołowe uderzenie w betonowy krawężnik. Brak widocznego ognia, z podwozia słychać ciche syczenie.",
       radio: [
-        "Engine 18: „Command — confirmed Battery Electric Vehicle, orange HV conduit visible under hood. Chocks placed, key fob removed 20 feet away. Thermal camera shows rising heat under rear passenger floorboard (140°C and climbing). Treating as incipient Thermal Runaway — clearing bystanders, crews going on air (SCBA), pulling 1.75 line.”",
+        "Engine 18: „Command - confirmed Battery Electric Vehicle, orange HV conduit visible under hood. Chocks placed, key fob removed 20 feet away. Thermal camera shows rising heat under rear passenger floorboard (140°C and climbing). Treating as incipient Thermal Runaway - clearing bystanders, crews going on air (SCBA), pulling 1.75 line.”",
       ],
       narrative: [
         "Ratownicy natychmiast przestają myśleć o cięciu progów i koncentrują się na bezpiecznym wyjęciu kierowcy zanim bateria się zapali, mając w pełnej gotowości linię wodną.",
@@ -1722,7 +1722,7 @@ export const CAT09_ARTICLES = [
     photoId: "multi_agency_scene",
     basicInfo: [
       "Statystyki pokazują, że wiele wypadków wtórnych oraz zgubienia drogiego sprzętu (nożyce, kliny, pachołki, radia) następuje właśnie w fazie pakowania i zwijania sceny, gdy czujność strażaków spada. Zmęczeni po ciężkim extrication ratownicy często zapominają o ruchu drogowym!",
-      "W standardzie SAFD żadna jednostka nie opuszcza miejsca wypadku bez formalnego przekazania sceny policji (SAHP/LSPD) lub służbie drogowej (DOT), a każdy wyjazd wymaga pełnego przeliczenia sprzętu oraz stanu załogi (PAR — Personnel Accountability Report).",
+      "W standardzie SAFD żadna jednostka nie opuszcza miejsca wypadku bez formalnego przekazania sceny policji (SAHP/LSPD) lub służbie drogowej (DOT), a każdy wyjazd wymaga pełnego przeliczenia sprzętu oraz stanu załogi (PAR - Personnel Accountability Report).",
       "Po zakończeniu akcji na drodze załoga przeprowadza wstępne oczyszczenie (Gross Decon) z krwi, płynów ustrojowych (Bloodborne Pathogens) i płynów samochodowych, a po powrocie do Station 18 uzupełnia baterie narzędzi, rękawice, opatrunki i sorbenty oraz sporządza raport NFIRS/ePCR.",
     ],
     purpose:
@@ -1764,7 +1764,7 @@ export const CAT09_ARTICLES = [
       },
       {
         title: "Krótki debriefing załogi i wsparcie psychiczne (AAR / CISM)",
-        desc: "Po ciężkim wypadku, szczególnie z udziałem dzieci lub ofiar śmiertelnych, zrób w remizie krótkie podsumowanie (After-Action Review / Hotwash): co poszło dobrze, co poprawić — oraz udostępnij wsparcie psychologiczne (Peer Support / CISM).",
+        desc: "Po ciężkim wypadku, szczególnie z udziałem dzieci lub ofiar śmiertelnych, zrób w remizie krótkie podsumowanie (After-Action Review / Hotwash): co poszło dobrze, co poprawić - oraz udostępnij wsparcie psychologiczne (Peer Support / CISM).",
       },
     ],
     safety: {
@@ -1780,7 +1780,7 @@ export const CAT09_ARTICLES = [
       title: "Zakończenie akcji po wycięciu kierowcy na Route 68",
       dispatch: "Wszystkie karetki odjechały do szpitala. Na miejscu pozostają Engine 18, Rescue 18 i SAHP.",
       radio: [
-        "Engine 18: „Route 68 Command to Dispatch — all patients transported, extrication complete. Scene turned over to SAHP 4-Adam-12 and tow operator. Engine 18 and Rescue 18 clearing, returning to Station 18 for decon and restock. Command terminated.”",
+        "Engine 18: „Route 68 Command to Dispatch - all patients transported, extrication complete. Scene turned over to SAHP 4-Adam-12 and tow operator. Engine 18 and Rescue 18 clearing, returning to Station 18 for decon and restock. Command terminated.”",
       ],
       narrative: [
         "Załoga zbiera z jezdni wszystkie 8 pachołków (idąc przodem do ruchu), zlicza kliny schodkowe i wkłada zużyte gaziki do worka biohazard na Rescue 18.",

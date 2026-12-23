@@ -3,7 +3,7 @@ export const CAT14_ARTICLES = [
     id: "cat14-safd-lspd",
     categoryId: "cat-14",
     code: "14.1",
-    title: "SAFD i LSPD (Miejska Policja — Los Santos)",
+    title: "SAFD i LSPD (Miejska Policja - Los Santos)",
     shortTitle: "SAFD i LSPD",
     badge: "Współpraca • Hybryda USA / RP",
     standardType: "hybrid",
@@ -21,7 +21,7 @@ export const CAT14_ARTICLES = [
       "Zasady współdziałania SAFD Station 18 z miejską policją (LSPD) na terenie Los Santos. Obejmuje zabezpieczenie bezpieczeństwa załóg („Scene Safety”), odgradzanie ulic, ochronę dowodów w dochodzeniach pożarowych oraz przekazywanie dowodzenia między strefą zagrożenia i strefą bezpieczeństwa.",
     photoId: "multi_agency_scene",
     basicInfo: [
-      "Uwaga serwerowa (FiveM RP): NIE każda z wymienionych w tej kategorii służb (LSPD, LSSD, SAHP, SASPR, osobny EMS) funkcjonuje na każdym serwerze FiveM. W zależności od struktury serwera role policji mogą być połączone w jedną frakcję lub podzielone jurysdykcyjnie — adaptuj procedurę do realnej obsady serwera.",
+      "Uwaga serwerowa (FiveM RP): NIE każda z wymienionych w tej kategorii służb (LSPD, LSSD, SAHP, SASPR, osobny EMS) funkcjonuje na każdym serwerze FiveM. W zależności od struktury serwera role policji mogą być połączone w jedną frakcję lub podzielone jurysdykcyjnie - adaptuj procedurę do realnej obsady serwera.",
       "W modelu amerykańskim LSPD (odpowiednik policji miejskiej, np. LAPD) odpowiada za porządek publiczny, ochronę miejsca przestępstwa, ruch drogowy w mieście oraz uzbrojone zagrożenia. SAFD odpowiada za ratowanie życia, gaszenie pożarów, pomoc medyczną i zagrożenia techniczne/HazMat.",
       "Zasada bezwzględna: przy zdarzeniach z udziałem broni palnej, noża, agresywnego tłumu lub podejrzanego ładunku (Active Threat / Assault) SAFD NIE wchodzi na miejsce, dopóki LSPD nie zgłosi wyraźnie „Scene is secure / Cold Zone”.",
     ],
@@ -38,11 +38,11 @@ export const CAT14_ARTICLES = [
       { name: "Taśmy odgradzające (Fire Line vs Crime Scene Tape)" },
     ],
     flowchart: {
-      title: "Schemat współpracy SAFD — LSPD",
+      title: "Schemat współpracy SAFD - LSPD",
       nodes: [
         { id: "n1", label: "Zdarzenie w mieście Los Santos", type: "start", yesTo: "n2" },
         { id: "n2", label: "Czy występuje zagrożenie przemocą, bronią lub agresywnym tłumem?", type: "decision", yesTo: "n3", noTo: "n5" },
-        { id: "n3", label: "SAFD zatrzymuje się w bezpiecznym Staging Area (2–3 przecznice dalej)", type: "warning", yesTo: "n4" },
+        { id: "n3", label: "SAFD zatrzymuje się w bezpiecznym Staging Area (2-3 przecznice dalej)", type: "warning", yesTo: "n4" },
         { id: "n4", label: "Czekaj na jednoznaczne potwierdzenie LSPD: „Scene Secure”", type: "process", yesTo: "n5" },
         { id: "n5", label: "LSPD zabezpiecza perimetr zewnętrzny i ruch; SAFD prowadzi strefę ratowniczą", type: "process", yesTo: "n6" },
         { id: "n6", label: "Czy podejrzewane jest podpalenie (Arson) lub przestępstwo?", type: "decision", yesTo: "n7", noTo: "n8" },
@@ -61,7 +61,7 @@ export const CAT14_ARTICLES = [
       },
       {
         title: "3. Ochrona dowodów (Evidence Preservation)",
-        desc: "Podczas akcji ratowniczej lub dogaszania (Overhaul) staraj się nie przenosić niepotrzebnie podejrzanych przedmiotów (kanistry, broń, łuski). Jeśli musisz coś ruszyć dla ratowania życia — poinformuj o tym oficera LSPD.",
+        desc: "Podczas akcji ratowniczej lub dogaszania (Overhaul) staraj się nie przenosić niepotrzebnie podejrzanych przedmiotów (kanistry, broń, łuski). Jeśli musisz coś ruszyć dla ratowania życia - poinformuj o tym oficera LSPD.",
       },
       {
         title: "4. Przekazanie informacji i zamknięcie",
@@ -73,16 +73,16 @@ export const CAT14_ARTICLES = [
       title: "Bezpieczeństwo załóg przy wspólnych interwencjach z LSPD",
       items: [
         "Nie wchodź do budynku lub na miejsce strzelaniny bez potwierdzenia „Scene Secure” od policji (chyba że działa dedykowany Rescue Task Force).",
-        "Adaptuj procedurę do serwera — jeśli na danym serwerze nie ma podziału LSPD/LSSD, stosuj zasady dla dostępnej policji.",
-        "Nie spieraj się na radiu ani przed cywilami — konflikty kompetencyjne rozstrzygają wyłącznie dowódcy zmian (IC / Watch Commander).",
+        "Adaptuj procedurę do serwera - jeśli na danym serwerze nie ma podziału LSPD/LSSD, stosuj zasady dla dostępnej policji.",
+        "Nie spieraj się na radiu ani przed cywilami - konflikty kompetencyjne rozstrzygają wyłącznie dowódcy zmian (IC / Watch Commander).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pożar lokalu w Mission Row z podejrzeniem podpalenia",
+      title: "FiveM RP - Pożar lokalu w Mission Row z podejrzeniem podpalenia",
       dispatch:
-        "„Engine 18, Truck 18, Ambulance 18, LSPD — zgłoszenie pożaru sklepu w Mission Row. Świadkowie widzieli uciekającą osobę z kanistrem.”",
+        "„Engine 18, Truck 18, Ambulance 18, LSPD - zgłoszenie pożaru sklepu w Mission Row. Świadkowie widzieli uciekającą osobę z kanistrem.”",
       radio: [
-        "LSPD 1-Adam-12: „Dispatch, jesteśmy na miejscu. Sprawdziliśmy wnętrze od wejścia — brak uzbrojonego sprawcy, teren zabezpieczony. Blokujemy ulicę po obu stronach dla wozów SAFD.”",
+        "LSPD 1-Adam-12: „Dispatch, jesteśmy na miejscu. Sprawdziliśmy wnętrze od wejścia - brak uzbrojonego sprawcy, teren zabezpieczony. Blokujemy ulicę po obu stronach dla wozów SAFD.”",
         "Engine 18: „Copy LSPD, wjeżdżamy od wschodu. Po ugaszeniu zostawimy tylne drzwi i ślad kanistra nietknięte dla Waszego detektywa i Fire Marshal.”",
       ],
       narrative: [
@@ -104,7 +104,7 @@ export const CAT14_ARTICLES = [
     id: "cat14-safd-lssd",
     categoryId: "cat-14",
     code: "14.2",
-    title: "SAFD i LSSD (Biuro Szeryfa — Blaine County)",
+    title: "SAFD i LSSD (Biuro Szeryfa - Blaine County)",
     shortTitle: "SAFD i LSSD",
     badge: "Współpraca • Hybryda USA / RP",
     standardType: "hybrid",
@@ -123,7 +123,7 @@ export const CAT14_ARTICLES = [
       "Współdziałanie SAFD z Biurem Szeryfa (LSSD) w rozległych rejonach podmiejskich i wiejskich (Blaine County, Sandy Shores, Grapeseed, Paleto Bay). Skupia się na długim czasie dojazdu, ewakuacjach przy pożarach lasów (Wildland) oraz poszukiwaniach terenowych.",
     photoId: "multi_agency_scene",
     basicInfo: [
-      "Uwaga serwerowa (FiveM RP): nie każdy serwer posiada osobne Biuro Szeryfa (LSSD) — w przypadku serwerów z jedną połączoną policją stosuj niniejsze wskazówki do patroli operujących poza centrum miasta.",
+      "Uwaga serwerowa (FiveM RP): nie każdy serwer posiada osobne Biuro Szeryfa (LSSD) - w przypadku serwerów z jedną połączoną policją stosuj niniejsze wskazówki do patroli operujących poza centrum miasta.",
       "W realiach południowej Kalifornii (wzorem LACoFD + LASD) szeryf zarządza rozległym hrabstwem, gdzie czas dojazdu wsparcia jest dłuższy, a sieć dróg rzadsza. Dlatego kluczowe jest wczesne ustalenie wspólnego punktu zbiórki (Staging), czytelne oznaczanie dróg ewakuacji oraz wzajemna pomoc na pierwszych minutach.",
       "Podczas dużych pożarów buszu lub lasów (WUI / Wildland) to właśnie zastępcy szeryfa prowadzą powiadamianie mieszkańców i egzekwowanie stref ewakuacji (Evacuation Orders), pozwalając strażakom skupić się na obronie domów i linii gaśniczej.",
     ],
@@ -140,7 +140,7 @@ export const CAT14_ARTICLES = [
       { name: "Megafony w pojazdach do ogłaszania ewakuacji" },
     ],
     flowchart: {
-      title: "Schemat współpracy SAFD — LSSD",
+      title: "Schemat współpracy SAFD - LSSD",
       nodes: [
         { id: "n1", label: "Zdarzenie na terenie hrabstwa (Blaine County)", type: "start", yesTo: "n2" },
         { id: "n2", label: "Kto dotarł pierwszy na miejsce?", type: "decision", yesTo: "n3", noTo: "n4" },
@@ -173,15 +173,15 @@ export const CAT14_ARTICLES = [
       level: "warning",
       title: "Zagrożenia na terenach wiejskich",
       items: [
-        "Wąskie drogi bez hydrantów — radiowozy LSSD muszą zostawiać zatoczki dla cystern wodnych (Water Tender).",
-        "W rejonach pozamiejskich mogą występować „martwe strefy” radiowe — potwierdzaj kluczowe rozkazy.",
+        "Wąskie drogi bez hydrantów - radiowozy LSSD muszą zostawiać zatoczki dla cystern wodnych (Water Tender).",
+        "W rejonach pozamiejskich mogą występować „martwe strefy” radiowe - potwierdzaj kluczowe rozkazy.",
         "Dostosuj nazewnictwo do swojego serwera RP, jeśli hrabstwo obsługuje jedna frakcja policyjna.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pożar zarośli zbliżający się do domów w Sandy Shores",
+      title: "FiveM RP - Pożar zarośli zbliżający się do domów w Sandy Shores",
       dispatch:
-        "„Brush 18, Engine 18, Water Tender 18, LSSD — duży pożar suchych traw przy wschodnim wjeździe do Sandy Shores, silny wiatr w stronę zabudowań.”",
+        "„Brush 18, Engine 18, Water Tender 18, LSSD - duży pożar suchych traw przy wschodnim wjeździe do Sandy Shores, silny wiatr w stronę zabudowań.”",
       radio: [
         "LSSD 2-Charlie-14: „SAFD, tu LSSD. Jestem na Algonquin Blvd, płomienie przeskakują rów 200 m od pierwszych przyczep. Zaczynamy informować mieszkańców, którą drogą ewakuować?”",
         "Battalion 18: „Copy LSSD, przejmujemy Unified Command. Wysyłajcie mieszkańców na zachód w stronę Senora Fwy. Zostawcie północny pas wolny dla Water Tender 18!”",
@@ -205,7 +205,7 @@ export const CAT14_ARTICLES = [
     id: "cat14-safd-sahp",
     categoryId: "cat-14",
     code: "14.3",
-    title: "SAFD i SAHP (Policja Autostradowa — Highway Patrol)",
+    title: "SAFD i SAHP (Policja Autostradowa - Highway Patrol)",
     shortTitle: "SAFD i SAHP",
     badge: "Współpraca • Traffic Incident Mgmt",
     standardType: "hybrid",
@@ -224,7 +224,7 @@ export const CAT14_ARTICLES = [
     photoId: "multi_agency_scene",
     basicInfo: [
       "Uwaga serwerowa (FiveM RP): nie wszystkie serwery posiadają wydzielone SAHP (odpowiednik kalifornijskiego CHP). Jeśli na Twoim serwerze autostrady obsługuje LSPD lub LSSD, stosuj tę samą procedurę drogową.",
-      "Autostrada to jedno z najbardziej śmiertelnych miejsc pracy ratowników — w USA potrącenia przez przejeżdżające auta (Struck-By) należą do najczęstszych przyczyn śmierci strażaków i policjantów. Dlatego najważniejszym elementem współpracy z SAHP jest koncepcja „Quick Clearance & Safe Blocking”.",
+      "Autostrada to jedno z najbardziej śmiertelnych miejsc pracy ratowników - w USA potrącenia przez przejeżdżające auta (Struck-By) należą do najczęstszych przyczyn śmierci strażaków i policjantów. Dlatego najważniejszym elementem współpracy z SAHP jest koncepcja „Quick Clearance & Safe Blocking”.",
       "Wozy strażackie ustawiają się ukośnie pod kątem (Fend-Off / Blocking Position) jako tarcza fizyczna dla strefy roboczej, natomiast SAHP zapewnia wczesne ostrzeganie (Advance Warning) kilkaset metrów wcześniej, kierowanie ruchem, pełne zamknięcie jezdni oraz śledztwo powypadkowe.",
     ],
     purpose:
@@ -235,12 +235,12 @@ export const CAT14_ARTICLES = [
       "Konieczność lądowania śmigłowca medycznego (Air Rescue / HEMS) bezpośrednio na autostradzie.",
     ],
     equipment: [
-      { name: "Kamizelki odblaskowe o wysokiej widoczności (ANSI Class 2/3) — bezwzględny wymóg!" },
+      { name: "Kamizelki odblaskowe o wysokiej widoczności (ANSI Class 2/3) - bezwzględny wymóg!" },
       { name: "Pachołki drogowe, flary LED (zamiast ogniowych przy wycieku paliwa!) i tablice świetlne" },
       { name: "Wóz strażacki ustawiony w pozycji Blocking (koła skręcone w stronę od strefy roboczej)" },
     ],
     flowchart: {
-      title: "Schemat współpracy SAFD — SAHP na autostradzie",
+      title: "Schemat współpracy SAFD - SAHP na autostradzie",
       nodes: [
         { id: "n1", label: "Wypadek / pożar na drodze szybkiego ruchu", type: "start", yesTo: "n2" },
         { id: "n2", label: "Ustaw pierwszy wóz ukośnie (Blocking) + włącz światła ostrzegawcze + załóż kamizelkę ANSI", type: "process", yesTo: "n3" },
@@ -255,7 +255,7 @@ export const CAT14_ARTICLES = [
     steps: [
       {
         title: "1. Bezpieczne ustawienie (Blocking) i widoczność",
-        desc: "Kierowca Engine/Rescue ustawia wóz 15–30 m przed wrakiem pod kątem ok. 20–30°, ze skręconymi przednimi kołami na zewnątrz strefy roboczej (w razie uderzenia z tyłu wóz nie wjedzie w ratowników).",
+        desc: "Kierowca Engine/Rescue ustawia wóz 15-30 m przed wrakiem pod kątem ok. 20-30°, ze skręconymi przednimi kołami na zewnątrz strefy roboczej (w razie uderzenia z tyłu wóz nie wjedzie w ratowników).",
       },
       {
         title: "2. Traffic Break i wczesne ostrzeganie",
@@ -263,7 +263,7 @@ export const CAT14_ARTICLES = [
       },
       {
         title: "3. Zakaz używania flar ogniowych przy paliwie",
-        desc: "Gdy z wraku wycieka benzyna lub gaz, na jezdni wolno stosować wyłącznie flary LED lub pachołki — nigdy otwartych flar ogniowych!",
+        desc: "Gdy z wraku wycieka benzyna lub gaz, na jezdni wolno stosować wyłącznie flary LED lub pachołki - nigdy otwartych flar ogniowych!",
       },
       {
         title: "4. Szybkie udrożnienie (Quick Clearance)",
@@ -275,18 +275,18 @@ export const CAT14_ARTICLES = [
       title: "Zasada Zero-Trust na autostradzie",
       items: [
         "NIGDY nie odwracaj się plecami do nadjeżdżającego ruchu bez wyznaczonego obserwatora.",
-        "Nie wchodź na czynne pasy ruchu — poproś SAHP o pełne wstrzymanie ruchu (Traffic Stop/Break).",
+        "Nie wchodź na czynne pasy ruchu - poproś SAHP o pełne wstrzymanie ruchu (Traffic Stop/Break).",
         "Przy pożarze na jezdni lub wycieku paliwa NIE używaj ogniowych flar drogowych.",
         "Zawsze zakładaj kamizelkę odblaskową ponad umundurowaniem (jeśli nie wchodzisz w bezpośrednią strefę ognia).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Dachowanie busa na Great Ocean Highway",
+      title: "FiveM RP - Dachowanie busa na Great Ocean Highway",
       dispatch:
-        "„Engine 18, Rescue 18, Ambulance 18, SAHP — dachowanie busa na Great Ocean Hwy na wysokości Chumash, pas południowy zablokowany.”",
+        "„Engine 18, Rescue 18, Ambulance 18, SAHP - dachowanie busa na Great Ocean Hwy na wysokości Chumash, pas południowy zablokowany.”",
       radio: [
         "SAHP 304: „Dispatch, SAHP on scene. Zamykam oba pasy południowe za pomocą Traffic Break 300 m przed zakrętem. Zostawiam prawy pas wolny do wjazdu SAFD.”",
-        "Engine 18: „SAHP, dzięki za blokadę! Ustawiamy Engine 18 w pozycji Fend-Off 20 m przed busem, proszę utrzymać zamknięcie również podczas startu śmigłowca — potrzebujemy lądowiska na jezdni.”",
+        "Engine 18: „SAHP, dzięki za blokadę! Ustawiamy Engine 18 w pozycji Fend-Off 20 m przed busem, proszę utrzymać zamknięcie również podczas startu śmigłowca - potrzebujemy lądowiska na jezdni.”",
       ],
       narrative: [
         "SAHP działa przed zakrętem, aby żaden rozpędzony kierowca nie wpadł niespodziewanie na pracujących ratowników.",
@@ -308,7 +308,7 @@ export const CAT14_ARTICLES = [
     id: "cat14-safd-saspr",
     categoryId: "cat-14",
     code: "14.4",
-    title: "SAFD i SASPR (Straż Parków i Lasów — Park Rangers)",
+    title: "SAFD i SASPR (Straż Parków i Lasów - Park Rangers)",
     shortTitle: "SAFD i SASPR",
     badge: "Współpraca • Tereny Zielone / RP",
     standardType: "hybrid",
@@ -324,7 +324,7 @@ export const CAT14_ARTICLES = [
       "SAR",
     ],
     summary:
-      "Współdziałanie SAFD ze służbą parków stanowych (SASPR — San Andreas State Park Rangers) w rezerwatach, lasach, na szlakach górskich i nad jeziorami. Rangerzy wnoszą bezcenną znajomość lokalnych szlaków, zamykania stref leśnych oraz przepisów ochrony przyrody.",
+      "Współdziałanie SAFD ze służbą parków stanowych (SASPR - San Andreas State Park Rangers) w rezerwatach, lasach, na szlakach górskich i nad jeziorami. Rangerzy wnoszą bezcenną znajomość lokalnych szlaków, zamykania stref leśnych oraz przepisów ochrony przyrody.",
     photoId: "mountain_sar_helicopter",
     basicInfo: [
       "Uwaga serwerowa (FiveM RP): służba SASPR występuje tylko na części serwerów RolePlay. Jeśli na Twoim serwerze jej nie ma, zadania te przejmują LSSD/policja oraz zespoły leśne/SAR SAFD.",
@@ -345,7 +345,7 @@ export const CAT14_ARTICLES = [
       { name: "Łączność radiowa odporna na osłabienie sygnału w kanionach" },
     ],
     flowchart: {
-      title: "Schemat współpracy SAFD — SASPR",
+      title: "Schemat współpracy SAFD - SASPR",
       nodes: [
         { id: "n1", label: "Zdarzenie w lesie, górach lub rezerwacie przyrody", type: "start", yesTo: "n2" },
         { id: "n2", label: "Czy na miejscu lub w pobliżu są jednostki SASPR?", type: "decision", yesTo: "n3", noTo: "n4" },
@@ -374,15 +374,15 @@ export const CAT14_ARTICLES = [
       level: "warning",
       title: "Bezpieczeństwo na terenach parkowych",
       items: [
-        "W przypadku zgłoszenia zagrożenia ze strony dzikiego zwierzęcia (np. puma/kuguar na szlaku) SAFD pozostaje z tyłu, zabezpieczając drogę odwrotu — nie próbuj odławiać zwierzęcia.",
-        "Nie forsuj zamkniętych bramek terenowych bez kontaktu z zarządcą/SASPR — możesz uszkodzić wóz.",
+        "W przypadku zgłoszenia zagrożenia ze strony dzikiego zwierzęcia (np. puma/kuguar na szlaku) SAFD pozostaje z tyłu, zabezpieczając drogę odwrotu - nie próbuj odławiać zwierzęcia.",
+        "Nie forsuj zamkniętych bramek terenowych bez kontaktu z zarządcą/SASPR - możesz uszkodzić wóz.",
         "Zawsze zostawiaj informacje w bazie Trailhead, dokąd i w ile osób ruszasz w głąb lasu.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Nielegalne ognisko wywołujące pożar w Paleto Forest",
+      title: "FiveM RP - Nielegalne ognisko wywołujące pożar w Paleto Forest",
       dispatch:
-        "„Brush 18, Patrol 18, SASPR — zgłoszenie dymu w pobliżu punktu widokowego w Paleto Forest. Możliwa obecność obozowiska.”",
+        "„Brush 18, Patrol 18, SASPR - zgłoszenie dymu w pobliżu punktu widokowego w Paleto Forest. Możliwa obecność obozowiska.”",
       radio: [
         "SASPR 42: „SAFD, tu SASPR. Otwieram szlaban pożarowy od drogi północnej, teren przejezdny wyłącznie dla 4x4 (Brush/Patrol). Na miejscu widać resztki ogniska i 3 ha suchych krzewów.”",
         "Brush 18: „Copy SASPR! Zostawiamy ciężkie Engine na asfalcie, wjeżdżamy Brush 18 z Twoim pilotem. Proszę o zamknięcie szlaku dla rowerzystów.”",
@@ -396,7 +396,7 @@ export const CAT14_ARTICLES = [
     },
     commonMistakes: [
       "Próba wjechania ciężkim wozem drogowym na stromy, nieutwardzony szlak bez konsultacji z rangerem.",
-      "Brak zamknięcia wejść na szlaki — przypadkowi turyści wchodzący w strefę pożaru lub pracującego wirnika śmigłowca.",
+      "Brak zamknięcia wejść na szlaki - przypadkowi turyści wchodzący w strefę pożaru lub pracującego wirnika śmigłowca.",
       "Zadeptanie miejsca powstania pożaru (Point of Origin) przed dokumentacją.",
     ],
     relatedIds: ["cat14-safd-lssd", "cat14-unified-command", "cat14-role-division"],
@@ -446,7 +446,7 @@ export const CAT14_ARTICLES = [
       nodes: [
         { id: "n1", label: "Engine / First Responder na miejscu przed karetką", type: "start", yesTo: "n2" },
         { id: "n2", label: "Ocena ABCDE, kontrola krwotoków, RKO/AED lub tlenoterapia (wg uprawnień)", type: "process", yesTo: "n3" },
-        { id: "n3", label: "Przyjazd zespołu EMS / Paramedic — ciągłość działań bez przerywania RKO", type: "process", yesTo: "n4" },
+        { id: "n3", label: "Przyjazd zespołu EMS / Paramedic - ciągłość działań bez przerywania RKO", type: "process", yesTo: "n4" },
         { id: "n4", label: "Zwięzłe przekazanie raportu (wiek, mechanizm, objawy, podjęte działania, czas)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Czy wymagana jest pomoc przy noszach / RKO w drodze do karetki?", type: "decision", yesTo: "n6", noTo: "n7" },
         { id: "n6", label: "Załoga Engine zapewnia pomoc w zniesieniu, zabezpieczeniu i załadunku", type: "process", yesTo: "n7" },
@@ -459,8 +459,8 @@ export const CAT14_ARTICLES = [
         desc: "Natychmiast zaadresuj stany bezpośrednio zagrażające życiu (masywne krwotoki, brak oddechu). Zapisz godzinę rozpoczęcia RKO oraz liczbę ewentualnych wyładowań AED.",
       },
       {
-        title: "2. Krótki raport przekazania (Handover — MIST)",
-        desc: "Gdy ratownicy EMS podchodzą do pacjenta, przekaż im w 20–30 sekund kluczowe fakty: M (Mechanism — co się stało), I (Injuries — stwierdzone urazy), S (Signs — parametry, przytomność, oddech), T (Treatments — co zrobiono i kiedy).",
+        title: "2. Krótki raport przekazania (Handover - MIST)",
+        desc: "Gdy ratownicy EMS podchodzą do pacjenta, przekaż im w 20-30 sekund kluczowe fakty: M (Mechanism - co się stało), I (Injuries - stwierdzone urazy), S (Signs - parametry, przytomność, oddech), T (Treatments - co zrobiono i kiedy).",
       },
       {
         title: "3. Współpraca przy transporcie (Lift Assist)",
@@ -476,19 +476,19 @@ export const CAT14_ARTICLES = [
       title: "Higiena i komunikacja kliniczna",
       items: [
         "Stosuj pełne środki ochrony przed zakażeniem (rękawiczki nitrylowe, ochrona oczu przy krwotokach).",
-        "Nie przekraczaj swojego zakresu kompetencji (EMT/First Responder vs Paramedic) — nie sugeruj leków, jeśli nie masz uprawnień.",
+        "Nie przekraczaj swojego zakresu kompetencji (EMT/First Responder vs Paramedic) - nie sugeruj leków, jeśli nie masz uprawnień.",
         "Nie zostawiaj zużytych opatrunków ani igieł na miejscu akcji (pojemniki Biohazard / Sharps).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Zatrzymanie krążenia w biurze, przekazanie z Engine do SAMS/Ambulance",
+      title: "FiveM RP - Zatrzymanie krążenia w biurze, przekazanie z Engine do SAMS/Ambulance",
       dispatch:
-        "„Engine 18, SAMS Medic 4 — nieprzytomny mężczyzna 55 lat, brak oddechu w biurze przy Alta St. Ochrona zaczęła uciśnięcia.”",
+        "„Engine 18, SAMS Medic 4 - nieprzytomny mężczyzna 55 lat, brak oddechu w biurze przy Alta St. Ochrona zaczęła uciśnięcia.”",
       radio: [
-        "Engine 18: „SAMS Medic 4, tu Engine 18. Pacjent w lobby, prowadzimy RKO, AED założyło elektrody — 1 wyładowanie przed 2 minutami. Czekamy na Was z noszami przy głównym wejściu.”",
+        "Engine 18: „SAMS Medic 4, tu Engine 18. Pacjent w lobby, prowadzimy RKO, AED założyło elektrody - 1 wyładowanie przed 2 minutami. Czekamy na Was z noszami przy głównym wejściu.”",
       ],
       narrative: [
-        "Załoga Engine 18 nie przerywa uciśnięć w momencie otwarcia drzwi przez Medic 4 — zmiana następuje dopiero po zakończonym cyklu.",
+        "Załoga Engine 18 nie przerywa uciśnięć w momencie otwarcia drzwi przez Medic 4 - zmiana następuje dopiero po zakończonym cyklu.",
         "Dowódca Engine przekazuje szybki raport MIST, a następnie dwaj strażacy pomagają bezpiecznie przenieść pacjenta do karetki i otwierają przejazd.",
       ],
       rpNote:
@@ -527,9 +527,9 @@ export const CAT14_ARTICLES = [
       "Zasady współdziałania jednostek SAFD Station 18 z dyspozytorem (Dispatch / 911 Communications Center). Precyzuje obieg informacji od przyjęcia zgłoszenia, przez zmianę statusów (En Route, On Scene, Under Control), aż po prośbę o posiłki i obsługę w systemie CAD lub w warunkach braku żywego dyspozytora RP.",
     photoId: "fire_dispatch",
     basicInfo: [
-      "Uwaga serwerowa (FiveM RP): nie każdy serwer posiada żywego gracza w roli Dispatch 24/7. Gdy dyspozytor jest aktywny, utrzymuj pełną dyscyplinę radiową. Gdy go brakuje — funkcję koordynacji podstawowej tymczasowo przejmuje najwyższy rangą dowódca (Battalion / Shift Supervisor) z zachowaniem przejrzystych komunikatów do pozostałych służb.",
+      "Uwaga serwerowa (FiveM RP): nie każdy serwer posiada żywego gracza w roli Dispatch 24/7. Gdy dyspozytor jest aktywny, utrzymuj pełną dyscyplinę radiową. Gdy go brakuje - funkcję koordynacji podstawowej tymczasowo przejmuje najwyższy rangą dowódca (Battalion / Shift Supervisor) z zachowaniem przejrzystych komunikatów do pozostałych służb.",
       "Dispatch jest centralnym punktem nerwowym każdej akcji: przyjmuje zgłoszenie (wywiad 911), nadaje priorytet, dobiera siły i środki (Alarm Assignment), śledzi statusy oraz zapewnia połączenie między SAFD, policją, EMS, gazownią i szpitalami.",
-      "Naczelną zasadą pracy z Dispatch jest zwięzłość i Plain Text (jasny, potoczny język wg NIMS — bez kodów cyfrowych mylących inne agencje). Każdy meldunek musi pozwolić dyspozytorowi błyskawicznie zapisać czas i fakt w dzienniku zdarzeń (CAD / Incident Log).",
+      "Naczelną zasadą pracy z Dispatch jest zwięzłość i Plain Text (jasny, potoczny język wg NIMS - bez kodów cyfrowych mylących inne agencje). Każdy meldunek musi pozwolić dyspozytorowi błyskawicznie zapisać czas i fakt w dzienniku zdarzeń (CAD / Incident Log).",
     ],
     purpose:
       "Utrzymanie czystego kanału komunikacji, dokładnej historii czasowej zdarzenia (Timestamps) i sprawnego dysponowania posiłków bez powtórzeń i nieporozumień.",
@@ -544,7 +544,7 @@ export const CAT14_ARTICLES = [
       { name: "Szablon komunikacji Plain Text i meldunków CAN" },
     ],
     flowchart: {
-      title: "Cykl komunikacji SAFD — Dispatch",
+      title: "Cykl komunikacji SAFD - Dispatch",
       nodes: [
         { id: "n1", label: "Zgłoszenie 911 → Alarm dla Station 18 (co, gdzie, zagrożenia)", type: "start", yesTo: "n2" },
         { id: "n2", label: "Potwierdzenie i wyjazd: „Engine 18 En Route”", type: "process", yesTo: "n3" },
@@ -558,7 +558,7 @@ export const CAT14_ARTICLES = [
     steps: [
       {
         title: "1. Pierwsze przyjęcie i potwierdzenie alarmu",
-        desc: "Odpowiadaj jasno i krótko: identyfikator + status (np. „Engine 18, responding”). Nie czytaj na głos całej dyspozycji — potwierdzasz tylko gotowość i ewentualny brak obsady.",
+        desc: "Odpowiadaj jasno i krótko: identyfikator + status (np. „Engine 18, responding”). Nie czytaj na głos całej dyspozycji - potwierdzasz tylko gotowość i ewentualny brak obsady.",
       },
       {
         title: "2. Standardowe znaczniki czasu (Timestamps)",
@@ -577,26 +577,26 @@ export const CAT14_ARTICLES = [
       level: "info",
       title: "Dyscyplina kanału przy pracy z Dispatch",
       items: [
-        "W chwili komunikatu MAYDAY lub Emergency Traffic WSZYSCY natychmiast milkną — pierwszeństwo ma zagrożony strażak i IC.",
+        "W chwili komunikatu MAYDAY lub Emergency Traffic WSZYSCY natychmiast milkną - pierwszeństwo ma zagrożony strażak i IC.",
         "Używaj Plain Text (zamiast tajemniczych kodów 10-xx, które różnią się między służbami).",
-        "Nie zgaduj informacji — mów krótko, co rzeczywiście widzisz.",
+        "Nie zgaduj informacji - mów krótko, co rzeczywiście widzisz.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wzorcowa wymiana z Dispatch podczas pożaru domu",
+      title: "FiveM RP - Wzorcowa wymiana z Dispatch podczas pożaru domu",
       dispatch:
-        "„Station 18 — Structure Fire, 412 Grove Street. Zgłoszenie gęstego dymu z dachu, możliwe osoby w środku. Przydzielone: Engine 18, Truck 18, Rescue 18, Battalion 18.”",
+        "„Station 18 - Structure Fire, 412 Grove Street. Zgłoszenie gęstego dymu z dachu, możliwe osoby w środku. Przydzielone: Engine 18, Truck 18, Rescue 18, Battalion 18.”",
       radio: [
         "Engine 18: „Dispatch, Engine 18 en route.”",
         "Engine 18: „Dispatch, Engine 18 on scene 412 Grove. Parterowy budynek mieszkalny, aktywny ogień z okna od strony Alpha. Przejmuję Grove Command, przechodzimy do ataku wewnętrznego. Proszę o LSPD do kontroli tłumu.”",
         "Dispatch: „Copy Grove Command, LSPD powiadomione. Czas przyjazdu zanotowany, przypominam o timerze 10 min.”",
       ],
       narrative: [
-        "Dispatch prowadzi chronologię (timer co 10–15 minut przypominający IC o raportach PAR / postępach).",
+        "Dispatch prowadzi chronologię (timer co 10-15 minut przypominający IC o raportach PAR / postępach).",
         "W razie nieobecności dyspozytora te same zwięzłe zdania trafiają na kanał dowodzenia między dowódcami.",
       ],
       rpNote:
-        "Dobry Dispatch na serwerze FiveM potrafi całkowicie odmienić klimat gry — szanuj jego czas, nie zasypując go monologami.",
+        "Dobry Dispatch na serwerze FiveM potrafi całkowicie odmienić klimat gry - szanuj jego czas, nie zasypując go monologami.",
     },
     commonMistakes: [
       "Mówienie w jednym oddechu przez 30 sekund bez przerwy (blokowanie kanału).",
@@ -652,7 +652,7 @@ export const CAT14_ARTICLES = [
         { id: "n3", label: "Ustalcie wspólny cel nadrzędny (Life Safety → Incident Stabilization → Property)", type: "process", yesTo: "n4" },
         { id: "n4", label: "Rozdzielcie strefy fizyczne (Hot / Warm / Cold + Traffic Perimeter)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Ustalcie jeden kanał komunikacji między liderami (Command Channel)", type: "process", yesTo: "n6" },
-        { id: "n6", label: "Regularne krótkie odprawy synchronizacyjne co 10–15 min", type: "process", yesTo: "n7" },
+        { id: "n6", label: "Regularne krótkie odprawy synchronizacyjne co 10-15 min", type: "process", yesTo: "n7" },
         { id: "n7", label: "Stopniowa demobilizacja i wspólny briefing końcowy (Hot Wash)", type: "end" },
       ],
     },
@@ -663,7 +663,7 @@ export const CAT14_ARTICLES = [
       },
       {
         title: "2. Priorytet życia przed dochodzeniem",
-        desc: "Dopóki istnieje realna szansa na uratowanie człowieka lub powstrzymanie rozprzestrzeniającego się ognia/wycieku, ratowanie życia ma pierwszeństwo przed ochroną dowodów i szybkością otwarcia drogi — chyba że zagrożone jest bezpieczeństwo samych ratowników.",
+        desc: "Dopóki istnieje realna szansa na uratowanie człowieka lub powstrzymanie rozprzestrzeniającego się ognia/wycieku, ratowanie życia ma pierwszeństwo przed ochroną dowodów i szybkością otwarcia drogi - chyba że zagrożone jest bezpieczeństwo samych ratowników.",
       },
       {
         title: "3. Wzajemne wsparcie zasobów",
@@ -680,9 +680,9 @@ export const CAT14_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Karambol ciężarówki i 3 aut na skrzyżowaniu w Rockford Hills",
+      title: "FiveM RP - Karambol ciężarówki i 3 aut na skrzyżowaniu w Rockford Hills",
       dispatch:
-        "„All Agencies — poważny wypadek na skrzyżowaniu Rockford Dr, wyciek paliwa, 4 poszkodowanych, duże korki i tłum gapiów.”",
+        "„All Agencies - poważny wypadek na skrzyżowaniu Rockford Dr, wyciek paliwa, 4 poszkodowanych, duże korki i tłum gapiów.”",
       radio: [
         "Battalion 18: „LSPD Watch Commander, spotkajmy się przy masce mojego SUV-a (ICP). Wy trzymacie 4 wloty skrzyżowania i gapiów, moje wozy biorą stabilizację i cięcie, a EMS tworzy punkt medyczny na trawniku po stronie Delta.”",
       ],
@@ -694,7 +694,7 @@ export const CAT14_ARTICLES = [
         "Spotkanie twarzą w twarz dowódców w grze RP (z użyciem kamizelek lub wyraźnych aut dowodzenia) buduje najlepszą narrację dla wszystkich obecnych graczy.",
     },
     commonMistakes: [
-      "Brak spotkania dowódców — każda służba działa osobno według własnych domysłów.",
+      "Brak spotkania dowódców - każda służba działa osobno według własnych domysłów.",
       "Blokowanie strefy medycznej lub hydrantu przez pojazdy innych frakcji.",
       "Wydawanie bezpośrednich rozkazów funkcjonariuszom innej służby z pominięciem ich przełożonego.",
     ],
@@ -804,7 +804,7 @@ export const CAT14_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznaj obecne na serwerze frakcje",
-        desc: "Na początku zmiany lub dużego zdarzenia upewnij się, jakie służby faktycznie pełnią dyżur — nie wzywaj nieistniejącego wydziału.",
+        desc: "Na początku zmiany lub dużego zdarzenia upewnij się, jakie służby faktycznie pełnią dyżur - nie wzywaj nieistniejącego wydziału.",
       },
       {
         title: "2. Przypisz głównego lidera (Lead Agency)",
@@ -820,13 +820,13 @@ export const CAT14_ARTICLES = [
       title: "Elastyczność w ramach zdrowego rozsądku",
       items: [
         "Gwiazdka (*) oznacza role, które na części serwerów FiveM są zintegrowane z SAFD lub zastąpione automatycznym systemem.",
-        "Matryca nie zabrania pomagania sobie w kryzysie (np. policjant podaje gaśnicę, strażak osłania pacjenta) — zabrania jedynie niekompetentnego przejmowania cudzych procedur.",
+        "Matryca nie zabrania pomagania sobie w kryzysie (np. policjant podaje gaśnicę, strażak osłania pacjenta) - zabrania jedynie niekompetentnego przejmowania cudzych procedur.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wypadek ze skutkiem śmiertelnym i uciekającym kierowcą",
+      title: "FiveM RP - Wypadek ze skutkiem śmiertelnym i uciekającym kierowcą",
       dispatch:
-        "„SAFD, LSPD, EMS — czołowe zderzenie w Vespucci, 2 osoby uwięzione, sprawca ucieka pieszo na północ.”",
+        "„SAFD, LSPD, EMS - czołowe zderzenie w Vespucci, 2 osoby uwięzione, sprawca ucieka pieszo na północ.”",
       radio: [
         "LSPD: „SAFD, bierzemy pościg i świadków na perymetrze; dwie jednostki zostają do blokady jezdni.”",
         "Battalion 18: „Copy! SAFD bierze wycięcie z wraku i stabilizację, a EMS odpowiada za przejęcie i transport do szpitala. Sprawdźcie, gdzie zostawić pas dla koronera po zakończeniu.”",
@@ -869,7 +869,7 @@ export const CAT14_ARTICLES = [
     photoId: "multi_agency_scene",
     basicInfo: [
       "Uwaga serwerowa (FiveM RP): niezależnie od tego, ile służb policyjnych jest aktywnych na serwerze, brak fizycznego perymetru błyskawicznie prowadzi do potrąceń, podjeżdżania ciekawskich pod węże pożarowe oraz utrudniania dostępu dla karetek.",
-      "Standardowe zabezpieczenie obejmuje: (1) Hot Zone (strefa bezpośredniego zagrożenia — tylko personel z pełnym PPE i zadaniem), (2) Warm Zone (strefa wsparcia, dekontaminacji i narzędzi), oraz (3) Cold Zone (strefa bezpieczna — Command Post, EMS Treatment, Staging). Poza nimi policja tworzy Outer Perimeter odgradzający tłum i ruch drogowy.",
+      "Standardowe zabezpieczenie obejmuje: (1) Hot Zone (strefa bezpośredniego zagrożenia - tylko personel z pełnym PPE i zadaniem), (2) Warm Zone (strefa wsparcia, dekontaminacji i narzędzi), oraz (3) Cold Zone (strefa bezpieczna - Command Post, EMS Treatment, Staging). Poza nimi policja tworzy Outer Perimeter odgradzający tłum i ruch drogowy.",
       "Kluczowym elementem zabezpieczenia jest ochrona zasobów: nikt obcy nie powinien przechodzić obok otwartych schowków wozów strażackich ani zbliżać się do pracujących agregatów czy węży pod ciśnieniem.",
     ],
     purpose:
@@ -924,11 +924,11 @@ export const CAT14_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pożar domu na ruchliwej ulicy w Vinewood przy obecności gapiów",
+      title: "FiveM RP - Pożar domu na ruchliwej ulicy w Vinewood przy obecności gapiów",
       dispatch:
-        "„Engine 18, Truck 18, LSPD — pożar poddasza przy Eclipse Blvd, tłum cywilów nagrywa zdarzenie bezpośrednio przed budynkiem.”",
+        "„Engine 18, Truck 18, LSPD - pożar poddasza przy Eclipse Blvd, tłum cywilów nagrywa zdarzenie bezpośrednio przed budynkiem.”",
       radio: [
-        "Engine 18: „LSPD, potrzebujemy natychmiast Outer Perimeter od obu skrzyżowań — gapiowie stoją w zasięgu spadających dachówek i blokują rozłożenie linii do hydrantu!”",
+        "Engine 18: „LSPD, potrzebujemy natychmiast Outer Perimeter od obu skrzyżowań - gapiowie stoją w zasięgu spadających dachówek i blokują rozłożenie linii do hydrantu!”",
         "LSPD: „Copy, tworzymy blokadę 40 m dalej, wyznaczamy róg ulicy na Press Area.”",
       ],
       narrative: [
@@ -969,8 +969,8 @@ export const CAT14_ARTICLES = [
     photoId: "fire_radio",
     basicInfo: [
       "Uwaga serwerowa (FiveM RP): niezależnie od liczby aktywnych agencji na serwerze, większość błędów na dużych akcjach wynika z niepełnego lub plotkarskiego przekazywania faktów („chyba ktoś jeszcze jest w środku”, „wygląda jak coś chemicznego”).",
-      "System NIMS promuje stosowanie ustrukturyzowanych, krótkich formatów: CAN (Conditions — sytuacja, Actions — wykonane działania, Needs — potrzeby) do meldunków operacyjnych oraz MIST (Mechanism, Injuries, Signs, Treatments) do przekazywania pacjenta. Wszystko odbywa się w Plain Text bez kodów cyfrowych.",
-      "Ważna kwestia etyczna i prawna (w USA zasada HIPAA): danych medycznych, nazwisk ofiar śmiertelnych ani wrażliwych szczegółów stanu zdrowia NIE podaje się otwartym tekstem w radiu ani do kamer dziennikarzy — wyłącznie niezbędnymi kanałami lub bezpośrednio zespołowi medycznemu / śledczym.",
+      "System NIMS promuje stosowanie ustrukturyzowanych, krótkich formatów: CAN (Conditions - sytuacja, Actions - wykonane działania, Needs - potrzeby) do meldunków operacyjnych oraz MIST (Mechanism, Injuries, Signs, Treatments) do przekazywania pacjenta. Wszystko odbywa się w Plain Text bez kodów cyfrowych.",
+      "Ważna kwestia etyczna i prawna (w USA zasada HIPAA): danych medycznych, nazwisk ofiar śmiertelnych ani wrażliwych szczegółów stanu zdrowia NIE podaje się otwartym tekstem w radiu ani do kamer dziennikarzy - wyłącznie niezbędnymi kanałami lub bezpośrednio zespołowi medycznemu / śledczym.",
     ],
     purpose:
       "Eliminacja szumu informacyjnego, domysłów i błędów przy zmianie dowodzenia lub przekazywaniu pacjenta między służbami.",
@@ -992,7 +992,7 @@ export const CAT14_ARTICLES = [
         { id: "n3", label: "Natychmiastowy komunikat priorytetowy (Emergency Traffic / Plain Text) + żądanie potwierdzenia", type: "warning", yesTo: "n6" },
         { id: "n4", label: "Uporządkuj informację: CAN (taktycznie) lub MIST (medycznie)", type: "process", yesTo: "n5" },
         { id: "n5", label: "Czy zawiera dane wrażliwe pacjenta lub ofiary śmiertelnej?", type: "decision", yesTo: "n7", noTo: "n6" },
-        { id: "n7", label: "Przekaż wyłącznie bezpośrednio / twarzą w twarz — NIE na otwartym kanale radiowym!", type: "process", yesTo: "n8" },
+        { id: "n7", label: "Przekaż wyłącznie bezpośrednio / twarzą w twarz - NIE na otwartym kanale radiowym!", type: "process", yesTo: "n8" },
         { id: "n6", label: "Nadaj krótko na właściwym kanale i uzyskaj potwierdzenie (Repeat Back)", type: "process", yesTo: "n8" },
         { id: "n8", label: "Zanotuj godzinę przekazania w dzienniku (CAD / ICS 214)", type: "end" },
       ],
@@ -1000,7 +1000,7 @@ export const CAT14_ARTICLES = [
     steps: [
       {
         title: "1. Oddziel fakty od przypuszczeń",
-        desc: "Zawsze mów precyzyjnie: „widzę czarny dym z 2. piętra” zamiast „cały dom się zawali”. Jeśli coś pochodzi od świadka — zaznacz to słowem „niepotwierdzone”.",
+        desc: "Zawsze mów precyzyjnie: „widzę czarny dym z 2. piętra” zamiast „cały dom się zawali”. Jeśli coś pochodzi od świadka - zaznacz to słowem „niepotwierdzone”.",
       },
       {
         title: "2. Format CAN (Taktyka i dowodzenie)",
@@ -1020,13 +1020,13 @@ export const CAT14_ARTICLES = [
       title: "Kiedy brak potwierdzenia informacji zabija",
       items: [
         "Wysłanie komunikatu „ewakuacja!” bez potwierdzenia od roty wewnątrz budynku (Echo) jest skrajnie niebezpieczne.",
-        "Nie ukrywaj drobnych błędów lub awarii sprzętu (np. brak wody w hydrancie) — natychmiast informuj IC.",
+        "Nie ukrywaj drobnych błędów lub awarii sprzętu (np. brak wody w hydrancie) - natychmiast informuj IC.",
         "Unikaj przekazywania plotek z drugiej ręki do mediów (PIO odpowiada za oficjalny komunikat).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Przekazanie dowodzenia między pierwszym Engine a Battalion 18",
-      dispatch: "„Battalion 18 on scene — przejmuję briefing CAN od Engine 18.”",
+      title: "FiveM RP - Przekazanie dowodzenia między pierwszym Engine a Battalion 18",
+      dispatch: "„Battalion 18 on scene - przejmuję briefing CAN od Engine 18.”",
       radio: [
         "Engine 18 → Battalion 18 (twarzą w twarz / Command): „Conditions: piętrowy sklep, pożar zaplecza, brak widocznych ofiar na zewnątrz, prąd odłączony. Actions: jedna linia 1¾ cala wchodzi przez Alpha, LSPD zamyka ulicę. Needs: Truck do wentylacji i jedna karetka w pogotowiu (Staging).”",
         "Battalion 18: „Copy, przejmuję dowodzenie jako Grove Command. Dispatch, zanotuj Transfer of Command.”",
@@ -1050,7 +1050,7 @@ export const CAT14_ARTICLES = [
     id: "cat14-unified-command",
     categoryId: "cat-14",
     code: "14.11",
-    title: "Wspólne dowodzenie (Unified Command — ICS / NIMS)",
+    title: "Wspólne dowodzenie (Unified Command - ICS / NIMS)",
     shortTitle: "Wspólne dowodzenie",
     badge: "Dowodzenie • FEMA ICS / NIMS",
     standardType: "hybrid",
@@ -1070,9 +1070,9 @@ export const CAT14_ARTICLES = [
     photoId: "command_post",
     schematicId: "lces_wildland",
     basicInfo: [
-      "Uwaga serwerowa (FiveM RP): Unified Command (UC) można utworzyć już z dwoma służbami (np. SAFD + LSPD). Nie czekaj na obecność pięciu różnych frakcji — adaptuj liczbę miejsc w sztabie UC do realnej obsady serwera.",
-      "W systemie FEMA ICS / NIMS Unified Command NIE oznacza chaosu ani braku lidera. Oznacza, że uprawnieni przedstawiciele uczestniczących agencji stoją razem w jednym punkcie (ICP — Incident Command Post), wspólnie uzgadniają priorytety oraz jeden Plan Działania (IAP — Incident Action Plan), a następnie każda agencja wydaje rozkazy swoim jednostkom.",
-      "W działaniach terenowych i leśnych (Wildland / WUI — jak ilustruje załączony schemat LCES) Unified Command integruje także bezpieczeństwo załóg (Lookouts — obserwatorzy, Communications — łączność, Escape Routes — drogi ucieczki, Safety Zones — strefy bezpieczne) oraz ewakuacje cywilne realizowane przez policję lub szeryfa.",
+      "Uwaga serwerowa (FiveM RP): Unified Command (UC) można utworzyć już z dwoma służbami (np. SAFD + LSPD). Nie czekaj na obecność pięciu różnych frakcji - adaptuj liczbę miejsc w sztabie UC do realnej obsady serwera.",
+      "W systemie FEMA ICS / NIMS Unified Command NIE oznacza chaosu ani braku lidera. Oznacza, że uprawnieni przedstawiciele uczestniczących agencji stoją razem w jednym punkcie (ICP - Incident Command Post), wspólnie uzgadniają priorytety oraz jeden Plan Działania (IAP - Incident Action Plan), a następnie każda agencja wydaje rozkazy swoim jednostkom.",
+      "W działaniach terenowych i leśnych (Wildland / WUI - jak ilustruje załączony schemat LCES) Unified Command integruje także bezpieczeństwo załóg (Lookouts - obserwatorzy, Communications - łączność, Escape Routes - drogi ucieczki, Safety Zones - strefy bezpieczne) oraz ewakuacje cywilne realizowane przez policję lub szeryfa.",
     ],
     purpose:
       "Zapewnienie jedności celów i skoordynowanego planu działania na dużych, wielosłużbowych zdarzeniach bez naruszania wewnętrznej hierarchii żadnej ze służb.",
@@ -1107,8 +1107,8 @@ export const CAT14_ARTICLES = [
         desc: "Zatrzymaj pojazd dowodzenia w strefie bezpiecznej (Cold Zone), z dobrą widocznością i z dala od hałasu pomp. Powiadom Dispatch i inne agencje o dokładnym miejscu ICP.",
       },
       {
-        title: "2. Jedność celów (One Plan — IAP)",
-        desc: "Liderzy w krótkiej naradzie ustalają 3–5 mierzalnych celów na najbliższy okres (np. ewakuować ulicę Północną, utrzymać linię obrony przy domach, przygotować lądowisko). W działaniach leśnych zawsze weryfikują system LCES.",
+        title: "2. Jedność celów (One Plan - IAP)",
+        desc: "Liderzy w krótkiej naradzie ustalają 3-5 mierzalnych celów na najbliższy okres (np. ewakuować ulicę Północną, utrzymać linię obrony przy domach, przygotować lądowisko). W działaniach leśnych zawsze weryfikują system LCES.",
       },
       {
         title: "3. Jedna osoba odpowiedzialna za bezpieczeństwo (Safety Officer)",
@@ -1123,21 +1123,21 @@ export const CAT14_ARTICLES = [
       level: "warning",
       title: "Pułapki Unified Command",
       items: [
-        "Unified Command NIE działa na odległość „przez 3 różne kanały radiowe” — wymaga obecności liderów w jednym miejscu (lub na wspólnym dedykowanym kanale).",
+        "Unified Command NIE działa na odległość „przez 3 różne kanały radiowe” - wymaga obecności liderów w jednym miejscu (lub na wspólnym dedykowanym kanale).",
         "W pożarach terenowych i leśnych bez sprawdzonego LCES (schemat!) nie wolno wysyłać ludzi w głąb kanionów ani zarośli.",
         "Nie wydawaj sprzecznych rozkazów: jeśli zmienia się priorytet, najpierw uzgodnij to z resztą sztabu UC.",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Pożar lasu w rejonie Mount Chiliad wymagający ewakuacji i zamknięcia szlaków",
+      title: "FiveM RP - Pożar lasu w rejonie Mount Chiliad wymagający ewakuacji i zamknięcia szlaków",
       dispatch:
-        "„Battalion 18, LSSD Supervisor, SASPR Supervisor — pożar lasu w szybko rosnących warunkach wiatrowych przy północnym stoku Chiliad. Utworzyć Unified Command.”",
+        "„Battalion 18, LSSD Supervisor, SASPR Supervisor - pożar lasu w szybko rosnących warunkach wiatrowych przy północnym stoku Chiliad. Utworzyć Unified Command.”",
       radio: [
         "Battalion 18: „Wszystkie jednostki, ICP i Unified Command utworzone przy zjeździe z autostrady na Paleto Forest Rd. Obecni: SAFD, LSSD i SASPR. Wspólne cele: 1) LCES aktywne (Lookout na grzbiecie), 2) SASPR zamyka szlaki, 3) LSSD ewakuuje domki na południu, 4) SAFD broni linii zabudowy.”",
       ],
       narrative: [
         "Zamiast trzech oddzielnych dowódców krzyczących w radiu, wszyscy trzej liderzy stoją przy otwartym bagażniku SUV-a dowodzenia i nanoszą kierunek wiatru na mapę.",
-        "Każdy z nich wraca z krótkim rozkazem do swoich podległych ludzi — akcja jest cicha, spokojna i wzorowo skoordynowana.",
+        "Każdy z nich wraca z krótkim rozkazem do swoich podległych ludzi - akcja jest cicha, spokojna i wzorowo skoordynowana.",
       ],
       rpNote:
         "Unified Command i schemat LCES świetnie pokazują, że na dużych akcjach kluczowe decyzje zapadają w głowach liderów przy ICP, a nie przez chaotyczne bieganie z wężem.",
@@ -1174,8 +1174,8 @@ export const CAT14_ARTICLES = [
       "Organizacja działań wielosłużbowych przy zdarzeniach masowych (karambol autobusu, wybuch w lokalu, katastrofa kolejowa, strzelanina masowa), gdzie liczba poszkodowanych przekracza możliwości pierwszych załóg. Omawia podział ICS (Triage / Treatment / Transport / Staging) i segregację START.",
     photoId: "command_post",
     basicInfo: [
-      "Uwaga serwerowa (FiveM RP): na serwerze FiveM zdarzenie masowe może oznaczać już 5–8 ciężko rannych graczy lub poszkodowanych NPC, jeśli na dyżurze są tylko 1–2 karetki i jeden Engine. Adaptuj skalę struktury MCI do dostępnych sił serwera.",
-      "W momencie ogłoszenia MCI (Mass Casualty Incident) zmienia się filozofia ratownictwa: zamiast maksymalnej opieki nad pierwszą osobą priorytetem staje się szybkie zidentyfikowanie najbardziej zagrożonych pacjentów, których można uratować prostymi zabiegami (system segregacji START: Zielony — chodzący, Żółty — odroczony, Czerwony — natychmiastowy, Czarny — zgon/brak oznak życia po udrożnieniu dróg oddechowych).",
+      "Uwaga serwerowa (FiveM RP): na serwerze FiveM zdarzenie masowe może oznaczać już 5-8 ciężko rannych graczy lub poszkodowanych NPC, jeśli na dyżurze są tylko 1-2 karetki i jeden Engine. Adaptuj skalę struktury MCI do dostępnych sił serwera.",
+      "W momencie ogłoszenia MCI (Mass Casualty Incident) zmienia się filozofia ratownictwa: zamiast maksymalnej opieki nad pierwszą osobą priorytetem staje się szybkie zidentyfikowanie najbardziej zagrożonych pacjentów, których można uratować prostymi zabiegami (system segregacji START: Zielony - chodzący, Żółty - odroczony, Czerwony - natychmiastowy, Czarny - zgon/brak oznak życia po udrożnieniu dróg oddechowych).",
       "Strukturę medyczną dzieli się zwykle na 3 strefy: Triage Group (rozpoznanie i znaczniki kolorowe), Treatment Group (stabilizacja w bezpiecznym punkcie zbiórki z podziałem na maty kolorowe) oraz Transportation Group (koordynacja karetek, helikopterów i rozdział pacjentów do różnych szpitali, by nie zablokować jednego SOR-u).",
     ],
     purpose:
@@ -1192,7 +1192,7 @@ export const CAT14_ARTICLES = [
       { name: "Dodatkowe środki opatrunkowe (stazy taktyczne, opatrunki hemostatyczne) w dużej liczbie" },
     ],
     table: {
-      caption: "Segregacja medyczna START (Simple Triage and Rapid Treatment) — skrót operacyjny",
+      caption: "Segregacja medyczna START (Simple Triage and Rapid Treatment) - skrót operacyjny",
       headers: ["Kolor (Tag)", "Znaczenie", "Typowe kryteria", "Priorytet działania"],
       rows: [
         ["CZERWONY", "Immediate (Natychmiastowy)", "Oddech >30/min lub <10/min, brak tętna na promieniowej / powrót włośniczkowy >2s, brak reakcji na polecenia", "Stabilizacja i transport jako PIERWSZY"],
@@ -1216,7 +1216,7 @@ export const CAT14_ARTICLES = [
     steps: [
       {
         title: "1. Ogłoszenie MCI i wstrzymanie tunelowej wizji",
-        desc: "Dowódca pierwszego wozu NIE zaczyna leczyć pierwszej napotkanej osoby — natychmiast ogłasza MCI, podaje szacowaną liczbę poszkodowanych oraz rodzaj zagrożenia i prosi o zasoby (ambulanse, autobusy ewakuacyjne, śmigłowiec, policję).",
+        desc: "Dowódca pierwszego wozu NIE zaczyna leczyć pierwszej napotkanej osoby - natychmiast ogłasza MCI, podaje szacowaną liczbę poszkodowanych oraz rodzaj zagrożenia i prosi o zasoby (ambulanse, autobusy ewakuacyjne, śmigłowiec, policję).",
       },
       {
         title: "2. Szybkie oddzielenie chodzących (Walking Wounded)",
@@ -1224,7 +1224,7 @@ export const CAT14_ARTICLES = [
       },
       {
         title: "3. Segregacja i tylko zabiegi ratujące życie (RPM)",
-        desc: "Podczas Triage wykonuje się wyłącznie trzy błyskawiczne czynności: otwarcie dróg oddechowych, ucisk masywnego krwotoku (staza) i oznaczenie kolorem. Każdą osobę ocenia się w ok. 30–60 sekund.",
+        desc: "Podczas Triage wykonuje się wyłącznie trzy błyskawiczne czynności: otwarcie dróg oddechowych, ucisk masywnego krwotoku (staza) i oznaczenie kolorem. Każdą osobę ocenia się w ok. 30-60 sekund.",
       },
       {
         title: "4. Kontrola karetek i rozdział szpitali (Transportation)",
@@ -1240,20 +1240,20 @@ export const CAT14_ARTICLES = [
       title: "Zasady bezpieczeństwa w zdarzeniu masowym",
       items: [
         "W przypadku strzelaniny lub wybuchu zawsze zakładaj ryzyko wtórnego zagrożenia (drugi sprawca / wtórny ładunek).",
-        "Nie parkuj wszystkich karetek razem bezpośrednio w wąskiej ulicy (zablokują same siebie — stosuj Staging i ruch jednokierunkowy).",
+        "Nie parkuj wszystkich karetek razem bezpośrednio w wąskiej ulicy (zablokują same siebie - stosuj Staging i ruch jednokierunkowy).",
         "Każdy poszkodowany musi zostać policzony (zapobieganie zagubieniu pacjenta w zamieszaniu).",
       ],
     },
     rpExample: {
-      title: "FiveM RP — Wypadek autobusu miejskiego w centrum Los Santos (8 rannych)",
+      title: "FiveM RP - Wypadek autobusu miejskiego w centrum Los Santos (8 rannych)",
       dispatch:
-        "„All Units — wypadek autobusu i 2 aut przy Legion Square. Wielu poszkodowanych na chodniku i w środku.”",
+        "„All Units - wypadek autobusu i 2 aut przy Legion Square. Wielu poszkodowanych na chodniku i w środku.”",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene. Ogłaszam MCI! Szacuję ok. 8 poszkodowanych, bus na boku. Przejmuję Legion Command. Proszę o 4 karetki, Rescue 18, Battalion 18 i LSPD do pełnej blokady i punktu Staging na ulicy obok.”",
-        "EMS Medical Group: „Command, Triage zakończone: 2 czerwonych, 3 żółtych, 3 zielonych. Zieloni siedzą przy policji na chodniku Alpha. Karetki wjeżdżają pojedynczo ze Staging po czerwonych — pierwszy jedzie do Pillbox, drugi do Mount Zonah.”",
+        "EMS Medical Group: „Command, Triage zakończone: 2 czerwonych, 3 żółtych, 3 zielonych. Zieloni siedzą przy policji na chodniku Alpha. Karetki wjeżdżają pojedynczo ze Staging po czerwonych - pierwszy jedzie do Pillbox, drugi do Mount Zonah.”",
       ],
       narrative: [
-        "Dzięki jednemu komunikatowi głosowemu („kto może chodzić — na róg ulicy!”) tłum wokół autobusu natychmiast się rozrzedza.",
+        "Dzięki jednemu komunikatowi głosowemu („kto może chodzić - na róg ulicy!”) tłum wokół autobusu natychmiast się rozrzedza.",
         "Ratownicy prowadzą krótkie, realistyczne opisy /do dla kolorów Triage i płynny ruch karetek bez korków na jednym wjeździe.",
       ],
       rpNote:

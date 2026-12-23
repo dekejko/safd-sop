@@ -7,7 +7,7 @@ export const SCHEMATICS_CATALOG = [
   { id: "scba_diagram", title: "Budowa aparatu SCBA i systemu PASS", category: "Wyposażenie", desc: "Główne podzespoły aparatu ochrony dróg oddechowych i alarmu bezruchu." },
   { id: "ppe_diagram", title: "Wyposażenie osobiste strażaka (PPE / Turnout Gear)", category: "Wyposażenie", desc: "Kompletny zestaw ochrony indywidualnej zgodny z koncepcją NFPA 1971 / 1970." },
   { id: "hazmat_zones", title: "Podział miejsca zdarzenia i strefy HazMat", category: "HazMat", desc: "Strefa gorąca (wykluczenia), ciepła (dekontaminacji) i zimna (wsparcia) z uwzględnieniem wiatru." },
-  { id: "nfpa_704", title: "System NFPA 704 (Fire Diamond)", category: "HazMat", desc: "Znaczenie pól kolorystycznych, skali 0–4 oraz symboli specjalnych." },
+  { id: "nfpa_704", title: "System NFPA 704 (Fire Diamond)", category: "HazMat", desc: "Znaczenie pól kolorystycznych, skali 0-4 oraz symboli specjalnych." },
   { id: "apparatus_types", title: "Rodzaje i zadania pojazdów SAFD", category: "Flota", desc: "Podział ról: Engine, Truck/Ladder, Rescue, Wildland, EMS, Command i HazMat." },
   { id: "incident_flow", title: "Schemat organizacji interwencji", category: "Operacje", desc: "Pełny cykl działań SAFD od zgłoszenia 911 do raportu końcowego." },
   { id: "transfer_command", title: "Przekazywanie dowodzenia (Transfer of Command)", category: "Dowodzenie", desc: "Bezpieczne przejęcie funkcji IC od pierwszej jednostki przez Battalion Chief." },
@@ -73,7 +73,7 @@ export function FireSchematicSvg({ id }) {
 
     case "fire_tetrahedron":
       return (
-        <SvgFrame title="CZWOROŚCIAN SPALANIA" subtitle="Nowoczesny model spalania płomieniowego — 4 współzależne elementy">
+        <SvgFrame title="CZWOROŚCIAN SPALANIA" subtitle="Nowoczesny model spalania płomieniowego - 4 współzależne elementy">
           <g transform="translate(260,80)">
             <polygon points="150,20 20,250 280,250" fill="rgba(220,38,38,0.16)" stroke="#f87171" strokeWidth="3" />
             <polygon points="150,20 280,250 150,185" fill="rgba(229,193,88,0.15)" stroke="#e5c158" strokeWidth="2" />
@@ -134,14 +134,14 @@ export function FireSchematicSvg({ id }) {
           ))}
           <rect x="30" y="346" width="760" height="44" rx="8" fill="#1a1214" stroke="rgba(255,255,255,0.14)" />
           <text x="410" y="372" textAnchor="middle" fill="#e5c158" fontSize="11" fontWeight="700">
-            Rozpiętość kierowania (Span of Control): optymalnie 1 dowódca : 3–7 podwładnych (celowo 5)
+            Rozpiętość kierowania (Span of Control): optymalnie 1 dowódca : 3-7 podwładnych (celowo 5)
           </text>
         </SvgFrame>
       );
 
     case "scba_diagram":
       return (
-        <SvgFrame title="BUDOWA APARATU SCBA I SYSTEMU PASS" subtitle="Self-Contained Breathing Apparatus — nadciśnieniowy aparat powietrzny">
+        <SvgFrame title="BUDOWA APARATU SCBA I SYSTEMU PASS" subtitle="Self-Contained Breathing Apparatus - nadciśnieniowy aparat powietrzny">
           <rect x="305" y="105" width="90" height="190" rx="42" fill="#eab308" stroke="#fef08a" strokeWidth="3" />
           <rect x="328" y="88" width="44" height="24" rx="6" fill="#9ca3af" stroke="#e5e7eb" strokeWidth="2" />
           <rect x="292" y="160" width="116" height="18" rx="5" fill="#1f2937" stroke="#6b7280" strokeWidth="2" />
@@ -217,7 +217,7 @@ export function FireSchematicSvg({ id }) {
 
     case "hazmat_zones":
       return (
-        <SvgFrame title="STREFY BEZPIECZEŃSTWA HAZMAT" subtitle="Podejście zawsze z wiatrem (upwind) i z góry (uphill) — OSHA HAZWOPER / DOT ERG">
+        <SvgFrame title="STREFY BEZPIECZEŃSTWA HAZMAT" subtitle="Podejście zawsze z wiatrem (upwind) i z góry (uphill) - OSHA HAZWOPER / DOT ERG">
           <ellipse cx="385" cy="238" rx="345" ry="150" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" strokeWidth="3" />
           <ellipse cx="385" cy="238" rx="225" ry="105" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" strokeWidth="3" strokeDasharray="8 4" />
           <ellipse cx="385" cy="238" rx="108" ry="56" fill="rgba(220,38,38,0.28)" stroke="#ef4444" strokeWidth="3" />
@@ -226,7 +226,7 @@ export function FireSchematicSvg({ id }) {
           <text x="385" y="264" textAnchor="middle" fill="#fde68a" fontSize="9.5">Tylko HazMat Tech + pełne PPE</text>
           <text x="385" y="155" textAnchor="middle" fill="#fde68a" fontSize="12" fontWeight="800">STREFA CIEPŁA (Warm Zone)</text>
           <text x="385" y="170" textAnchor="middle" fill="#fef3c7" fontSize="10">Dekontaminacja (Decon Corridor)</text>
-          <text x="385" y="106" textAnchor="middle" fill="#bae6fd" fontSize="12" fontWeight="800">STREFA ZIMNA (Cold Zone — Wsparcie)</text>
+          <text x="385" y="106" textAnchor="middle" fill="#bae6fd" fontSize="12" fontWeight="800">STREFA ZIMNA (Cold Zone - Wsparcie)</text>
           <text x="385" y="121" textAnchor="middle" fill="#e0f2fe" fontSize="10">Dowództwo ICS • Staging • EMS • Media</text>
           <rect x="65" y="198" width="108" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" strokeWidth="1.5" />
           <text x="119" y="218" textAnchor="middle" fill="#bae6fd" fontSize="10" fontWeight="800">KORYTARZ</text>
@@ -242,7 +242,7 @@ export function FireSchematicSvg({ id }) {
 
     case "nfpa_704":
       return (
-        <SvgFrame title="DIAMENT ZAGROŻEŃ NFPA 704 (FIRE DIAMOND)" subtitle="Szybka identyfikacja zagrożeń w obiektach stałych — skala od 0 (brak) do 4 (ekstremalne)">
+        <SvgFrame title="DIAMENT ZAGROŻEŃ NFPA 704 (FIRE DIAMOND)" subtitle="Szybka identyfikacja zagrożeń w obiektach stałych - skala od 0 (brak) do 4 (ekstremalne)">
           <g transform="translate(275,92)">
             <polygon points="135,0 215,80 135,160 55,80" fill="#dc2626" stroke="#111" strokeWidth="4" />
             <polygon points="55,80 135,160 55,240 -25,160" fill="#2563eb" stroke="#111" strokeWidth="4" />
@@ -253,15 +253,15 @@ export function FireSchematicSvg({ id }) {
             <text x="215" y="172" textAnchor="middle" fill="#111" fontSize="42" fontWeight="900">1</text>
             <text x="135" y="252" textAnchor="middle" fill="#111" fontSize="34" fontWeight="900">OX</text>
           </g>
-          <text x="30" y="175" fill="#93c5fd" fontSize="13" fontWeight="800">NIEBIESKI — ZDROWIE</text>
+          <text x="30" y="175" fill="#93c5fd" fontSize="13" fontWeight="800">NIEBIESKI - ZDROWIE</text>
           <text x="30" y="193" fill="#d1d5db" fontSize="10.5">0: Normalny materiał</text>
           <text x="30" y="208" fill="#d1d5db" fontSize="10.5">4: Zagrożenie śmiertelne</text>
-          <text x="590" y="175" fill="#fde047" fontSize="13" fontWeight="800">ŻÓŁTY — NIESTABILNOŚĆ</text>
+          <text x="590" y="175" fill="#fde047" fontSize="13" fontWeight="800">ŻÓŁTY - NIESTABILNOŚĆ</text>
           <text x="590" y="193" fill="#d1d5db" fontSize="10.5">0: Stabilny</text>
           <text x="590" y="208" fill="#d1d5db" fontSize="10.5">4: Ryzyko detonacji</text>
-          <text x="590" y="95" fill="#fca5a5" fontSize="13" fontWeight="800">CZERWONY — PALNOŚĆ</text>
+          <text x="590" y="95" fill="#fca5a5" fontSize="13" fontWeight="800">CZERWONY - PALNOŚĆ</text>
           <text x="590" y="113" fill="#d1d5db" fontSize="10.5">0: Niepalny • 4: Bardzo palny gaz/ciecz</text>
-          <text x="30" y="308" fill="#f8fafc" fontSize="13" fontWeight="800">BIAŁY — SPECJALNE</text>
+          <text x="30" y="308" fill="#f8fafc" fontSize="13" fontWeight="800">BIAŁY - SPECJALNE</text>
           <text x="30" y="326" fill="#d1d5db" fontSize="10.5">W̶ (zakaz wody) • OX (utleniacz) • SA (duszący)</text>
           <text x="30" y="352" fill="#e5c158" fontSize="10">Uwaga: NFPA 704 dotyczy obiektów stałych (transport = DOT/ERG).</text>
         </SvgFrame>
@@ -269,7 +269,7 @@ export function FireSchematicSvg({ id }) {
 
     case "apparatus_types":
       return (
-        <SvgFrame title="RODZAJE I ZADANIA POJAZDÓW SAFD" subtitle="Podział funkcji taktycznych na miejscu zdarzenia — przykład floty amerykańskiej">
+        <SvgFrame title="RODZAJE I ZADANIA POJAZDÓW SAFD" subtitle="Podział funkcji taktycznych na miejscu zdarzenia - przykład floty amerykańskiej">
           {[
             { x: 30, y: 78, t: "ENGINE COMPANY", s: "Woda, pompa, węże, pierwsze gaszenie i BLS", c: "#dc2626" },
             { x: 290, y: 78, t: "TRUCK / LADDER", s: "Drabina, wentylacja, wyważanie drzwi, SAR", c: "#ea580c" },
@@ -346,7 +346,7 @@ export function FireSchematicSvg({ id }) {
 
     case "size_up_receo":
       return (
-        <SvgFrame title="OCENA MIEJSCA ZDARZENIA — SIZE-UP 360° & RECEO-VS" subtitle="Kolejność priorytetów operacyjnych przy pożarach budynków">
+        <SvgFrame title="OCENA MIEJSCA ZDARZENIA - SIZE-UP 360° & RECEO-VS" subtitle="Kolejność priorytetów operacyjnych przy pożarach budynków">
           {[
             { l: "R", t: "Rescue (Ratowanie)", d: "Życie ludzkie jest najwyższym priorytetem", c: "#ef4444" },
             { l: "E", t: "Exposures (Obrona sąsiedztwa)", d: "Ochrona przyległych budynków i dróg ewakuacji", c: "#f97316" },
@@ -389,16 +389,16 @@ export function FireSchematicSvg({ id }) {
           <text x="672" y="156" textAnchor="middle" fill="#fff" fontSize="10.5">„Zrozumiano / Copy”</text>
           <rect x="35" y="220" width="365" height="150" rx="12" fill="#1b1114" stroke="#38bdf8" strokeWidth="1.8" />
           <text x="55" y="248" fill="#bae6fd" fontSize="12" fontWeight="900">MELDUNEK CAN</text>
-          <text x="55" y="274" fill="#fff" fontSize="11">• C — Conditions (Warunki: dym, ogień, konstrukcja)</text>
-          <text x="55" y="298" fill="#fff" fontSize="11">• A — Actions (Działania: linia gaśnicza, przeszukanie)</text>
-          <text x="55" y="322" fill="#fff" fontSize="11">• N — Needs (Potrzeby: dodatkowa rota, woda, EMS)</text>
+          <text x="55" y="274" fill="#fff" fontSize="11">• C - Conditions (Warunki: dym, ogień, konstrukcja)</text>
+          <text x="55" y="298" fill="#fff" fontSize="11">• A - Actions (Działania: linia gaśnicza, przeszukanie)</text>
+          <text x="55" y="322" fill="#fff" fontSize="11">• N - Needs (Potrzeby: dodatkowa rota, woda, EMS)</text>
           <rect x="420" y="220" width="365" height="150" rx="12" fill="#310d12" stroke="#ef4444" strokeWidth="2" />
-          <text x="440" y="248" fill="#fca5a5" fontSize="12" fontWeight="900">ALARM MAYDAY — SCHEMAT LUNAR</text>
-          <text x="440" y="272" fill="#fff" fontSize="10.8">• L — Location (Gdzie jesteś?)</text>
-          <text x="440" y="292" fill="#fff" fontSize="10.8">• U — Unit (Znak wywoławczy)</text>
-          <text x="440" y="312" fill="#fff" fontSize="10.8">• N — Name (Imię / nazwisko)</text>
-          <text x="440" y="332" fill="#fff" fontSize="10.8">• A — Assignment &amp; Air (Zadanie i ilość powietrza)</text>
-          <text x="440" y="352" fill="#fff" fontSize="10.8">• R — Resources (Czego potrzebujesz natychmiast)</text>
+          <text x="440" y="248" fill="#fca5a5" fontSize="12" fontWeight="900">ALARM MAYDAY - SCHEMAT LUNAR</text>
+          <text x="440" y="272" fill="#fff" fontSize="10.8">• L - Location (Gdzie jesteś?)</text>
+          <text x="440" y="292" fill="#fff" fontSize="10.8">• U - Unit (Znak wywoławczy)</text>
+          <text x="440" y="312" fill="#fff" fontSize="10.8">• N - Name (Imię / nazwisko)</text>
+          <text x="440" y="332" fill="#fff" fontSize="10.8">• A - Assignment &amp; Air (Zadanie i ilość powietrza)</text>
+          <text x="440" y="352" fill="#fff" fontSize="10.8">• R - Resources (Czego potrzebujesz natychmiast)</text>
         </SvgFrame>
       );
 
@@ -434,7 +434,7 @@ export function FireSchematicSvg({ id }) {
 
     case "lces_wildland":
       return (
-        <SvgFrame title="BEZPIECZEŃSTWO WILDLAND — LCES & UNIFIED COMMAND" subtitle="Model CAL FIRE / NWCG (IRPG) dla pożarów roślinności i terenów San Andreas">
+        <SvgFrame title="BEZPIECZEŃSTWO WILDLAND - LCES & UNIFIED COMMAND" subtitle="Model CAL FIRE / NWCG (IRPG) dla pożarów roślinności i terenów San Andreas">
           {[
             { l: "L", t: "LOOKOUTS (Obserwatorzy)", d: "Stała obserwacja pogody, wiatru i zachowania ognia.", c: "#f59e0b" },
             { l: "C", t: "COMMUNICATIONS (Łączność)", d: "Pewne kanały radiowe między linią, obserwatorem i IC.", c: "#38bdf8" },

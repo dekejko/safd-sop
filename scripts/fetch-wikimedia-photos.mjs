@@ -238,7 +238,7 @@ async function main() {
         url: chosen.thumbUrl,
         sourceUrl: chosen.descriptionUrl,
         alt: slot.label,
-        caption: `${slot.label} — fotografia rzeczywista (Wikimedia Commons)`,
+        caption: `${slot.label} - fotografia rzeczywista (Wikimedia Commons)`,
         author,
         license,
         licenseUrl,
@@ -262,7 +262,7 @@ async function main() {
           ...fb,
           id: slot.id,
           alt: slot.label,
-          caption: `${slot.label} — zdjęcie poglądowe powiązane tematycznie (Wikimedia Commons)`,
+          caption: `${slot.label} - zdjęcie poglądowe powiązane tematycznie (Wikimedia Commons)`,
         };
         console.log(`[FALLBACK] ${slot.id} -> ${fb.id}`);
       }

@@ -10,7 +10,7 @@ export const SOURCES_REGISTRY = {
   fema_ics_forms: {
     id: "fema_ics_forms",
     institution: "FEMA Emergency Management Institute",
-    title: "ICS Resource Center & Standard Incident Forms (ICS 201–214)",
+    title: "ICS Resource Center & Standard Incident Forms (ICS 201-214)",
     url: "https://training.fema.gov/icsresource/",
     published: "Wydanie bieżące",
     verifiedDate: "2026-12-23",
@@ -114,7 +114,7 @@ export const SOURCES_REGISTRY = {
   nwcg_lces: {
     id: "nwcg_lces",
     institution: "National Wildfire Coordinating Group (NWCG)",
-    title: "Incident Response Pocket Guide (IRPG, PMS 461) — LCES, 10 Standard Firefighting Orders & 18 Watch Out Situations",
+    title: "Incident Response Pocket Guide (IRPG, PMS 461) - LCES, 10 Standard Firefighting Orders & 18 Watch Out Situations",
     url: "https://www.nwcg.gov/publications/461",
     published: "Wydanie bieżące",
     verifiedDate: "2026-12-23",
@@ -130,7 +130,7 @@ export const SOURCES_REGISTRY = {
   osha_hazwoper: {
     id: "osha_hazwoper",
     institution: "Occupational Safety and Health Administration (OSHA)",
-    title: "HAZWOPER — Hazardous Waste Operations and Emergency Response (29 CFR 1910.120)",
+    title: "HAZWOPER - Hazardous Waste Operations and Emergency Response (29 CFR 1910.120)",
     url: "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations",
     published: "Wydanie bieżące",
     verifiedDate: "2026-12-23",
@@ -170,14 +170,14 @@ export const SOURCES_REGISTRY = {
   dot_erg: {
     id: "dot_erg",
     institution: "U.S. DOT / PHMSA",
-    title: "Emergency Response Guidebook (ERG) — Initial HazMat Transportation Response",
+    title: "Emergency Response Guidebook (ERG) - Initial HazMat Transportation Response",
     url: "https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg",
     published: "Edycja 2024",
     verifiedDate: "2026-12-23",
   },
   safd_rp: {
     id: "safd_rp",
-    institution: "SAFD Station 18 — Dokumentacja Wewnętrzna FiveM RP",
+    institution: "SAFD Station 18 - Dokumentacja Wewnętrzna FiveM RP",
     title: "Uproszczenie na potrzeby FiveM RP (dostosowanie realiów USA do rozgrywki serwerowej)",
     url: "",
     published: "Grudzień 2026",

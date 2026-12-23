@@ -1,6 +1,6 @@
 /**
  * Kategoria 15: Scenariusze RolePlay (30 odrębnych interwencji FiveM RP)
- * San Andreas Fire Department — Station 18
+ * San Andreas Fire Department - Station 18
  *
  * Każdy scenariusz posiada własną lokalizację, zagrożenia, dyspozycję, wymianę radiową,
  * schemat decyzyjny (flowchart), przebieg RP, współpracę służb, kryteria zakończenia i błędy.
@@ -8,7 +8,7 @@
 
 export const CAT15_ARTICLES = [
   // =========================================================================
-  // 15.1 — POŻAR DOMU JEDNORODZINNEGO
+  // 15.1 - POŻAR DOMU JEDNORODZINNEGO
   // =========================================================================
   {
     id: "cat15-pozar-domu",
@@ -44,7 +44,7 @@ export const CAT15_ARTICLES = [
       { name: "Zestaw tlenowy i podstawowy plecak EMS (Rescue 18)", note: "Opieka nad ewakuowanym lokatorem" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar domu jednorodzinnego",
+      title: "Schemat decyzyjny - Pożar domu jednorodzinnego",
       nodes: [
         { id: "n1", label: "Przyjazd i meldunek Arrival Size-Up", type: "start", detail: "Podać typ domu, kondygnacje, dym/ogień i ustanowić IC.", yesTo: "n2" },
         { id: "n2", label: "Rozpoznanie 360° + odcięcie mediów", type: "process", detail: "Sprawdzić tylne okna, piwnicę, butle LPG i sąsiednie budynki.", yesTo: "n3" },
@@ -68,7 +68,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Wywiad ze świadkiem i rozpoznanie 360°",
-        desc: "Sąsiadka twierdzi, że w sypialni na piętrze został jej 74-letni mąż. Dowódca obchodzi budynek, sprawdzając stronę C (tył) — zauważa gęsty czarny dym wypychany spod okapów dachu.",
+        desc: "Sąsiadka twierdzi, że w sypialni na piętrze został jej 74-letni mąż. Dowódca obchodzi budynek, sprawdzając stronę C (tył) - zauważa gęsty czarny dym wypychany spod okapów dachu.",
         checklist: [
           "Ocenić kolor, gęstość i ciśnienie dymu (oznaki zbliżającego się flashover).",
           "Wyłączyć główny zawór gazu na bocznej ścianie domu.",
@@ -102,7 +102,7 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "Podział zadań pierwszych zastępów — Mirror Park",
+      caption: "Podział zadań pierwszych zastępów - Mirror Park",
       headers: ["Jednostka", "Pozycja", "Główne zadanie RP"],
       rows: [
         ["Engine 18", "Front domu (strona A), dostęp do hydrantu", "IC początkowy, linia gaśnicza 1.75\", zasilanie wodne"],
@@ -114,22 +114,22 @@ export const CAT15_ARTICLES = [
     },
     safety: {
       level: "danger",
-      title: "Krytyczne zagrożenia — pożar domu szkieletowego",
+      title: "Krytyczne zagrożenia - pożar domu szkieletowego",
       items: [
         "Gwałtowne rozgorzenie (flashover): gęsty ciemny dym schodzący nisko i pulsujące języki ognia pod sufitem.",
-        "Ukryte rozprzestrzenianie ognia w suficie podwieszanym i drewnianej więźbie — grozi zawaleniem stropu.",
+        "Ukryte rozprzestrzenianie ognia w suficie podwieszanym i drewnianej więźbie - grozi zawaleniem stropu.",
         "Zakaz samotnego wejścia do strefy IDLH oraz obowiązkowe utrzymanie stałej łączności z Command.",
         "Po wyjściu z ognia zachować SCBA także podczas overhaul (wysokie stężenie CO i cyjanowodoru).",
       ],
     },
     rpExample: {
-      title: "Akcja w Mirror Park — „Płonąca kuchnia na East Mirror Drive”",
+      title: "Akcja w Mirror Park - „Płonąca kuchnia na East Mirror Drive”",
       dispatch:
         "Structure Fire, 1042 East Mirror Drive, Mirror Park. Zgłaszająca informuje o czarnym dymie z okien kuchni oraz mężu uwięzionym na piętrze. Przydzielono: Engine 18, Ladder 18, Rescue 18, Battalion 18, wsparcie LSPD.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene, 1042 East Mirror Drive. Two-story wood-frame residential, heavy black smoke from Bravo-side windows, flames visible in kitchen. Establishing Mirror Command, initiating 360.”",
         "Mirror Command: „Ladder 18, take Alpha side, force entry if needed, conduct primary search on Division 2. Engine 19, you are RIT and protect Bravo exposure.”",
-        "Ladder 18: „Command from Ladder 18, primary search Division 2 — one elderly male located in bedroom, conscious, smoke inhalation. Moving down interior stairs to Rescue 18.”",
+        "Ladder 18: „Command from Ladder 18, primary search Division 2 - one elderly male located in bedroom, conscious, smoke inhalation. Moving down interior stairs to Rescue 18.”",
         "Rescue 18: „Command from Rescue 18, patient received, vitals borderline, SpO2 89%, starting high-flow O2. Transporting Code 3 to Pillbox Hill.”",
       ],
       narrative: [
@@ -138,7 +138,7 @@ export const CAT15_ARTICLES = [
         "W międzyczasie policjant LSPD zabezpiecza zaparkowane auta i uspokaja sąsiadów, aby nikt nie wchodził za żółtą taśmę.",
       ],
       rpNote:
-        "W FiveM RP unikaj natychmiastowego gaszenia „jednym psiknięciem” — odegraj zadymienie, sprawdzenie temperatury drzwi, komunikację między rotami i czas potrzebny na overhaul. W realiach USA do pożaru domu wysyła się zwykle pełny Box Alarm (3–4 Engine, 1–2 Ladder, Rescue, BC).",
+        "W FiveM RP unikaj natychmiastowego gaszenia „jednym psiknięciem” - odegraj zadymienie, sprawdzenie temperatury drzwi, komunikację między rotami i czas potrzebny na overhaul. W realiach USA do pożaru domu wysyła się zwykle pełny Box Alarm (3-4 Engine, 1-2 Ladder, Rescue, BC).",
     },
     commonMistakes: [
       "Brak rozpoznania 360° i wejście frontem bez sprawdzenia, czy ogień nie objął już piwnicy lub tyłu domu.",
@@ -160,7 +160,7 @@ export const CAT15_ARTICLES = [
         "Ciągi instalacyjne gazu i energii elektrycznej",
         "Zagrożenie zawaleniem sufitu po osłabieniu drewnianych belek",
       ],
-      commandStructure: "Single Command (Mirror Command — początkowo kapitan Engine 18, następnie Battalion 18)",
+      commandStructure: "Single Command (Mirror Command - początkowo kapitan Engine 18, następnie Battalion 18)",
       agencies: ["SAFD", "EMS (Rescue 18)", "LSPD (blokada ruchu i świadkowie)", "Zakład energetyczny/gazowy (odłączenie mediów)"],
       completionCriteria: [
         "Ogień całkowicie ugaszony i brak punktów powyżej normy w TIC.",
@@ -172,7 +172,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.2 — POŻAR MIESZKANIA W BUDYNKU WIELORODZINNYM
+  // 15.2 - POŻAR MIESZKANIA W BUDYNKU WIELORODZINNYM
   // =========================================================================
   {
     id: "cat15-pozar-mieszkania",
@@ -188,7 +188,7 @@ export const CAT15_ARTICLES = [
       "Pożar lokalu na 4. piętrze 6-kondygnacyjnego bloku przy Alta Street z silnym zadymieniem korytarza wspólnego. Scenariusz skupia się na wyborze właściwej klatki schodowej (Attack vs Evacuation Stairwell), użyciu piona nawodnionego (standpipe) oraz decyzji ewakuacja vs shelter-in-place.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "W przeciwieństwie do domu jednorodzinnego pożar mieszkania w bloku angażuje dziesiątki sąsiadów, a klatki schodowe działają jak komin dla gorącego dymu. Jeden błąd — pozostawienie otwartych drzwi mieszkania objętego ogniem — potrafi odciąć drogę ucieczki mieszkańcom pięter wyższych.",
+      "W przeciwieństwie do domu jednorodzinnego pożar mieszkania w bloku angażuje dziesiątki sąsiadów, a klatki schodowe działają jak komin dla gorącego dymu. Jeden błąd - pozostawienie otwartych drzwi mieszkania objętego ogniem - potrafi odciąć drogę ucieczki mieszkańcom pięter wyższych.",
       "Standardową praktyką w USA jest podział klatek: jedna klatka jako Attack Stairwell (dla strażaków i węży), a druga jako Evacuation Stairwell (dla schodzących lokatorów). Węże podłącza się do zaworu piona (standpipe) piętro poniżej ognia (piętro 3).",
       "Dodatkową komplikacją RP jest starsza kobieta o ograniczonej mobilności w mieszkaniu 408 oraz spanikowani lokatorzy wyglądający przez okna na 5. i 6. piętrze.",
     ],
@@ -207,12 +207,12 @@ export const CAT15_ARTICLES = [
       { name: "Megafon / radiotelefony do koordynacji z Lobby Control", note: "Komunikaty dla mieszkańców" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar mieszkania w bloku",
+      title: "Schemat decyzyjny - Pożar mieszkania w bloku",
       nodes: [
         { id: "m1", label: "Wejście do holu i sprawdzenie tablicy alarmowej", type: "start", detail: "Ustalić piętro pożaru, windę w tryb Fire Service.", yesTo: "m2" },
         { id: "m2", label: "Wybór Attack Stairwell vs Evacuation Stairwell", type: "process", detail: "Oddzielić strumień strażaków od schodzących lokatorów.", yesTo: "m3" },
         { id: "m3", label: "Czy dym przedostaje się na wyższe piętra?", type: "decision", yesTo: "m4", noTo: "m5" },
-        { id: "m4", label: "Ewakuacja piętra 4–5 + Shelter-in-Place wyżej", type: "warning", detail: "Nakazać zamknięcie drzwi i uszczelnienie szpar na 6. piętrze.", yesTo: "m6" },
+        { id: "m4", label: "Ewakuacja piętra 4-5 + Shelter-in-Place wyżej", type: "warning", detail: "Nakazać zamknięcie drzwi i uszczelnienie szpar na 6. piętrze.", yesTo: "m6" },
         { id: "m5", label: "Podpięcie do standpipe na 3. piętrze", type: "process", detail: "Rozwinąć linię w górę, założyć kliny i skontrolować drzwi 404.", yesTo: "m6" },
         { id: "m6", label: "Atak na mieszkanie 404 + przeszukanie 408", type: "process", detail: "Zamknąć drzwi mieszkania za linią, aby nie zadymiać korytarza.", yesTo: "m7" },
         { id: "m7", label: "Kontrola szachtów instalacyjnych nad 404", type: "decision", detail: "Czy ogień poszedł pionem do 504?", yesTo: "m6", noTo: "m8" },
@@ -224,7 +224,7 @@ export const CAT15_ARTICLES = [
         title: "1. Lobby Control i zabezpieczenie wind",
         desc: "Pierwszy dowódca uruchamia tryb pożarowy wind (sprowadzenie na parter), aby nikt nie ugrzązł w dymnym szybie, i wyznacza osobę do rejestracji ekip w holu.",
         checklist: [
-          "Zakazać używania wind przez strażaków podczas aktywnego pożaru na niskim piętrze — wejście schodami.",
+          "Zakazać używania wind przez strażaków podczas aktywnego pożaru na niskim piętrze - wejście schodami.",
           "Zlokalizować przyłącze FDC (Fire Department Connection) na zewnątrz i podpiąć je z Engine 18.",
         ],
       },
@@ -240,13 +240,13 @@ export const CAT15_ARTICLES = [
         title: "3. Kontrola drzwi i atak w lokalu 404",
         desc: "W trakcie otwierania drzwi do płonącego mieszkania 404 należy ograniczyć szerokość szczeliny i wprowadzić linię szybko, by zredukować wyrzut dymu na korytarz wspólny.",
         checklist: [
-          "Sprawdzić tabliczkę numerową lokalu — unikać pomyłki mieszkań w gęstym dymie.",
+          "Sprawdzić tabliczkę numerową lokalu - unikać pomyłki mieszkań w gęstym dymie.",
           "Utrzymywać łączność z osobą pilnującą zaworu piona na klatce.",
         ],
       },
       {
         title: "4. Ratunek z lokalu 408 i komunikacja Shelter-in-Place",
-        desc: "Druga rota sprawdza sąsiednie mieszkania — znajduje starszą lokatorkę w 408 na wózku inwalidzkim. Jednocześnie policjant LSPD z megafonem na zewnątrz poleca osobom na 6. piętrze pozostać w szczelnych mieszkaniach przy zamkniętych oknach.",
+        desc: "Druga rota sprawdza sąsiednie mieszkania - znajduje starszą lokatorkę w 408 na wózku inwalidzkim. Jednocześnie policjant LSPD z megafonem na zewnątrz poleca osobom na 6. piętrze pozostać w szczelnych mieszkaniach przy zamkniętych oknach.",
         checklist: [
           "Wyprowadzić lokatorkę z 408 klatką ewakuacyjną (bez dymu) z asystą dwóch ratowników.",
           "Zanotować sprawdzone mieszkania (kreda lub wyraźny meldunek radiowy).",
@@ -256,7 +256,7 @@ export const CAT15_ARTICLES = [
         title: "5. Kontrola piętra 5 (mieszkanie 504) i oddymianie",
         desc: "Po ugaszeniu źródła sprawdzany jest pion wentylacyjny i rury w mieszkaniu dokładnie nad 404 (lokal 504). Klatki schodowe oddymia się otwierając klapę dymową na dachu.",
         checklist: [
-          "Monitorować stężenie CO w korytarzach pięter 3–6.",
+          "Monitorować stężenie CO w korytarzach pięter 3-6.",
           "Przekazać wykaz lokali wymagających napraw zarządcy nieruchomości.",
         ],
       },
@@ -265,14 +265,14 @@ export const CAT15_ARTICLES = [
       level: "warning",
       title: "Zagrożenia specyficzne dla bloków mieszkalnych",
       items: [
-        "Efekt kominowy w klatkach schodowych — natychmiastowe zadymienie pięter powyżej ognia.",
+        "Efekt kominowy w klatkach schodowych - natychmiastowe zadymienie pięter powyżej ognia.",
         "Niebezpieczeństwo w windach (awaria zasilania lub otwarcie drzwi wprost na ognisko pożaru).",
         "Panika cywilów i zablokowane drogi ewakuacyjne na korytarzach (rowery, wózki, śmieci).",
         "Ryzyko przeniesienia ognia szachtem instalacyjnym bez widocznych płomieni na elewacji.",
       ],
     },
     rpExample: {
-      title: "Akcja na Alta Street — „Dym na czwartym piętrze”",
+      title: "Akcja na Alta Street - „Dym na czwartym piętrze”",
       dispatch:
         "High-Rise / Apartment Fire, 715 Alta Street, Apt 404. Aktywowany system ppoż., kilka telefonów o gęstym dymie na korytarzu 4. piętra. W lokalu 408 zgłaszana osoba na wózku.",
       radio: [
@@ -282,12 +282,12 @@ export const CAT15_ARTICLES = [
         "Rescue 18: „Command, we have the female from 408 at Evacuation Stairwell B exit. Mild distress, no burns, evaluating on cot.”",
       ],
       narrative: [
-        "Sąsiedzi na chodniku próbują wracać do budynku po zwierzęta i laptopy — LSPD formuje strefę buforową i zapisuje listę brakujących domowników.",
+        "Sąsiedzi na chodniku próbują wracać do budynku po zwierzęta i laptopy - LSPD formuje strefę buforową i zapisuje listę brakujących domowników.",
         "Na trzecim piętrze strażacy przygotowują zapasowe butle i kontrolują stan manometru na pionie hydrantowym.",
         "Po ugaszeniu ognia w 404 ekipa sprawdza kamerą termowizyjną ścianę łazienki oraz mieszkanie 504 powyżej, wykluczając ukryty pożar szachtu.",
       ],
       rpNote:
-        "W FiveM RP nie wszystkie bloki mają wnętrza klatek — dobrze jest odegrać wejście przez lobby, podpięcie do piona piętro niżej i wyraźnie zadeklarować na czacie `/me` warunki panujące na korytarzu.",
+        "W FiveM RP nie wszystkie bloki mają wnętrza klatek - dobrze jest odegrać wejście przez lobby, podpięcie do piona piętro niżej i wyraźnie zadeklarować na czacie `/me` warunki panujące na korytarzu.",
     },
     commonMistakes: [
       "Wjeżdżanie windą prosto na piętro objęte pożarem.",
@@ -321,7 +321,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.3 — POŻAR GARAŻU PRZYDOMOWEGO
+  // 15.3 - POŻAR GARAŻU PRZYDOMOWEGO
   // =========================================================================
   {
     id: "cat15-pozar-garazu",
@@ -337,7 +337,7 @@ export const CAT15_ARTICLES = [
       "Pożar wolnostojącego garażu warsztatowego w ciasnej alejce w dzielnicy Davis, wywołany iskrą podczas spawania. Kluczowym zagrożeniem są butle z acetylenem/propanem, kanistry benzyny oraz akumulatory litowo-jonowe elektronarzędzi.",
     photoId: "structure_fire_flames",
     basicInfo: [
-      "Garaże przydomowe i przydomowe warsztaty to prawdziwe „bomby materiałowe” — często przechowuje się w nich paliwo do kosiarek, rozpuszczalniki, lakiery, butle propan-butan do grilla oraz sprzęt spawalniczy bez żadnej dokumentacji magazynowej.",
+      "Garaże przydomowe i przydomowe warsztaty to prawdziwe „bomby materiałowe” - często przechowuje się w nich paliwo do kosiarek, rozpuszczalniki, lakiery, butle propan-butan do grilla oraz sprzęt spawalniczy bez żadnej dokumentacji magazynowej.",
       "Dodatkowym wyzwaniem w dzielnicy Davis jest wąski dojazd alejką serwisową, drewniane ogrodzenia oraz bliskość sąsiednich garaży i samochodów zaparkowanych przy posesji.",
       "Przy słyszalnym syku zaworu bezpieczeństwa lub informacji o butli acetylenowej dowódca natychmiast przechodzi na taktykę defensywną i zachowuje bezpieczną osłonę przed rozerwaniem zbiornika (BLEVE / fragmentacja).",
     ],
@@ -355,14 +355,14 @@ export const CAT15_ARTICLES = [
       { name: "Taśma odgradzająca i pachołki", note: "Wyznaczenie strefy zagrożenia odłamkami" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar garażu z butlami",
+      title: "Schemat decyzyjny - Pożar garażu z butlami",
       nodes: [
-        { id: "g1", label: "Przyjazd do alejki — wywiad z właścicielem", type: "start", detail: "Kluczowe pytanie: co stoi w środku (paliwo, gaz, spawarka)?", yesTo: "g2" },
+        { id: "g1", label: "Przyjazd do alejki - wywiad z właścicielem", type: "start", detail: "Kluczowe pytanie: co stoi w środku (paliwo, gaz, spawarka)?", yesTo: "g2" },
         { id: "g2", label: "Czy wewnątrz są butle LPG / acetylen?", type: "decision", yesTo: "g3", noTo: "g5" },
         { id: "g3", label: "Wycofanie za osłonę i strefa bezpieczeństwa", type: "warning", detail: "Taktyka defensywna, ciągłe chłodzenie butli z dystansu.", yesTo: "g4" },
         { id: "g4", label: "Czy butla syczy lub płomień wylatuje z zaworu?", type: "decision", yesTo: "g3", noTo: "g6" },
         { id: "g5", label: "Otwarcie bramy i szybkie natarcie pianą/wodą", type: "process", detail: "Kontrola rozlewiska paliwa i sąsiedniego płotu.", yesTo: "g6" },
-        { id: "g6", label: "Chłodzenie ekspozycji i pomiar temperatury butli", type: "process", detail: "Sprawdzać TIC — butla acetylenowa grozi rozkładem wewnętrznym.", yesTo: "g7" },
+        { id: "g6", label: "Chłodzenie ekspozycji i pomiar temperatury butli", type: "process", detail: "Sprawdzać TIC - butla acetylenowa grozi rozkładem wewnętrznym.", yesTo: "g7" },
         { id: "g7", label: "Brak ponownego nagrzewania po 20 min?", type: "decision", yesTo: "g8", noTo: "g6" },
         { id: "g8", label: "Zabezpieczenie wraku/butli i koniec akcji", type: "end", detail: "Dokumentacja przyczyny (spawanie) i utylizacja butli." },
       ],
@@ -372,7 +372,7 @@ export const CAT15_ARTICLES = [
         title: "1. Rozpoznanie dojazdu i zabezpieczenie alejki",
         desc: "Engine 18 nie wjeżdża głęboko w ślepą alejkę, żeby nie zostać zablokowanym. Rozwija linię zasilającą od głównej ulicy i natychmiast pyta roztrzęsionego właściciela o zawartość warsztatu.",
         checklist: [
-          "Ustalić liczbę osób w środku (właściciel ma lekkie oparzenie dłoni — skierować do EMS).",
+          "Ustalić liczbę osób w środku (właściciel ma lekkie oparzenie dłoni - skierować do EMS).",
           "Odgrodzić wloty alejki, uniemożliwiając przejazd cywilom.",
         ],
       },
@@ -380,7 +380,7 @@ export const CAT15_ARTICLES = [
         title: "2. Wykrycie zagrożenia ciśnieniowego",
         desc: "Właściciel przyznaje, że przy stole spawalniczym stoją butla tlenowa i acetylenowa oraz dwa kanistry benzyny. Z wnętrza garażu dobiegają głośne trzaski (pękające puszki sprayu i ogniwa elektronarzędzi).",
         checklist: [
-          "Zadeklarować defensywny tryb działań — zakaz wchodzenia do środka.",
+          "Zadeklarować defensywny tryb działań - zakaz wchodzenia do środka.",
           "Ustawić strażaków za narożnikiem murowanego budynku lub pojazdu jako osłoną balistyczną.",
         ],
       },
@@ -419,13 +419,13 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Warsztat w Davis — „Strzelające puszki w alejce”",
+      title: "Warsztat w Davis - „Strzelające puszki w alejce”",
       dispatch:
         "Garage Fire, 412 Grove Street (rear alley), Davis. Zgłaszający słyszy wybuchy i widzi płomienie wydobywające się z dachu przydomowego garażu. Właściciel doznał lekkiego oparzenia ręki.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 arriving Grove alley. Detached single-car garage fully involved, loud popping noises inside. Owner reports acetylene and propane cylinders next to workbench. Going defensive.”",
         "Engine 18 Command: „All units, establish 100-meter exclusion zone on the alley. Do not approach front door axis. Monitor cooling on the cylinders and Bravo wood fence.”",
-        "Rescue 18: „Command, Rescue 18 treating homeowner — superficial burns to right forearm, refusing transport after dressing, LSPD taking statement.”",
+        "Rescue 18: „Command, Rescue 18 treating homeowner - superficial burns to right forearm, refusing transport after dressing, LSPD taking statement.”",
         "Engine 18 Command: „Fire knocked down. Continuing to cool cylinders from behind cover. TIC reads steady drop to 35°C, standing by for cooldown verification.”",
       ],
       narrative: [
@@ -433,7 +433,7 @@ export const CAT15_ARTICLES = [
         "Po opanowaniu płomienia na drewnianej konstrukcji garażu ekipa obserwuje dwie stojące butle przez kamerę termowizyjną, odmawiając ich szybkiego „wrzucenia na pakę”.",
       ],
       rpNote:
-        "W FiveM RP świetnym elementem realizmu jest poproszenie właściciela o opisanie zawartości garażu (`/do Czy w środku znajdują się butle lub paliwo?`) — natychmiast zmienia to taktykę z rutynowego gaszenia na ostrożne chłodzenie.",
+        "W FiveM RP świetnym elementem realizmu jest poproszenie właściciela o opisanie zawartości garażu (`/do Czy w środku znajdują się butle lub paliwo?`) - natychmiast zmienia to taktykę z rutynowego gaszenia na ostrożne chłodzenie.",
     },
     commonMistakes: [
       "Wjechanie ciężkim wozem w ślepą alejkę bez możliwości zawrócenia lub minięcia.",
@@ -455,7 +455,7 @@ export const CAT15_ARTICLES = [
         "Wąski dojazd w alejce i bliskość drewnianej zabudowy",
         "Rozlewiska paliwa spływające po betonie",
       ],
-      commandStructure: "Single Command (Grove Command — kapitan Engine 18)",
+      commandStructure: "Single Command (Grove Command - kapitan Engine 18)",
       agencies: ["SAFD", "EMS (opatrunek właściciela)", "LSPD (blokada alejki i wyjaśnienie okoliczności)"],
       completionCriteria: [
         "Brak aktywnego ognia, rozlewisko paliwa pokryte pianą lub sorbentem.",
@@ -467,7 +467,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.4 — POŻAR MAGAZYNU PRZEMYSŁOWEGO
+  // 15.4 - POŻAR MAGAZYNU PRZEMYSŁOWEGO
   // =========================================================================
   {
     id: "cat15-pozar-magazynu",
@@ -484,7 +484,7 @@ export const CAT15_ARTICLES = [
     photoId: "warehouse_fire",
     basicInfo: [
       "Pożary dużych magazynów stawiają całkowicie inne wymagania niż pożary mieszkań. Ogromne kubatury wypełnione paletami, kartonami, tworzywami i nieznanymi aerozolami generują ekstremalne obciążenie ogniowe i ryzyko nagłego zawalenia wielkoprzestrzennego dachu (np. stalowe lub drewniane kratownice typu bowstring truss).",
-      "Jeśli po przyjeździe ogień przedostaje się już przez dach i ponad 30–40% hali jest objęte pożarem, a brakuje potwierdzenia o żywych osobach w bezpośrednim zasięgu, taktyka defensywna z działek wodnych (Master Streams) i drabiny mechanicznej jest jedynym bezpiecznym wyborem.",
+      "Jeśli po przyjeździe ogień przedostaje się już przez dach i ponad 30-40% hali jest objęte pożarem, a brakuje potwierdzenia o żywych osobach w bezpośrednim zasięgu, taktyka defensywna z działek wodnych (Master Streams) i drabiny mechanicznej jest jedynym bezpiecznym wyborem.",
       "W Cypress Flats kluczowe jest też zabezpieczenie pobliskich magazynów oraz monitorowanie kierunku wiatru i toksycznego dymu nad autostradą.",
     ],
     purpose:
@@ -494,20 +494,20 @@ export const CAT15_ARTICLES = [
       "Gdy istnieje konieczność długotrwałego zasilania wodnego i wyznaczenia strefy zawalenia (Collapse Zone).",
     ],
     equipment: [
-      { name: "Ladder 18 — działko wodno-pianowe na drabinie (Master Stream)", note: "Wydajność 500–1000 GPM" },
+      { name: "Ladder 18 - działko wodno-pianowe na drabinie (Master Stream)", note: "Wydajność 500-1000 GPM" },
       { name: "Działko pokładowe (Deck Gun) / przenośny monitor Blitzfire", note: "Stałe schładzanie bez ryzyka dla strażaków" },
-      { name: "Kilkaset metrów węży LDH (4\"–5\") i rozdzielacze", note: "Podpięcie do 2–3 niezależnych hydrantów" },
+      { name: "Kilkaset metrów węży LDH (4\"-5\") i rozdzielacze", note: "Podpięcie do 2-3 niezależnych hydrantów" },
       { name: "Sorbent, rękawy ograniczające i kontakt do EPA/HazMat", note: "Kontrola spływu skażonej wody gaśniczej" },
       { name: "Tablica dowodzenia ICS (Command Board) + kamizelki funkcyjne", note: "IC, Safety Officer, Water Supply" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar hali magazynowej",
+      title: "Schemat decyzyjny - Pożar hali magazynowej",
       nodes: [
-        { id: "w1", label: "Przyjazd — słup dymu, ogłoszenie 2nd Alarm", type: "start", detail: "Wyznaczyć Staging Area dla kolejnych zastępów.", yesTo: "w2" },
+        { id: "w1", label: "Przyjazd - słup dymu, ogłoszenie 2nd Alarm", type: "start", detail: "Wyznaczyć Staging Area dla kolejnych zastępów.", yesTo: "w2" },
         { id: "w2", label: "Czy ogień objął dach / widoczne ugięcie ścian?", type: "decision", yesTo: "w3", noTo: "w4" },
         { id: "w3", label: "Tryb DEFENSIVE ONLY + Collapse Zone (1.5× H)", type: "warning", detail: "Zakaz wejścia! Ustawić wozy poza strefą upadku muru.", yesTo: "w5" },
         { id: "w4", label: "Sprawdzenie manifestu / ryzyko osób w środku", type: "process", detail: "Bezpieczny rekonesans przy wyjściu i szybka ocena ryzyka.", yesTo: "w2" },
-        { id: "w5", label: "Budowa Water Supply z 2–3 hydrantów", type: "process", detail: "Wyznaczyć dedykowany Water Supply Group.", yesTo: "w6" },
+        { id: "w5", label: "Budowa Water Supply z 2-3 hydrantów", type: "process", detail: "Wyznaczyć dedykowany Water Supply Group.", yesTo: "w6" },
         { id: "w6", label: "Ostrzał z Ladder Pipe + osłona sąsiednich hal", type: "process", detail: "Zastosować prądy zwarte dużej wydajności.", yesTo: "w7" },
         { id: "w7", label: "Czy sąsiednie hale i dym zagrażają miastu?", type: "decision", yesTo: "w8", noTo: "w9" },
         { id: "w8", label: "Alert dymowy (Shelter-in-Place) + HazMat monitoring", type: "warning", detail: "LSPD/Dispatch ogłasza zamknięcie okien po stronie zawietrznej.", yesTo: "w9" },
@@ -525,7 +525,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Wyznaczenie Collapse Zone i ocena manifestu",
-        desc: "Dowódca rozmawia z nocnym stróżem — brak pracowników, ale w rogu hali składowane są palety z chemikaliami gospodarczymi i tworzywem sztucznym. Obwód 1.5× wysokości ścian zostaje zamknięty jako Collapse Zone.",
+        desc: "Dowódca rozmawia z nocnym stróżem - brak pracowników, ale w rogu hali składowane są palety z chemikaliami gospodarczymi i tworzywem sztucznym. Obwód 1.5× wysokości ścian zostaje zamknięty jako Collapse Zone.",
         checklist: [
           "Potwierdzić sygnał ewakuacyjny (3 długie sygnały klaksonu) na wypadek natychmiastowego wycofania.",
           "Sprawdzić karty NFPA 704 na drzwiach rozładunkowych (np. żółty 2 / czerwony 3).",
@@ -533,7 +533,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Zaopatrzenie wodne (Water Supply)",
-        desc: "Jeden z wozów odpowiada wyłącznie za dostawę wody — podłączając się do hydrantu z innej magistrali, tworząc „relay pumping”, aby ciśnienie przy działku Ladder 18 nie spadło.",
+        desc: "Jeden z wozów odpowiada wyłącznie za dostawę wody - podłączając się do hydrantu z innej magistrali, tworząc „relay pumping”, aby ciśnienie przy działku Ladder 18 nie spadło.",
         checklist: [
           "Ułożyć mostki przejazdowe lub poprosić LSPD o zablokowanie przejazdu po wężach.",
           "Monitorować wydajność pomp i ewentualne kawitacje.",
@@ -543,7 +543,7 @@ export const CAT15_ARTICLES = [
         title: "4. Atak defensywny i ochrona sąsiednich obiektów",
         desc: "Ladder 18 rozstawia się poza strefą upadku ściany i podaje potężny strumień na otwarty dach. Dwie linie ręczne zabezpieczają sąsiednią chłodnię i kontenery morskie po stronie zawietrznej.",
         checklist: [
-          "Regularny PAR (Personnel Accountability Report) co 15–20 minut.",
+          "Regularny PAR (Personnel Accountability Report) co 15-20 minut.",
           "Utworzenie strefy Rehab (woda, elektrolity, cień, pomiar ciśnienia) dla zmęczonych rot.",
         ],
       },
@@ -557,7 +557,7 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "Struktura ICS — Pożar magazynu Cypress Flats",
+      caption: "Struktura ICS - Pożar magazynu Cypress Flats",
       headers: ["Funkcja ICS", "Zasób", "Zadanie kluczowe"],
       rows: [
         ["Incident Commander (IC)", "Battalion 18", "Całość taktyki, PAR, komunikacja z miastem/Dispatch"],
@@ -572,28 +572,28 @@ export const CAT15_ARTICLES = [
       title: "Zagrożenia krytyczne w magazynach przemysłowych",
       items: [
         "Nagłe zawalenie dachu kratownicowego (nawet bez wcześniejszego ostrzeżenia) oraz wyrzucenie murów na zewnątrz.",
-        "Toksyczna chmura dymu z palących się tworzyw sztucznych — konieczność pełnego SCBA także w pobliżu działek.",
+        "Toksyczna chmura dymu z palących się tworzyw sztucznych - konieczność pełnego SCBA także w pobliżu działek.",
         "Nieznane materiały niebezpieczne ukryte za paletami bez pełnego manifestu.",
         "Skażenie cieków wodnych przez odpływ dużej objętości wody gaśniczej.",
       ],
     },
     rpExample: {
-      title: "Cypress Flats — „Czarny słup nad Popular Street”",
+      title: "Cypress Flats - „Czarny słup nad Popular Street”",
       dispatch:
-        "Commercial Structure Fire — Upgrade to 2nd Alarm, 8820 Popular Street, Cypress Flats. Płonie duży magazyn logistyczny z paletami tworzyw sztucznych. Gęsty dym widoczny z centrum miasta. Zgłoszony brak osób w środku.",
+        "Commercial Structure Fire - Upgrade to 2nd Alarm, 8820 Popular Street, Cypress Flats. Płonie duży magazyn logistyczny z paletami tworzyw sztucznych. Gęsty dym widoczny z centrum miasta. Zgłoszony brak osób w środku.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 en route, heavy black column visible from two miles out. Requesting immediate 2nd Alarm and Law Enforcement for perimeter.”",
-        "Battalion 18: „All units, Popular Command established. Structural integrity compromised — flames through 50% of roof. We are DEFENSIVE ONLY. Establish Collapse Zone 1.5 times wall height.”",
+        "Battalion 18: „All units, Popular Command established. Structural integrity compromised - flames through 50% of roof. We are DEFENSIVE ONLY. Establish Collapse Zone 1.5 times wall height.”",
         "Ladder 18: „Command from Ladder 18, aerial positioned outside Collapse Zone, requesting steady 700 GPM relay from Engine 19.”",
         "Squad 18: „Command from HazMat/Safety, downwind air sample near freeway shows elevated particulates. Advising Dispatch issue shelter-in-place advisory for two blocks East.”",
       ],
       narrative: [
         "LSPD zamyka trzy przecznice wokół hali, blokując przejazd ciężarówek, które mogłyby najechać na grube węże LDH.",
-        "W pewnym momencie fragment metalowej ściany od strony C odchyla się z głośnym trzaskiem — Safety Officer natychmiast nakazuje przesunięcie załóg linii osłonowej o 15 metrów dalej.",
+        "W pewnym momencie fragment metalowej ściany od strony C odchyla się z głośnym trzaskiem - Safety Officer natychmiast nakazuje przesunięcie załóg linii osłonowej o 15 metrów dalej.",
         "Na miejscu działa punkt Rehab z wodą i ławkami, gdzie ratownicy rotują się po każdej butli powietrza.",
       ],
       rpNote:
-        "W FiveM RP takie zdarzenia najlepiej działają jako akcja wieloetapowa z udziałem kilku zastępów i policji — nie ma potrzeby sztucznie wchodzić do płonącej hali tylko „żeby coś robić”, skoro decyzja defensywna jest tu najwyższym kunsztem taktycznym.",
+        "W FiveM RP takie zdarzenia najlepiej działają jako akcja wieloetapowa z udziałem kilku zastępów i policji - nie ma potrzeby sztucznie wchodzić do płonącej hali tylko „żeby coś robić”, skoro decyzja defensywna jest tu najwyższym kunsztem taktycznym.",
     },
     commonMistakes: [
       "Próba wejścia wewnętrznego do wielkoprzestrzennej hali z płonącym dachem.",
@@ -627,13 +627,13 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.5 — POŻAR RESTAURACJI
+  // 15.5 - POŻAR RESTAURACJI
   // =========================================================================
   {
     id: "cat15-pozar-restauracji",
     categoryId: "cat-15",
     code: "15.5",
-    title: "Pożar restauracji — kuchnia komercyjna (Commercial Kitchen Fire)",
+    title: "Pożar restauracji - kuchnia komercyjna (Commercial Kitchen Fire)",
     shortTitle: "Pożar restauracji",
     badge: "Scenariusz RP • Priorytet • Klasa K",
     standardType: "hybrid",
@@ -643,7 +643,7 @@ export const CAT15_ARTICLES = [
       "Pożar frytownicy i kanału wentylacyjnego w zatłoczonej restauracji na Vespucci Boulevard podczas wieczornego szczytu. Scenariusz ćwiczy zakaz lania wody na gorący olej (klasa K), obsługę systemu Ansul, ewakuację 25 gości oraz kontrolę ukrytego kanału na dachu.",
     photoId: "fire_smoke_column",
     basicInfo: [
-      "Pożary kuchni komercyjnych (klasa K — tłuszcze i oleje roślinne/zwierzęce) wyglądają niegroźnie, dopóki ktoś nie wleje do frytownicy kubka wody — dochodzi wtedy do natychmiastowego wyrzutu płonącej kuli ognia (boil-over).",
+      "Pożary kuchni komercyjnych (klasa K - tłuszcze i oleje roślinne/zwierzęce) wyglądają niegroźnie, dopóki ktoś nie wleje do frytownicy kubka wody - dochodzi wtedy do natychmiastowego wyrzutu płonącej kuli ognia (boil-over).",
       "Kanały okapowe w restauracjach zbierają warstwy tłuszczu i potrafią przenieść płomień na dach lub do przestrzeni sufitu podwieszanego (plenum) łączącej kolejne lokale w ciągu handlowym (strip mall).",
       "Poza gaszeniem ważne jest spokojne wyprowadzenie klientów, odcięcie głównego zaworu gazu kuchennego oraz sprawdzenie sąsiedniego lokalu (pralni) pod kątem dymu i wysokiej temperatury.",
     ],
@@ -661,13 +661,13 @@ export const CAT15_ARTICLES = [
       { name: "Wentylator PPA i detektor CO", note: "Oddymienie sali konsumpcyjnej po ugaszeniu" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar restauracji (Klasa K)",
+      title: "Schemat decyzyjny - Pożar restauracji (Klasa K)",
       nodes: [
-        { id: "r1", label: "Przyjazd — ewakuacja 25 gości i personelu", type: "start", detail: "Przeliczyć pracowników (kuchnia + zaplecze).", yesTo: "r2" },
+        { id: "r1", label: "Przyjazd - ewakuacja 25 gości i personelu", type: "start", detail: "Przeliczyć pracowników (kuchnia + zaplecze).", yesTo: "r2" },
         { id: "r2", label: "Czy system Ansul i zawór gazu zadziałały?", type: "decision", yesTo: "r4", noTo: "r3" },
         { id: "r3", label: "Wyłączyć gaz + uruchomić gaśnicę klasy K", type: "warning", detail: "ZAKAZ lania wody bezpośrednio na rozgrzaną frytownicę!", yesTo: "r4" },
         { id: "r4", label: "Sprawdzenie kanału okapu i sufitu TIC", type: "process", detail: "Szukać ukrytego żaru w pionie wyciągu.", yesTo: "r5" },
-        { id: "r5", label: "Zespół Ladder na dach — inspekcja wyciągu", type: "process", detail: "Otworzyć pokrywę wentylatora dachowego i schłodzić.", yesTo: "r6" },
+        { id: "r5", label: "Zespół Ladder na dach - inspekcja wyciągu", type: "process", detail: "Otworzyć pokrywę wentylatora dachowego i schłodzić.", yesTo: "r6" },
         { id: "r6", label: "Czy dym/żar dotarł do sąsiedniego lokalu?", type: "decision", yesTo: "r7", noTo: "r8" },
         { id: "r7", label: "Wejście do sąsiedniej pralni i kontrola stropu", type: "warning", detail: "Weryfikacja ciągłości ściany przeciwpożarowej.", yesTo: "r8" },
         { id: "r8", label: "Oddymianie, dokumentacja i Sanepid (Health Dept)", type: "end", detail: "Zakaz ponownego gotowania do serwisu Ansul i inspekcji." },
@@ -676,7 +676,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Ewakuacja gości i ustalenie punktu gazu",
-        desc: "Kucharze w panice wybiegają bocznym wyjściem — jeden ma powierzchowne oparzenie przedramienia. Dowódca kieruje gości z ogródka na drugą stronę ulicy i natychmiast każe zlokalizować zewnętrzny zawór gazu za budynkiem.",
+        desc: "Kucharze w panice wybiegają bocznym wyjściem - jeden ma powierzchowne oparzenie przedramienia. Dowódca kieruje gości z ogródka na drugą stronę ulicy i natychmiast każe zlokalizować zewnętrzny zawór gazu za budynkiem.",
         checklist: [
           "Przekazać poparzonego kucharza do Rescue 18.",
           "Potwierdzić u managera, że na zapleczu i w toalecie nikt nie został.",
@@ -684,7 +684,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Tłumienie ogniska w kuchni (klasa K)",
-        desc: "Rota z SCBA sprawdza stan frytownicy — system Ansul rozlał środek tylko na połowę stanowisk. Używając gaśnicy klasy K z odległości 2–3 metrów, strażak pokrywa powierzchnię oleju miękką mgiełką, wywołując zmydlenie i odcięcie tlenu.",
+        desc: "Rota z SCBA sprawdza stan frytownicy - system Ansul rozlał środek tylko na połowę stanowisk. Używając gaśnicy klasy K z odległości 2-3 metrów, strażak pokrywa powierzchnię oleju miękką mgiełką, wywołując zmydlenie i odcięcie tlenu.",
         checklist: [
           "Wyłączyć zasilanie elektryczne frytownicy.",
           "Upewnić się, że nikt nie używa prądownicy wodnej do płonącego oleju.",
@@ -695,7 +695,7 @@ export const CAT15_ARTICLES = [
         desc: "W tym samym czasie Ladder 18 wchodzi na płaski dach ciągu handlowego, odcina pasek lub zasilanie wyciągu i otwiera obudowę wentylatora. W kanale tli się gruby osad tłuszczu.",
         checklist: [
           "Trzymać linię wodną na dachu w gotowości do schłodzenia blachy i palącego się dachu papowego.",
-          "Koordynować działania góra–dół przez radio (unikać wrzucania żaru na załogę w kuchni).",
+          "Koordynować działania góra-dół przez radio (unikać wrzucania żaru na załogę w kuchni).",
         ],
       },
       {
@@ -717,7 +717,7 @@ export const CAT15_ARTICLES = [
     ],
     safety: {
       level: "warning",
-      title: "Zagrożenia specyficzne — kuchnia gastronomiczna",
+      title: "Zagrożenia specyficzne - kuchnia gastronomiczna",
       items: [
         "Wyrzut wrzącego oleju (boil-over) po użyciu wody lub gaśnicy pod zbyt wysokim ciśnieniem.",
         "Pożary wtórne w ukrytym kanale okapowym (nawet po zgaszeniu palników na dole).",
@@ -726,14 +726,14 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Vespucci Boulevard — „Ogień w okapie podczas kolacji”",
+      title: "Vespucci Boulevard - „Ogień w okapie podczas kolacji”",
       dispatch:
-        "Commercial Fire — Restaurant, 2088 Vespucci Boulevard (Bistro). Pożar frytownicy, system gaśniczy uruchomił się częściowo, dym w kanale wentylacyjnym i sali. Trwa ewakuacja ok. 25 gości.",
+        "Commercial Fire - Restaurant, 2088 Vespucci Boulevard (Bistro). Pożar frytownicy, system gaśniczy uruchomił się częściowo, dym w kanale wentylacyjnym i sali. Trwa ewakuacja ok. 25 gości.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene, Vespucci Bistro. Light smoke pushing from rooftop exhaust vent, patrons evacuating to boardwalk. Assuming Vespucci Command.”",
         "Vespucci Command: „Engine 18 interior crew: Class K extinguisher only on fryer, verify gas shutoff. Ladder 18: take the roof, check exhaust hood and plenum.”",
         "Ladder 18: „Command from Roof, heavy grease glow inside duct housing. Cooling exterior metal and shutting down fan disconnect.”",
-        "Engine 18: „Command, fryer fully smothered, zero flare-up. Neighboring laundromat checked with TIC — clear, light smoke odor only.”",
+        "Engine 18: „Command, fryer fully smothered, zero flare-up. Neighboring laundromat checked with TIC - clear, light smoke odor only.”",
       ],
       narrative: [
         "Manager próbuje wrócić na salę po kasetkę z gotówką i zostaje stanowczo zatrzymany przez LSPD i strażaka przy drzwiach.",
@@ -741,7 +741,7 @@ export const CAT15_ARTICLES = [
         "Po akcji Rescue 18 chłodzi powierzchowne oparzenie ręki kucharza, a inspektor ppoż. nakłada tymczasowy zakaz pracy kuchni.",
       ],
       rpNote:
-        "To świetny scenariusz dla odgrywania dialogów cywilnych — zniecierpliwieni goście, kucharz próbujący ratować sprzęt i właściciel martwiący się o koszty. Zwróć uwagę na właściwe użycie środka klasy K w `/me`.",
+        "To świetny scenariusz dla odgrywania dialogów cywilnych - zniecierpliwieni goście, kucharz próbujący ratować sprzęt i właściciel martwiący się o koszty. Zwróć uwagę na właściwe użycie środka klasy K w `/me`.",
     },
     commonMistakes: [
       "Gaszenie płonącej frytownicy wodą (natychmiastowa kula ognia i poparzenie roty).",
@@ -763,7 +763,7 @@ export const CAT15_ARTICLES = [
         "Śliska podłoga i gorące powierzchnie stalowe",
         "Rozproszony tłum gości restauracji przy ruchliwej ulicy",
       ],
-      commandStructure: "Single Command (Vespucci Command — podział na Interior Kitchen i Roof Division)",
+      commandStructure: "Single Command (Vespucci Command - podział na Interior Kitchen i Roof Division)",
       agencies: ["SAFD", "EMS", "LSPD (kordon dla gości)", "Serwis gazu / nadzór sanitarny (post-incident)"],
       completionCriteria: [
         "Ogień w frytownicy i przewodzie dachowym całkowicie wygaszony i schłodzony.",
@@ -774,7 +774,7 @@ export const CAT15_ARTICLES = [
     },
   },
   // =========================================================================
-  // 15.6 — POŻAR SAMOCHODU OSOBOWEGO
+  // 15.6 - POŻAR SAMOCHODU OSOBOWEGO
   // =========================================================================
   {
     id: "cat15-pozar-samochodu",
@@ -792,7 +792,7 @@ export const CAT15_ARTICLES = [
     basicInfo: [
       "Choć pożary aut osobowych bywają traktowane jako „rutynowe”, to statystyki USFA i NIOSH wskazują na częste obrażenia wynikające z potrąceniem przez ruch drogowy oraz z niekontrolowanego podejścia pod kątem 0° (wprost na wystrzelające tłoki siłowników zderzaka i pokrywy bagażnika).",
       "Na pochylonym zjeździe w La Mesa dochodzą dwa zagrożenia: zjazd pojazdu po przepaleniu linki hamulca ręcznego oraz spływ płonącej benzyny wzdłuż krawężnika.",
-      "Nowoczesne auta mogą też być hybrydami lub pojazdami EV — jeśli na nadwoziu lub desce widoczne są oznaczenia HV/EV i słychać syczenie z podłogi, należy schładzać pakiet baterii znaczną ilością wody i zachować zwiększony dystans.",
+      "Nowoczesne auta mogą też być hybrydami lub pojazdami EV - jeśli na nadwoziu lub desce widoczne są oznaczenia HV/EV i słychać syczenie z podłogi, należy schładzać pakiet baterii znaczną ilością wody i zachować zwiększony dystans.",
     ],
     purpose:
       "Przećwiczenie bezpiecznego podejścia do płonącego pojazdu na drodze o nachyleniu, blokowania pasa ruchu wozem gaśniczym, skutecznego otwarcia maski i chłodzenia układu paliwowego.",
@@ -808,11 +808,11 @@ export const CAT15_ARTICLES = [
       { name: "Kamera termowizyjna (TIC) i pachołki ostrzegawcze", note: "Weryfikacja temperatury podwozia/zbiornika" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar auta osobowego",
+      title: "Schemat decyzyjny - Pożar auta osobowego",
       nodes: [
-        { id: "c1", label: "Zjazd i ustawienie wozu pod skosem (blocking)", type: "start", detail: "15–30 m przed autem, światła awaryjne/kierunkowe.", yesTo: "c2" },
+        { id: "c1", label: "Zjazd i ustawienie wozu pod skosem (blocking)", type: "start", detail: "15-30 m przed autem, światła awaryjne/kierunkowe.", yesTo: "c2" },
         { id: "c2", label: "Wywiad z kierowcą: wszyscy wyszli? EV/LPG?", type: "decision", yesTo: "c3", noTo: "c4" },
-        { id: "c3", label: "Sprawdzenie paliwa/EV — dostosowanie dystansu", type: "process", detail: "Hybryda/EV = dużo wody na podłogę, LPG = osłona i chłodzenie.", yesTo: "c5" },
+        { id: "c3", label: "Sprawdzenie paliwa/EV - dostosowanie dystansu", type: "process", detail: "Hybryda/EV = dużo wody na podłogę, LPG = osłona i chłodzenie.", yesTo: "c5" },
         { id: "c4", label: "Natychmiastowe sprawdzenie kabiny pod osłoną wody", type: "warning", detail: "Szybkie rozpoznanie i ewakuacja uwięzionej osoby.", yesTo: "c5" },
         { id: "c5", label: "Podejście pod kątem 45° z wiatrem + kliny", type: "process", detail: "Unikać linii przód/tył (tłoki zderzaka, magnez).", yesTo: "c6" },
         { id: "c6", label: "Gaszenie komory silnika, wnętrza i wycieku", type: "process", detail: "W razie potrzeby otwarcie maski Halliganem.", yesTo: "c7" },
@@ -823,7 +823,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Bezpieczne ustawienie i osłona pasa",
-        desc: "Engine 18 ustawia się po skosie 20–30° przed płonącym autem na zjeździe Olympic Freeway, tworząc fizyczną tarczę przed nadjeżdżającymi samochodami. Zostają rozstawione pachołki.",
+        desc: "Engine 18 ustawia się po skosie 20-30° przed płonącym autem na zjeździe Olympic Freeway, tworząc fizyczną tarczę przed nadjeżdżającymi samochodami. Zostają rozstawione pachołki.",
         checklist: [
           "Podać w radiu numer pasa i kierunek zjazdu dla LSPD/SAHP.",
           "Założyć SCBA przed podejściem do gęstego dymu z tapicerki i opon.",
@@ -831,7 +831,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Wywiad z kierowcą i klinowanie",
-        desc: "Roztrzęsiona kobieta stoi 25 metrów za barierą — potwierdza, że była sama i że auto ma silnik benzynowy. Ze względu na spadek drogi jeden strażak blokuje tylne koło klinem od strony bezpiecznej.",
+        desc: "Roztrzęsiona kobieta stoi 25 metrów za barierą - potwierdza, że była sama i że auto ma silnik benzynowy. Ze względu na spadek drogi jeden strażak blokuje tylne koło klinem od strony bezpiecznej.",
         checklist: [
           "Zapytaj o instalację LPG, CNG lub baterię hybrydową (EV).",
           "Upewnij się, czy palące się paliwo nie spływa w stronę wozu gaśniczego.",
@@ -839,10 +839,10 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Natarcie pod kątem 45°",
-        desc: "Zawsze ustawiaj prądownicę ukośnie do błotnika — nigdy dokładnie przed zderzakiem ani za klapą bagażnika. Najpierw gasi się płomień wylewający się spod spodu i komory silnika, a potem wnętrze.",
+        desc: "Zawsze ustawiaj prądownicę ukośnie do błotnika - nigdy dokładnie przed zderzakiem ani za klapą bagażnika. Najpierw gasi się płomień wylewający się spod spodu i komory silnika, a potem wnętrze.",
         checklist: [
           "Zastosować krótkie pulsy wody na koło/oponę (uważać na parowanie i iskry magnezu).",
-          "Nie lać wody wprost na element ze stopu magnezu (gwałtowne iskry) — użyć obfitego chłodzenia z dystansu.",
+          "Nie lać wody wprost na element ze stopu magnezu (gwałtowne iskry) - użyć obfitego chłodzenia z dystansu.",
         ],
       },
       {
@@ -873,20 +873,20 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Zjazd z Olympic Freeway — „Ogień spod maski na skarpie”",
+      title: "Zjazd z Olympic Freeway - „Ogień spod maski na skarpie”",
       dispatch:
         "Vehicle Fire, Olympic Freeway eastbound off-ramp at La Mesa. Kierowca zgłasza płomienie wydobywające się spod maski sedana. Ruch na zjeździe spowolniony, dym ogranicza widoczność.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene, blocking eastbound off-ramp. Fully involved engine compartment on a four-door sedan, driver out and clear. Requesting LSPD for ramp closure.”",
-        "Engine 18 Officer: „Nozzle team, attack from 45-degree upwind corner, watch the front bumper struts. Firefighter 2, chock the rear driver-side wheel — vehicle is on a slope.”",
+        "Engine 18 Officer: „Nozzle team, attack from 45-degree upwind corner, watch the front bumper struts. Firefighter 2, chock the rear driver-side wheel - vehicle is on a slope.”",
         "Engine 18: „Command update: fire knocked down, hood popped with Halligan, checking fuel tank and undercarriage with TIC. No runoff into storm drain.”",
       ],
       narrative: [
-        "W trakcie gaszenia przednia opona pęka z głośnym hukiem — obaj strażacy trzymają pozycję nisko przy błotniku, nie cofając się gwałtownie na sąsiedni czynny pas ruchu.",
+        "W trakcie gaszenia przednia opona pęka z głośnym hukiem - obaj strażacy trzymają pozycję nisko przy błotniku, nie cofając się gwałtownie na sąsiedni czynny pas ruchu.",
         "Po wychłodzeniu silnika kierowca wzywa lawetę, a strażacy zasypują niewielką plamę oleju sorbentem.",
       ],
       rpNote:
-        "Prosty scenariusz idealny do szybkiej interwencji solo-Engine (3–4 graczy). W RP zadbaj o detale: kąt 45°, klin pod koło, pełne SCBA mimo otwartej przestrzeni oraz blokowanie drogi dla bezpieczeństwa.",
+        "Prosty scenariusz idealny do szybkiej interwencji solo-Engine (3-4 graczy). W RP zadbaj o detale: kąt 45°, klin pod koło, pełne SCBA mimo otwartej przestrzeni oraz blokowanie drogi dla bezpieczeństwa.",
     },
     commonMistakes: [
       "Podejście do pożaru auta bez założonego SCBA (wdychanie dymu z tworzyw).",
@@ -920,7 +920,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.7 — POŻAR CIĘŻARÓWKI Z ŁADUNKIEM
+  // 15.7 - POŻAR CIĘŻARÓWKI Z ŁADUNKIEM
   // =========================================================================
   {
     id: "cat15-pozar-ciezarowki",
@@ -938,7 +938,7 @@ export const CAT15_ARTICLES = [
     basicInfo: [
       "Pożar zestawu ciężarowego to znacznie większe obciążenie ogniowe niż osobówka: dwa zbiorniki po kilkaset litrów oleju napędowego, 18 potężnych opon grożących eksplozją oraz zamknięta naczepa wypełniona często nieznanym towarem.",
       "Pierwszą czynnością przed podejściem bliżej jest zawsze ustalenie ładunku (list przewozowy / bill of lading) oraz wykluczenie tablic ostrzegawczych HazMat (DOT placard).",
-      "Na Great Ocean Highway silny wiatr od oceanu błyskawicznie przenosi iskry w suchy chaparral nad brzegiem drogi — konieczna jest jednoczesna obrona pobocza (brush line) oraz całkowite zamknięcie odcinka przez SAHP.",
+      "Na Great Ocean Highway silny wiatr od oceanu błyskawicznie przenosi iskry w suchy chaparral nad brzegiem drogi - konieczna jest jednoczesna obrona pobocza (brush line) oraz całkowite zamknięcie odcinka przez SAHP.",
     ],
     purpose:
       "Przećwiczenie rozpoznania ładunku (manifest / placards), radzenia sobie z dużym pożarem oleju napędowego i opon na trasie bez hydrantów (potrzeba Water Tender), oraz równoległego tłumienia pożaru traw na skarpie.",
@@ -954,12 +954,12 @@ export const CAT15_ARTICLES = [
       { name: "Rękawy sorbentowe (hazmat booms)", note: "Zabezpieczenie odpływu paliwa w stronę oceanu" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar zestawu ciężarowego",
+      title: "Schemat decyzyjny - Pożar zestawu ciężarowego",
       nodes: [
-        { id: "t1", label: "Zatrzymanie 50–100 m nawietrznie + lornetka", type: "start", detail: "Sprawdzić naczepę pod kątem tablic DOT / HazMat.", yesTo: "t2" },
+        { id: "t1", label: "Zatrzymanie 50-100 m nawietrznie + lornetka", type: "start", detail: "Sprawdzić naczepę pod kątem tablic DOT / HazMat.", yesTo: "t2" },
         { id: "t2", label: "Czy na naczepie są tablice HazMat?", type: "decision", yesTo: "t3", noTo: "t4" },
-        { id: "t3", label: "STOP — izolacja wg ERG i wezwanie HazMat", type: "warning", detail: "Wycofać się, nie podawać wody w ciemno.", yesTo: "t9" },
-        { id: "t4", label: "Rozmowa z kierowcą — weryfikacja manifestu", type: "process", detail: "Potwierdzone meble i AGD, brak substancji toksycznych.", yesTo: "t5" },
+        { id: "t3", label: "STOP - izolacja wg ERG i wezwanie HazMat", type: "warning", detail: "Wycofać się, nie podawać wody w ciemno.", yesTo: "t9" },
+        { id: "t4", label: "Rozmowa z kierowcą - weryfikacja manifestu", type: "process", detail: "Potwierdzone meble i AGD, brak substancji toksycznych.", yesTo: "t5" },
         { id: "t5", label: "Wezwanie Water Tender + SAHP (zamknięcie drogi)", type: "process", detail: "Brak hydrantów, dym blokuje widoczność.", yesTo: "t6" },
         { id: "t6", label: "Piana na diesel + chłodzenie kół/naczepy", type: "process", detail: "Stać poza osią wybuchu opon (split-rim/kord).", yesTo: "t7" },
         { id: "t7", label: "Czy ogień przeskoczył na suchą trawę skarpy?", type: "decision", yesTo: "t8", noTo: "t9" },
@@ -970,7 +970,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznanie z lornetką i zatrzymanie ruchu",
-        desc: "Engine 18 zatrzymuje się nawietrznie w odległości ok. 50 metrów. Dowódca przez lornetkę sprawdza tył i boki naczepy — brak tablic HazMat. Kierowca biegnie od strony kabiny z dokumentem przewozowym w ręku.",
+        desc: "Engine 18 zatrzymuje się nawietrznie w odległości ok. 50 metrów. Dowódca przez lornetkę sprawdza tył i boki naczepy - brak tablic HazMat. Kierowca biegnie od strony kabiny z dokumentem przewozowym w ręku.",
         checklist: [
           "Wykryć, czy w chłodni/naczepie nie ma niezgłoszonych aerozoli lub akumulatorów.",
           "Natychmiast poprosić SAHP o pełne zamknięcie Great Ocean Highway w obu kierunkach.",
@@ -988,7 +988,7 @@ export const CAT15_ARTICLES = [
         title: "3. Tłumienie zbiorników paliwa i ochrona przed wybuchem opon",
         desc: "Z bezpiecznego kąta za przednią osią lub poza linią boczną kół strażacy podają pianę klasy B na rozlany olej napędowy wokół ciągnika, stopniowo ograniczając ogień przenoszący się na naczepę.",
         checklist: [
-          "Trzymać się z dala od boków płonących opon — ciśnienie w kołach ciężarówki potrafi zranić z kilkunastu metrów.",
+          "Trzymać się z dala od boków płonących opon - ciśnienie w kołach ciężarówki potrafi zranić z kilkunastu metrów.",
           "Nie wchodzić do spalonej naczepy na niestabilną, nadpaloną podłogę.",
         ],
       },
@@ -1013,20 +1013,20 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Zagrożenia ciężarówki w pożarze",
       items: [
-        "Gwałtowna eksplozja rozgrzanych opon ciężarowych (ciśnienie ~7–8 bar, odłamki gumy i obręczy).",
+        "Gwałtowna eksplozja rozgrzanych opon ciężarowych (ciśnienie ~7-8 bar, odłamki gumy i obręczy).",
         "Potencjalnie nieoznaczony lub niezgodny z manifestem ładunek niebezpieczny.",
         "Duży wyciek oleju napędowego (śliska jezdnia, skażenie środowiska, rozprzestrzenianie pożaru).",
         "Rozwój wtórnego pożaru zarośli przez nadmorski wiatr.",
       ],
     },
     rpExample: {
-      title: "Great Ocean Highway — „Płonąca naczepa pod Chumash”",
+      title: "Great Ocean Highway - „Płonąca naczepa pod Chumash”",
       dispatch:
         "Commercial Vehicle Fire, Great Ocean Highway northbound, milepost 21 near Chumash. Ciągnik siodłowy z naczepą objęty ogniem, wyciek paliwa na jezdnię, silny czarny dym i ogień łapiący pobocze.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene 150 feet upwind. Fully involved tractor, fire creeping onto dry trailer box and brush embankment. Requesting Water Tender 18, Brush 18, and full highway closure from SAHP.”",
-        "Engine 18 Officer: „Driver confirmed cargo is boxed household furniture, no placards, no HazMat. Stay clear of tire blow-out zone — deploy Class B foam line on diesel spill first.”",
-        "Brush 18: „Command from Brush 18, flanking the embankment spot fire — holding it under a quarter acre.”",
+        "Engine 18 Officer: „Driver confirmed cargo is boxed household furniture, no placards, no HazMat. Stay clear of tire blow-out zone - deploy Class B foam line on diesel spill first.”",
+        "Brush 18: „Command from Brush 18, flanking the embankment spot fire - holding it under a quarter acre.”",
         "Water Tender 18: „Command, Tender 18 establishing nurse-tanker relay to Engine 18.”",
       ],
       narrative: [
@@ -1056,7 +1056,7 @@ export const CAT15_ARTICLES = [
         "Brak hydrantów (konieczność dowozu wody)",
         "Przeniesienie ognia na suchą roślinność nadmorskiej skarpy",
       ],
-      commandStructure: "Unified Command (SAFD + SAHP — podział na Fire Attack, Brush Line i Traffic Control)",
+      commandStructure: "Unified Command (SAFD + SAHP - podział na Fire Attack, Brush Line i Traffic Control)",
       agencies: ["SAFD", "SAHP (zamknięcie drogi)", "Zarząd dróg / służby środowiskowe", "Ciężki holownik"],
       completionCriteria: [
         "Ciągnik i ładunek całkowicie ugaszone, brak ponownego zapłonu.",
@@ -1068,7 +1068,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.8 — POŻAR AUTOBUSU MIEJSKIEGO
+  // 15.8 - POŻAR AUTOBUSU MIEJSKIEGO
   // =========================================================================
   {
     id: "cat15-pozar-autobusu",
@@ -1084,8 +1084,8 @@ export const CAT15_ARTICLES = [
       "Pożar tylnej komory silnika autobusu miejskiego zasilanego sprężonym gazem ziemnym (CNG) przy przystanku w Pillbox Hill. Zdarzenie wymaga błyskawicznej ewakuacji 18 pasażerów, rozpoznania zbiorników dachowych i zachowania 100-metrowej strefy bezpieczeństwa z uwagi na zawory termiczne (PRD).",
     photoId: "truck_bus_fire",
     basicInfo: [
-      "Autobusy miejskie w realiach Kalifornii / Los Santos bardzo często wykorzystują sprężony gaz ziemny (CNG) magazynowany w zbiornikach na dachu. Podczas pożaru otwierają się bezpieczniki termiczne (PRD — Pressure Relief Device), wypuszczając potężny, głośny pionowy lub skośny strumień płomienia (jet flame).",
-      "Najważniejszym priorytetem jest upewnienie się, że wszyscy pasażerowie — w tym osoby starsze i o ograniczonej mobilności — bezpiecznie opuścili pojazd i oddalili się co najmniej 100 metrów.",
+      "Autobusy miejskie w realiach Kalifornii / Los Santos bardzo często wykorzystują sprężony gaz ziemny (CNG) magazynowany w zbiornikach na dachu. Podczas pożaru otwierają się bezpieczniki termiczne (PRD - Pressure Relief Device), wypuszczając potężny, głośny pionowy lub skośny strumień płomienia (jet flame).",
+      "Najważniejszym priorytetem jest upewnienie się, że wszyscy pasażerowie - w tym osoby starsze i o ograniczonej mobilności - bezpiecznie opuścili pojazd i oddalili się co najmniej 100 metrów.",
       "W odróżnieniu od paliw ciekłych, pożaru gazu ulatniającego się z zaworu PRD nie wolno gasić, dopóki zbiornik nie zostanie odizolowany lub wypalony, ponieważ niekontrolowana chmura metanu może wybuchnąć w pobliżu budynków.",
     ],
     purpose:
@@ -1095,21 +1095,21 @@ export const CAT15_ARTICLES = [
       "Podczas ćwiczeń Station 18 z alternatywnych źródeł napędu i koordynacji z dyspozytorem komunikacji miejskiej.",
     ],
     equipment: [
-      { name: "Linia gaśnicza 1.75\"/2.5\" lub działko przenośne", note: "Chłodzenie sąsiednich elewacji i zbiorników — bez gaszenia palącego się PRD" },
+      { name: "Linia gaśnicza 1.75\"/2.5\" lub działko przenośne", note: "Chłodzenie sąsiednich elewacji i zbiorników - bez gaszenia palącego się PRD" },
       { name: "Pachołki i taśma zagrożenia", note: "Odcięcie pieszych na 100 m w gęstym centrum" },
       { name: "Zestaw tlenowy i plecaki EMS (Rescue 18 + wsparcie)", note: "Ocena podtrucia dymem u pasażerów" },
       { name: "Detektor wielogazowy (LEL)", note: "Sprawdzenie czy gaz nie gromadzi się pod wiatami/budynkami" },
       { name: "Lornetka", note: "Ocena stanu niebieskiej naklejki CNG na dachu i tyle pojazdu" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar autobusu CNG",
+      title: "Schemat decyzyjny - Pożar autobusu CNG",
       nodes: [
-        { id: "b1", label: "Przyjazd — rozpoznanie oznaczeń CNG i wiatru", type: "start", detail: "Sprawdzić tył i dach (butle CNG / elektryk?).", yesTo: "b2" },
+        { id: "b1", label: "Przyjazd - rozpoznanie oznaczeń CNG i wiatru", type: "start", detail: "Sprawdzić tył i dach (butle CNG / elektryk?).", yesTo: "b2" },
         { id: "b2", label: "Czy wszyscy pasażerowie wysiedli z autobusu?", type: "decision", yesTo: "b4", noTo: "b3" },
         { id: "b3", label: "Szybka ewakuacja + osłona wodna przy drzwiach", type: "warning", detail: "Priorytet: dwie osoby z ograniczoną mobilnością.", yesTo: "b4" },
         { id: "b4", label: "Wyznaczenie strefy 100 m + LSPD czyści chodniki", type: "process", detail: "Odsunąć ludzi od przeszkleń okolicznych biurowców.", yesTo: "b5" },
         { id: "b5", label: "Czy działa zawór PRD (głośny syk / pochodnia)?", type: "decision", yesTo: "b6", noTo: "b7" },
-        { id: "b6", label: "NIE gasić strumienia gazu — chłodzić sąsiedztwo", type: "warning", detail: "Pozwolić gazowi wypalić się kontrolowanie w górę.", yesTo: "b8" },
+        { id: "b6", label: "NIE gasić strumienia gazu - chłodzić sąsiedztwo", type: "warning", detail: "Pozwolić gazowi wypalić się kontrolowanie w górę.", yesTo: "b8" },
         { id: "b7", label: "Gaszenie komory silnika i chłodzenie dachu", type: "process", detail: "Weryfikować temperaturę zbiorników TIC.", yesTo: "b8" },
         { id: "b8", label: "Przegląd medyczny pasażerów i przekazanie technikom", type: "end", detail: "Kontrola LEL pod wiatami i w budynkach." },
       ],
@@ -1133,7 +1133,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Reakcja na wyrzut gazu (PRD)",
-        desc: "Gdy płomienie z silnika nagrzewają osłonę dachową, rozlega się głośny ryk przypominający silnik odrzutowy i pionowy jęzor ognia na 4 metry — zadziałał zawór PRD. Dowódca wstrzymuje bezpośrednie gaszenie płomienia gazowego.",
+        desc: "Gdy płomienie z silnika nagrzewają osłonę dachową, rozlega się głośny ryk przypominający silnik odrzutowy i pionowy jęzor ognia na 4 metry - zadziałał zawór PRD. Dowódca wstrzymuje bezpośrednie gaszenie płomienia gazowego.",
         checklist: [
           "Skierować strumień wody na chłodzenie wiaty, latarni i elewacji pobliskich sklepów.",
           "Zakręcić ręczny zawór odcinający tylko wtedy, gdy jest bezpiecznie dostępny i nie obejmuje go ogień (w praktyce zwykle czeka się na wypalenie).",
@@ -1160,24 +1160,24 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Zasady bezpieczeństwa przy pojazdach CNG",
       items: [
-        "Nie gasić płomienia wychodzącego z zaworu termicznego PRD — grozi powstaniem wybuchowej chmury metanu!",
+        "Nie gasić płomienia wychodzącego z zaworu termicznego PRD - grozi powstaniem wybuchowej chmury metanu!",
         "Unikać strefy bezpośredniej nad i przed bokami dachu, gdzie może uderzyć strumień płomienia.",
         "Nie dopuszczać pieszych w pobliże szklanych witryn sklepowych (fala uderzeniowa / odłamki).",
         "W przypadku braku pewności, czy to CNG czy autobus elektryczny, traktować z najwyższą ostrożnością i dużym dystansem.",
       ],
     },
     rpExample: {
-      title: "Power Street, Pillbox Hill — „Rycząca pochodnia na dachu autobusu”",
+      title: "Power Street, Pillbox Hill - „Rycząca pochodnia na dachu autobusu”",
       dispatch:
-        "Transit Bus Fire, Power Street at Vespucci Blvd, Pillbox Hill. Autobus linii miejskiej CNG — ogień w tylnej komorze silnika, pasażerowie uciekają na chodnik. Prośba o LSPD do ewakuacji przechodniów.",
+        "Transit Bus Fire, Power Street at Vespucci Blvd, Pillbox Hill. Autobus linii miejskiej CNG - ogień w tylnej komorze silnika, pasażerowie uciekają na chodnik. Prośba o LSPD do ewakuacji przechodniów.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene, Power Street. CNG transit bus with active rear engine fire. Driver reports 18 passengers evacuated, two complaining of smoke inhalation. Establishing 100-meter exclusion zone.”",
-        "Power Command: „All units — rooftop PRD just activated, loud vertical jet flame! Hold position behind Engine 18, do NOT extinguish the gas plume. Protect storefront exposures only.”",
+        "Power Command: „All units - rooftop PRD just activated, loud vertical jet flame! Hold position behind Engine 18, do NOT extinguish the gas plume. Protect storefront exposures only.”",
         "Rescue 18: „Command from Rescue 18, screening 18 passengers on safe corner. One elderly male with wheezing getting O2, others clear so far.”",
         "LSPD Adam-12: „Command, sidewalks cleared north and south of Power Street, transit supervisor en route with replacement bus.”",
       ],
       narrative: [
-        "Dźwięk wyrzucanego pod ciśnieniem gazu sprawia, że przechodnie chowają się do sklepów — strażak i policjant szybko kierują ich z dala od przeszkleń.",
+        "Dźwięk wyrzucanego pod ciśnieniem gazu sprawia, że przechodnie chowają się do sklepów - strażak i policjant szybko kierują ich z dala od przeszkleń.",
         "Po kilku minutach słup płomienia słabnie i gaśnie. Ekipa ostrożnie podchodzi z kamerą termowizyjną i detektorem LEL, zanim wpuści technika miejskiego.",
       ],
       rpNote:
@@ -1203,7 +1203,7 @@ export const CAT15_ARTICLES = [
         "Przeszklone witryny okolicznych biurowców i sklepów",
         "Możliwość obecności osób starszych lub z dusznością",
       ],
-      commandStructure: "Single Command (Power Command — koordynacja z EMS i nadzorem komunikacji miejskiej)",
+      commandStructure: "Single Command (Power Command - koordynacja z EMS i nadzorem komunikacji miejskiej)",
       agencies: ["SAFD", "EMS", "LSPD (ewakuacja chodników)", "Zarząd komunikacji miejskiej (serwis CNG)"],
       completionCriteria: [
         "Wszyscy pasażerowie sprawdzeni przez EMS, bezpiecznie odesłani lub przewiezieni.",
@@ -1215,7 +1215,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.9 — POŻAR LASU (WILDLAND)
+  // 15.9 - POŻAR LASU (WILDLAND)
   // =========================================================================
   {
     id: "cat15-pozar-lasu",
@@ -1231,12 +1231,12 @@ export const CAT15_ARTICLES = [
       "Dynamiczny pożar lasu i zarośli na zboczach Mount Chiliad podczas gorącego, suchego wiatru (wilgotność 12%, porywy 45 mph). Scenariusz ćwiczy bezwzględne wdrożenie systemu LCES, budowę progresywnej linii gaśniczej (progressive hoselay), reagowanie na zarzewia wtórne (spot fires) oraz współpracę lotnictwa gaśniczego.",
     photoId: "wildfire_california",
     basicInfo: [
-      "Południowa Kalifornia — będąca pierwowzorem San Andreas — słynie z pożarów napędzanych wiatrem Santa Ana/Diablo. Ogień rozprzestrzenia się wtedy błyskawicznie pod górę (efekt preheating) oraz przerzuca żarzące się iskry setki metrów przed głównym frontem (spotting).",
-      "Żadna akcja leśna nie może się rozpocząć bez wdrożenia systemu LCES (Lookouts — obserwatorzy, Communications — łączność, Escape Routes — drogi ucieczki, Safety Zones — strefy bezpieczeństwa bez paliwa roślinnego).",
-      "W tym scenariuszu kluczową rolę odgrywa koordynacja jednostek naziemnych (Brush Engine, Hand Crew), leśniczych (SASPR) oraz wsparcia z powietrza (Air Squad — zrzuty wody/retardantu).",
+      "Południowa Kalifornia - będąca pierwowzorem San Andreas - słynie z pożarów napędzanych wiatrem Santa Ana/Diablo. Ogień rozprzestrzenia się wtedy błyskawicznie pod górę (efekt preheating) oraz przerzuca żarzące się iskry setki metrów przed głównym frontem (spotting).",
+      "Żadna akcja leśna nie może się rozpocząć bez wdrożenia systemu LCES (Lookouts - obserwatorzy, Communications - łączność, Escape Routes - drogi ucieczki, Safety Zones - strefy bezpieczeństwa bez paliwa roślinnego).",
+      "W tym scenariuszu kluczową rolę odgrywa koordynacja jednostek naziemnych (Brush Engine, Hand Crew), leśniczych (SASPR) oraz wsparcia z powietrza (Air Squad - zrzuty wody/retardantu).",
     ],
     purpose:
-      "Przećwiczenie zasad bezpieczeństwa w terenie leśnym (LCES, 10 Standard Firefighting Orders), walki z pożarem flankowym w trudnym terenie górskim oraz współdziałania ziemia–powietrze.",
+      "Przećwiczenie zasad bezpieczeństwa w terenie leśnym (LCES, 10 Standard Firefighting Orders), walki z pożarem flankowym w trudnym terenie górskim oraz współdziałania ziemia-powietrze.",
     whenToUse: [
       "Podczas dużych akcji eventowych w Paleto Forest, Mount Chiliad lub Raton Canyon.",
       "Gdy silny wiatr i niska wilgotność stwarzają zagrożenie dla szlaków turystycznych lub wieży obserwacyjnej.",
@@ -1249,7 +1249,7 @@ export const CAT15_ARTICLES = [
       { name: "Kieszonkowy zestaw meteo (wiatr, RH) i przewodnik IRPG (LCES)", note: "Bieżące monitorowanie zachowania ognia" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar lasu (Wildland / LCES)",
+      title: "Schemat decyzyjny - Pożar lasu (Wildland / LCES)",
       nodes: [
         { id: "l1", label: "Przyjazd do punktu zbiórki (Paleto Sawmill)", type: "start", detail: "Ocena pogody, wiatru i widoczności dymu.", yesTo: "l2" },
         { id: "l2", label: "Ustanowienie LCES i Unified Command (SASPR)", type: "process", detail: "Wyznaczyć obserwatora (Lookout) i drogę ucieczki.", yesTo: "l3" },
@@ -1288,14 +1288,14 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "4. Reakcja na zarzewia wtórne (Spot Fires)",
-        desc: "Lookout melduje dym 200 m za plecami drużyny — iskra przeskoczyła drogę. Natychmiast oddelegowana zostaje szybka dwójka z Brush 18, zanim zarzewie urośnie do drugiego frontu.",
+        desc: "Lookout melduje dym 200 m za plecami drużyny - iskra przeskoczyła drogę. Natychmiast oddelegowana zostaje szybka dwójka z Brush 18, zanim zarzewie urośnie do drugiego frontu.",
         checklist: [
           "Monitorować, czy wiatr nie zmienia gwałtownie kierunku (shift).",
         ],
       },
       {
         title: "5. Dogaszanie głębokie (Mop-Up)",
-        desc: "Po zamknięciu obwodu pasem mineralnym strażacy wykonują żmudny „cold trailing” — sprawdzają dłonią bez rękawicy (z wyczuciem!) czy gleba i korzenie wewnątrz pasa nie tli się pod popiołem.",
+        desc: "Po zamknięciu obwodu pasem mineralnym strażacy wykonują żmudny „cold trailing” - sprawdzają dłonią bez rękawicy (z wyczuciem!) czy gleba i korzenie wewnątrz pasa nie tli się pod popiołem.",
         checklist: [
           "Pozostawić nocny patrol obserwacyjny w razie powrotu wiatru.",
           "Sporządzić raport obszaru spalonego (akry) i przyczyny dla SASPR.",
@@ -1303,11 +1303,11 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "System bezpieczeństwa LCES — Mount Chiliad",
+      caption: "System bezpieczeństwa LCES - Mount Chiliad",
       headers: ["Litera", "Znaczenie", "Realizacja w scenariuszu"],
       rows: [
         ["L", "Lookouts (Obserwatorzy)", "Strażak na punkcie widokowym obserwujący czoło ognia i spot fires"],
-        ["C", "Communications (Łączność)", "Kanał taktyczny ziemia–ziemia oraz wydzielony kanał Air-to-Ground"],
+        ["C", "Communications (Łączność)", "Kanał taktyczny ziemia-ziemia oraz wydzielony kanał Air-to-Ground"],
         ["E", "Escape Routes (Drogi ucieczki)", "Oznakowana droga leśna w dół do Paleto Sawmill"],
         ["S", "Safety Zones (Strefy bezp.)", "Rozległy kamienisty plac bez roślinności (dystans od ognia 4× wysokość płomienia)"],
       ],
@@ -1317,20 +1317,20 @@ export const CAT15_ARTICLES = [
       title: "Zasady przetrwania na pożarze lasu (NWCG)",
       items: [
         "Nigdy nie stawać bezpośrednio nad czołem pożaru na stromym stoku ani w kominach/wąwozach (chimneys).",
-        "Nie nosić ciężkich kurtek strukturalnych — grozi błyskawiczny udar cieplny.",
-        "Zmiana kierunku wiatru potrafi w sekundy odciąć drogę ucieczki — słuchaj obserwatora bez dyskusji!",
+        "Nie nosić ciężkich kurtek strukturalnych - grozi błyskawiczny udar cieplny.",
+        "Zmiana kierunku wiatru potrafi w sekundy odciąć drogę ucieczki - słuchaj obserwatora bez dyskusji!",
         "W strefie zrzutu wody ze śmigłowca spadająca masa wody potrafi złamać gałęzie i powalić strażaka.",
       ],
     },
     rpExample: {
-      title: "Paleto Forest — „Iskry nad szlakiem na Mount Chiliad”",
+      title: "Paleto Forest - „Iskry nad szlakiem na Mount Chiliad”",
       dispatch:
-        "Brush/Wildland Fire — Escalate to Full Wildland Response, Mount Chiliad lower ridge near Paleto Forest. Gęsty dym, silny wiatr 45 mph, wilgotność 12%. Zagrożone szlaki turystyczne i punkt widokowy.",
+        "Brush/Wildland Fire - Escalate to Full Wildland Response, Mount Chiliad lower ridge near Paleto Forest. Gęsty dym, silny wiatr 45 mph, wilgotność 12%. Zagrożone szlaki turystyczne i punkt widokowy.",
       radio: [
         "Battalion 18: „All units on Tac-2, Chiliad Command established at Paleto Sawmill Staging. Unified Command with SASPR Ranger 4. LCES mandatory before stepping onto the slope.”",
         "Lookout 1: „Command, Lookout reports active spotting 200 meters east of dirt road near timberline. Wind shifting slightly south.”",
         "Air Squad 1: „Chiliad Command, Air 1 overhead, 300-gallon bucket ready. Clear ground crews from ridge line Alpha for water drop.”",
-        "Brush 18: „Command, crews clear of drop zone! Drop confirmed on target — moving in to tie mineral line.”",
+        "Brush 18: „Command, crews clear of drop zone! Drop confirmed on target - moving in to tie mineral line.”",
       ],
       narrative: [
         "Turyści wyprowadzani przez leśniczych SASPR znikają w kierunku bezpiecznego parkingu, podczas gdy żółte kurtki Wildland rozciągają cienki wąż 1.5\" po skraju stoku.",
@@ -1344,7 +1344,7 @@ export const CAT15_ARTICLES = [
       "Próba ataku frontalnego na biegnący pod górę pożar przy wietrze 45 mph.",
       "Rozpoczęcie prac bez wyznaczenia obserwatora (Lookout) i strefy bezpieczeństwa.",
       "Pozostanie w strefie zrzutu helikoptera podczas podejścia maszyny.",
-      "Zostawienie tlących się pniaków i korzeni bez dogaszenia (mop-up) — gwarantowany powrót ognia.",
+      "Zostawienie tlących się pniaków i korzeni bez dogaszenia (mop-up) - gwarantowany powrót ognia.",
     ],
     relatedIds: ["cat15-pozar-trawy", "cat15-poszukiwania-zaginionej-osoby", "cat15-pozar-ciezarowki"],
     sourceIds: ["calfire", "nwcg_lces", "fema_nims", "lacofd", "safd_rp"],
@@ -1371,7 +1371,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.10 — POŻAR TRAWY I NIEUŻYTKÓW (WUI EDGE)
+  // 15.10 - POŻAR TRAWY I NIEUŻYTKÓW (WUI EDGE)
   // =========================================================================
   {
     id: "cat15-pozar-trawy",
@@ -1404,7 +1404,7 @@ export const CAT15_ARTICLES = [
       { name: "Pachołki i radio", note: "Ostrzeżenie kierowców jadących Route 68 w dymie" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar trawy przy zabudowaniach",
+      title: "Schemat decyzyjny - Pożar trawy przy zabudowaniach",
       nodes: [
         { id: "tr1", label: "Przyjazd i ocena kierunku wiatru + dymu na drodze", type: "start", detail: "Ocenić dystans ognia od stodoły/przyczep.", yesTo: "tr2" },
         { id: "tr2", label: "Czy budynki są zagrożone w ciągu 5 minut?", type: "decision", yesTo: "tr3", noTo: "tr5" },
@@ -1467,7 +1467,7 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Route 68, Harmony — „Ogień z kosiarki przy stodole”",
+      title: "Route 68, Harmony - „Ogień z kosiarki przy stodole”",
       dispatch:
         "Grass Fire, Route 68 west of Harmony near Grapeseed turnoff. Pożar suchych zarośli ok. pół akra, szybko przesuwa się w stronę drewnianej stodoły i przyczep. Dym na pasach ruchu.",
       radio: [
@@ -1512,7 +1512,7 @@ export const CAT15_ARTICLES = [
     },
   },
   // =========================================================================
-  // 15.11 — WYPADEK DWÓCH SAMOCHODÓW
+  // 15.11 - WYPADEK DWÓCH SAMOCHODÓW
   // =========================================================================
   {
     id: "cat15-wypadek-dwoch-samochodow",
@@ -1528,9 +1528,9 @@ export const CAT15_ARTICLES = [
       "Boczne zderzenie (T-bone) dwóch aut na deszczowym skrzyżowaniu w Rockford Hills. Jeden kierowca opuścił pojazd o własnych siłach z bólem klatki piersiowej, a drugi jest zakleszczony przez wgnieciony słupek B i wymaga stabilizacji, zarządzania szkłem oraz otwarcia drzwi narzędziami hydraulicznymi.",
     photoId: "traffic_accident_extrication",
     basicInfo: [
-      "Kolizje typu T-bone na skrzyżowaniach miejskich niosą ze sobą wysokie ryzyko urazów bocznych klatki piersiowej, miednicy i odcinka szyjnego kręgosłupa — szczególnie po stronie uderzenia.",
+      "Kolizje typu T-bone na skrzyżowaniach miejskich niosą ze sobą wysokie ryzyko urazów bocznych klatki piersiowej, miednicy i odcinka szyjnego kręgosłupa - szczególnie po stronie uderzenia.",
       "Zanim ratownicy użyją nożyc i rozpieraczy (Jaws of Life), muszą ustabilizować oba pojazdy (kliny schodkowe / step chocks), zabezpieczyć poduszki powietrzne (uwaga na niewybuchy!) oraz zneutralizować szkło i napięcie w instalacji.",
-      "Równie ważna jest komunikacja z uwięzionym kierowcą — ktoś z zespołu EMS (Rescue 18) powinien wejść przez drzwi pasażera z kocem ochronnym i uspokajać pacjenta podczas głośnych prac hydraulicznych.",
+      "Równie ważna jest komunikacja z uwięzionym kierowcą - ktoś z zespołu EMS (Rescue 18) powinien wejść przez drzwi pasażera z kocem ochronnym i uspokajać pacjenta podczas głośnych prac hydraulicznych.",
     ],
     purpose:
       "Przećwiczenie standardowego ratownictwa technicznego w mieście: ocena sceny, stabilizacja, dostęp do pacjenta (patient access), kontrola szyb i poduszek powietrznych oraz bezpieczne usunięcie drzwi (door pop).",
@@ -1547,7 +1547,7 @@ export const CAT15_ARTICLES = [
       { name: "Gaśnica/linia wodna w pogotowiu (1.75\" charged line)", note: "Ochrona przeciwpożarowa przy iskrach/wyciekach" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Wypadek dwóch samochodów (T-bone)",
+      title: "Schemat decyzyjny - Wypadek dwóch samochodów (T-bone)",
       nodes: [
         { id: "v1", label: "Zabezpieczenie skrzyżowania + blocking", type: "start", detail: "Wyłączyć stacyjki, ocenić wycieki i liczbę osób.", yesTo: "v2" },
         { id: "v2", label: "Sprawdzenie stanu obu kierowców (Inner Circle)", type: "process", detail: "Kierowca A na chodniku; kierowca B uwięziony w środku.", yesTo: "v3" },
@@ -1562,7 +1562,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznanie i zabezpieczenie śliskiego skrzyżowania",
-        desc: "Pada deszcz — droga hamowania jest wydłużona. Engine 18 ustawia się przed wrakami, rozkładając pachołki i włączając żółte kierunkowe światła ostrzegawcze. Jeden strażak sprawdza oba auta pod kątem wycieku paliwa i dymu.",
+        desc: "Pada deszcz - droga hamowania jest wydłużona. Engine 18 ustawia się przed wrakami, rozkładając pachołki i włączając żółte kierunkowe światła ostrzegawcze. Jeden strażak sprawdza oba auta pod kątem wycieku paliwa i dymu.",
         checklist: [
           "LSPD zamyka wlot od Boulevard Del Perro.",
           "Zostawić linię gaśniczą/gaśnicę proszkową gotową do użycia przy otwarciu masek.",
@@ -1605,19 +1605,19 @@ export const CAT15_ARTICLES = [
       level: "warning",
       title: "Zagrożenia podczas uwalniania (Extrication)",
       items: [
-        "Niewypalone poduszki powietrzne i naboje gazowe kurtyn w słupkach dachowych — przecięcie = eksplozja.",
-        "Mokry asfalt po deszczu — ryzyko poślizgu ratownika z ciężkim narzędziem i wydłużonego hamowania aut postronnych.",
+        "Niewypalone poduszki powietrzne i naboje gazowe kurtyn w słupkach dachowych - przecięcie = eksplozja.",
+        "Mokry asfalt po deszczu - ryzyko poślizgu ratownika z ciężkim narzędziem i wydłużonego hamowania aut postronnych.",
         "Ostre krawędzie przeciętych blach i pył szklany dostający się do oczu i dróg oddechowych.",
         "Płyny eksploatacyjne (płyn hamulcowy, paliwo, olej) wokół pracujących hydraulików.",
       ],
     },
     rpExample: {
-      title: "Rockford Hills — „T-bone na deszczowym skrzyżowaniu”",
+      title: "Rockford Hills - „T-bone na deszczowym skrzyżowaniu”",
       dispatch:
         "Traffic Collision with Entrapment, Boulevard Del Perro at Dorset Drive, Rockford Hills. Zderzenie boczne dwóch pojazdów osobowych, jedna osoba uwięziona w pojeździe, mokra nawierzchnia. Wysłano: Engine 18, Squad 18, Rescue 18, LSPD.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene, blocking westbound Boulevard Del Perro. Two-vehicle T-bone collision, moderate side intrusion. Driver 1 self-extricated; Driver 2 trapped, conscious and alert. Requesting Dorset Command.”",
-        "Squad 18: „Command, vehicles stabilized with step chocks, batteries disconnected. Peel-and-peek complete on B-pillar — clear of inflator cylinder. Proceeding with door pop.”",
+        "Squad 18: „Command, vehicles stabilized with step chocks, batteries disconnected. Peel-and-peek complete on B-pillar - clear of inflator cylinder. Proceeding with door pop.”",
         "Rescue 18: „Command, patient removed safely on longboard, collar applied. Vitals stable, suspected rib fractures. Transporting to Pillbox Hill.”",
       ],
       narrative: [
@@ -1625,11 +1625,11 @@ export const CAT15_ARTICLES = [
         "Po usunięciu tylnych i przednich drzwi pacjent zostaje płynnie wysunięty pod kątem prostym bez dodatkowego ucisku na klatkę piersiową.",
       ],
       rpNote:
-        "W FiveM RP unikaj „kliknięcia `/me otwiera drzwi siłą`” — odegraj stabilizację klinami, osłonięcie twarzy kocem, wyłączenie akumulatora i komendy między ratownikami.",
+        "W FiveM RP unikaj „kliknięcia `/me otwiera drzwi siłą`” - odegraj stabilizację klinami, osłonięcie twarzy kocem, wyłączenie akumulatora i komendy między ratownikami.",
     },
     commonMistakes: [
       "Rozpoczęcie cięcia słupków bez wcześniejszego sprawdzenia pod tapicerką (peel-and-peek) pozycji nabojów poduszek.",
-      "Brak stabilizacji klinami — samochód buja się przy cięciu, potęgując ból i ryzyko urazu rdzenia.",
+      "Brak stabilizacji klinami - samochód buja się przy cięciu, potęgując ból i ryzyko urazu rdzenia.",
       "Brak koca ochronnego i komunikacji z pacjentem przed wybiciem szyby.",
       "Ignorowanie pozornie „lekkiego” kierowcy z drugiego auta (możliwy ukryty uraz klatki piersiowej od pasa).",
       "Brak osłony na ostre krawędzie wyciętego metalu.",
@@ -1646,7 +1646,7 @@ export const CAT15_ARTICLES = [
         "Ostre krawędzie ciętej blachy i pył szklany",
         "Wyciek płynu chłodniczego i paliwa",
       ],
-      commandStructure: "Single Command (Dorset Command — Extrication Group + EMS Group)",
+      commandStructure: "Single Command (Dorset Command - Extrication Group + EMS Group)",
       agencies: ["SAFD", "EMS", "LSPD (kierowanie ruchem i dokumentacja kolizji)"],
       completionCriteria: [
         "Obaj kierowcy bezpiecznie zaopatrzeni i przekazani/przetransportowani przez EMS.",
@@ -1657,7 +1657,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.12 — WYPADEK WIELOPOJAZDOWY (PILE-UP)
+  // 15.12 - WYPADEK WIELOPOJAZDOWY (PILE-UP)
   // =========================================================================
   {
     id: "cat15-wypadek-wielopojazdowy",
@@ -1691,10 +1691,10 @@ export const CAT15_ARTICLES = [
       { name: "Tablica dowodzenia ICS + radio taktyczne międzyagencyjne", note: "Koordynacja z SAHP i LSSD" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Karambol 5 pojazdów we mgle",
+      title: "Schemat decyzyjny - Karambol 5 pojazdów we mgle",
       nodes: [
-        { id: "mv1", label: "Przyjazd we mgle — pełne oświetlenie + blokada pasów", type: "start", detail: "Pierwszy Engine staje 40 m przed karambolem pod skosem.", yesTo: "mv2" },
-        { id: "mv2", label: "Natychmiastowy apel o wsparcie (2nd Rescue + SAHP)", type: "process", detail: "Zamknąć autostradę kilometr wcześniej — ryzyko wtórne!", yesTo: "mv3" },
+        { id: "mv1", label: "Przyjazd we mgle - pełne oświetlenie + blokada pasów", type: "start", detail: "Pierwszy Engine staje 40 m przed karambolem pod skosem.", yesTo: "mv2" },
+        { id: "mv2", label: "Natychmiastowy apel o wsparcie (2nd Rescue + SAHP)", type: "process", detail: "Zamknąć autostradę kilometr wcześniej - ryzyko wtórne!", yesTo: "mv3" },
         { id: "mv3", label: "Szybki Triage wszystkich 5 pojazdów + kontrola ognia", type: "process", detail: "Ugasić dym spod maski furgonetki (gaśnica/linia).", yesTo: "mv4" },
         { id: "mv4", label: "Czy są osoby uwięzione w dwóch autach?", type: "decision", yesTo: "mv5", noTo: "mv6" },
         { id: "mv5", label: "Podział: Extrication Group A (SUV) i Group B (Sedan)", type: "warning", detail: "Dwie niezależne załogi z koordynatorem medycznym.", yesTo: "mv6" },
@@ -1722,9 +1722,9 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Kontrola zagrożenia pożarowego i szybki Triage",
-        desc: "Furgonetka z przodu dymi spod maski — strażak błyskawicznie gasi tlenie izolacji gaśnicą proszkową i odpina akumulator. Drugi zespół przechodzi wzdłuż wraków, zakładając opaski START (np. 1 Czerwony, 2 Żółte, 3 Zielone).",
+        desc: "Furgonetka z przodu dymi spod maski - strażak błyskawicznie gasi tlenie izolacji gaśnicą proszkową i odpina akumulator. Drugi zespół przechodzi wzdłuż wraków, zakładając opaski START (np. 1 Czerwony, 2 Żółte, 3 Zielone).",
         checklist: [
-          "Nie zatrzymywać się na pełne badanie podczas Triage — tylko oddychanie, krążenie i stan świadomości.",
+          "Nie zatrzymywać się na pełne badanie podczas Triage - tylko oddychanie, krążenie i stan świadomości.",
           "Oznaczyć kredą/markerem szyby sprawdzonych aut („CLEARED”).",
         ],
       },
@@ -1745,13 +1745,13 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "Matryca poszkodowanych — karambol Senora Freeway",
+      caption: "Matryca poszkodowanych - karambol Senora Freeway",
       headers: ["Pojazd", "Liczba osób", "Kategoria START", "Działanie"],
       rows: [
-        ["Sedan (#1)", "1 kierowca", "Żółty (Delayed)", "Uwięziona noga, stabilny — uwalnianie przez Engine 19"],
-        ["SUV (#2)", "1 kierowca", "Czerwony (Immediate)", "Splątany, duszność — priorytet Squad 18 + transport #1"],
+        ["Sedan (#1)", "1 kierowca", "Żółty (Delayed)", "Uwięziona noga, stabilny - uwalnianie przez Engine 19"],
+        ["SUV (#2)", "1 kierowca", "Czerwony (Immediate)", "Splątany, duszność - priorytet Squad 18 + transport #1"],
         ["Furgonetka (#3)", "1 kierowca", "Zielony (Minor)", "Dym spod maski opanowany; pacjent za barierą"],
-        ["Pickup (#4)", "2 osoby", "Zielony / Żółty", "Kierowca lekki uraz, pasażer ból kręgosłupa — nosze"],
+        ["Pickup (#4)", "2 osoby", "Zielony / Żółty", "Kierowca lekki uraz, pasażer ból kręgosłupa - nosze"],
         ["Hatchback (#5)", "1 kierowca", "Zielony (Minor)", "Wykluczone urazy, dozór LSSD do zakończenia"],
       ],
     },
@@ -1759,25 +1759,25 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Główne zagrożenie: wtórne najechanie we mgle",
       items: [
-        "W warunkach gęstej mgły nawet świetne światła mogą nie powstrzymać rozpędzonej ciężarówki — bez blokady SAHP 1 km wcześniej jest śmiertelnie niebezpiecznie.",
-        "Nie leczyć poszkodowanych „zielonych” na asfalcie między autami — natychmiast za barierę!",
+        "W warunkach gęstej mgły nawet świetne światła mogą nie powstrzymać rozpędzonej ciężarówki - bez blokady SAHP 1 km wcześniej jest śmiertelnie niebezpiecznie.",
+        "Nie leczyć poszkodowanych „zielonych” na asfalcie między autami - natychmiast za barierę!",
         "Sprawdzić, czy zdezorientowany uczestnik nie odszedł w głąb pola lub przez barierę w stronę sąsiedniej jezdni.",
         "Paliwo i płyn chłodniczy na pasie ruchu tworzą zagrożenie pożarowe przy pierwszym zderzeniu.",
       ],
     },
     rpExample: {
-      title: "Senora Freeway — „Pięć aut w mlecznej mgle”",
+      title: "Senora Freeway - „Pięć aut w mlecznej mgle”",
       dispatch:
-        "Major Traffic Accident — Multi-Vehicle Pile-Up, Senora Freeway southbound near Bolingbroke turnoff. Dense morning fog, at least 5 vehicles involved, possible smoke and multiple injuries. Full response + SAHP + LSSD.",
+        "Major Traffic Accident - Multi-Vehicle Pile-Up, Senora Freeway southbound near Bolingbroke turnoff. Dense morning fog, at least 5 vehicles involved, possible smoke and multiple injuries. Full response + SAHP + LSSD.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 arriving in heavy fog. Five vehicles across both lanes, heavy front-end damage, one delivery van smoking. Establishing Senora Command. Requesting SAHP hard highway closure 1 mile upstream.”",
         "Battalion 18: „All incoming Rescue units, hold at milepost 41 Staging Area until called in. Tac-1 assigned to Triage/Transport.”",
-        "Rescue 18: „Command, triage complete — 1 Red, 2 Yellow, 3 Green. Red patient trapped in SUV, Squad 18 needed immediately.”",
+        "Rescue 18: „Command, triage complete - 1 Red, 2 Yellow, 3 Green. Red patient trapped in SUV, Squad 18 needed immediately.”",
         "SAHP 2-14: „Command, southbound lanes completely shut down at Route 68 exit. Traffic diverted.”",
       ],
       narrative: [
-        "Gęsta mgła tłumi syreny — tylko niebiesko-czerwone błyski przebijają przez szarość, podczas gdy ratownicy ostrożnie przechodzą między rozbitymi maskami z kartkami triage.",
-        "Kiedy strażak z Engine 18 kończy obchód wraków, znajduje wstrząśniętego kierowcę pickupa siedzącego 20 m dalej na skarpie — natychmiast prowadzi go do punktu medycznego.",
+        "Gęsta mgła tłumi syreny - tylko niebiesko-czerwone błyski przebijają przez szarość, podczas gdy ratownicy ostrożnie przechodzą między rozbitymi maskami z kartkami triage.",
+        "Kiedy strażak z Engine 18 kończy obchód wraków, znajduje wstrząśniętego kierowcę pickupa siedzącego 20 m dalej na skarpie - natychmiast prowadzi go do punktu medycznego.",
       ],
       rpNote:
         "W RP taki scenariusz to doskonały test komunikacji bez chaosu na radiu: krótkie meldunki, jasny podział (kto tnie, kto robi triage, kto blokuje ruch) i sprawdzanie poboczy na koniec.",
@@ -1813,7 +1813,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.13 — DACHOWANIE POJAZDU
+  // 15.13 - DACHOWANIE POJAZDU
   // =========================================================================
   {
     id: "cat15-dachowanie",
@@ -1847,9 +1847,9 @@ export const CAT15_ARTICLES = [
       { name: "Nosze koszowe (Stokes Basket) z linką holującą", note: "Transport pacjenta z powrotem na asfalt" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Dachowanie na skarpie",
+      title: "Schemat decyzyjny - Dachowanie na skarpie",
       nodes: [
-        { id: "d1", label: "Zjazd na zakręcie — ocena kąta stoku i gruntu", type: "start", detail: "Wyznaczyć „low side” (nie stawać pod autem!).", yesTo: "d2" },
+        { id: "d1", label: "Zjazd na zakręcie - ocena kąta stoku i gruntu", type: "start", detail: "Wyznaczyć „low side” (nie stawać pod autem!).", yesTo: "d2" },
         { id: "d2", label: "Czy pojazd jest zabezpieczony przed stoczeniem?", type: "decision", yesTo: "d4", noTo: "d3" },
         { id: "d3", label: "Tie-back liny od góry + podpory struts + cribbing", type: "warning", detail: "Zakaz wchodzenia do środka przed stabilizacją!", yesTo: "d4" },
         { id: "d4", label: "Zbicie tylnej szyby / dostęp od strony bezpiecznej", type: "process", detail: "Sprawdzić wyciek paliwa (odwrócony zbiornik!).", yesTo: "d5" },
@@ -1861,7 +1861,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Rozpoznanie „low side” i zabezpieczenie zakrętu",
-        desc: "Na ostrym zakręcie Banham Canyon widoczność jest fatalna — LSSD lub patrol z Engine 18 ustawia strażnika ruchu przed zakrętem. Żaden strażak nie staje bezpośrednio poniżej leżącego SUV-a (strona opadająca).",
+        desc: "Na ostrym zakręcie Banham Canyon widoczność jest fatalna - LSSD lub patrol z Engine 18 ustawia strażnika ruchu przed zakrętem. Żaden strażak nie staje bezpośrednio poniżej leżącego SUV-a (strona opadająca).",
         checklist: [
           "Ocenić, czy paliwo nie wycieka z odwróconego korka wlewu lub uszkodzonego przewodu.",
           "Potwierdzić liczbę osób w środku (tylko kierowca, przytomny, narzeka na drętwienie karku).",
@@ -1880,7 +1880,7 @@ export const CAT15_ARTICLES = [
         desc: "Ratownik EMS wślizguje się na brzuch do środka (po miękkiej podkładce), zakłada kołnierz i razem z drugim strażakiem podtrzymuje tułów i głowę kierowcy. Dopiero na komendę „Cięcie!” ostrze przecina napięty pas i pacjent jest płynnie opuszczany na deskę.",
         checklist: [
           "Nigdy nie ciąć pasa jedną ręką bez asekuracji ciężaru pacjenta.",
-          "Ostrożnie ocenić stan oddechu — długie wiszenie głową w dół obciąża układ krążenia.",
+          "Ostrożnie ocenić stan oddechu - długie wiszenie głową w dół obciąża układ krążenia.",
         ],
       },
       {
@@ -1893,7 +1893,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "5. Odwrócenie i zakończenie",
-        desc: "Strażacy nie odwracają sami wraku na koła, jeśli nie ma bezpośredniego zagrożenia życia — to zadanie ciężkiego holownika z wciągarką pod okiem policji.",
+        desc: "Strażacy nie odwracają sami wraku na koła, jeśli nie ma bezpośredniego zagrożenia życia - to zadanie ciężkiego holownika z wciągarką pod okiem policji.",
         checklist: [
           "Zebranie klinów i podpór dopiero po upewnieniu się, że teren jest zabezpieczony przed lawiną kamieni.",
         ],
@@ -1903,27 +1903,27 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Krytyczne ryzyka przy dachowaniu na stoku",
       items: [
-        "Przebywanie od strony spadku („low side”) przed pełną stabilizacją — ryzyko przygniecenia pojazdem!",
+        "Przebywanie od strony spadku („low side”) przed pełną stabilizacją - ryzyko przygniecenia pojazdem!",
         "Spadnięcie kierowcy na dach/szyję przy gwałtownym przecięciu napiętego pasa.",
         "Wyciek paliwa z korka wlewu w pozycji odwróconej (ryzyko zapłonu przy iskrzeniu).",
         "Ostre odłamki szkła i niewidoczny ruch drogowy tuż za ślepym zakrętem.",
       ],
     },
     rpExample: {
-      title: "Banham Canyon — „Kołami do góry nad jarem”",
+      title: "Banham Canyon - „Kołami do góry nad jarem”",
       dispatch:
         "Rollover Collision, Banham Canyon Drive hairpin curve near Tongva Hills. SUV wypadł z drogi i leży na dachu 6 metrów poniżej asfaltu. Kierowca przytomny, uwięziony do góry nogami, narzeka na ból szyi.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene. SUV inverted on loose gravel embankment, 20 feet down from guardrail. Driver hanging in seatbelt, complaining of neck tingling. Requesting Squad 18 stabilization struts and Rescue 18.”",
         "Squad 18: „Command, high-side tie-back secured to Engine winch, two struts locked on low side, cribbing solid. Safe to make patient contact.”",
-        "Rescue 18: „Command, patient lowered safely off seatbelt onto backboard, transferred to Stokes basket. Hauling up slope now — hauling team ready.”",
+        "Rescue 18: „Command, patient lowered safely off seatbelt onto backboard, transferred to Stokes basket. Hauling up slope now - hauling team ready.”",
       ],
       narrative: [
-        "Na miękkim żwirze jedna z desek lekko osiada podczas sprawdzania stabilizacji — strażak natychmiast dobija dodatkowy klin zanim medyk dotknie klamry pasa.",
+        "Na miękkim żwirze jedna z desek lekko osiada podczas sprawdzania stabilizacji - strażak natychmiast dobija dodatkowy klin zanim medyk dotknie klamry pasa.",
         "Po ostrożnym opuszczeniu z pasów kierowca z ulgą łapie oddech i dziękuje za spokojną koordynację zespołu.",
       ],
       rpNote:
-        "Zwróć uwagę na zasadę „no movement” — nie wchodzimy do leżącego auta bez wyraźnej narracji o zakotwiczeniu lin i podporach struts. To od razu podnosi poziom realizmu całej sceny.",
+        "Zwróć uwagę na zasadę „no movement” - nie wchodzimy do leżącego auta bez wyraźnej narracji o zakotwiczeniu lin i podporach struts. To od razu podnosi poziom realizmu całej sceny.",
     },
     commonMistakes: [
       "Wejście do odwróconego pojazdu bez zabezpieczenia przed stoczeniem w dół stoku.",
@@ -1944,7 +1944,7 @@ export const CAT15_ARTICLES = [
         "Podejrzenie urazu kręgosłupa szyjnego",
         "Ślepy zakręt drogi kanionowej i wyciek paliwa",
       ],
-      commandStructure: "Single Command (Canyon Command — Extrication/Rigging + EMS Rescue)",
+      commandStructure: "Single Command (Canyon Command - Extrication/Rigging + EMS Rescue)",
       agencies: ["SAFD", "EMS", "LSSD / SAHP", "Holownik z wyciągarką"],
       completionCriteria: [
         "Pacjent stabilnie wyjęty, zniesiony w koszu i przekazany do szpitala.",
@@ -1955,7 +1955,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.14 — POTRĄCENIE PIESZEGO
+  // 15.14 - POTRĄCENIE PIESZEGO
   // =========================================================================
   {
     id: "cat15-potracenie-pieszego",
@@ -1968,11 +1968,11 @@ export const CAT15_ARTICLES = [
     trainingRequired: "Ocena urazowa XABCDE, tamowanie krwotoków i szybki transport (Golden Hour)",
     tags: ["potrącenie", "pieszy", "vespucci beach", "magellan avenue", "golden hour", "uraz głowy", "złamanie uda", "świadkowie"],
     summary:
-      "Potrącenie pieszego z prędkością ok. 35 mph na przejściu dla pieszych na Magellan Avenue przy plaży Vespucci. Poszkodowany leży na asfalcie z podejrzeniem złamania kości udowej, raną głowy i zaburzeniami świadomości — w otoczeniu gęstego tłumu filmujących przechodniów i zszokowanego kierowcy.",
+      "Potrącenie pieszego z prędkością ok. 35 mph na przejściu dla pieszych na Magellan Avenue przy plaży Vespucci. Poszkodowany leży na asfalcie z podejrzeniem złamania kości udowej, raną głowy i zaburzeniami świadomości - w otoczeniu gęstego tłumu filmujących przechodniów i zszokowanego kierowcy.",
     photoId: "emt_paramedic_care",
     basicInfo: [
       "Mechanizm potrącenia pieszego (triada Waddella: uderzenie zderzakiem w nogi, maską w miednicę/brzuch, a potem uderzenie głową o szybę i asfalt) oznacza niemal pewne obrażenia wielonarządowe, nawet jeśli początkowo pacjent mówi i próbuje wstać.",
-      "Priorytetem zespołów EMS i straży (First Responder) jest szybkie zabezpieczenie drogi, ocena XABCDE (tamowanie masywnego krwotoku, drożność dróg oddechowych, ręczna stabilizacja kręgosłupa szyjnego) oraz maksymalne skrócenie czasu na miejscu (Load-and-Go — Złota Godzina).",
+      "Priorytetem zespołów EMS i straży (First Responder) jest szybkie zabezpieczenie drogi, ocena XABCDE (tamowanie masywnego krwotoku, drożność dróg oddechowych, ręczna stabilizacja kręgosłupa szyjnego) oraz maksymalne skrócenie czasu na miejscu (Load-and-Go - Złota Godzina).",
       "Dodatkowym wyzwaniem na Vespucci Beach jest emocjonalny tłum gapiów, utrudniający pracę i naruszający prywatność ofiary, oraz kierowca auta w stanie silnego szoku.",
     ],
     purpose:
@@ -1988,7 +1988,7 @@ export const CAT15_ARTICLES = [
       { name: "Tlen medyczny + monitor funkcji życiowych (SpO2, BP, GCS)", note: "Bieżące śledzenie wstrząsu" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Potrącenie pieszego",
+      title: "Schemat decyzyjny - Potrącenie pieszego",
       nodes: [
         { id: "p1", label: "Zabezpieczenie przejścia + rękawiczki (BSI)", type: "start", detail: "Osłonić pacjenta wozem przed ruchem.", yesTo: "p2" },
         { id: "p2", label: "XABCDE + ręczna stabilizacja głowy (C-spine)", type: "process", detail: "Zatamować silne krwawienie z głowy/nogi.", yesTo: "p3" },
@@ -2018,7 +2018,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Przygotowanie do szybkiego transportu (Golden Hour)",
-        desc: "Wszystkie szczegółowe badania odkłada się do wnętrza jadącego ambulansu — na ulicy liczy się wyłącznie stabilizacja szyi, tamowanie krwotoków, opaska/szyna unieruchamiająca nogę oraz okrycie folią NRC.",
+        desc: "Wszystkie szczegółowe badania odkłada się do wnętrza jadącego ambulansu - na ulicy liczy się wyłącznie stabilizacja szyi, tamowanie krwotoków, opaska/szyna unieruchamiająca nogę oraz okrycie folią NRC.",
         checklist: [
           "Użyć noszy podbierakowych (scoop) lub delikatnego log-roll na deskę.",
           "W miarę możliwości zanotować godzinę zdarzenia i przybliżoną prędkość auta (od świadka).",
@@ -2028,7 +2028,7 @@ export const CAT15_ARTICLES = [
         title: "4. Zabezpieczenie kierowcy i współpraca z LSPD",
         desc: "Podczas gdy Rescue 18 rusza na sygnałach do Trauma Center (Pillbox Hill), drugi strażak na krótko sprawdza ciśnienie i stan psychiczny zapłakanego kierowcy, a następnie oddaje go w ręce LSPD w celu zebrania zeznań.",
         checklist: [
-          "Nie usuwać rozbitego telefonu, buta ani śladów krwi z przejścia — LSPD dokumentuje wypadek.",
+          "Nie usuwać rozbitego telefonu, buta ani śladów krwi z przejścia - LSPD dokumentuje wypadek.",
           "Poinformować szpital (Pre-alert) o mechanizmie: „Pedestrian vs Vehicle, ~35 mph, GCS 12, suspected femur fx”.",
         ],
       },
@@ -2037,14 +2037,14 @@ export const CAT15_ARTICLES = [
       level: "warning",
       title: "Pułapki medyczne i operacyjne",
       items: [
-        "Wewnętrzne krwawienie z uda lub miednicy (do 1–1.5 L krwi!) jest niewidoczne na pierwszy rzut oka.",
-        "Uraz czaszkowo-mózgowy może gwałtownie pogorszyć się w ciągu kilku minut — stale sprawdzaj GCS.",
+        "Wewnętrzne krwawienie z uda lub miednicy (do 1-1.5 L krwi!) jest niewidoczne na pierwszy rzut oka.",
+        "Uraz czaszkowo-mózgowy może gwałtownie pogorszyć się w ciągu kilku minut - stale sprawdzaj GCS.",
         "Agresywny lub natarczywy tłum z telefonami może utrudnić dostęp noszy do ambulansu.",
         "Zaniedbanie kierowcy auta, który może mieć atak paniki lub zasłabnąć z powodu stresu.",
       ],
     },
     rpExample: {
-      title: "Vespucci Beach — „Potrącenie na przejściu przy Magellan Ave”",
+      title: "Vespucci Beach - „Potrącenie na przejściu przy Magellan Ave”",
       dispatch:
         "Pedestrian Struck, Magellan Avenue at Bay City Avenue, Vespucci Beach. Pieszy potrącony przez samochód osobowy, krwawienie z głowy, splątany. Duży tłum na miejscu. Engine 18, Rescue 18, LSPD.",
       radio: [
@@ -2056,7 +2056,7 @@ export const CAT15_ARTICLES = [
         "W niecałe 9 minut od przyjazdu ambulans rusza z włączoną syreną, zostawiając LSPD zabezpieczone ślady i trzęsącego się kierowcę.",
       ],
       rpNote:
-        "Ten scenariusz świetnie pokazuje różnicę między działaniem ratowniczym „Stay and Play” a „Load and Go”. Przy poważnym urazie pieszego nie robimy długich wywiadów na asfalcie — kluczowe rzeczy i szybki wyjazd do szpitala.",
+        "Ten scenariusz świetnie pokazuje różnicę między działaniem ratowniczym „Stay and Play” a „Load and Go”. Przy poważnym urazie pieszego nie robimy długich wywiadów na asfalcie - kluczowe rzeczy i szybki wyjazd do szpitala.",
     },
     commonMistakes: [
       "Przedłużanie czynności na ulicy przez 20 minut zamiast szybkiego transportu (Golden Hour).",
@@ -2077,7 +2077,7 @@ export const CAT15_ARTICLES = [
         "Ukryty krwotok wewnętrzny (kość udowa / miednica) i narastający obrzęk mózgu",
         "Wstrząs emocjonalny kierowcy pojazdu",
       ],
-      commandStructure: "Single Command (Magellan Command — podział: EMS Trauma i LSPD Scene Preservation)",
+      commandStructure: "Single Command (Magellan Command - podział: EMS Trauma i LSPD Scene Preservation)",
       agencies: ["SAFD", "EMS (ALS/BLS)", "LSPD (kordon i dochodzenie wypadkowe)"],
       completionCriteria: [
         "Pieszy przekazany zespołowi szpitalnemu (Trauma Center) z pełnym raportem.",
@@ -2088,7 +2088,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.15 — WYPADEK MOTOCYKLISTY
+  // 15.15 - WYPADEK MOTOCYKLISTY
   // =========================================================================
   {
     id: "cat15-wypadek-motocyklisty",
@@ -2104,7 +2104,7 @@ export const CAT15_ARTICLES = [
       "Wypadek motocykla sportowego na malowniczym zakręcie Marlowe Drive w Vinewood Hills. Kierowca uderzył w barierę energochłonną i leży 12 metrów od maszyny w pełnym kasku z płytkim, charczącym oddechem, a rozbity motocykl cieknie benzyną na gorący wydech.",
     photoId: "emt_paramedic_care",
     basicInfo: [
-      "W przypadku nieprzytomnego motocyklisty w kasku integralnym kluczowe pytanie brzmi: czy oddycha prawidłowo? Jeśli drogi oddechowe są drożne — kask może pozostać na miejscu do czasu pełnego unieruchomienia, jednak w sytuacji charczącego/niedrożnego oddechu lub wymiotów kask MUSI zostać ostrożnie zdjęty w dwie osoby.",
+      "W przypadku nieprzytomnego motocyklisty w kasku integralnym kluczowe pytanie brzmi: czy oddycha prawidłowo? Jeśli drogi oddechowe są drożne - kask może pozostać na miejscu do czasu pełnego unieruchomienia, jednak w sytuacji charczącego/niedrożnego oddechu lub wymiotów kask MUSI zostać ostrożnie zdjęty w dwie osoby.",
       "Zagrożenie pożarowe w wypadku motocykla jest natychmiastowe: cienki zbiornik paliwa często pęka przy ślizgu po asfalcie, zalewając rozgrzaną rurę wydechową.",
       "Z powodu dużych sił podczas uderzenia w barierę należy założyć uraz kręgosłupa, miednicy (częsty uraz od zbiornika paliwa) oraz kończyn dolnych.",
     ],
@@ -2122,7 +2122,7 @@ export const CAT15_ARTICLES = [
       { name: "Deska ortopedyczna / nosze podbierakowe (scoop)", note: "Bezpieczny transport bez zginania" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Wypadek motocyklisty",
+      title: "Schemat decyzyjny - Wypadek motocyklisty",
       nodes: [
         { id: "mc1", label: "Zatrzymanie + zablokowanie zakrętu Marlowe Drive", type: "start", detail: "Wyłączyć stacyjkę motocykla i zabezpieczyć benzynę.", yesTo: "mc2" },
         { id: "mc2", label: "Ocena pacjenta w kasku (świadomość, oddech)", type: "process", detail: "Otworzyć wizjer, wykluczyć masywne krwawienie.", yesTo: "mc3" },
@@ -2143,9 +2143,9 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Szybka ocena i decyzja o kasku",
-        desc: "Ratownik otwiera szybkę kasku motocyklisty — słychać głośne charczenie i ślinę/krew w ustach, brak sensownego kontaktu słownego. Podjęta zostaje natychmiastowa decyzja o zdjęciu kasku w dwie osoby.",
+        desc: "Ratownik otwiera szybkę kasku motocyklisty - słychać głośne charczenie i ślinę/krew w ustach, brak sensownego kontaktu słownego. Podjęta zostaje natychmiastowa decyzja o zdjęciu kasku w dwie osoby.",
         checklist: [
-          "Jeśli pacjent ma rozpiętą kurtkę lub ochraniacze, nie szarpać — użyć nożyc.",
+          "Jeśli pacjent ma rozpiętą kurtkę lub ochraniacze, nie szarpać - użyć nożyc.",
         ],
       },
       {
@@ -2160,13 +2160,13 @@ export const CAT15_ARTICLES = [
         title: "4. Miednica, kończyny i szybki wyjazd",
         desc: "Z powodu typowego zderzenia krocza/miednicy ze zbiornikiem ratownicy zakładają pas miedniczny, unieruchamiają ciało na noszach podbierakowych i natychmiast transportują pacjenta do szpitala urazowego.",
         checklist: [
-          "Zachować kask do wglądu lekarzy/LSPD — uszkodzenia skorupy mówią o sile uderzenia w głowę!",
+          "Zachować kask do wglądu lekarzy/LSPD - uszkodzenia skorupy mówią o sile uderzenia w głowę!",
         ],
       },
     ],
     safety: {
       level: "warning",
-      title: "Kluczowe ostrzeżenia — wypadek motocyklowy",
+      title: "Kluczowe ostrzeżenia - wypadek motocyklowy",
       items: [
         "Samodzielne szarpanie kasku przez jedną osobę może spowodować nieodwracalne uszkodzenie rdzenia kręgowego.",
         "Wyciek benzyny prosto na rozgrzany kolektor wydechowy motocykla (ryzyko nagłego zapłonu!).",
@@ -2175,7 +2175,7 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Marlowe Drive — „Ślizg na barierce w Vinewood Hills”",
+      title: "Marlowe Drive - „Ślizg na barierce w Vinewood Hills”",
       dispatch:
         "Motorcycle Collision, Marlowe Drive near Vinewood Sign turnoff. Motocykl uderzył w barierę, kierowca odrzucony ok. 12 m, nieprzytomny, nadal w kasku. Z maszyny kapie paliwo.",
       radio: [
@@ -2184,7 +2184,7 @@ export const CAT15_ARTICLES = [
         "Rescue 18: „Command, Trauma Alert en route to Pillbox Hill. Unconscious rider, pelvic binder applied, suspected severe head trauma. Helmet brought for ER inspection.”",
       ],
       narrative: [
-        "Świadek — drugi motocyklista z grupy — próbował zdjąć kask koledze na własną rękę; strażak spokojnie go powstrzymuje i tłumaczy technikę dwuosobową.",
+        "Świadek - drugi motocyklista z grupy - próbował zdjąć kask koledze na własną rękę; strażak spokojnie go powstrzymuje i tłumaczy technikę dwuosobową.",
         "Po ostrożnym wysunięciu kasku paramedyk natychmiast słyszy czystszą drożność oddechu po odessaniu i wprowadza wentylację workiem BVM.",
       ],
       rpNote:
@@ -2209,7 +2209,7 @@ export const CAT15_ARTICLES = [
         "Ukryty krwotok miedniczny pod grubą odzieżą",
         "Niebezpieczny ruch na krętej drodze Marlowe Drive",
       ],
-      commandStructure: "Single Command (Marlowe Command — Fuel/Traffic Control + EMS Airway/Trauma)",
+      commandStructure: "Single Command (Marlowe Command - Fuel/Traffic Control + EMS Airway/Trauma)",
       agencies: ["SAFD", "EMS", "LSPD"],
       completionCriteria: [
         "Motocyklista bezpiecznie zabezpieczony (oddech, kręgosłup, miednica) i przewieziony Code 3.",
@@ -2219,7 +2219,7 @@ export const CAT15_ARTICLES = [
     },
   },
   // =========================================================================
-  // 15.16 — WYPADEK CIĘŻARÓWKI (HEAVY RESCUE & FUEL CONTAINMENT)
+  // 15.16 - WYPADEK CIĘŻARÓWKI (HEAVY RESCUE & FUEL CONTAINMENT)
   // =========================================================================
   {
     id: "cat15-wypadek-ciezarowki",
@@ -2235,9 +2235,9 @@ export const CAT15_ARTICLES = [
       "Złożony wypadek ciągnika siodłowego z naczepą („scyzoryk” / jackknife) na estakadzie portu Elysian Island. Naczepa przygniotła przód samochodu osobowego, a pęknięty zbiornik 150 galonów oleju napędowego cieknie w stronę studzienki portowej. Kierowca tira utknął wysoko w kabinie.",
     photoId: "highway_crash_blocking",
     basicInfo: [
-      "Wypadki z udziałem ciężarówek wymagają zupełnie innej skali sił niż zwykła kolizja osobówek. Masa naczepy może przekraczać 30 ton — zwykłe kliny i małe rozpieracze nie wystarczą do podniesienia ciężaru bez poduszek pneumatycznych (lifting airbags) i wzmocnionych podpór.",
+      "Wypadki z udziałem ciężarówek wymagają zupełnie innej skali sił niż zwykła kolizja osobówek. Masa naczepy może przekraczać 30 ton - zwykłe kliny i małe rozpieracze nie wystarczą do podniesienia ciężaru bez poduszek pneumatycznych (lifting airbags) i wzmocnionych podpór.",
       "Jednocześnie pojawia się zagrożenie ekologiczne: duży zbiornik paliwa (saddle tank) pęka na krawężniku i olej napędowy zaczyna spływać do kratki burzowej prowadzącej bezpośrednio do basenu portowego.",
-      "Kierowca ciężarówki siedzi często 2 metry nad ziemią w uszkodzonej kabinie — do oceny jego stanu i zniesienia potrzebna jest krótka drabina lub pomost ratowniczy Squad 18.",
+      "Kierowca ciężarówki siedzi często 2 metry nad ziemią w uszkodzonej kabinie - do oceny jego stanu i zniesienia potrzebna jest krótka drabina lub pomost ratowniczy Squad 18.",
     ],
     purpose:
       "Przećwiczenie równoległego prowadzenia Heavy Rescue (podnoszenie i stabilizacja wielotonowego obciążenia), dostępu wysokościowego do kabiny TIR-a oraz natychmiastowego tamowania wycieku paliwa przy kratce burzowej.",
@@ -2253,9 +2253,9 @@ export const CAT15_ARTICLES = [
       { name: "Linia pianowa 1.75\" w pogotowiu (na rozlewisko diesla)", note: "Ochrona przed zapłonem" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Wypadek ciężarówki (Jackknife)",
+      title: "Schemat decyzyjny - Wypadek ciężarówki (Jackknife)",
       nodes: [
-        { id: "ht1", label: "Przyjazd na estakadę — blokada + lornetka HazMat", type: "start", detail: "Wykluczyć tablice HazMat na naczepie i sprawdzić manifest.", yesTo: "ht2" },
+        { id: "ht1", label: "Przyjazd na estakadę - blokada + lornetka HazMat", type: "start", detail: "Wykluczyć tablice HazMat na naczepie i sprawdzić manifest.", yesTo: "ht2" },
         { id: "ht2", label: "Rozdzielenie grup: Fuel Containment + Heavy Rescue", type: "process", detail: "Uszczelnić studzienkę matą przed zalaniem portu!", yesTo: "ht3" },
         { id: "ht3", label: "Stabilizacja naczepy i dostęp drabiną do kabiny", type: "process", detail: "Ocena kierowcy tira vs uwięzionego kierowcy sedana.", yesTo: "ht4" },
         { id: "ht4", label: "Czy naczepa uciska bezpośrednio kabinę osobówki?", type: "decision", yesTo: "ht5", noTo: "ht6" },
@@ -2283,7 +2283,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Kontrolowane podnoszenie (Lift an inch, crib an inch)",
-        desc: "Aby uwolnić zakleszczoną deskę rozdzielczą przygniecionego sedana, strażacy układają stos stabilnego cribbingu i używają poduszki pneumatycznej do uniesienia krawędzi naczepy dokładnie o tyle, ile potrzeba — na każdy cal uniesienia wkładają natychmiast klin drewniany!",
+        desc: "Aby uwolnić zakleszczoną deskę rozdzielczą przygniecionego sedana, strażacy układają stos stabilnego cribbingu i używają poduszki pneumatycznej do uniesienia krawędzi naczepy dokładnie o tyle, ile potrzeba - na każdy cal uniesienia wkładają natychmiast klin drewniany!",
         checklist: [
           "Zakaz wkładania rąk czy głowy pod obciążenie wiszące wyłącznie na poduszce powietrznej.",
           "Utrzymywać ścisłą dyscyplinę głosową operatora zaworów (Lift / Hold / Crib).",
@@ -2306,20 +2306,20 @@ export const CAT15_ARTICLES = [
     ],
     safety: {
       level: "danger",
-      title: "Krytyczne zasady — Heavy Rescue",
+      title: "Krytyczne zasady - Heavy Rescue",
       items: [
-        "Przebywanie pod naczepą podpartą jedynie poduszką pneumatyczną grozi natychmiastową śmiercią — ZAWSZE klinować (cribbing)!",
+        "Przebywanie pod naczepą podpartą jedynie poduszką pneumatyczną grozi natychmiastową śmiercią - ZAWSZE klinować (cribbing)!",
         "Potencjalne uwięzienie ładunku lub rozszczelnienie naczepy przy dużym przechyłu.",
         "Duży wyciek oleju napędowego i spływ do basenu portowego Elysian Island.",
         "Ryzyko upadku ratownika podczas wspinaczki po zaolejonych stopniach kabiny tira.",
       ],
     },
     rpExample: {
-      title: "Elysian Island — „Złamany zestaw na estakadzie portu”",
+      title: "Elysian Island - „Złamany zestaw na estakadzie portu”",
       dispatch:
         "Major Commercial Crash, Terminal Overpass Ramp, Elysian Island. Jackknifed semi-truck pinning front of a compact car. Large diesel spill near storm drain. Both drivers injured.",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 arriving Terminal overpass. Jackknifed 18-wheeler across both lanes, cargo placard check clear. Estimated 100 gallons diesel moving toward storm drain — deploying drain blocker immediately.”",
+        "Engine 18: „Dispatch, Engine 18 arriving Terminal overpass. Jackknifed 18-wheeler across both lanes, cargo placard check clear. Estimated 100 gallons diesel moving toward storm drain - deploying drain blocker immediately.”",
         "Squad 18: „Command, Heavy Rescue establishing lift zone. Airbags positioned, cribbing going in inch by inch. Zero crew under unsupported load.”",
         "Rescue 18: „Command, sedan driver extricated with lower leg crush injury, starting IV fluids per protocol, transporting Code 3. Truck driver descending ladder with shoulder injury.”",
       ],
@@ -2349,7 +2349,7 @@ export const CAT15_ARTICLES = [
         "Ryzyko upadku przy dostępie do wysokiej kabiny ciągnika",
         "Zespół zmiażdżenia u kierowcy osobówki",
       ],
-      commandStructure: "Unified Command (Terminal Command — Heavy Rescue Group, HazMat/Spill Group, EMS Group)",
+      commandStructure: "Unified Command (Terminal Command - Heavy Rescue Group, HazMat/Spill Group, EMS Group)",
       agencies: ["SAFD", "EMS", "LSPD / SAHP", "Port Authority & Służby Środowiskowe", "Ciężki dźwig"],
       completionCriteria: [
         "Obaj kierowcy wydobyci i bezpiecznie przekazani do szpitala.",
@@ -2360,7 +2360,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.17 — OSOBA NIEPRZYTOMNA (UNKNOWN DOWN)
+  // 15.17 - OSOBA NIEPRZYTOMNA (UNKNOWN DOWN)
   // =========================================================================
   {
     id: "cat15-osoba-nieprzytomna",
@@ -2376,8 +2376,8 @@ export const CAT15_ARTICLES = [
       "Dorosły mężczyzna znaleziony nieprzytomny przy ławce na skraju Legion Square w nocy, o nieznanym czasie zdarzenia. Scenariusz ćwiczy bezpieczeństwo własne (igły/agresywni świadkowie), różnicowanie przyczyn (przedawkowanie opioidów vs hipoglikemia vs udar), wentylację BVM oraz właściwe podanie naloksonu (Narcan).",
     photoId: "emt_paramedic_care",
     basicInfo: [
-      "Wezwanie „osoba nieprzytomna” (Unresponsive / Man Down) nigdy nie pozwala zakładać z góry „na pewno pijany” — za takim obrazem może kryć się zatrzymanie krążenia, ciężka hipoglikemia, udar mózgu, uraz głowy lub przedawkowanie opioidów.",
-      "Pierwsza zasada to bezpieczeństwo własne (Scene Safe): przeszukać wzrokowo okolice dłoni i kieszeni (ryzyko zakłucia igłą!) oraz upewnić się, że w pobliżu nie ma agresywnych osób lub broni — w razie wątpliwości zaczekać na LSPD.",
+      "Wezwanie „osoba nieprzytomna” (Unresponsive / Man Down) nigdy nie pozwala zakładać z góry „na pewno pijany” - za takim obrazem może kryć się zatrzymanie krążenia, ciężka hipoglikemia, udar mózgu, uraz głowy lub przedawkowanie opioidów.",
+      "Pierwsza zasada to bezpieczeństwo własne (Scene Safe): przeszukać wzrokowo okolice dłoni i kieszeni (ryzyko zakłucia igłą!) oraz upewnić się, że w pobliżu nie ma agresywnych osób lub broni - w razie wątpliwości zaczekać na LSPD.",
       "Szpilkowate źrenice i bardzo wolny oddech (np. 5/min) sugerują opioidy: kluczowe jest natychmiastowe wsparcie oddechu workiem BVM z tlenem, zanim jeszcze zadziała donosowy nalokson (Narcan).",
     ],
     purpose:
@@ -2394,22 +2394,22 @@ export const CAT15_ARTICLES = [
       { name: "Monitor funkcji życiowych / pulsoksymetr", note: "Stałe śledzenie SpO2 i tętna" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Osoba nieprzytomna",
+      title: "Schemat decyzyjny - Osoba nieprzytomna",
       nodes: [
-        { id: "u1", label: "Scene Safe? (igły, ruch, agresja — LSPD?)", type: "start", detail: "Wzrokowy skan ziemi zanim uklękniesz!", yesTo: "u2" },
+        { id: "u1", label: "Scene Safe? (igły, ruch, agresja - LSPD?)", type: "start", detail: "Wzrokowy skan ziemi zanim uklękniesz!", yesTo: "u2" },
         { id: "u2", label: "Test świadomości (AVPU) + puls i oddech (max 10 s)", type: "process", detail: "Wołać głośno, potrząsnąć za barki.", yesTo: "u3" },
         { id: "u3", label: "Czy jest tętno na tętnicy szyjnej?", type: "decision", yesTo: "u4", noTo: "u5" },
-        { id: "u5", label: "STOP — Protokół NZK (przejdź do scenariusza 15.18!)", type: "warning", detail: "Natychmiastowe RKO 30:2 i AED.", yesTo: "u8" },
-        { id: "u4", label: "Oddech < 8/min lub charczący -> BVM + O2!", type: "process", detail: "NPA/OPA i 1 wdech co 5–6 s.", yesTo: "u6" },
+        { id: "u5", label: "STOP - Protokół NZK (przejdź do scenariusza 15.18!)", type: "warning", detail: "Natychmiastowe RKO 30:2 i AED.", yesTo: "u8" },
+        { id: "u4", label: "Oddech < 8/min lub charczący -> BVM + O2!", type: "process", detail: "NPA/OPA i 1 wdech co 5-6 s.", yesTo: "u6" },
         { id: "u6", label: "Źrenice szpilkowate / wywiad opioidów? Sprawdź cukier!", type: "decision", yesTo: "u7", noTo: "u8" },
-        { id: "u7", label: "Podaj Narcan donosowo (1 dawka) — kontynuuj BVM", type: "process", detail: "Przygotuj się na wymioty lub gwałtowne pobudzenie!", yesTo: "u8" },
-        { id: "u8", label: "Pozycja bezpieczna / monitorowanie i transport", type: "end", detail: "Przekazać do szpitala (nawet po wybudzeniu — ryzyko powrotu!)." },
+        { id: "u7", label: "Podaj Narcan donosowo (1 dawka) - kontynuuj BVM", type: "process", detail: "Przygotuj się na wymioty lub gwałtowne pobudzenie!", yesTo: "u8" },
+        { id: "u8", label: "Pozycja bezpieczna / monitorowanie i transport", type: "end", detail: "Przekazać do szpitala (nawet po wybudzeniu - ryzyko powrotu!)." },
       ],
     },
     steps: [
       {
         title: "1. Bezpieczne podejście i skan otoczenia",
-        desc: "Ratownicy wysiadają z Rescue 18 z latarkami. Przy ławce na Legion Square leży nieprzytomny mężczyzna — pod ławką widać zużytą strzykawkę. Strażak głośno ostrzega partnera („Igła pod prawą nogą!”) i prosi LSPD o zabezpieczenie otoczenia.",
+        desc: "Ratownicy wysiadają z Rescue 18 z latarkami. Przy ławce na Legion Square leży nieprzytomny mężczyzna - pod ławką widać zużytą strzykawkę. Strażak głośno ostrzega partnera („Igła pod prawą nogą!”) i prosi LSPD o zabezpieczenie otoczenia.",
         checklist: [
           "Założyć podwójne rękawiczki lub uważnie patrzeć, gdzie kładzie się kolana.",
           "Nie przeszukiwać kieszeni pacjenta gołą dłonią na oślep.",
@@ -2417,7 +2417,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Szybka ocena AVPU, oddechu i tętna",
-        desc: "Pacjent nie reaguje na głos ani bodziec bólowy (Unresponsive). Puls na tętnicy szyjnej jest wyczuwalny (62/min), ale oddech jest płytki i rzadki (4–5 na minutę), usta lekko sine, SpO2 76%.",
+        desc: "Pacjent nie reaguje na głos ani bodziec bólowy (Unresponsive). Puls na tętnicy szyjnej jest wyczuwalny (62/min), ale oddech jest płytki i rzadki (4-5 na minutę), usta lekko sine, SpO2 76%.",
         checklist: [
           "Natychmiast założyć rurkę nosowo-gardłową (NPA) i rozpocząć delikatną wentylację workiem BVM z tlenem.",
           "Upewnić się, że nie jest to uraz głowy (obejrzeć potylicę pod kątem krwi).",
@@ -2425,14 +2425,14 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Diagnostyka różnicowa (źrenice + glikemia)",
-        desc: "Światło latarki pokazuje ekstremalnie zwężone (szpilkowate) źrenice. Glukometr z palca wykazuje prawidłowe 112 mg/dL — wyklucza to ciężką hipoglikemię.",
+        desc: "Światło latarki pokazuje ekstremalnie zwężone (szpilkowate) źrenice. Glukometr z palca wykazuje prawidłowe 112 mg/dL - wyklucza to ciężką hipoglikemię.",
         checklist: [
           "Zebranie krótkiego wywiadu od przechodnia lub kolegi (co i kiedy brał, czy choruje na cukrzycę/padaczkę).",
         ],
       },
       {
         title: "4. Podanie naloksonu (Narcan) i gotowość na reakcję",
-        desc: "Ratownik podaje dawkę 4 mg naloksonu do nozdrza, kontynuując spokojną wentylację BVM przez kolejne 2 minuty. Po chwili pacjent zaczyna kaszleć, kręci głową i gwałtownie łapie oddech — przygotować worek na wymioty i zachować spokojny dystans!",
+        desc: "Ratownik podaje dawkę 4 mg naloksonu do nozdrza, kontynuując spokojną wentylację BVM przez kolejne 2 minuty. Po chwili pacjent zaczyna kaszleć, kręci głową i gwałtownie łapie oddech - przygotować worek na wymioty i zachować spokojny dystans!",
         checklist: [
           "Nie podawać od razu nadmiernej liczby dawek, by nie wywołać ciężkiego zespołu odstawiennego i agresji.",
           "Spokojnym głosem wyjaśnić pacjentowi, kim jesteś i co się wydarzyło.",
@@ -2440,7 +2440,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "5. Obserwacja i transport",
-        desc: "Nalokson działa krócej niż wiele silnych opioidów (np. fentanyl) — po 30–60 minutach bezdech może wrócić! Należy silnie zalecić transport do szpitala, a przy ewentualnej odmowie postępować zgodnie z protokołem odmowy (AMA) w obecności świadka/LSPD.",
+        desc: "Nalokson działa krócej niż wiele silnych opioidów (np. fentanyl) - po 30-60 minutach bezdech może wrócić! Należy silnie zalecić transport do szpitala, a przy ewentualnej odmowie postępować zgodnie z protokołem odmowy (AMA) w obecności świadka/LSPD.",
         checklist: [
           "Wrzucić zabezpieczoną igłę do pojemnika Sharps (lub przekazać policji do utylizacji).",
         ],
@@ -2452,12 +2452,12 @@ export const CAT15_ARTICLES = [
       items: [
         "Ryzyko zakłucia nieosłoniętą igłą podczas klękania lub badania kieszeni pacjenta.",
         "Gwałtowne pobudzenie, wymioty lub agresja pacjenta wybudzonego naloksonem.",
-        "Nigdy nie lekceważyć „pijaka na ławce” — bez pomiaru tętna, oddechu i glukozy można przeoczyć zgon lub udar.",
+        "Nigdy nie lekceważyć „pijaka na ławce” - bez pomiaru tętna, oddechu i glukozy można przeoczyć zgon lub udar.",
         "Ryzyko wtórnego bezdechu po ustąpieniu krótkotrwałego działania Narcanu.",
       ],
     },
     rpExample: {
-      title: "Legion Square — „Szpilkowate źrenice pod latarnią”",
+      title: "Legion Square - „Szpilkowate źrenice pod latarnią”",
       dispatch:
         "Unresponsive Person, Legion Square south walkway near Strawberry Ave. Przechodzień zgłasza mężczyznę leżącego bez ruchu przy ławce. Nieznany stan przytomności. Rescue 18, Engine 18, LSPD.",
       radio: [
@@ -2476,7 +2476,7 @@ export const CAT15_ARTICLES = [
       "Brak sprawdzenia ziemi pod kątem igieł przed klęknięciem.",
       "Podanie naloksonu BEZ wcześniejszego wsparcia oddechu (BVM).",
       "Pominięcie sprawdzenia tętna na tętnicy szyjnej (przeoczenie NZK!).",
-      "Brak pomiaru glukozy — założenie, że każda osoba nieprzytomna to przedawkowanie.",
+      "Brak pomiaru glukozy - założenie, że każda osoba nieprzytomna to przedawkowanie.",
       "Pozostawienie wybudzonego pacjenta samego na ławce bez ostrzeżenia o powrocie bezdechu.",
     ],
     relatedIds: ["cat15-zatrzymanie-krazenia", "cat15-problemy-oddechowe", "cat15-alarm-czujnika-co"],
@@ -2502,7 +2502,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.18 — NAGŁE ZATRZYMANIE KRĄŻENIA (NZK / CPR & AED)
+  // 15.18 - NAGŁE ZATRZYMANIE KRĄŻENIA (NZK / CPR & AED)
   // =========================================================================
   {
     id: "cat15-zatrzymanie-krazenia",
@@ -2515,12 +2515,12 @@ export const CAT15_ARTICLES = [
     trainingRequired: "Certyfikacja CPR/AED (AHA BLS) i praca zespołowa (Pit-Crew CPR)",
     tags: ["zatrzymanie krążenia", "nzk", "rko", "cpr", "aed", "rockford plaza", "vf", "pit crew", "defibrylator"],
     summary:
-      "58-letni mężczyzna zasłabł nagle w strefie gastronomicznej galerii Rockford Plaza — świadek wykonuje słabe uciski, pacjent ma oddech agonalny i brak tętna. Scenariusz ćwiczy zespołowe „Pit-Crew CPR” (100–120/min, 5–6 cm, pełna relaksacja), szybką analizę AED z defibrylacją (VF/pVT), zmianę uciskających co 2 minuty i przekazanie do ALS.",
+      "58-letni mężczyzna zasłabł nagle w strefie gastronomicznej galerii Rockford Plaza - świadek wykonuje słabe uciski, pacjent ma oddech agonalny i brak tętna. Scenariusz ćwiczy zespołowe „Pit-Crew CPR” (100-120/min, 5-6 cm, pełna relaksacja), szybką analizę AED z defibrylacją (VF/pVT), zmianę uciskających co 2 minuty i przekazanie do ALS.",
     photoId: "cpr_aed_training",
     basicInfo: [
-      "Nagłe zatrzymanie krążenia (NZK) to bezwzględny wyścig z czasem: każda minuta bez RKO i defibrylacji obniża szanse przeżycia o 7–10%. Oddech agonalny (rzadkie łapanie powietrza jak ryba) NIE jest prawidłowym oddechem i wymaga natychmiastowego startu ucisków!",
-      "W modelu „Pit-Crew CPR” (wg AHA i współczesnych systemów EMS w USA) każda osoba ma przypisaną rolę — jeden ratownik uciska klatkę (100–120/min, głębokość 5–6 cm, pełne rozprężenie), drugi obsługuje drogi oddechowe i BVM, trzeci podłącza AED i pilnuje czasu zmian (co 2 minuty), a czwarty (Paramedic) szykuje dostęp IV/IO i adrenalinę.",
-      "Minimalizowanie przerw w uciskach (Chest Compression Fraction > 80%) jest ważniejsze niż wszystko inne — nawet ładowanie AED i przygotowanie leków odbywa się bez przerywania masażu.",
+      "Nagłe zatrzymanie krążenia (NZK) to bezwzględny wyścig z czasem: każda minuta bez RKO i defibrylacji obniża szanse przeżycia o 7-10%. Oddech agonalny (rzadkie łapanie powietrza jak ryba) NIE jest prawidłowym oddechem i wymaga natychmiastowego startu ucisków!",
+      "W modelu „Pit-Crew CPR” (wg AHA i współczesnych systemów EMS w USA) każda osoba ma przypisaną rolę - jeden ratownik uciska klatkę (100-120/min, głębokość 5-6 cm, pełne rozprężenie), drugi obsługuje drogi oddechowe i BVM, trzeci podłącza AED i pilnuje czasu zmian (co 2 minuty), a czwarty (Paramedic) szykuje dostęp IV/IO i adrenalinę.",
+      "Minimalizowanie przerw w uciskach (Chest Compression Fraction > 80%) jest ważniejsze niż wszystko inne - nawet ładowanie AED i przygotowanie leków odbywa się bez przerywania masażu.",
     ],
     purpose:
       "Przećwiczenie wysokojakościowego RKO zgodnego z wytycznymi AHA, bezpiecznej defibrylacji AED („Everybody Clear!”), regularnej rotacji zmęczonych ratowników oraz płynnego przekazania do zespołu ALS.",
@@ -2536,10 +2536,10 @@ export const CAT15_ARTICLES = [
       { name: "Zegarek / stoper (Timekeeper)", note: "Kontrola cykli 2-minutowych i rotacji" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Nagłe zatrzymanie krążenia (AHA)",
+      title: "Schemat decyzyjny - Nagłe zatrzymanie krążenia (AHA)",
       nodes: [
         { id: "ca1", label: "Scene Safe + potwierdzenie braku reakcji i tętna (< 10 s)", type: "start", detail: "Oddech agonalny = traktuj jako BRAK oddechu!", yesTo: "ca2" },
-        { id: "ca2", label: "NATYCHMIASTOWY start RKO (100–120/min, 5–6 cm)", type: "process", detail: "Zmiana z gapiem w ciągu 2 sekund; rozciąć koszulę.", yesTo: "ca3" },
+        { id: "ca2", label: "NATYCHMIASTOWY start RKO (100-120/min, 5-6 cm)", type: "process", detail: "Zmiana z gapiem w ciągu 2 sekund; rozciąć koszulę.", yesTo: "ca3" },
         { id: "ca3", label: "Nakleić elektrody AED i włączyć analizę rytmu", type: "process", detail: "Osuszyć pot przed naklejeniem! Nie dotykać przy analizie.", yesTo: "ca4" },
         { id: "ca4", label: "Rytm do defibrylacji (VF / bezpul. VT)?", type: "decision", yesTo: "ca5", noTo: "ca6" },
         { id: "ca5", label: "„WSZYSCY OD PACJENTA!” -> WYŁADOWANIE -> RKO!", type: "warning", detail: "Natychmiast wrócić do ucisków przez kolejne 2 minuty!", yesTo: "ca7" },
@@ -2559,10 +2559,10 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Podłączenie AED i bezpieczne wyładowanie",
-        desc: "Ratownik 3 przykleja elektrody (prawy podobojczyk, lewa linia pachowa środkowa). AED przerywa na moment uciski i rozpoznaje migotanie komór (VF) — zalecany wstrząs! Wszyscy słyszą wyraźną komendę „CLEAR!” i wizualną kontrolę od głowy do stóp.",
+        desc: "Ratownik 3 przykleja elektrody (prawy podobojczyk, lewa linia pachowa środkowa). AED przerywa na moment uciski i rozpoznaje migotanie komór (VF) - zalecany wstrząs! Wszyscy słyszą wyraźną komendę „CLEAR!” i wizualną kontrolę od głowy do stóp.",
         checklist: [
           "Odsunąć tlen z bezpośredniej okolicy klatki piersiowej przed wstrząsem (ryzyko iskry).",
-          "Po wyładowaniu ZERO sprawdzania tętna — natychmiast wrócić do ucisków!",
+          "Po wyładowaniu ZERO sprawdzania tętna - natychmiast wrócić do ucisków!",
         ],
       },
       {
@@ -2583,18 +2583,18 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "5. Raport do szpitala i debriefing",
-        desc: "Transport odbywa się z pełnym pre-alertem „Post-ROSC Cardiac Arrest”. Po oddaniu pacjenta zespół przeprowadza krótkie omówienie (hot debrief) — akcje NZK mocno obciążają psychicznie ratowników.",
+        desc: "Transport odbywa się z pełnym pre-alertem „Post-ROSC Cardiac Arrest”. Po oddaniu pacjenta zespół przeprowadza krótkie omówienie (hot debrief) - akcje NZK mocno obciążają psychicznie ratowników.",
         checklist: [
           "Uzupełnić dane dla karty zdarzenia (czas upadku, czas pierwszego RKO, liczba wstrząsów, czas ROSC).",
         ],
       },
     ],
     table: {
-      caption: "Parametry wysokiej jakości RKO (AHA BLS — dorośli)",
+      caption: "Parametry wysokiej jakości RKO (AHA BLS - dorośli)",
       headers: ["Parametr", "Standard AHA", "Częsty błąd w RP"],
       rows: [
-        ["Częstość ucisków", "100–120 na minutę", "Zbyt wolne (< 80) lub chaotyczne (> 140)"],
-        ["Głębokość", "5–6 cm (2–2.4 cala)", "Płytkie uciski bez odkształcenia klatki"],
+        ["Częstość ucisków", "100-120 na minutę", "Zbyt wolne (< 80) lub chaotyczne (> 140)"],
+        ["Głębokość", "5-6 cm (2-2.4 cala)", "Płytkie uciski bez odkształcenia klatki"],
         ["Relaksacja", "Pełne uniesienie po każdym ucisku", "Opieranie ciężaru ciała na mostku"],
         ["Przerwy (hands-off)", "Maksymalnie < 10 sekund", "Długie rozmowy przy odłączonym AED"],
         ["Rotacja uciskających", "Co 2 minuty (przy analizie)", "Jedna osoba uciska 10 minut do wyczerpania"],
@@ -2611,13 +2611,13 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Rockford Plaza — „Upadek w strefie gastronomicznej”",
+      title: "Rockford Plaza - „Upadek w strefie gastronomicznej”",
       dispatch:
         "Cardiac Arrest, Rockford Plaza Food Court, Burton. 58-letni mężczyzna stracił przytomność podczas obiadu, świadek prowadzi RKO. Engine 18, Rescue 18, ochrona galerii.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene food court. Confirmed cardiac arrest, bystander CPR in progress. Taking over compressions, pads on, AED charging.”",
-        "Engine 18 Officer: „Analyzing... Shock advised! Everybody CLEAR — visually clear head to toe! Shocking now... Shock delivered, resume compressions immediately!”",
-        "Rescue 18: „Command, cycle 3 analysis — organized rhythm, strong carotid pulse confirmed! ROSC achieved. Preparing 12-lead ECG and immediate transport to Pillbox Hill Cath Lab alert.”",
+        "Engine 18 Officer: „Analyzing... Shock advised! Everybody CLEAR - visually clear head to toe! Shocking now... Shock delivered, resume compressions immediately!”",
+        "Rescue 18: „Command, cycle 3 analysis - organized rhythm, strong carotid pulse confirmed! ROSC achieved. Preparing 12-lead ECG and immediate transport to Pillbox Hill Cath Lab alert.”",
       ],
       narrative: [
         "Ochrona centrum handlowego szybko rozstawia parawan wokół stolików i prowadzi zszokowaną żonę na bok, gdzie jeden ze strażaków spokojnie zbiera wywiad o chorobach serca i lekach.",
@@ -2656,13 +2656,13 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.19 — OSOBA Z PROBLEMAMI ODDECHOWYMI
+  // 15.19 - OSOBA Z PROBLEMAMI ODDECHOWYMI
   // =========================================================================
   {
     id: "cat15-problemy-oddechowe",
     categoryId: "cat-15",
     code: "15.19",
-    title: "Ostra duszność — astma / anafilaksja (Respiratory Distress)",
+    title: "Ostra duszność - astma / anafilaksja (Respiratory Distress)",
     shortTitle: "Problemy oddechowe",
     badge: "Scenariusz RP • Priorytet • Medyczny / Airway",
     standardType: "hybrid",
@@ -2674,7 +2674,7 @@ export const CAT15_ARTICLES = [
     basicInfo: [
       "Ostra duszność może błyskawicznie przejść z etapu „świszczący oddech” w śmiertelnie groźną „ciszę nad płucami” (silent chest) oznaczającą całkowity skurcz oskrzeli i zatrzymanie wymiany gazowej.",
       "Bardzo ważne jest rozróżnienie napadu astmy od ciężkiej reakcji anafilaktycznej (np. po zjedzeniu orzeszków lub użądleniu!): jeśli pojawiają się pokrzywka, obrzęk warg/języka lub spadek ciśnienia, priorytetem Paramedic (lub EMT z auto-strzykawką) jest domięśniowa adrenalina (EpiPen).",
-      "Pacjenta w ciężkiej duszności NIE wolno kłaść płasko na wznak — sam intuicyjnie przyjmuje pozycję siedzącą lub pochyloną do przodu (tripod), która pomaga mięśniom pomocniczym w oddychaniu.",
+      "Pacjenta w ciężkiej duszności NIE wolno kłaść płasko na wznak - sam intuicyjnie przyjmuje pozycję siedzącą lub pochyloną do przodu (tripod), która pomaga mięśniom pomocniczym w oddychaniu.",
     ],
     purpose:
       "Przećwiczenie spokojnego prowadzenia pacjenta w panice oddechowej, różnicowania astmy vs anafilaksji, wyraźnego rozdziału zakresu EMT (pomoc w inhalatorze/tlen) vs Paramedic (nebulizacja/adrenalina) oraz szybkiej gotowości do BVM.",
@@ -2683,16 +2683,16 @@ export const CAT15_ARTICLES = [
       "Podczas szkoleń EMS z prawidłowej komunikacji i uspokajania pacjenta.",
     ],
     equipment: [
-      { name: "Maska tlenowa z rezerwuarem (NRB 10–15 L/min) + pulsoksymetr", note: "Szybkie podniesienie saturacji" },
+      { name: "Maska tlenowa z rezerwuarem (NRB 10-15 L/min) + pulsoksymetr", note: "Szybkie podniesienie saturacji" },
       { name: "Stetoskop i mankiet do ciśnienia", note: "Osłuchanie świstów (lub ciszy!) i kontrola BP" },
       { name: "Inhalator własny pacjenta (EMT) / zestaw nebulizacyjny albuterol (Paramedic)", note: "Zależnie od zakresu uprawnień" },
-      { name: "Auto-strzykawka z adrenaliną (EpiPen 0.3 mg) — w razie anafilaksji", note: "Udo boczne (IM) przy obrzęku/wysypce" },
+      { name: "Auto-strzykawka z adrenaliną (EpiPen 0.3 mg) - w razie anafilaksji", note: "Udo boczne (IM) przy obrzęku/wysypce" },
       { name: "Worek BVM w zasięgu ręki", note: "Na wypadek wyczerpania oddechowego" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Ostra duszność",
+      title: "Schemat decyzyjny - Ostra duszność",
       nodes: [
-        { id: "rd1", label: "Wejście do mieszkania — pozycja tripod, sinica warg", type: "start", detail: "NIE kłaść pacjenta płasko!", yesTo: "rd2" },
+        { id: "rd1", label: "Wejście do mieszkania - pozycja tripod, sinica warg", type: "start", detail: "NIE kłaść pacjenta płasko!", yesTo: "rd2" },
         { id: "rd2", label: "Tlen o wysokim przepływie (NRB) + pulsoksymetr + wywiad", type: "process", detail: "Pytania krótkie (tak/nie): astma? alergia? posiłek?", yesTo: "rd3" },
         { id: "rd3", label: "Czy są objawy anafilaksji (obrzęk warg, pokrzywka, spadek BP)?", type: "decision", yesTo: "rd4", noTo: "rd5" },
         { id: "rd4", label: "ADRENALINA IM (EpiPen) + szybki transport ALS!", type: "warning", detail: "Priorytet przy obrzęku gardła lub reakcji ogólnoustrojowej.", yesTo: "rd6" },
@@ -2713,7 +2713,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Wykluczenie anafilaksji i osłuch",
-        desc: "Współlokator potwierdza, że pacjentka ma ciężką astmę, skończył jej się inhalator, a 20 minut temu nie jadła orzechów ani nie przyjmowała nowych leków. Osłuch wykazuje wyraźne świsty obustronne, SpO2 84%, BP 138/88 — brak pokrzywki i obrzęku warg.",
+        desc: "Współlokator potwierdza, że pacjentka ma ciężką astmę, skończył jej się inhalator, a 20 minut temu nie jadła orzechów ani nie przyjmowała nowych leków. Osłuch wykazuje wyraźne świsty obustronne, SpO2 84%, BP 138/88 - brak pokrzywki i obrzęku warg.",
         checklist: [
           "Wykrycie pokrzywki/spadku ciśnienia natychmiast zmieniałoby postępowanie na adrenalinę (anafilaksja).",
           "Odnotować, czy klatka pracuje symetrycznie (wykluczyć odmę opłucnową!).",
@@ -2729,7 +2729,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "4. Ocena poprawy i transport w pozycji siedzącej",
-        desc: "Po 5 minutach świsty łagodnieją, SpO2 rośnie do 94%, pacjentka wypowiada już 4–5 słów na jednym oddechu. Transport do szpitala odbywa się na podniesionych noszach (pozycja półsiedząca), nigdy na płasko!",
+        desc: "Po 5 minutach świsty łagodnieją, SpO2 rośnie do 94%, pacjentka wypowiada już 4-5 słów na jednym oddechu. Transport do szpitala odbywa się na podniesionych noszach (pozycja półsiedząca), nigdy na płasko!",
         checklist: [
           "Zanotować wyjściowe i końcowe parametry (SpO2, RR, HR, BP) oraz dokładną godzinę leku.",
         ],
@@ -2739,18 +2739,18 @@ export const CAT15_ARTICLES = [
       level: "warning",
       title: "Pułapki przy ostrej duszności",
       items: [
-        "„Cisza nad płucami” po wcześniejszych świstach to NIE poprawa — to dramatyczne pogorszenie (brak przepływu powietrza)!",
+        "„Cisza nad płucami” po wcześniejszych świstach to NIE poprawa - to dramatyczne pogorszenie (brak przepływu powietrza)!",
         "Położenie pacjenta na płasko pogłębia panikę i duszność.",
         "Zbyt późne rozpoznanie anafilaksji ukrytej pod maską „ataku astmy”.",
         "Histeryczne pytania do duszącego się pacjenta potęgują niedotlenienie.",
       ],
     },
     rpExample: {
-      title: "Morningwood — „Pusty inhalator i SpO2 84%”",
+      title: "Morningwood - „Pusty inhalator i SpO2 84%”",
       dispatch:
         "Difficulty Breathing, 314 Morningwood Blvd, Apt 2B. 34-letnia kobieta z ciężką dusznością, mówi pojedynczymi słowami. Współlokator mówi, że jej inhalator jest pusty. Rescue 18.",
       radio: [
-        "Rescue 18: „Dispatch, Rescue 18 on scene. Adult female in tripod position, audible wheezing, SpO2 84%, speaking 1-2 word sentences. No hives or lip swelling — ruling out anaphylaxis.”",
+        "Rescue 18: „Dispatch, Rescue 18 on scene. Adult female in tripod position, audible wheezing, SpO2 84%, speaking 1-2 word sentences. No hives or lip swelling - ruling out anaphylaxis.”",
         "Rescue 18: „Paramedic initiating nebulized albuterol with supplemental oxygen. Reassessing breath sounds in 3 minutes.”",
         "Rescue 18: „Pillbox ER, Rescue 18 inbound non-emergent upgrade to priority. SpO2 improved to 94% after neb, calmer work of breathing, transport upright.”",
       ],
@@ -2790,7 +2790,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.20 — WYCIEK GAZU ZIEMNEGO (NATURAL GAS LEAK)
+  // 15.20 - WYCIEK GAZU ZIEMNEGO (NATURAL GAS LEAK)
   // =========================================================================
   {
     id: "cat15-wyciek-gazu",
@@ -2806,8 +2806,8 @@ export const CAT15_ARTICLES = [
       "Podczas robót ziemnych w dzielnicy mieszkalnej Paleto Bay koparka uszkodziła podziemne żółte przyłącze gazu ziemnego. Słychać głośny syk i czuć silny zapach zgniłych jaj (merkaptan). Scenariusz ćwiczy podejście nawietrzne, zakaz syren/iskier/włączników światła, pomiary LEL oraz ewakuację trzech przecznic.",
     photoId: "gas_detector",
     basicInfo: [
-      "Gaz ziemny (głównie metan) jest lżejszy od powietrza i w czystej postaci bezwonny — dodaje się do niego merkaptan (zapach zgniłych jaj), by umożliwić szybkie wykrycie. W stężeniu 5–15% objętości w powietrzu (granice wybuchowości LEL–UEL) jedna iskra z włącznika światła, dzwonka do drzwi czy silnika radiowozu wystarczy do zniszczenia całego domu!",
-      "Pierwsza zasada przy wycieku ulicznym to NIE podjeżdżać nad dziurę w ziemi, wyłączyć syreny i stawać daleko nawietrznie (100–150 m). Jeśli rura została tylko przerwana i gaz NIE pali się — NIGDY nie zatykać jej nieprofesjonalnie ani nie uruchamiać zapłonów.",
+      "Gaz ziemny (głównie metan) jest lżejszy od powietrza i w czystej postaci bezwonny - dodaje się do niego merkaptan (zapach zgniłych jaj), by umożliwić szybkie wykrycie. W stężeniu 5-15% objętości w powietrzu (granice wybuchowości LEL-UEL) jedna iskra z włącznika światła, dzwonka do drzwi czy silnika radiowozu wystarczy do zniszczenia całego domu!",
+      "Pierwsza zasada przy wycieku ulicznym to NIE podjeżdżać nad dziurę w ziemi, wyłączyć syreny i stawać daleko nawietrznie (100-150 m). Jeśli rura została tylko przerwana i gaz NIE pali się - NIGDY nie zatykać jej nieprofesjonalnie ani nie uruchamiać zapłonów.",
       "Do bezpiecznego zamknięcia głównego zaworu sieciowego wzywa się pogotowie gazowe (Gas Utility). Strażacy ewakuują okoliczne posesje i monitorują stężenie LEL w piwnicach oraz sąsiednich domach.",
     ],
     purpose:
@@ -2824,9 +2824,9 @@ export const CAT15_ARTICLES = [
       { name: "Taśma zagrożenia i megafon", note: "Szybka ewakuacja bez używania dzwonków do drzwi" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Wyciek gazu ziemnego",
+      title: "Schemat decyzyjny - Wyciek gazu ziemnego",
       nodes: [
-        { id: "ga1", label: "Zatrzymanie 100–150 m nawietrznie — ZERO syren/flary!", type: "start", detail: "Wyłączyć silnik jeśli blisko; zakaz telefonów/radiotelefonów w strefie.", yesTo: "ga2" },
+        { id: "ga1", label: "Zatrzymanie 100-150 m nawietrznie - ZERO syren/flary!", type: "start", detail: "Wyłączyć silnik jeśli blisko; zakaz telefonów/radiotelefonów w strefie.", yesTo: "ga2" },
         { id: "ga2", label: "Powiadomić Gas Utility + LSSD (blokada ruchu)", type: "process", detail: "Wykluczyć iskry od przejeżdżających aut.", yesTo: "ga3" },
         { id: "ga3", label: "Wyznaczenie strefy i pomiar 4-gas LEL od krawędzi", type: "process", detail: "Zbliżać się z wiatrem i sprawdzać odczyty.", yesTo: "ga4" },
         { id: "ga4", label: "Czy LEL ≥ 10% w pobliżu domów lub słychać głośny syk?", type: "decision", yesTo: "ga5", noTo: "ga6" },
@@ -2887,17 +2887,17 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Paleto Bay — „Łyżka koparki w żółtej rurze”",
+      title: "Paleto Bay - „Łyżka koparki w żółtej rurze”",
       dispatch:
-        "Natural Gas Leak — Active Rupture, 145 Duluoz Avenue, Paleto Bay. Ekipa remontowa przebiła rurę gazową podczas kopania. Głośny syk, bardzo silny zapach merkaptanu. Engine 18, Battalion 18, LSSD, Gas Utility.",
+        "Natural Gas Leak - Active Rupture, 145 Duluoz Avenue, Paleto Bay. Ekipa remontowa przebiła rurę gazową podczas kopania. Głośny syk, bardzo silny zapach merkaptanu. Engine 18, Battalion 18, LSSD, Gas Utility.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 staged 400 feet upwind. Loud hissing heard from trench, strong mercaptan odor. No flares, no vehicles inside 150-meter hot zone. Requesting immediate Gas Utility emergency response and LSSD roadblocks.”",
-        "Engine 18 Officer: „Crew taking 4-gas readings along foundation edges. Knocking by hand only — do NOT ring doorbells or flip light switches. Evacuating three blocks downwind.”",
+        "Engine 18 Officer: „Crew taking 4-gas readings along foundation edges. Knocking by hand only - do NOT ring doorbells or flip light switches. Evacuating three blocks downwind.”",
         "Gas Utility Tech: „Command, street main valve shut and locked. No audible flow.”",
-        "Engine 18: „Re-checked adjacent basements — 0% LEL across all meters. Safe to release residents back to homes.”",
+        "Engine 18: „Re-checked adjacent basements - 0% LEL across all meters. Safe to release residents back to homes.”",
       ],
       narrative: [
-        "Właściciel pobliskiego warsztatu próbuje odpalić auto na podjeździe, żeby „wyjechać z zagrożenia” — policjant i strażak błyskawicznie powstrzymują go przed przekręceniem kluczyka i wyprowadzają pieszo.",
+        "Właściciel pobliskiego warsztatu próbuje odpalić auto na podjeździe, żeby „wyjechać z zagrożenia” - policjant i strażak błyskawicznie powstrzymują go przed przekręceniem kluczyka i wyprowadzają pieszo.",
         "Po zabezpieczeniu wykopu przez ekipę gazową załoga metodycznie sprawdza trzy sąsiednie piwnice, zanim zezwoli na powrót rodzin.",
       ],
       rpNote:
@@ -2917,12 +2917,12 @@ export const CAT15_ARTICLES = [
       priority: "Krytyczny",
       units: ["Engine 18", "Squad 18 / HazMat (4-gas)", "Rescue 18 (gotowość)", "Battalion 18", "LSSD", "Gas Utility"],
       hazards: [
-        "Wybuchowa mieszanka metanu z powietrzem (5–15% LEL–UEL)",
+        "Wybuchowa mieszanka metanu z powietrzem (5-15% LEL-UEL)",
         "Źródła zapłonu (dzwonki, stacyjki, flary, włączniki światła)",
         "Migracja gazu wzdłuż rur i studzienek do piwnic",
         "Utrata przytomności przy wysokim stężeniu (wypieranie tlenu)",
       ],
-      commandStructure: "Unified Command (Duluoz Command — SAFD + LSSD + Gas Utility)",
+      commandStructure: "Unified Command (Duluoz Command - SAFD + LSSD + Gas Utility)",
       agencies: ["SAFD", "LSSD (ewakuacja i blokada ruchu)", "Gas Utility (odcięcie zasuwy)", "EMS (gotowość)"],
       completionCriteria: [
         "Główny zawór odcięty przez pogotowie gazowe, ustanie syku.",
@@ -2932,7 +2932,7 @@ export const CAT15_ARTICLES = [
     },
   },
   // =========================================================================
-  // 15.21 — ALARM CZUJNIKA TLENKU WĘGLA (CO)
+  // 15.21 - ALARM CZUJNIKA TLENKU WĘGLA (CO)
   // =========================================================================
   {
     id: "cat15-alarm-czujnika-co",
@@ -2945,7 +2945,7 @@ export const CAT15_ARTICLES = [
     trainingRequired: "Wejście w pełnym SCBA przy atmosferze nieznanej i obsługa detektora CO",
     tags: ["tlenek węgla", "czad", "co", "hawick", "mirror park", "scba", "generator", "piec", "wentylacja ppa"],
     summary:
-      "Nocny alarm czujnika tlenku węgla w mieszkaniu przyziemia kamienicy w Hawick — trzy osoby skarżą się na ból głowy, nudności i zawroty głowy. Przyczyną okazuje się niesprawny komin pieca i generator pracujący w przyległym garażu. Kluczem jest bezwzględne wejście w SCBA (nigdy „tylko na chwilkę bez maski”!).",
+      "Nocny alarm czujnika tlenku węgla w mieszkaniu przyziemia kamienicy w Hawick - trzy osoby skarżą się na ból głowy, nudności i zawroty głowy. Przyczyną okazuje się niesprawny komin pieca i generator pracujący w przyległym garażu. Kluczem jest bezwzględne wejście w SCBA (nigdy „tylko na chwilkę bez maski”!).",
     photoId: "gas_detector",
     basicInfo: [
       "Tlenek węgla (CO) to tzw. „cichy zabójca”: bezbarwny, bezwonny i pozbawiony smaku gaz, powstający przy niepełnym spalaniu paliw (piec gazowy, kominek, silnik spalinowy generatora w zamkniętym garażu).",
@@ -2961,14 +2961,14 @@ export const CAT15_ARTICLES = [
     equipment: [
       { name: "Pełne PPE + aparat SCBA (założony przed progiem!)", note: "Obowiązkowe przy podejrzeniu podwyższonego CO" },
       { name: "Detektor wielogazowy (4-gas z sensorem CO w ppm)", note: "Wyzerować na świeżym powietrzu przed wejściem" },
-      { name: "Pulsoksymetr / CO-oksymetr (SpCO — jeśli dostępny) + tlen 15 L/min", note: "Zwykłe SpO2 może być fałszywie wysokie przy CO!" },
+      { name: "Pulsoksymetr / CO-oksymetr (SpCO - jeśli dostępny) + tlen 15 L/min", note: "Zwykłe SpO2 może być fałszywie wysokie przy CO!" },
       { name: "Wentylator oddymiający PPA", note: "Przewietrzenie po wyłączeniu źródła spalania" },
       { name: "Zawieszka / kartka „Red Tag” (zakaz używania pieca)", note: "Ostrzeżenie dla lokatorów i właściciela" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Alarm czujnika CO",
+      title: "Schemat decyzyjny - Alarm czujnika CO",
       nodes: [
-        { id: "co1", label: "Przyjazd — ewakuować rodzinę na zewnątrz", type: "start", detail: "Wywiad: objawy grypopodobne u 3 osób!", yesTo: "co2" },
+        { id: "co1", label: "Przyjazd - ewakuować rodzinę na zewnątrz", type: "start", detail: "Wywiad: objawy grypopodobne u 3 osób!", yesTo: "co2" },
         { id: "co2", label: "Zespół Rescue 18 -> tlen 15 L/min (NRB) dla domowników", type: "process", detail: "Nie ufać zwykłemu SpO2 przy zatruciu CO!", yesTo: "co3" },
         { id: "co3", label: "Wejście roty w PEŁNYM SCBA + detektor 4-gas", type: "warning", detail: "Nigdy nie wchodzić bez maski „tylko rzucić okiem”!", yesTo: "co4" },
         { id: "co4", label: "Odczyt CO ≥ 35 ppm / wysoki (np. 180 ppm)?", type: "decision", yesTo: "co5", noTo: "co7" },
@@ -2989,7 +2989,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Rozpoznanie w pełnym aparacie SCBA",
-        desc: "Dwóch strażaków zakłada maski SCBA i wchodzi do mieszkania z wyzerowanym detektorem 4-gas. Już w przedpokoju alarm piszczy — odczyt rośnie z 65 ppm do 180 ppm w pobliżu drzwi łączących z garażem.",
+        desc: "Dwóch strażaków zakłada maski SCBA i wchodzi do mieszkania z wyzerowanym detektorem 4-gas. Już w przedpokoju alarm piszczy - odczyt rośnie z 65 ppm do 180 ppm w pobliżu drzwi łączących z garażem.",
         checklist: [
           "Każdy odczyt powyżej 35 ppm nakazuje podtrzymanie SCBA i dalsze poszukiwanie źródła.",
           "Uważać na niską tolerancję CO u dzieci i kobiet w ciąży.",
@@ -3004,7 +3004,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "4. Wentylacja PPA i kontrola pomiarów",
-        desc: "Po usunięciu źródła ekipa otwiera okna po przeciwnej stronie i uruchamia wentylator PPA, wymieniając powietrze aż detektor w całym lokalu (łącznie z piwnicą i garażem) pokaże stabilne 0–9 ppm.",
+        desc: "Po usunięciu źródła ekipa otwiera okna po przeciwnej stronie i uruchamia wentylator PPA, wymieniając powietrze aż detektor w całym lokalu (łącznie z piwnicą i garażem) pokaże stabilne 0-9 ppm.",
         checklist: [
           "Wyłączyć generator dopiero po ocenie czy jego rura nie pali się lub nie jest ekstremalnie gorąca.",
         ],
@@ -3021,10 +3021,10 @@ export const CAT15_ARTICLES = [
       caption: "Orientacyjne progi alarmowe tlenku węgla (CO) dla strażaków",
       headers: ["Poziom CO (ppm)", "Znaczenie / Ryzyko", "Wymagane działanie SAFD"],
       rows: [
-        ["0–9 ppm", "Poziom bezpieczny (tło)", "Można dopuścić powrót po wyłączeniu źródła"],
-        ["10–34 ppm", "Niski podwyższony poziom", "Znaleźć źródło, wietrzyć, zalecić serwis"],
-        ["35–99 ppm", "Próg OSHA / alarm ostrzegawczy", "Obowiązkowe SCBA, ewakuacja wrażliwych osób"],
-        ["100–200+ ppm", "Wysokie zagrożenie zatruciem", "Natychmiastowa ewakuacja wszystkich, pełne SCBA, EMS!"],
+        ["0-9 ppm", "Poziom bezpieczny (tło)", "Można dopuścić powrót po wyłączeniu źródła"],
+        ["10-34 ppm", "Niski podwyższony poziom", "Znaleźć źródło, wietrzyć, zalecić serwis"],
+        ["35-99 ppm", "Próg OSHA / alarm ostrzegawczy", "Obowiązkowe SCBA, ewakuacja wrażliwych osób"],
+        ["100-200+ ppm", "Wysokie zagrożenie zatruciem", "Natychmiastowa ewakuacja wszystkich, pełne SCBA, EMS!"],
       ],
     },
     safety: {
@@ -3032,26 +3032,26 @@ export const CAT15_ARTICLES = [
       title: "Pułapki „cichego zabójcy” (CO)",
       items: [
         "Wchodzenie do mieszkania bez założonego SCBA „bo nie ma dymu i pewnie to bateria”.",
-        "Poleganie na zwykłym pulsoksymetrze (SpO2) — daje fałszywie uspokajający wynik 98–99%!",
+        "Poleganie na zwykłym pulsoksymetrze (SpO2) - daje fałszywie uspokajający wynik 98-99%!",
         "Zaniedbanie sprawdzenia sąsiednich mieszkań lub piętra powyżej.",
         "Uruchamianie generatora spalinowego w garażu nawet przy „trochę uchylonej bramie”.",
       ],
     },
     rpExample: {
-      title: "Hawick — „Zimowa grypa w całej rodzinie”",
+      title: "Hawick - „Zimowa grypa w całej rodzinie”",
       dispatch:
         "CO Detector Activation with Illness, 612 Hawick Avenue (basement apt). Czujnik CO pika od 10 minut, troje mieszkańców skarży się na silny ból głowy i mdłości. Engine 18, Rescue 18.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 on scene. Family of three evacuated to sidewalk with headache and nausea. Rescue 18 applying high-flow oxygen. Entry crew masking up on SCBA with 4-gas meter.”",
         "Engine 18 Interior: „Command, CO reading 180 ppm inside kitchen and over 320 ppm in attached garage! Source located: portable generator running indoors plus cracked furnace flue. Shutting down both.”",
-        "Engine 18: „Upper apartment checked — 0 ppm. Positive pressure ventilation complete, basement now reading 4 ppm. Furnace red-tagged; Rescue 18 transporting family for CO blood level check.”",
+        "Engine 18: „Upper apartment checked - 0 ppm. Positive pressure ventilation complete, basement now reading 4 ppm. Furnace red-tagged; Rescue 18 transporting family for CO blood level check.”",
       ],
       narrative: [
         "Lokator tłumaczy, że po awarii prądu wstawił generator „tylko na godzinę do garażu”. Strażak wyjaśnia spokojnie, ale stanowczo, jak szybko bezwonny gaz przenika przez drzwi do piwnicy.",
         "Zespół nie zdejmuje masek SCBA dopóki detektor wyraźnie nie spadnie poniżej bezpiecznej normy.",
       ],
       rpNote:
-        "Fantastyczny scenariusz edukacyjny w FiveM RP — sprawdza, czy ekipa pamięta o SCBA bez widocznego dymu oraz o słynnym micie fałszywie wysokiego SpO2 przy zatruciu czadem.",
+        "Fantastyczny scenariusz edukacyjny w FiveM RP - sprawdza, czy ekipa pamięta o SCBA bez widocznego dymu oraz o słynnym micie fałszywie wysokiego SpO2 przy zatruciu czadem.",
     },
     commonMistakes: [
       "Wejście bez aparatu SCBA na zgłoszenie czujnika CO.",
@@ -3067,12 +3067,12 @@ export const CAT15_ARTICLES = [
       priority: "Priorytet",
       units: ["Engine 18", "Rescue 18", "Ladder 18 (opcjonalnie do wentylacji)"],
       hazards: [
-        "Bezbarwny, bezwonny trujący gaz (180–320 ppm)",
+        "Bezbarwny, bezwonny trujący gaz (180-320 ppm)",
         "Ryzyko fałszywie prawidłowego odczytu zwykłego pulsoksymetru",
         "Niesprawny przewód spalinowy pieca i generator w garażu",
         "Przenikanie gazu do sąsiednich mieszkań",
       ],
-      commandStructure: "Single Command (Hawick Command — Interior Gas Detection + EMS Oxygen Group)",
+      commandStructure: "Single Command (Hawick Command - Interior Gas Detection + EMS Oxygen Group)",
       agencies: ["SAFD", "EMS", "Właściciel budynku / serwis grzewczy"],
       completionCriteria: [
         "Wszyscy poszkodowani zaopatrzeni tlenem i ocenieni/przewiezieni do szpitala.",
@@ -3083,7 +3083,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.22 — WYCIEK SUBSTANCJI CHEMICZNEJ (HAZMAT)
+  // 15.22 - WYCIEK SUBSTANCJI CHEMICZNEJ (HAZMAT)
   // =========================================================================
   {
     id: "cat15-wyciek-substancji-chemicznej",
@@ -3096,7 +3096,7 @@ export const CAT15_ARTICLES = [
     trainingRequired: "HazMat Awareness / Operations (dla wejścia wymagany HazMat Technician!)",
     tags: ["wyciek chemiczny", "hazmat", "la puerta", "kwas siarkowy", "un 1830", "erg 137", "dekontaminacja", "nfpa 704", "level a"],
     summary:
-      "Na rampie magazynu chemicznego w La Puerta wózek widłowy przebił beczkę (55 galonów) z kwasem siarkowym (UN 1830, klasa 8 — substancja żrąca). Widoczne drażniące opary, dwóch pracowników ma podrażnienia oczu i skóry. Scenariusz ćwiczy procedurę Awareness/Ops (nie wylewać wody w ciemno!), odczyt ERG/NFPA 704, strefy gorącą/ciepłą/zimną oraz pełną dekontaminację.",
+      "Na rampie magazynu chemicznego w La Puerta wózek widłowy przebił beczkę (55 galonów) z kwasem siarkowym (UN 1830, klasa 8 - substancja żrąca). Widoczne drażniące opary, dwóch pracowników ma podrażnienia oczu i skóry. Scenariusz ćwiczy procedurę Awareness/Ops (nie wylewać wody w ciemno!), odczyt ERG/NFPA 704, strefy gorącą/ciepłą/zimną oraz pełną dekontaminację.",
     photoId: "hazmat_suits",
     basicInfo: [
       "Kwas siarkowy (UN 1830, DOT Guide 137) jest silnie żrący i reaguje gwałtownie z wodą (silne nagrzewanie, rozbryzg gorącego kwasu i toksyczna mgła!). Dlatego odruchowe „spłukanie rozlewiska linią gaśniczą” to katastrofalny błąd!",
@@ -3117,11 +3117,11 @@ export const CAT15_ARTICLES = [
       { name: "Prysznic awaryjny / duże ilości wody (wyłącznie do płukania OCZU i SKÓRY pacjenta po usunięciu odzieży)", note: "Decon medyczny na bezpiecznym dystansie" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Wyciek kwasu siarkowego (UN 1830)",
+      title: "Schemat decyzyjny - Wyciek kwasu siarkowego (UN 1830)",
       nodes: [
         { id: "hm1", label: "Zatrzymanie daleko NAWIETRZNIE i WYŻEJ (upwind/uphill)", type: "start", detail: "Wyznaczyć Cold Zone; zakaz wjazdu w chmurę!", yesTo: "hm2" },
-        { id: "hm2", label: "Lornetka: odczyt UN 1830 / NFPA 704 + telefon do magazynu", type: "process", detail: "Otworzyć ERG Guide 137 — żrący, reaguje z wodą!", yesTo: "hm3" },
-        { id: "hm3", label: "Isolate & Deny Entry — wezwanie HazMat Unit", type: "warning", detail: "NIE lać wody na plamę! Odgrodzić minimum 50–100 m.", yesTo: "hm4" },
+        { id: "hm2", label: "Lornetka: odczyt UN 1830 / NFPA 704 + telefon do magazynu", type: "process", detail: "Otworzyć ERG Guide 137 - żrący, reaguje z wodą!", yesTo: "hm3" },
+        { id: "hm3", label: "Isolate & Deny Entry - wezwanie HazMat Unit", type: "warning", detail: "NIE lać wody na plamę! Odgrodzić minimum 50-100 m.", yesTo: "hm4" },
         { id: "hm4", label: "Kierować 2 pracowników do strefy Warm (Gross Decon)", type: "process", detail: "Zdjęcie skażonej odzieży + obfite płukanie oczu/skóry.", yesTo: "hm5" },
         { id: "hm5", label: "HazMat Tech w kombinezonach A/B buduje tamę/absorpcję", type: "process", detail: "Zastosować suchy sorbent chemoodporny / neutralizator.", yesTo: "hm6" },
         { id: "hm6", label: "Dekontaminacja wyjściowa ratowników + pomiar pH", type: "process", detail: "Zapakować odpady do oznakowanych beczek (Overpack).", yesTo: "hm7" },
@@ -3130,7 +3130,7 @@ export const CAT15_ARTICLES = [
     },
     steps: [
       {
-        title: "1. Zasada kciuka — upwind, uphill, lornetka",
+        title: "1. Zasada kciuka - upwind, uphill, lornetka",
         desc: "Engine 18 widzi z daleka żółtawo-białe dymienie nad rampą i dwóch kaszlących pracowników trących oczy. Wóz zatrzymuje się 100 m po stronie nawietrznej, na lekkim wzniesieniu. Dowódca przez lornetkę odczytuje tabliczkę UN 1830 (Kwas Siarkowy) i otwiera ERG Guide 137.",
         checklist: [
           "Wyłączyć dostęp do rampy dla wszystkich aut (LSPD zamyka ulicę).",
@@ -3139,9 +3139,9 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Strefy Hot / Warm / Cold i wstępny Decon",
-        desc: "Dowódca wyznacza wyraźne strefy: Hot Zone (rampa i rozlewisko — wstęp tylko HazMat Tech), Warm Zone (korytarz mycia/Decon), Cold Zone (Command Post, Rescue 18 i Staging). Dwóch pracowników zostaje przeprowadzonych wiatrem do Warm Zone.",
+        desc: "Dowódca wyznacza wyraźne strefy: Hot Zone (rampa i rozlewisko - wstęp tylko HazMat Tech), Warm Zone (korytarz mycia/Decon), Cold Zone (Command Post, Rescue 18 i Staging). Dwóch pracowników zostaje przeprowadzonych wiatrem do Warm Zone.",
         checklist: [
-          "Przed przewiezieniem do ambulansu MUSZĄ przejść Gross Decon (zdjęcie skażonego ubrania + 15 min obfitego płukania oczu/skóry) — inaczej skażą karetkę i cały SOR!",
+          "Przed przewiezieniem do ambulansu MUSZĄ przejść Gross Decon (zdjęcie skażonego ubrania + 15 min obfitego płukania oczu/skóry) - inaczej skażą karetkę i cały SOR!",
         ],
       },
       {
@@ -3161,7 +3161,7 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "Podział stref HazMat — La Puerta (UN 1830)",
+      caption: "Podział stref HazMat - La Puerta (UN 1830)",
       headers: ["Strefa", "Kto wchodzi", "Czynności"],
       rows: [
         ["Hot Zone (Czerwona)", "Tylko HazMat Tech (Level A/B + SCBA)", "Zatrzymanie wycieku, absorpcja, overpack beczki"],
@@ -3180,11 +3180,11 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "La Puerta — „Przebita beczka z UN 1830”",
+      title: "La Puerta - „Przebita beczka z UN 1830”",
       dispatch:
-        "HazMat Incident — Chemical Spill, 1088 Banning Chemical Dock, La Puerta. Forklift punctured a 55-gallon drum, irritating vapor visible, 2 workers coughing with burning eyes. Full HazMat response.",
+        "HazMat Incident - Chemical Spill, 1088 Banning Chemical Dock, La Puerta. Forklift punctured a 55-gallon drum, irritating vapor visible, 2 workers coughing with burning eyes. Full HazMat response.",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 staged 300 feet upwind and uphill. Observing white fuming liquid from loading dock. Binoculars confirm placard UN 1830 — Sulfuric Acid, ERG Guide 137. Holding at Awareness level, requesting HazMat Tech Squad and Decon.”",
+        "Engine 18: „Dispatch, Engine 18 staged 300 feet upwind and uphill. Observing white fuming liquid from loading dock. Binoculars confirm placard UN 1830 - Sulfuric Acid, ERG Guide 137. Holding at Awareness level, requesting HazMat Tech Squad and Decon.”",
         "HazMat Command: „All units: DO NOT apply water to spill. Hot/Warm/Cold zones marked. Directing the two exposed workers to Warm Zone for gross decon and eye flush before EMS patient contact.”",
         "HazMat Tech 1: „Command, Level A entry team exiting Hot Zone. Leak contained with dry neutralizing sorbent and placed in overpack drum. Moving to Decon wash.”",
       ],
@@ -3209,7 +3209,7 @@ export const CAT15_ARTICLES = [
       priority: "Krytyczny",
       units: ["Engine 18", "Squad 18 / HazMat Unit", "Decon Unit", "Rescue 18", "Battalion 18", "LSPD"],
       hazards: [
-        "Silnie żrąca substancja (UN 1830 — oparzenia chemiczne i opary)",
+        "Silnie żrąca substancja (UN 1830 - oparzenia chemiczne i opary)",
         "Gwałtowna reakcja kwasu z wodą (rozprysk / ciepło)",
         "Wtórne skażenie karetek i szpitala bez wcześniejszego Decon",
         "Brak widocznych granic toksycznej chmury przy zmianie wiatru",
@@ -3226,7 +3226,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.23 — ZALANIE BUDYNKU I ZAGROŻENIE WODNE
+  // 15.23 - ZALANIE BUDYNKU I ZAGROŻENIE WODNE
   // =========================================================================
   {
     id: "cat15-zalanie-budynku",
@@ -3243,7 +3243,7 @@ export const CAT15_ARTICLES = [
     photoId: "water_swiftwater_rescue",
     basicInfo: [
       "Zalane piwnice i garaże podziemne to zdradliwe środowisko: woda może być skażona ściekami i olejami z aut, skrywać ostre przeszkody lub otwarte studzienki, a przede wszystkim przewodzi prąd ze znajdujących się pod powierzchnią gniazdek i rozdzielnic.",
-      "Bezwzględna zasada: NIKT nie stawia stopy w stojącej wodzie wewnątrz budynku, dopóki zasilanie elektryczne (główny wyłącznik na zewnątrz lub sieć miejska Power Utility) nie zostanie fizycznie odłączone i zablokowane (LOTO — Lockout/Tagout).",
+      "Bezwzględna zasada: NIKT nie stawia stopy w stojącej wodzie wewnątrz budynku, dopóki zasilanie elektryczne (główny wyłącznik na zewnątrz lub sieć miejska Power Utility) nie zostanie fizycznie odłączone i zablokowane (LOTO - Lockout/Tagout).",
       "Po ewakuacji pracownika następuje odpompowanie wody pompami szlamowymi/zanurzeniowymi oraz ostrzeżenie właściciela przed ponownym włączeniem prądu bez przeglądu elektryka.",
     ],
     purpose:
@@ -3260,12 +3260,12 @@ export const CAT15_ARTICLES = [
       { name: "Koc termiczny (Rescue 18)", note: "Ochrona wychłodzonego pracownika przed hipotermią" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Zalana piwnica z osobą w środku",
+      title: "Schemat decyzyjny - Zalana piwnica z osobą w środku",
       nodes: [
-        { id: "fl1", label: "Przyjazd — lokalizacja pracownika i poziomu wody", type: "start", detail: "Kontakt głosowy z góry schodów (poziom 1.2 m).", yesTo: "fl2" },
+        { id: "fl1", label: "Przyjazd - lokalizacja pracownika i poziomu wody", type: "start", detail: "Kontakt głosowy z góry schodów (poziom 1.2 m).", yesTo: "fl2" },
         { id: "fl2", label: "Czy prąd w piwnicy/budynku jest odłączony (LOTO)?", type: "decision", yesTo: "fl4", noTo: "fl3" },
         { id: "fl3", label: "STOP! Zakaz wejścia do wody! Wyłączyć prąd / Utility", type: "warning", detail: "Śmiertelne ryzyko porażenia w ciemnej wodzie!", yesTo: "fl4" },
-        { id: "fl4", label: "Wejście w PFD/drysuit (asekuracja liną) + rzutka", type: "process", detail: "Ostrożnie — ukryte stopnie, krzesła, studzienki.", yesTo: "fl5" },
+        { id: "fl4", label: "Wejście w PFD/drysuit (asekuracja liną) + rzutka", type: "process", detail: "Ostrożnie - ukryte stopnie, krzesła, studzienki.", yesTo: "fl5" },
         { id: "fl5", label: "Ewakuacja archiwisty na górę + ogrzanie (EMS)", type: "process", detail: "Ocena hipotermii i kontaktu ze skażoną wodą.", yesTo: "fl6" },
         { id: "fl6", label: "Zakup/odcięcie rury przez Water Dept + pompowanie", type: "process", detail: "Odprowadzać wodę z dala od wejść i transformatorów.", yesTo: "fl7" },
         { id: "fl7", label: "Zakaz włączania prądu do kontroli elektryka!", type: "end", detail: "Przekazanie zarządcy i służbom wodociągowym." },
@@ -3276,15 +3276,15 @@ export const CAT15_ARTICLES = [
         title: "1. Rozpoznanie i bezwzględne STOP przy wodzie",
         desc: "Z klatki schodowej prowadzącej do archiwum słychać wołanie archiwisty stojącego na wysokim stalowym regale. Światła w piwnicy wciąż migają! Dowódca zatrzymuje strażaków na suchym półpiętrze i zabrania schodzenia niżej.",
         checklist: [
-          "Upewnić się, że poszkodowany ma suchy grunt pod stopami i może spokojnie zaczekać 3–4 minuty.",
-          "Natychmiast wezwać miejskie wodociągi (Water Dept — zakręcenie głównej zasuwy) i energetykę (Power Utility).",
+          "Upewnić się, że poszkodowany ma suchy grunt pod stopami i może spokojnie zaczekać 3-4 minuty.",
+          "Natychmiast wezwać miejskie wodociągi (Water Dept - zakręcenie głównej zasuwy) i energetykę (Power Utility).",
         ],
       },
       {
         title: "2. Wyłączenie prądu (LOTO)",
         desc: "Strażak lub technik budynku wyłącza główny bezpiecznik całego obiektu w suchej zewnętrznej skrzynce i zakłada kłódkę/zawieszkę LOTO. Następnie bezdotykowym próbnikiem potwierdza brak napięcia przy poręczy i futrynie.",
         checklist: [
-          "Uwaga: jeśli w budynku działa agregat awaryjny (UPS/generator) — również go odłączyć!",
+          "Uwaga: jeśli w budynku działa agregat awaryjny (UPS/generator) - również go odłączyć!",
         ],
       },
       {
@@ -3321,20 +3321,20 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "El Burro Heights — „Światło miga w zalanej piwnicy”",
+      title: "El Burro Heights - „Światło miga w zalanej piwnicy”",
       dispatch:
         "Water Rescue / Building Flooding, 1409 El Burro Blvd (clinic basement). Burst water main flooding basement archive to 4 feet. Clerk trapped on desk, electricity still flickering. Engine 18, Squad 18, Rescue 18.",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 on scene. Water 4 feet deep in basement, lights flickering — zero entry until power is killed! Requesting Power Utility and Water Dept emergency shutoff.”",
+        "Engine 18: „Dispatch, Engine 18 on scene. Water 4 feet deep in basement, lights flickering - zero entry until power is killed! Requesting Power Utility and Water Dept emergency shutoff.”",
         "Squad 18: „Command, main exterior breaker shut off and locked out (LOTO). Backup lights confirmed dead. Entering in drysuits with tether to retrieve clerk.”",
-        "Rescue 18: „Command, elderly clerk out safely, dry clothes and blankets applied. Mild shivering, minor scrape on shin cleaned — transporting for eval.”",
+        "Rescue 18: „Command, elderly clerk out safely, dry clothes and blankets applied. Mild shivering, minor scrape on shin cleaned - transporting for eval.”",
       ],
       narrative: [
-        "W nerwach pracownica recepcji namawia strażaków: „Wejdźcie szybko, zalewa dokumenty!”. Dowódca spokojnie wskazuje na migającą świetlówkę tuż nad lustrem wody — nikt nie ruszy się z półpiętra przed wyłączeniem prądu.",
+        "W nerwach pracownica recepcji namawia strażaków: „Wejdźcie szybko, zalewa dokumenty!”. Dowódca spokojnie wskazuje na migającą świetlówkę tuż nad lustrem wody - nikt nie ruszy się z półpiętra przed wyłączeniem prądu.",
         "Po odcięciu głównego bezpiecznika ratownicy w kombinezonach szybko przeprowadzają archiwistę po schodach i stawiają pompę szlamową.",
       ],
       rpNote:
-        "Klasyczny test zdrowego rozsądku w FiveM RP: wielu graczy odruchowo wbiega po schodach w wodę — pamiętaj o LOTO i wyłączeniu zasilania zanim ratownik zamoczy buty!",
+        "Klasyczny test zdrowego rozsądku w FiveM RP: wielu graczy odruchowo wbiega po schodach w wodę - pamiętaj o LOTO i wyłączeniu zasilania zanim ratownik zamoczy buty!",
     },
     commonMistakes: [
       "Wejście do zalanej piwnicy przy włączonym zasilaniu elektrycznym (śmiertelny błąd!).",
@@ -3355,7 +3355,7 @@ export const CAT15_ARTICLES = [
         "Zanieczyszczenie biologiczne i chemiczne (oleje/ścieki)",
         "Hipotermia uwięzionego pracownika",
       ],
-      commandStructure: "Single Command (El Burro Command — LOTO/Safety, Water Entry, Dewatering)",
+      commandStructure: "Single Command (El Burro Command - LOTO/Safety, Water Entry, Dewatering)",
       agencies: ["SAFD", "EMS", "Wodociągi (Water Dept)", "Energetyka (Power Utility)"],
       completionCriteria: [
         "Pracownik ewakuowany, ogrzany i sprawdzony przez EMS.",
@@ -3366,7 +3366,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.24 — OSOBA UWIĘZIONA W WINDZIE
+  // 15.24 - OSOBA UWIĘZIONA W WINDZIE
   // =========================================================================
   {
     id: "cat15-osoba-uwiaziona-w-windzie",
@@ -3379,11 +3379,11 @@ export const CAT15_ARTICLES = [
     trainingRequired: "Bezpieczeństwo szybów windowych, LOTO maszynowni i praca z mechanikiem",
     tags: ["winda", "arcadius", "pillbox hill", "uwięziona osoba", "klaustrofobia", "szyb", "drop key", "loto"],
     summary:
-      "Po krótkim zaniku napięcia w biurowcu Arcadius Business Center winda utknęła między 11. a 12. piętrem — w środku są 4 osoby (jedna z silnym atakiem paniki i klaustrofobii). Kluczem jest decyzja: kiedy spokojnie czekać na mechanika, a kiedy bezpiecznie ewakuować pasażerów po wcześniejszym odłączeniu zasilania (LOTO)!",
+      "Po krótkim zaniku napięcia w biurowcu Arcadius Business Center winda utknęła między 11. a 12. piętrem - w środku są 4 osoby (jedna z silnym atakiem paniki i klaustrofobii). Kluczem jest decyzja: kiedy spokojnie czekać na mechanika, a kiedy bezpiecznie ewakuować pasażerów po wcześniejszym odłączeniu zasilania (LOTO)!",
     photoId: "rope_rescue",
     basicInfo: [
-      "Większość zatrzymań wind bez pożaru i bez stanu bezpośredniego zagrożenia życia to zdarzenia typu „non-emergent entrapment” — w USA strażacy bardzo często czekają na licencjonowanego mechanika wind (Elevator Technician), bo siłowe otwieranie drzwi bez LOTO potrafi uruchomić kabinę w trakcie wychodzenia człowieka!",
-      "Najważniejszy wyjątek: ciężki stan medyczny (ból w klatce, bezdech, zasłabnięcie) lub pożar w szybie. Wtedy — i TYLKO wtedy, gdy główny wyłącznik w maszynowni jest odłączony i zablokowany (LOTO) — można wykonać kontrolowaną ewakuację kluczem awaryjnym (drop key).",
+      "Większość zatrzymań wind bez pożaru i bez stanu bezpośredniego zagrożenia życia to zdarzenia typu „non-emergent entrapment” - w USA strażacy bardzo często czekają na licencjonowanego mechanika wind (Elevator Technician), bo siłowe otwieranie drzwi bez LOTO potrafi uruchomić kabinę w trakcie wychodzenia człowieka!",
+      "Najważniejszy wyjątek: ciężki stan medyczny (ból w klatce, bezdech, zasłabnięcie) lub pożar w szybie. Wtedy - i TYLKO wtedy, gdy główny wyłącznik w maszynowni jest odłączony i zablokowany (LOTO) - można wykonać kontrolowaną ewakuację kluczem awaryjnym (drop key).",
       "Jeśli kabina stoi między piętrami, największym ryzykiem jest upadek pasażera w otwartą szczelinę szybu pod podłogą windy! Strażak zawsze zamyka tę szczelinę swoim ciałem/barierą lub asekuruje liną.",
     ],
     purpose:
@@ -3400,22 +3400,22 @@ export const CAT15_ARTICLES = [
       { name: "Ochrona dróg oddechowych i pulsoksymetr (Rescue 18 w gotowości)", note: "W razie nasilenia paniki/duszności" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Osoby uwięzione w windzie",
+      title: "Schemat decyzyjny - Osoby uwięzione w windzie",
       nodes: [
-        { id: "el1", label: "Wejście do holu — sprawdzenie tablicy + kontakt głosowy", type: "start", detail: "Potwierdzić liczbę osób (4), piętro (11/12) i brak dymu.", yesTo: "el2" },
+        { id: "el1", label: "Wejście do holu - sprawdzenie tablicy + kontakt głosowy", type: "start", detail: "Potwierdzić liczbę osób (4), piętro (11/12) i brak dymu.", yesTo: "el2" },
         { id: "el2", label: "Czy jest pożar, dym lub pilne zagrożenie życia?", type: "decision", yesTo: "el4", noTo: "el3" },
         { id: "el3", label: "Uspokajać pasażerów i czekać na Elevator Tech", type: "process", detail: "Sprawdzać samopoczucie co 2 min; ETA mechanika.", yesTo: "el5" },
         { id: "el4", label: "OBOWIĄZKOWO: LOTO zasilania w maszynowni!", type: "warning", detail: "Dwukrotnie potwierdzić numer właściwego szybu!", yesTo: "el6" },
         { id: "el5", label: "Mechanik sprowadza kabinę równo z progiem", type: "process", detail: "Bez ryzyka upadku w szczelinę szybu.", yesTo: "el8" },
         { id: "el6", label: "Drop key -> ocena różnicy poziomów (stopień ≤ 90 cm?)", type: "decision", yesTo: "el7", noTo: "el5" },
-        { id: "el7", label: "Zabezpieczyć szczelinę szybu + ewakuacja po jednej osobie", type: "process", detail: "Asysta dwoma rękami — uwaga na telefon/torby!", yesTo: "el8" },
+        { id: "el7", label: "Zabezpieczyć szczelinę szybu + ewakuacja po jednej osobie", type: "process", detail: "Asysta dwoma rękami - uwaga na telefon/torby!", yesTo: "el8" },
         { id: "el8", label: "Przegląd EMS (osoba z paniką) + taśma „Out of Service”", type: "end", detail: "Winda wyłączona z użytku do pełnej naprawy." },
       ],
     },
     steps: [
       {
         title: "1. Lokalizacja i uspokojenie przez interkom / drzwi",
-        desc: "Załoga Ladder 18 ustala u ochrony, że kabina nr 3 zatrzymała się tuż poniżej 12. piętra. Przez szparę w drzwiach strażak przedstawia się głośno i spokojnie — 4 pracowników jest zdrowych, ale młoda kobieta hiperwentyluje z powodu klaustrofobii.",
+        desc: "Załoga Ladder 18 ustala u ochrony, że kabina nr 3 zatrzymała się tuż poniżej 12. piętra. Przez szparę w drzwiach strażak przedstawia się głośno i spokojnie - 4 pracowników jest zdrowych, ale młoda kobieta hiperwentyluje z powodu klaustrofobii.",
         checklist: [
           "Wykluczyć dym, zapach spalenizny lub wodę kapiącą do szybu.",
           "Natychmiast poprosić ochronę o wezwanie mechanika wind.",
@@ -3423,14 +3423,14 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Rozpoznanie maszynowni i weryfikacja numeru szybu",
-        desc: "Drugi strażak z konserwatorem idzie na piętro techniczne (maszynownię). Nigdy nie wolno wyłączać przypadkowego bezpiecznika — dokładnie sprawdza się oznaczenie „Car #3”.",
+        desc: "Drugi strażak z konserwatorem idzie na piętro techniczne (maszynownię). Nigdy nie wolno wyłączać przypadkowego bezpiecznika - dokładnie sprawdza się oznaczenie „Car #3”.",
         checklist: [
           "Jeśli kobieta przechodzi ostry atak paniki zagrażający zdrowiu lub mechanik utknął w korku, wyłączyć i zablokować zasilanie Car #3 (LOTO) przed jakimkolwiek otwieraniem drzwi.",
         ],
       },
       {
         title: "3. Kontrola różnicy poziomów i blokada przepaści",
-        desc: "Po użyciu klucza awaryjnego widać, że podłoga kabiny stoi ok. 70 cm powyżej podłogi 11. piętra — pod spodem zieje ciemna otchłań szybu! Strażacy najpierw odgradzają cały hol i zamykają otwartą szczelinę pod drzwiami specjalną osłoną lub ustawiają stabilne schodki pod kontrolą dwóch ratowników.",
+        desc: "Po użyciu klucza awaryjnego widać, że podłoga kabiny stoi ok. 70 cm powyżej podłogi 11. piętra - pod spodem zieje ciemna otchłań szybu! Strażacy najpierw odgradzają cały hol i zamykają otwartą szczelinę pod drzwiami specjalną osłoną lub ustawiają stabilne schodki pod kontrolą dwóch ratowników.",
         checklist: [
           "Uwaga: jeśli różnica poziomów przekracza ok. 90 cm i brak nagłego zagrożenia, bezpieczniej poczekać na mechanika do zrównania kabiny!",
           "Wychodzenie odbywa się pojedynczo: najpierw osoba najbardziej spokojna (albo wymagająca pilnego EMS), ręce wolne od torebek.",
@@ -3438,7 +3438,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "4. Opieka nad osobą w panice i wyłączenie windy",
-        desc: "Rescue 18 prowadzi spokojny trening oddechu dla kobiety z klaustrofobią (po wyjściu objawy zwykle ustępują w kilka minut). Na drzwiach 12. i 1. piętra zawiesza się taśmę i kartkę „Nie używać — awaria”.",
+        desc: "Rescue 18 prowadzi spokojny trening oddechu dla kobiety z klaustrofobią (po wyjściu objawy zwykle ustępują w kilka minut). Na drzwiach 12. i 1. piętra zawiesza się taśmę i kartkę „Nie używać - awaria”.",
         checklist: [
           "Upewnić się, że nikt inny nie stoi w innych windach w tym samym banku.",
         ],
@@ -3455,12 +3455,12 @@ export const CAT15_ARTICLES = [
       ],
     },
     rpExample: {
-      title: "Arcadius Center — „Zatrzymanie między 11. a 12. piętrem”",
+      title: "Arcadius Center - „Zatrzymanie między 11. a 12. piętrem”",
       dispatch:
         "Elevator Rescue, Arcadius Business Center, Pillbox Hill. Power brownout stalled Car #3 between floors 11 and 12. Four adults trapped, one having severe panic attack. Ladder 18, Rescue 18.",
       radio: [
         "Ladder 18: „Dispatch, Ladder 18 on 11th floor lobby. Voice contact made with 4 occupants in Car #3, no smoke, no injuries, one female hyperventilating. Requesting elevator mechanic ETA and heading to machine room for LOTO.”",
-        "Ladder 18 Officer: „Machine room confirms Car #3 main disconnect locked and tagged out. Door unlocked with drop key — cab floor 2 feet above sill. Blocking shaft gap, stepping out one at a time.”",
+        "Ladder 18 Officer: „Machine room confirms Car #3 main disconnect locked and tagged out. Door unlocked with drop key - cab floor 2 feet above sill. Blocking shaft gap, stepping out one at a time.”",
         "Rescue 18: „Command, all four out safely. Panic attack resolved with calm coaching, refusing transport. Elevator taped out of service pending technician inspection.”",
       ],
       narrative: [
@@ -3489,7 +3489,7 @@ export const CAT15_ARTICLES = [
         "Ostra panika/klaustrofobia pasażera",
         "Potencjalna awaria innych wind po zaniku zasilania",
       ],
-      commandStructure: "Single Command (dowódca Ladder 18 — Team Lobby + Team Machine Room)",
+      commandStructure: "Single Command (dowódca Ladder 18 - Team Lobby + Team Machine Room)",
       agencies: ["SAFD", "EMS", "Zarządca budynku / serwis wind"],
       completionCriteria: [
         "Wszystkie 4 osoby bezpiecznie na zewnątrz, kobieta po ataku paniki sprawdzona.",
@@ -3500,7 +3500,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.25 — OSOBA NA WYSOKOŚCI (ROPE RESCUE / SUSPENSION TRAUMA)
+  // 15.25 - OSOBA NA WYSOKOŚCI (ROPE RESCUE / SUSPENSION TRAUMA)
   // =========================================================================
   {
     id: "cat15-osoba-na-wysokosci",
@@ -3510,18 +3510,18 @@ export const CAT15_ARTICLES = [
     shortTitle: "Osoba na wysokości",
     badge: "Scenariusz RP • Krytyczny • Rope / Suspension",
     standardType: "hybrid",
-    trainingRequired: "Ratownictwo wysokościowe (Technical Rope Rescue — NFPA 2500 / 1670)",
+    trainingRequired: "Ratownictwo wysokościowe (Technical Rope Rescue - NFPA 2500 / 1670)",
     tags: ["wysokość", "rope rescue", "mile high club", "uprząż", "suspension trauma", "lina", "żuraw", "rusztowanie", "edge protection"],
     summary:
-      "Na budowie wieżowca Mile High Club w centrum Los Santos (ok. 40 m wysokości) pracownik po zsunięciu się rusztowania wisi bezwładnie w uprzęży chroniącej przed upadkiem. Czas tyka: zespół wisi w pasach (Suspension Trauma!) grozi utratą przytomności i śmiercią w ciągu 15–20 minut. Wymagany podwójny układ linowy (main + belay) i ochrona krawędzi.",
+      "Na budowie wieżowca Mile High Club w centrum Los Santos (ok. 40 m wysokości) pracownik po zsunięciu się rusztowania wisi bezwładnie w uprzęży chroniącej przed upadkiem. Czas tyka: zespół wisi w pasach (Suspension Trauma!) grozi utratą przytomności i śmiercią w ciągu 15-20 minut. Wymagany podwójny układ linowy (main + belay) i ochrona krawędzi.",
     photoId: "rope_rescue",
     basicInfo: [
-      "Wiszenie w nieruchomej uprzęży po powstrzymaniu upadku wywołuje tzw. zespół wstrząsu wiszenia (Suspension Trauma / Orthostatic Intolerance): pasy uciskają żyły udowe, krew zalega w nogach i mózg traci perfuzję. Nawet przytomny i zdrowy pracownik może stracić przytomność i umrzeć w mniej niż 15–20 minut!",
+      "Wiszenie w nieruchomej uprzęży po powstrzymaniu upadku wywołuje tzw. zespół wstrząsu wiszenia (Suspension Trauma / Orthostatic Intolerance): pasy uciskają żyły udowe, krew zalega w nogach i mózg traci perfuzję. Nawet przytomny i zdrowy pracownik może stracić przytomność i umrzeć w mniej niż 15-20 minut!",
       "W przypadku wysokości 40 m (poza zasięgiem krótkiej drabiny i przy silnym wietrze utrudniającym podjazd Ladder 18) uruchamia się zespół ratownictwa wysokościowego (Technical Rope Rescue) na dachu lub kondygnacji powyżej: układ dwulinowy (lina główna + niezależna asekuracja belay), ochrona krawędzi (edge protection) oraz bezpieczne punkty kotwiczenia (bombproof anchors).",
-      "Po zdjęciu pacjenta na twardy grunt ważna jest właściwa pozycja medyczna i monitorowanie (ostrożność wobec gwałtownego „rescue death” — według współczesnych wytycznych pozycja półsiedząca lub szybka ocena hemodynamiczna pod okiem Paramedic).",
+      "Po zdjęciu pacjenta na twardy grunt ważna jest właściwa pozycja medyczna i monitorowanie (ostrożność wobec gwałtownego „rescue death” - według współczesnych wytycznych pozycja półsiedząca lub szybka ocena hemodynamiczna pod okiem Paramedic).",
     ],
     purpose:
-      "Przećwiczenie ratownictwa linowego pod presją czasu (Suspension Trauma), bezwzględnej zasady podwójnej asekuracji (Two-Rope System), odgrodzenia strefy upadku na dole oraz koordynacji góra–dół.",
+      "Przećwiczenie ratownictwa linowego pod presją czasu (Suspension Trauma), bezwzględnej zasady podwójnej asekuracji (Two-Rope System), odgrodzenia strefy upadku na dole oraz koordynacji góra-dół.",
     whenToUse: [
       "Przy wypadkach na rusztowaniach, żurawiach, mostach, billboardach i dachach wieżowców (Downtown LS).",
       "Kiedy teren wyklucza użycie kosza drabiny mechanicznej (Ladder 18).",
@@ -3534,12 +3534,12 @@ export const CAT15_ARTICLES = [
       { name: "Zestaw ALS (Rescue 18) + taśma odgradzająca strefę zrzutu na dole", note: "Ryzyko spadającego klucza/kasku pracownika!" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Osoba wisząca w uprzęży (40 m)",
+      title: "Schemat decyzyjny - Osoba wisząca w uprzęży (40 m)",
       nodes: [
-        { id: "rr1", label: "Przyjazd — strefa zrzutu na dole (Drop Zone!) + zegar", type: "start", detail: "Start timera: Suspension Trauma < 15–20 min!", yesTo: "rr2" },
+        { id: "rr1", label: "Przyjazd - strefa zrzutu na dole (Drop Zone!) + zegar", type: "start", detail: "Start timera: Suspension Trauma < 15-20 min!", yesTo: "rr2" },
         { id: "rr2", label: "Czy sięgnie kosz Ladder 18 bez kolizji z wiatrem/kablami?", type: "decision", yesTo: "rr3", noTo: "rr4" },
         { id: "rr3", label: "Szybki podjazd koszem Ladder 18 (zabezpieczony ratownik)", type: "process", detail: "Najszybsza opcja jeśli bezpiecznie osiągalna.", yesTo: "rr7" },
-        { id: "rr4", label: "Zespół Rope Rescue piętro wyżej — „bombproof anchors”", type: "process", detail: "Dwie niezależne liny: Main + Belay + Edge Protection!", yesTo: "rr5" },
+        { id: "rr4", label: "Zespół Rope Rescue piętro wyżej - „bombproof anchors”", type: "process", detail: "Dwie niezależne liny: Main + Belay + Edge Protection!", yesTo: "rr5" },
         { id: "rr5", label: "Opuszczenie ratownika -> pick-off i odciążenie nóg", type: "warning", detail: "Natychmiast podać pętlę do stania lub unieść ciężar.", yesTo: "rr6" },
         { id: "rr6", label: "Kontrolowany zjazd do parteru (lub wciągnięcie na piętro)", type: "process", detail: "Druga osoba non-stop kontroluje Belay Line.", yesTo: "rr7" },
         { id: "rr7", label: "Post-rescue EMS (ostrożne ułożenie, EKG, obserwacja)", type: "end", detail: "Przekazanie budowy inspekcji BHP (Cal/OSHA)." },
@@ -3548,7 +3548,7 @@ export const CAT15_ARTICLES = [
     steps: [
       {
         title: "1. Strefa spadających przedmiotów i kontakt głosowy",
-        desc: "Na chodniku wokół Mile High Club LSPD i załoga Engine 18 błyskawicznie zamykają szeroki obwód (Drop Zone) — z wiszącego rusztowania mogą spaść narzędzia lub kask. Dowódca przez megafon krzyczy do pracownika, żeby ruszał palcami nóg i zaparł się stopami, jeśli sięga jakiejkolwiek belki.",
+        desc: "Na chodniku wokół Mile High Club LSPD i załoga Engine 18 błyskawicznie zamykają szeroki obwód (Drop Zone) - z wiszącego rusztowania mogą spaść narzędzia lub kask. Dowódca przez megafon krzyczy do pracownika, żeby ruszał palcami nóg i zaparł się stopami, jeśli sięga jakiejkolwiek belki.",
         checklist: [
           "Uruchomić czasomierz od momentu zawisania (kluczowa informacja dla lekarza!).",
           "Sprawdzić czy wiatr nie zagraża ustawieniu drabiny mechanicznej.",
@@ -3571,7 +3571,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "4. Zjazd na parter i opieka po-ratunkowa",
-        desc: "Na zsynchronizowaną komendę zespołu na górze ratownik wraz z pacjentem zjeżdżają płynnie w stronę tarasu lub ziemi (unikanie szarpnięć). Na dole Paramedic monitoruje ciśnienie i rytm serca (EKG — ryzyko zaburzeń elektrolitowych po uciśnięciu naczyń).",
+        desc: "Na zsynchronizowaną komendę zespołu na górze ratownik wraz z pacjentem zjeżdżają płynnie w stronę tarasu lub ziemi (unikanie szarpnięć). Na dole Paramedic monitoruje ciśnienie i rytm serca (EKG - ryzyko zaburzeń elektrolitowych po uciśnięciu naczyń).",
         checklist: [
           "Ostrożnie monitorować pacjenta w pozycji komfortowej/półsiedzącej zgodnie z lokalnym protokołem EMS (unikać gwałtownej zmiany z pionu do poziomu przy skrajnym zastoju krwi).",
         ],
@@ -3579,26 +3579,26 @@ export const CAT15_ARTICLES = [
     ],
     safety: {
       level: "danger",
-      title: "Żelazne zasady — ratownictwo wysokościowe",
+      title: "Żelazne zasady - ratownictwo wysokościowe",
       items: [
         "Brak podwójnej liny (Main + niezależny Belay) jest niedopuszczalny w akcjach ratowniczych!",
         "Tarcie liny o ostrą krawędź betonu lub rusztowania bez ochraniacza (edge pad) przecina linę w sekundy!",
         "Każdy na dole w strefie Drop Zone musi mieć kask i patrzeć w górę na komendy.",
-        "Suspension Trauma zabija nawet przy pozornie „zdrowym” pracowniku bez krwawienia — liczy się każda minuta!",
+        "Suspension Trauma zabija nawet przy pozornie „zdrowym” pracowniku bez krwawienia - liczy się każda minuta!",
       ],
     },
     rpExample: {
-      title: "Downtown LS — „Wiszący na 40 metrach pod Mile High”",
+      title: "Downtown LS - „Wiszący na 40 metrach pod Mile High”",
       dispatch:
         "High-Angle Rope Rescue, Mile High Club construction site, Downtown LS. Construction worker fell off shifted scaffold, hanging in harness approx. 130 feet up. Conscious but dizzy. Squad 18, Ladder 18, Rescue 18, LSPD.",
       radio: [
-        "Battalion 18: „Dispatch, Mile High Command established. Worker suspended ~40 meters on West facade, time suspended approx. 6 minutes. Drop zone cleared by LSPD. Ladder 18 obstructed by crane wires — deploying Squad 18 Rope Team.”",
+        "Battalion 18: „Dispatch, Mile High Command established. Worker suspended ~40 meters on West facade, time suspended approx. 6 minutes. Drop zone cleared by LSPD. Ladder 18 obstructed by crane wires - deploying Squad 18 Rope Team.”",
         "Rope Lead (Squad 18): „Command, bombproof anchor built on Level 14 concrete columns, edge rollers set, buddy check complete on Main and Belay. Rescuer descending now.”",
         "Rescuer 1: „Contact made! Worker attached to pick-off strap, old lanyard cut. Ready for controlled lower to ground EMS.”",
         "Rescue 18: „Command, patient received, vitals borderline dizzy, cardiac monitor attached, transporting Code 3 for suspension trauma evaluation.”",
       ],
       narrative: [
-        "Na dole panuje cisza przerywana tylko gwizdem wiatru i krótkimi komendami przez radio: „Main slack — Belay tight — Lowering”.",
+        "Na dole panuje cisza przerywana tylko gwizdem wiatru i krótkimi komendami przez radio: „Main slack - Belay tight - Lowering”.",
         "W ciągu 14 minut od zgłoszenia robotnik bezpiecznie dotyka nogami ziemi i oddaje kask ratownikom.",
       ],
       rpNote:
@@ -3618,12 +3618,12 @@ export const CAT15_ARTICLES = [
       priority: "Krytyczny",
       units: ["Squad 18 (Rope Rescue)", "Ladder 18", "Engine 18", "Rescue 18", "Battalion 18", "LSPD"],
       hazards: [
-        "Śmiertelne ryzyko Suspension Trauma (zegar 15–20 min)",
+        "Śmiertelne ryzyko Suspension Trauma (zegar 15-20 min)",
         "Upadek z wysokości 40 m i strefa spadających narzędzi (Drop Zone)",
         "Przetarcie liny o ostre krawędzie konstrukcji",
         "Silny wiatr na otwartej fasadzie wieżowca",
       ],
-      commandStructure: "Technical Rescue ICS (Mile High Command — Rigging/Anchor, Drop Zone Safety, EMS)",
+      commandStructure: "Technical Rescue ICS (Mile High Command - Rigging/Anchor, Drop Zone Safety, EMS)",
       agencies: ["SAFD Technical Rescue", "EMS (ALS)", "LSPD (zamknięcie ulicy)", "Kierownik budowy / inspekcja BHP"],
       completionCriteria: [
         "Pracownik bezpiecznie opuszczony i przewieziony do szpitala na ocenę kardiologiczną.",
@@ -3633,7 +3633,7 @@ export const CAT15_ARTICLES = [
     },
   },
   // =========================================================================
-  // 15.26 — POSZUKIWANIA ZAGINIONEJ OSOBY (SAR)
+  // 15.26 - POSZUKIWANIA ZAGINIONEJ OSOBY (SAR)
   // =========================================================================
   {
     id: "cat15-poszukiwania-zaginionej-osoby",
@@ -3650,7 +3650,7 @@ export const CAT15_ARTICLES = [
     photoId: "mountain_sar_helicopter",
     basicInfo: [
       "W akcjach poszukiwawczo-ratowniczych (SAR) kluczowa jest zasada „Containment First”: zanim setki ratowników rozbiegną się chaotycznie w krzaki, należy obstawić główne wyjścia ze szlaków, drogi gruntowe i koryto potoku, żeby zaginiony nie wyszedł niezauważony.",
-      "Punktem wyjścia jest dokładny LKP (Last Known Point — ostatnie potwierdzone miejsce pobytu) oraz wywiad z rodzicami: ubiór (czerwona kurtka!), choroby, zapas wody, bateria telefonu i zachowanie dziecka (czy się boi hałasu lub obcych?).",
+      "Punktem wyjścia jest dokładny LKP (Last Known Point - ostatnie potwierdzone miejsce pobytu) oraz wywiad z rodzicami: ubiór (czerwona kurtka!), choroby, zapas wody, bateria telefonu i zachowanie dziecka (czy się boi hałasu lub obcych?).",
       "Szybkie zespoły (Hasty Teams) idą szlakami i potokiem wołając i zostawiając chwile ciszy do nasłuchiwania, podczas gdy śmigłowiec Air Squad przeszukuje kamerą termowizyjną (FLIR) trudno dostępne jary.",
     ],
     purpose:
@@ -3667,14 +3667,14 @@ export const CAT15_ARTICLES = [
       { name: "Nosze terenowe (Stokes Basket z kołem) lub ewakuacja powietrzna", note: "Transport ze szlaku" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Poszukiwania zaginionego dziecka (SAR)",
+      title: "Schemat decyzyjny - Poszukiwania zaginionego dziecka (SAR)",
       nodes: [
-        { id: "sr1", label: "Wejście na szlak — Command Post na parkingu", type: "start", detail: "Unified Command: SAFD + SASPR + LSSD.", yesTo: "sr2" },
+        { id: "sr1", label: "Wejście na szlak - Command Post na parkingu", type: "start", detail: "Unified Command: SAFD + SASPR + LSSD.", yesTo: "sr2" },
         { id: "sr2", label: "Wywiad z rodzicami + wyznaczenie LKP", type: "process", detail: "Czerwona kurtka, 11 lat, ostatni ping: znak B.", yesTo: "sr3" },
         { id: "sr3", label: "Containment (patrole na drogach) + Hasty Teams na szlaki", type: "process", detail: "Krok: głośne wołanie -> 20 s ciszy na nasłuch.", yesTo: "sr4" },
         { id: "sr4", label: "Wsparcie z powietrza: FLIR wzdłuż Cassidy Creek", type: "process", detail: "Utrzymać czystość korespondencji Air-to-Ground.", yesTo: "sr5" },
         { id: "sr5", label: "Czy znaleziono ślad lub wykryto źródło ciepła?", type: "decision", yesTo: "sr6", noTo: "sr3" },
-        { id: "sr6", label: "Potwierdzenie kontaktu — ocena ABCDE i hipotermii", type: "process", detail: "Skręcona kostka, łagodne wychłodzenie — okryć NRC!", yesTo: "sr7" },
+        { id: "sr6", label: "Potwierdzenie kontaktu - ocena ABCDE i hipotermii", type: "process", detail: "Skręcona kostka, łagodne wychłodzenie - okryć NRC!", yesTo: "sr7" },
         { id: "sr7", label: "Transport (terenowy / śmigłowiec) do rodziców i EMS", type: "end", detail: "Odwołać wszystkie zespoły i przeliczyć ludzi!" },
       ],
     },
@@ -3683,12 +3683,12 @@ export const CAT15_ARTICLES = [
         title: "1. Unified Command i ustalenie LKP",
         desc: "Na parkingu u wylotu szlaku Cassidy Creek powstaje Command Post z udziałem SAFD, leśniczych SASPR i zastępcy szeryfa LSSD. Rodzice dostarczają dokładny opis 11-latka (czerwona kurtka, niebieski plecak, lekki strach przed ciemnością) oraz ostatni ping telefonu z okolic znaku B.",
         checklist: [
-          "Zabezpieczyć obuwie/bluzę dziecka dla ewentualnego psa tropiącego (K9 — nie dotykać gołymi rękami!).",
+          "Zabezpieczyć obuwie/bluzę dziecka dla ewentualnego psa tropiącego (K9 - nie dotykać gołymi rękami!).",
           "Poprosić rodziców, żeby zostali w Command Post (nie rozchodzili się na szlak!).",
         ],
       },
       {
-        title: "2. Rozmieszczenie sił — Containment i Hasty Teams",
+        title: "2. Rozmieszczenie sił - Containment i Hasty Teams",
         desc: "Zamiast wysyłać wszystkich jednym szlakiem, LSSD obstawia drogi wyjazdowe (Containment), SASPR i dwaj strażacy idą jako Hasty Team 1 prosto od LKP w stronę potoku, a Hasty Team 2 idzie granią nad wąwozem.",
         checklist: [
           "Technika „Sound Sweep”: zatrzymać się, krzyknąć imię dziecka, a potem słuchać w absolutnej ciszy przez 20 sekund.",
@@ -3697,7 +3697,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Wsparcie lotnicze (Air Squad FLIR)",
-        desc: "Wraz z zachodem słońca śmigłowiec patroluje skarpę wzdłuż strumienia kamerą termowizyjną. Operator zgłasza mały punkt ciepła przy głazach 300 m poniżej znaku B — naprowadza Hasty Team 1 latarką/strobe.",
+        desc: "Wraz z zachodem słońca śmigłowiec patroluje skarpę wzdłuż strumienia kamerą termowizyjną. Operator zgłasza mały punkt ciepła przy głazach 300 m poniżej znaku B - naprowadza Hasty Team 1 latarką/strobe.",
         checklist: [
           "Po znalezieniu dziecka natychmiast potwierdzić tożsamość i stan przytomności przez radio.",
         ],
@@ -3714,14 +3714,14 @@ export const CAT15_ARTICLES = [
       level: "warning",
       title: "Zagrożenia podczas górskich poszukiwań (SAR)",
       items: [
-        "Zapadający zmrok i gwałtowny spadek temperatury w kanionie — ryzyko wychłodzenia zarówno dziecka, jak i nieprzygotowanych ratowników.",
+        "Zapadający zmrok i gwałtowny spadek temperatury w kanionie - ryzyko wychłodzenia zarówno dziecka, jak i nieprzygotowanych ratowników.",
         "Niebezpieczne luźne kamienie i urwiska nad strumieniem Cassidy Creek.",
         "Brak zasięgu radiowego w głębokich wąwozach (potrzeba przekaźnika na grani lub śmigłowca).",
         "Emocjonalne wtargnięcie rodziców lub ochotników na niebezpieczny teren bez nadzoru.",
       ],
     },
     rpExample: {
-      title: "Raton Canyon — „Czerwona kurtka nad Cassidy Creek”",
+      title: "Raton Canyon - „Czerwona kurtka nad Cassidy Creek”",
       dispatch:
         "Missing Person / SAR, Raton Canyon trailhead (Cassidy Creek). 11-year-old male separated from family 3 hours ago, wearing red jacket. Last phone ping near Marker B. Dropping temp. Unified Response: SAFD, SASPR, LSSD, Air Squad.",
       radio: [
@@ -3730,7 +3730,7 @@ export const CAT15_ARTICLES = [
         "Hasty Team 1: „Command, subject located! 11yo male alert, mild shivering, right ankle sprain. Wrapping in emergency blankets, packaging in Stokes for carry-out.”",
       ],
       narrative: [
-        "Na znaku B zespół zatrzymuje się, gasi latarki i na chwilę zamiera — ciche wołanie miesza się z szumem strumienia, aż z góry przychodzi potwierdzenie od operatora termowizji.",
+        "Na znaku B zespół zatrzymuje się, gasi latarki i na chwilę zamiera - ciche wołanie miesza się z szumem strumienia, aż z góry przychodzi potwierdzenie od operatora termowizji.",
         "Na parkingu wzruszeni rodzice czekają z ciepłą herbatą obok Rescue 18, gdy strażacy z uśmiechem oddają im chłopca.",
       ],
       rpNote:
@@ -3766,25 +3766,25 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.27 — WYPADEK NA AUTOSTRADZIE SZYBKIEGO RUCHU (HIGH-SPEED TIM)
+  // 15.27 - WYPADEK NA AUTOSTRADZIE SZYBKIEGO RUCHU (HIGH-SPEED TIM)
   // =========================================================================
   {
     id: "cat15-wypadek-na-autostradzie",
     categoryId: "cat-15",
     code: "15.27",
-    title: "Wypadek na autostradzie szybkiego ruchu (Highway Crash — TIM)",
+    title: "Wypadek na autostradzie szybkiego ruchu (Highway Crash - TIM)",
     shortTitle: "Wypadek na autostradzie",
     badge: "Scenariusz RP • Krytyczny • TIM / Blocking",
     standardType: "hybrid",
     trainingRequired: "Traffic Incident Management (TIM), ANSI vests i taktyka blocking",
     tags: ["autostrada", "del perro freeway", "i-5", "tim", "blocking", "kamizelka odblaskowa", "hit and run", "sahp", "traffic break"],
     summary:
-      "Wypadek podczas godzin szczytu na szybkim lewym pasie (#1) Los Santos Freeway: tylne uderzenie w furgonetkę techniczną i zbiegający z miejsca sprawca. Zdarzenie o skrajnym ryzyku śmiertelnego potrącenia ratowników (Struck-By!). Ćwiczy precyzyjne ustawienie tarczy ochronnej (Engine blocking 20–30°), pracę w kamizelkach ANSI i błyskawiczne przywrócenie przejezdności z SAHP.",
+      "Wypadek podczas godzin szczytu na szybkim lewym pasie (#1) Los Santos Freeway: tylne uderzenie w furgonetkę techniczną i zbiegający z miejsca sprawca. Zdarzenie o skrajnym ryzyku śmiertelnego potrącenia ratowników (Struck-By!). Ćwiczy precyzyjne ustawienie tarczy ochronnej (Engine blocking 20-30°), pracę w kamizelkach ANSI i błyskawiczne przywrócenie przejezdności z SAHP.",
     photoId: "highway_crash_blocking",
     basicInfo: [
       "Więcej strażaków i policjantów w USA ginie podczas zwykłej pracy na autostradzie (potrącenie przez rozkojarzonych kierowców) niż w bezpośrednim pożarze budynku! Dlatego głównym wrogiem w tym scenariuszu jest pędzący obok ruch.",
-      "Standard TIM (Traffic Incident Management) wymaga: ustawienia ciężkiego wozu gaśniczego 30 m PRZED miejscem wypadku (upstream) pod kątem 20–30° z kołami skręconymi od miejsca pracy (żeby po uderzeniu wóz nie wleciał na ratowników!), wyłączenia zbędnych przednich białych świateł oślepiających nadjeżdżających w nocy oraz noszenia kamizelek odblaskowych ANSI przez każdego.",
-      "Każda minuta zamknięcia 4-pasmowej autostrady zwiększa korek i ryzyko wtórnego wypadku z tyłu kolejki — SAHP wykonuje tzw. „Traffic Break” i zamyka wyłącznie absolutnie niezbędną liczbę pasów.",
+      "Standard TIM (Traffic Incident Management) wymaga: ustawienia ciężkiego wozu gaśniczego 30 m PRZED miejscem wypadku (upstream) pod kątem 20-30° z kołami skręconymi od miejsca pracy (żeby po uderzeniu wóz nie wleciał na ratowników!), wyłączenia zbędnych przednich białych świateł oślepiających nadjeżdżających w nocy oraz noszenia kamizelek odblaskowych ANSI przez każdego.",
+      "Każda minuta zamknięcia 4-pasmowej autostrady zwiększa korek i ryzyko wtórnego wypadku z tyłu kolejki - SAHP wykonuje tzw. „Traffic Break” i zamyka wyłącznie absolutnie niezbędną liczbę pasów.",
     ],
     purpose:
       "Wpojenie bezwzględnej dyscypliny bezpieczeństwa drogowego (TIM): kąta blokowania, skręcenia kół przednich, obserwatora ruchu (Traffic Spotter), pracy od strony bezpiecznej (nie od czynnego pasa!) oraz szybkiej współpracy z SAHP.",
@@ -3799,21 +3799,21 @@ export const CAT15_ARTICLES = [
       { name: "Zestaw pierwszej pomocy / stabilizacji i miotła + sorbent", note: "Minimalny czas obecności na pasie #1" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Bezpieczeństwo autostrady (TIM)",
+      title: "Schemat decyzyjny - Bezpieczeństwo autostrady (TIM)",
       nodes: [
-        { id: "hw1", label: "Podjazd pod kątem 20–30° — 30 m PRZED wrakiem", type: "start", detail: "Koła skręcone OD ratowników (na wypadek uderzenia!).", yesTo: "hw2" },
+        { id: "hw1", label: "Podjazd pod kątem 20-30° - 30 m PRZED wrakiem", type: "start", detail: "Koła skręcone OD ratowników (na wypadek uderzenia!).", yesTo: "hw2" },
         { id: "hw2", label: "Kamizelki ANSI + wyjście od strony bariery (NO traffic side!)", type: "warning", detail: "Zakaz wysiadania wprost na czynny pas #2!", yesTo: "hw3" },
         { id: "hw3", label: "SAHP wykonuje Traffic Break / zamyka pasy #1 i #2", type: "process", detail: "Wyznaczyć Traffic Spotter z gwizdkiem/klaksonem.", yesTo: "hw4" },
         { id: "hw4", label: "Czy poszkodowany wymaga hydrauliki lub szybkiego EMS?", type: "decision", yesTo: "hw5", noTo: "hw6" },
         { id: "hw5", label: "Błyskawiczny Load-and-Go do Rescue 18 za tarczą Engine", type: "process", detail: "Karetka zawsze parkuje ZA blokującym wozem!", yesTo: "hw6" },
         { id: "hw6", label: "Szybkie uprzątnięcie szkła/plam (Quick Clearance)", type: "process", detail: "Minimalizować czas postoju w godzinach szczytu.", yesTo: "hw7" },
-        { id: "hw7", label: "Wyjazd za osłoną SAHP — przywrócenie płynności", type: "end", detail: "Ostatni pachołek zbiera się od końca." },
+        { id: "hw7", label: "Wyjazd za osłoną SAHP - przywrócenie płynności", type: "end", detail: "Ostatni pachołek zbiera się od końca." },
       ],
     },
     steps: [
       {
         title: "1. Pozycjonowanie „tarczy” (Engine Blocking)",
-        desc: "Engine 18 dojeżdża na szybki pas #1 w godzinach szczytu i ustawia się 30 metrów przed rozbitym sedanem i furgonetką pod kątem 25°. Kierowca skręca przednie koła w stronę betonowego rozdzielnika — gdyby rozpędzone auto uderzyło w tył Engine, zostanie odbite od pracującej załogi!",
+        desc: "Engine 18 dojeżdża na szybki pas #1 w godzinach szczytu i ustawia się 30 metrów przed rozbitym sedanem i furgonetką pod kątem 25°. Kierowca skręca przednie koła w stronę betonowego rozdzielnika - gdyby rozpędzone auto uderzyło w tył Engine, zostanie odbite od pracującej załogi!",
         checklist: [
           "Ambulans Rescue 18 ZAWSZE zatrzymuje się dalej (downstream) za bezpieczną tarczą Engine 18.",
           "Wyłączyć zbędne oślepiające światła robocze w nocy, zostawić tylną strzałę kierunkową.",
@@ -3828,7 +3828,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Szybka ocena medyczna i opis zbiega dla SAHP",
-        desc: "Dwóch pasażerów sedana jest przytomnych z bólem karku i otarciami, kierowca furgonetki ma lekką ranę czoła — równocześnie podaje SAHP kolor i fragment tablicy zbiegłego samochodu.",
+        desc: "Dwóch pasażerów sedana jest przytomnych z bólem karku i otarciami, kierowca furgonetki ma lekką ranę czoła - równocześnie podaje SAHP kolor i fragment tablicy zbiegłego samochodu.",
         checklist: [
           "Załoga medyczna wprowadza pacjentów na nosze dokładnie między betonowym murem a wrakiem.",
           "Zebranie informacji o zbiegłym aucie przekazać od razu patrolowi SAHP (nie biegać samemu w pościg!).",
@@ -3846,27 +3846,27 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Złote zasady przeżycia na autostradzie (TIM)",
       items: [
-        "WYSOKIE RYZYKO POTRĄCENIA — 100% załogi musi mieć kamizelkę odblaskową ANSI!",
+        "WYSOKIE RYZYKO POTRĄCENIA - 100% załogi musi mieć kamizelkę odblaskową ANSI!",
         "NIGDY nie wysiadać z wozu po stronie czynnego pasa ruchu!",
         "Zawsze skręcać przednie koła blokującego Engine w przeciwną stronę niż miejsce pracy ratowników.",
         "Ambulans i sprzęt zawsze parkują ZA blokującym wozem gaśniczym, nigdy PRZED nim.",
       ],
     },
     rpExample: {
-      title: "Los Santos Freeway — „Godziny szczytu na pasie #1”",
+      title: "Los Santos Freeway - „Godziny szczytu na pasie #1”",
       dispatch:
-        "Highway Collision — Blocking Fast Lane #1, Los Santos Freeway westbound near Del Perro Freeway junction. Rear-end crash involving utility van and sedan, suspect vehicle fled scene. Heavy traffic, 3 injured. Engine 18, Rescue 18, SAHP.",
+        "Highway Collision - Blocking Fast Lane #1, Los Santos Freeway westbound near Del Perro Freeway junction. Rear-end crash involving utility van and sedan, suspect vehicle fled scene. Heavy traffic, 3 injured. Engine 18, Rescue 18, SAHP.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 blocking lanes #1 and #2 westbound, 100 feet upstream angled 25 degrees, wheels cut toward center divider. All crew in ANSI vests. Requesting SAHP traffic break immediately.”",
-        "SAHP 2-08: „Command, SAHP unit executing rolling traffic break one mile back. Copy suspect vehicle description — silver coupe with front bumper damage.”",
+        "SAHP 2-08: „Command, SAHP unit executing rolling traffic break one mile back. Copy suspect vehicle description - silver coupe with front bumper damage.”",
         "Rescue 18: „Command, parked safely downstream of Engine 18. Three minor trauma patients loaded from divider side, clearing to Pillbox Hill.”",
       ],
       narrative: [
-        "Kierowca ciężarówki za późno zmienia pas — gdy opony piszczą 50 m wcześniej, gwizdek Traffic Spottera stawia załogę natychmiast przy betonowej barierze.",
+        "Kierowca ciężarówki za późno zmienia pas - gdy opony piszczą 50 m wcześniej, gwizdek Traffic Spottera stawia załogę natychmiast przy betonowej barierze.",
         "Po odjeździe karetki i lawecie SAHP eskortuje bezpieczne zebranie pachołków i otwiera autostradę po 24 minutach.",
       ],
       rpNote:
-        "Świetny test realizmu drogowego dla FiveM RP — sprawdź, czy załoga pamięta o ustawieniu ukośnym, skręceniu kół, kamizelkach ANSI, wysiadaniu od bariery oraz stawianiu karetki ZA wozem gaśniczym!",
+        "Świetny test realizmu drogowego dla FiveM RP - sprawdź, czy załoga pamięta o ustawieniu ukośnym, skręceniu kół, kamizelkach ANSI, wysiadaniu od bariery oraz stawianiu karetki ZA wozem gaśniczym!",
     },
     commonMistakes: [
       "Brak kamizelek odblaskowych na czynnej autostradzie.",
@@ -3887,7 +3887,7 @@ export const CAT15_ARTICLES = [
         "Rozbite szkło i wyciek chłodziwa na szybkim pasie",
         "Chaos informacyjny (zbiegły sprawca kolizji)",
       ],
-      commandStructure: "Unified Command (SAFD Engine Officer + SAHP Supervisor — Traffic Break & Quick Clearance)",
+      commandStructure: "Unified Command (SAFD Engine Officer + SAHP Supervisor - Traffic Break & Quick Clearance)",
       agencies: ["SAFD", "EMS", "SAHP", "Pomoc drogowa (laweta)"],
       completionCriteria: [
         "Poszkodowani zabrani z bezpiecznej strony bariery do szpitala.",
@@ -3898,7 +3898,7 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.28 — POŻAR STACJI BENZYNOWEJ
+  // 15.28 - POŻAR STACJI BENZYNOWEJ
   // =========================================================================
   {
     id: "cat15-pozar-stacji-benzynowej",
@@ -3911,11 +3911,11 @@ export const CAT15_ARTICLES = [
     trainingRequired: "Gaszenie pożarów klasy B (piana/proszek), E-Stop i ochrona cysterny",
     tags: ["stacja benzynowa", "ron", "harmony", "route 68", "dystrybutor", "e-stop", "piana", "cysterna", "lpg"],
     summary:
-      "Pijany kierowca uderzył w dystrybutor nr 3 na stacji RON przy Route 68 w Harmony — iskra zapaliła rozlaną benzynę płynącą pod wiatę w stronę sklepu, klatki z butlami LPG oraz zaparkowanej cysterny paliwowej. Priorytet nr 1: natychmiastowy przycisk E-STOP, ZAKAZ lania czystej wody, piana klasy B i chłodzenie cysterny!",
+      "Pijany kierowca uderzył w dystrybutor nr 3 na stacji RON przy Route 68 w Harmony - iskra zapaliła rozlaną benzynę płynącą pod wiatę w stronę sklepu, klatki z butlami LPG oraz zaparkowanej cysterny paliwowej. Priorytet nr 1: natychmiastowy przycisk E-STOP, ZAKAZ lania czystej wody, piana klasy B i chłodzenie cysterny!",
     photoId: "hazmat_tanker_placard",
     basicInfo: [
       "Na stacji benzynowej połączenie rozlanej benzyny, klatki z butlami propanowymi i stojącej obok cysterny dostawczej tworzy jedno z najgroźniejszych zagrożeń w całym San Andreas (ryzyko gwałtownego pożaru rozlewiskowego i wybuchu zbiornika BLEVE!).",
-      "Pierwszym działaniem przed użyciem gaśnicy jest zlokalizowanie i wciśnięcie czerwonego przycisku awaryjnego wyłączenia pomp (Emergency Shutoff / E-Stop) znajdującego się zazwyczaj na zewnętrznej ścianie sklepu lub przy kasie — bez niego uszkodzona pompa cały czas pompuje świeże paliwo do ognia!",
+      "Pierwszym działaniem przed użyciem gaśnicy jest zlokalizowanie i wciśnięcie czerwonego przycisku awaryjnego wyłączenia pomp (Emergency Shutoff / E-Stop) znajdującego się zazwyczaj na zewnętrznej ścianie sklepu lub przy kasie - bez niego uszkodzona pompa cały czas pompuje świeże paliwo do ognia!",
       "Zwykły zwarty prąd wody ROZNIECI płonącą benzynę po całym parkingu! Właściwym środkiem jest wyłącznie piana klasy B (AFFF/AR-AFFF) lub duży wyrzut proszku gaśniczego, wsparte przez chłodzenie wodne wyłącznie ścian klatki LPG i cysterny.",
     ],
     purpose:
@@ -3932,13 +3932,13 @@ export const CAT15_ARTICLES = [
       { name: "Pełne PPE + SCBA + tablica bezpieczeństwa (150 m)", note: "Ekstremalne promieniowanie cieplne" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Pożar stacji benzynowej (RON)",
+      title: "Schemat decyzyjny - Pożar stacji benzynowej (RON)",
       nodes: [
-        { id: "gs1", label: "Zatrzymanie 100–150 m nawietrznie — E-STOP!", type: "start", detail: "Wcisnąć awaryjne odcięcie pomp na ścianie/u kasjera.", yesTo: "gs2" },
-        { id: "gs2", label: "Ewakuacja sklepu, kierowców i zamknięcie Route 68", type: "process", detail: "Kordon LSSD min. 150 m — pijanym kierowcą zajmie się EMS/LSSD.", yesTo: "gs3" },
+        { id: "gs1", label: "Zatrzymanie 100-150 m nawietrznie - E-STOP!", type: "start", detail: "Wcisnąć awaryjne odcięcie pomp na ścianie/u kasjera.", yesTo: "gs2" },
+        { id: "gs2", label: "Ewakuacja sklepu, kierowców i zamknięcie Route 68", type: "process", detail: "Kordon LSSD min. 150 m - pijanym kierowcą zajmie się EMS/LSSD.", yesTo: "gs3" },
         { id: "gs3", label: "Czy płomień grzeje cysternę lub klatkę butli LPG?", type: "decision", yesTo: "gs4", noTo: "gs5" },
         { id: "gs4", label: "Natychmiastowe CHŁODZENIE zbiorników zza osłony!", type: "warning", detail: "Priorytet absolutny: zapobiec BLEVE!", yesTo: "gs5" },
-        { id: "gs5", label: "Aplikacja koca PIANOWEGO (klasa B) — ZERO wody w paliwo!", type: "process", detail: "Sztuka: odbijać pianę łagodnie od krawędzi (nie rozbryzgiwać).", yesTo: "gs6" },
+        { id: "gs5", label: "Aplikacja koca PIANOWEGO (klasa B) - ZERO wody w paliwo!", type: "process", detail: "Sztuka: odbijać pianę łagodnie od krawędzi (nie rozbryzgiwać).", yesTo: "gs6" },
         { id: "gs6", label: "Ogień zduszony i brak cofnięcia pod wiatę?", type: "decision", yesTo: "gs7", noTo: "gs4" },
         { id: "gs7", label: "Kordon utrzymany + tamy sorbentowe + inspektor", type: "end", detail: "Stacja zamknięta, sprawdzenie podziemnych zbiorników." },
       ],
@@ -3962,10 +3962,10 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "3. Piana gaśnicza klasy B na rozlaną benzynę",
-        desc: "Druga rota buduje gęsty koc pianowy (AFFF), podając go łagodnie z boku — odbijając strumień od betonu lub murku, żeby nie rozpryskiwać płonącej benzyny. Piana odcina dostęp tlenu i tłumi palne pary.",
+        desc: "Druga rota buduje gęsty koc pianowy (AFFF), podając go łagodnie z boku - odbijając strumień od betonu lub murku, żeby nie rozpryskiwać płonącej benzyny. Piana odcina dostęp tlenu i tłumi palne pary.",
         checklist: [
           "Nigdy nie lać zwartego strumienia wody bezpośrednio w płonącą kałużę!",
-          "Po ugaszeniu płomienia NIE rozrywać koca pianowego — utrzymywać warstwę ochronną aż wszystko wystygnie.",
+          "Po ugaszeniu płomienia NIE rozrywać koca pianowego - utrzymywać warstwę ochronną aż wszystko wystygnie.",
         ],
       },
       {
@@ -3983,16 +3983,16 @@ export const CAT15_ARTICLES = [
         "Wylanie czystej wody na płonącą benzynę natychmiast rozlewa pożar pod wiatę, sklep i cysternę!",
         "Brak wyłączenia przycisku E-STOP powoduje ciągłe pompowanie paliwa prosto w ogień.",
         "Ryzyko BLEVE rozgrzanej cysterny lub butli propanu z klatki (kula ognia i strefa rażenia setki metrów!).",
-        "Pary benzyny są cięższe od powietrza — zbierają się przy ziemi i w zagłębieniach/studzienkach.",
+        "Pary benzyny są cięższe od powietrza - zbierają się przy ziemi i w zagłębieniach/studzienkach.",
       ],
     },
     rpExample: {
-      title: "Harmony RON — „Skoszony dystrybutor nr 3”",
+      title: "Harmony RON - „Skoszony dystrybutor nr 3”",
       dispatch:
-        "Fuel Station Fire — Upgrade to Critical Response, RON Gas Station, Route 68, Harmony. Impaired driver struck pump #3, gasoline pooling and burning near propane cage and parked fuel tanker. Engine 18, Engine 19, Water Tender 18, Rescue 18, LSSD.",
+        "Fuel Station Fire - Upgrade to Critical Response, RON Gas Station, Route 68, Harmony. Impaired driver struck pump #3, gasoline pooling and burning near propane cage and parked fuel tanker. Engine 18, Engine 19, Water Tender 18, Rescue 18, LSSD.",
       radio: [
         "Engine 18: „Dispatch, Engine 18 staged 350 feet upwind. Pump #3 knocked over, active running fuel fire creeping toward tanker truck. Confirming clerk hit E-STOP! Requesting full Route 68 shutdown and Water Tender.”",
-        "Harmony Command: „Engine 18, deploy Class B foam blanket softly from upwind flank — NO straight water on fuel! Engine 19, set cooling monitor on tanker vapor space and LPG cage immediately.”",
+        "Harmony Command: „Engine 18, deploy Class B foam blanket softly from upwind flank - NO straight water on fuel! Engine 19, set cooling monitor on tanker vapor space and LPG cage immediately.”",
         "LSSD 4-12: „Command, highway blocked 200 meters out both sides. Suspected DUI driver pulled clear by witnesses, awaiting Rescue 18 check then custody.”",
         "Harmony Command: „Foam blanket holding, flames out! Maintaining vapor suppression and diking storm drains for HazMat contractor.”",
       ],
@@ -4017,13 +4017,13 @@ export const CAT15_ARTICLES = [
       priority: "Krytyczny",
       units: ["Engine 18", "Engine 19", "Water Tender 18", "Squad 18 / HazMat", "Rescue 18", "Battalion 18", "LSSD"],
       hazards: [
-        "Płonąca benzyna (Class B — zakaz czystej wody!)",
+        "Płonąca benzyna (Class B - zakaz czystej wody!)",
         "Cysterna paliwowa i klatka butli LPG (ryzyko BLEVE)",
         "Ciągły wypływ paliwa przy niewyłączonym E-STOP",
         "Pijany sprawca i klienci w obrębie stacji",
         "Skażenie odpływów kanalizacyjnych mieszaniną piany i paliwa",
       ],
-      commandStructure: "Unified Command (Harmony Command — Foam Attack, Exposure Cooling, Traffic/HazMat)",
+      commandStructure: "Unified Command (Harmony Command - Foam Attack, Exposure Cooling, Traffic/HazMat)",
       agencies: ["SAFD", "EMS", "LSSD (kordon i sprawca)", "Służby środowiskowe & serwis paliwowy"],
       completionCriteria: [
         "Ogień ugaszony i zabezpieczony nienaruszonym kocem pianowym.",
@@ -4035,13 +4035,13 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.29 — KATASTROFA BUDOWLANA / ZAWALENIE (USAR)
+  // 15.29 - KATASTROFA BUDOWLANA / ZAWALENIE (USAR)
   // =========================================================================
   {
     id: "cat15-katastrofa-budowlana",
     categoryId: "cat-15",
     code: "15.29",
-    title: "Katastrofa budowlana — zawalenie stropu (Structural Collapse / USAR)",
+    title: "Katastrofa budowlana - zawalenie stropu (Structural Collapse / USAR)",
     shortTitle: "Katastrofa budowlana",
     badge: "Scenariusz RP • Krytyczny • USAR / Shoring",
     standardType: "hybrid",
@@ -4051,9 +4051,9 @@ export const CAT15_ARTICLES = [
       "Podczas nielegalnego wyburzania ściany nośnej w remontowanym magazynie w La Mesa / Murrieta Heights doszło do częściowego zawalenia antresoli (pancake collapse). Czterech robotników jest nieodnalezionych (jeden woła z pustki, drugi ma przygniecioną nogę, dwóch milczy). Scenariusz ćwiczy strefę zawalenia, odcięcie gazu/prądu, stemplowanie (shoring), komendę absolutnej ciszy („ALL QUIET!”) oraz profilaktykę zespołu zmiażdżenia.",
     photoId: "usar_rubble_rescue",
     basicInfo: [
-      "Po katastrofie budowlanej największym zabójcą ratowników jest WTÓRNE ZAWALENIE — naruszona konstrukcja wisi często na jednej zgiętej belce. Wejście do środka na własną rękę bez wyłączenia mediów, oceny inżyniera i tymczasowego stemplowania (shoring) potrafi podwoić liczbę ofiar!",
+      "Po katastrofie budowlanej największym zabójcą ratowników jest WTÓRNE ZAWALENIE - naruszona konstrukcja wisi często na jednej zgiętej belce. Wejście do środka na własną rękę bez wyłączenia mediów, oceny inżyniera i tymczasowego stemplowania (shoring) potrafi podwoić liczbę ofiar!",
       "W taktyce USAR (Urban Search and Rescue) najpierw wyprowadza się lekkie ofiary z powierzchni (surface rescue), odłącza gaz, prąd i wodę na zewnątrz obiektu, wyznacza Collapse Zone (1.5× wysokości ścian), a następnie stosuje bezwzględną komendę „ALL QUIET!” (wyłączone silniki, piły i agregaty!), żeby usłyszeć ciche stukanie lub głos z głębi pustek (void spaces).",
-      "Każdy pacjent z kończyną przygniecioną przez długi czas (powyżej 30–60 min) jest zagrożony śmiertelnym zespołem zmiażdżenia (Crush Syndrome) — przed podniesieniem płyty betonowej Paramedic (ALS) zakłada dostęp IV i podaje płyny!",
+      "Każdy pacjent z kończyną przygniecioną przez długi czas (powyżej 30-60 min) jest zagrożony śmiertelnym zespołem zmiażdżenia (Crush Syndrome) - przed podniesieniem płyty betonowej Paramedic (ALS) zakłada dostęp IV i podaje płyny!",
     ],
     purpose:
       "Przećwiczenie metodycznej operacji USAR: opanowania odruchu chaotycznego biegania po gruzach, bezpiecznego stemplowania, techniki „All Quiet” do namierzenia milczących ofiar oraz koordynacji EMS przy zespole zmiażdżenia.",
@@ -4066,12 +4066,12 @@ export const CAT15_ARTICLES = [
       { name: "Kamera wziernikowa (search cam) / urządzenia nasłuchowe + gwizdki", note: "Lokalizacja w pustkach pod gruzem" },
       { name: "Poduszki pneumatyczne (lifting airbags) + heavy cribbing", note: "Uwolnienie przygniecionej nogi (Lift an inch, crib an inch!)" },
       { name: "Detektor wielogazowy (4-gas) + odcięcie gazu/prądu poza strefą", note: "Wycieki z pękniętych rur w zwalisku" },
-      { name: "Zestaw ALS (Rescue 18 — płyny IV, monitor EKG, leki wg protokołu)", note: "Zespół zmiażdżenia (Crush Syndrome)!" },
+      { name: "Zestaw ALS (Rescue 18 - płyny IV, monitor EKG, leki wg protokołu)", note: "Zespół zmiażdżenia (Crush Syndrome)!" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — Katastrofa budowlana (USAR)",
+      title: "Schemat decyzyjny - Katastrofa budowlana (USAR)",
       nodes: [
-        { id: "us1", label: "Przyjazd — STOP! Wyznaczyć Collapse Zone + wyłączyć media", type: "start", detail: "Odciąć gaz i prąd poza budynkiem; brak wejścia w ciemno!", yesTo: "us2" },
+        { id: "us1", label: "Przyjazd - STOP! Wyznaczyć Collapse Zone + wyłączyć media", type: "start", detail: "Odciąć gaz i prąd poza budynkiem; brak wejścia w ciemno!", yesTo: "us2" },
         { id: "us2", label: "Lista pracowników (Accountability) + wyjście ocalałych", type: "process", detail: "Ustalenie: 4 zaginionych. Zabrać rannych z krawędzi.", yesTo: "us3" },
         { id: "us3", label: "Rozkaz „ALL QUIET!” (wyłączyć silniki/piły, nasłuch!)", type: "warning", detail: "Słychać głos z pustki #1 i stukanie z głębi.", yesTo: "us4" },
         { id: "us4", label: "Ocena inżyniera + stemplowanie drogi wejścia (Shoring)", type: "process", detail: "Tymczasowe podpory przed wejściem głębiej!", yesTo: "us5" },
@@ -4092,7 +4092,7 @@ export const CAT15_ARTICLES = [
       },
       {
         title: "2. Rozkaz „ALL QUIET!” (Nasłuch akustyczny)",
-        desc: "Wszystkie piły, agregaty i silniki stojących wozów zostają na 3 minuty wyciszone. Ratownicy na 3 rogach zwaliska uderzają trzykrotnie w belkę i nasłuchują — udaje się usłyszeć głos jednego robotnika spod schodów oraz ciche stukanie rurką spod zawalonej antresoli!",
+        desc: "Wszystkie piły, agregaty i silniki stojących wozów zostają na 3 minuty wyciszone. Ratownicy na 3 rogach zwaliska uderzają trzykrotnie w belkę i nasłuchują - udaje się usłyszeć głos jednego robotnika spod schodów oraz ciche stukanie rurką spod zawalonej antresoli!",
         checklist: [
           "Oznaczyć zlokalizowane pustki sprayem lub chorągiewkami.",
           "Monitorować detektorem 4-gas czy w pyle nie gromadzi się gaz ziemny.",
@@ -4110,7 +4110,7 @@ export const CAT15_ARTICLES = [
         title: "4. Zespół zmiażdżenia (Crush Syndrome) i wydobycie",
         desc: "U robotnika z przygniecioną nogą (45 minut pod płytą!) Paramedic wchodzi pod bezpieczne stemplowanie, zakłada dostęp IV, podłącza monitor EKG i rozpoczyna wlew soli fizjologicznej ZANIM zespół podniesie płytę poduszkami pneumatycznymi i klinami.",
         checklist: [
-          "Unikać ciężkich młotów pneumatycznych tuż nad pacjentem — precyzyjne podnoszenie z cribbingiem.",
+          "Unikać ciężkich młotów pneumatycznych tuż nad pacjentem - precyzyjne podnoszenie z cribbingiem.",
           "Nie przerywać poszukiwań aż do odnalezienia wszystkich 4 osób (Search Cam / K9)!",
         ],
       },
@@ -4126,24 +4126,24 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Krytyczne ryzyka w katastrofie budowlanej",
       items: [
-        "Wtórne zawalenie niestabilnego stropu — śmiertelne zagrożenie dla nieostrożnych ratowników!",
+        "Wtórne zawalenie niestabilnego stropu - śmiertelne zagrożenie dla nieostrożnych ratowników!",
         "Zespół zmiażdżenia (Crush Syndrome): nagłe podniesienie płyty bez płynów IV/EKG grozi natychmiastowym zatrzymaniem serca!",
         "Przecięte przewody gazowe i energetyczne pod warstwą gruzu.",
         "Gęsty pył betonowy i ewentualny azbest (obowiązkowa ochrona dróg oddechowych!).",
       ],
     },
     rpExample: {
-      title: "Murrieta Heights — „All Quiet pod zawaloną antresolą”",
+      title: "Murrieta Heights - „All Quiet pod zawaloną antresolą”",
       dispatch:
-        "Structural Collapse — Major USAR Response, 920 Murrieta Heights Warehouse, La Mesa. Unpermitted load-bearing wall demolition caused partial mezzanine pancake collapse. 4 workers unaccounted for. Full USAR Task Force + Battalion 18 + EMS + LSPD.",
+        "Structural Collapse - Major USAR Response, 920 Murrieta Heights Warehouse, La Mesa. Unpermitted load-bearing wall demolition caused partial mezzanine pancake collapse. 4 workers unaccounted for. Full USAR Task Force + Battalion 18 + EMS + LSPD.",
       radio: [
-        "Battalion 18: „Dispatch, Murrieta Command established. Partial pancake collapse, utility shutdown in progress, Collapse Zone marked. All units, kill engines — executing 2-minute ALL QUIET listen.”",
+        "Battalion 18: „Dispatch, Murrieta Command established. Partial pancake collapse, utility shutdown in progress, Collapse Zone marked. All units, kill engines - executing 2-minute ALL QUIET listen.”",
         "USAR Team 1: „Command, positive voice contact Void Alpha, plus faint tapping from Void Bravo. Building spot shoring prior to entry.”",
         "Rescue 18 (Paramedic): „Command, Patient 2 has right leg pinned >45 min. IV access established, fluids running, cardiac monitor attached. Ready for controlled airbag lift and crib.”",
         "Murrieta Command: „All 4 workers accounted for and transported. Final search cam clear. Turning scene over to Building Dept and LSPD.”",
       ],
       narrative: [
-        "Na krótką chwilę w hałaśliwej dzielnicy przemysłowej zapada nienaturalna cisza — właśnie wtedy pod zgiętą blachą rozlega się trzy razy ciche „stuk, stuk, stuk”.",
+        "Na krótką chwilę w hałaśliwej dzielnicy przemysłowej zapada nienaturalna cisza - właśnie wtedy pod zgiętą blachą rozlega się trzy razy ciche „stuk, stuk, stuk”.",
         "Ratownicy nie rzucają się na gruz z łomem, lecz cierpliwie stawiają stemple i najpierw stabilizują pacjenta pod płytą przed jej podniesieniem.",
       ],
       rpNote:
@@ -4151,7 +4151,7 @@ export const CAT15_ARTICLES = [
     },
     commonMistakes: [
       "Wbiegnięcie na chwiejące się gruzy bez odcięcia gazu/prądu i bez Collapse Zone.",
-      "Pominięcie rozkazu ciszy („All Quiet”) — zagłuszenie cichego stukania ofiar piłami i silnikami.",
+      "Pominięcie rozkazu ciszy („All Quiet”) - zagłuszenie cichego stukania ofiar piłami i silnikami.",
       "Gwałtowne podniesienie ciężkiej płyty z nogi pacjenta bez wcześniejszego zaopatrzenia ALS (ryzyko nagłego zgonu!).",
       "Brak stemplowania (shoring) przed głębszym wejściem pod zwisający strop.",
       "Zakończenie akcji przed dokładnym rozliczeniem wszystkich 4 zaginionych pracowników.",
@@ -4179,13 +4179,13 @@ export const CAT15_ARTICLES = [
   },
 
   // =========================================================================
-  // 15.30 — ZDARZENIE Z WIELOMA POSZKODOWANYMI (MCI)
+  // 15.30 - ZDARZENIE Z WIELOMA POSZKODOWANYMI (MCI)
   // =========================================================================
   {
     id: "cat15-mci",
     categoryId: "cat-15",
     code: "15.30",
-    title: "Zdarzenie z wieloma poszkodowanymi (Mass Casualty Incident — MCI)",
+    title: "Zdarzenie z wieloma poszkodowanymi (Mass Casualty Incident - MCI)",
     shortTitle: "Zdarzenie masowe (MCI)",
     badge: "Scenariusz RP • Krytyczny • START Triage / ICS",
     standardType: "hybrid",
@@ -4195,9 +4195,9 @@ export const CAT15_ARTICLES = [
       "Sobotni wieczór na Vinewood Boulevard: niekontrolowany autokar czarterowy wjechał na chodnik w zatłoczony jarmark gastronomiczny. 14 poszkodowanych (3 Czerwone, 5 Żółtych, 4 Zielone, 2 Czarne). Kulminacyjny scenariusz SAFD Station 18 ćwiczący błyskawiczne ogłoszenie MCI, pełną ekspansję ICS, segregację START, strefy leczenia na plandekach, równomierny rozdział do szpitali (Bed Count!) oraz opiekę nad tłumem i mediami.",
     photoId: "ems_triage_drill",
     basicInfo: [
-      "Zdarzenie z wieloma poszkodowanymi (MCI — Mass Casualty Incident) definiuje się NIE przez konkretną liczbę, lecz przez moment, w którym liczba rannych PRZEKRACZA możliwości natychmiastowego leczenia pierwszych zastępów.",
-      "Pierwszym złotym ruchem jest nie rzucenie się do opatrywania pierwszej krwawiącej ręki, lecz założenie kamizelki IC, głośne ogłoszenie „MCI Level 2 — 14+ patients!” do Dispatch i natychmiastowe rozdzielenie ról: Triage Officer, Treatment Officer (kolorowe plandeki: Czerwona / Żółta / Zielona + dyskretna strefa Czarna), Transport Officer (pilnuje szpitali, żeby nie zapchać jednego ER!), Staging Area i PIO (strefa prasy).",
-      "Podstawą szybkiej segregacji w USA jest metoda START (Simple Triage and Rapid Treatment — „30–2–CAN DO”): każda osoba oceniana jest w maksymalnie 30 sekund wyłącznie pod kątem chodzenia, oddechu, perfuzji (tętno/nawrót) i prostych poleceń!",
+      "Zdarzenie z wieloma poszkodowanymi (MCI - Mass Casualty Incident) definiuje się NIE przez konkretną liczbę, lecz przez moment, w którym liczba rannych PRZEKRACZA możliwości natychmiastowego leczenia pierwszych zastępów.",
+      "Pierwszym złotym ruchem jest nie rzucenie się do opatrywania pierwszej krwawiącej ręki, lecz założenie kamizelki IC, głośne ogłoszenie „MCI Level 2 - 14+ patients!” do Dispatch i natychmiastowe rozdzielenie ról: Triage Officer, Treatment Officer (kolorowe plandeki: Czerwona / Żółta / Zielona + dyskretna strefa Czarna), Transport Officer (pilnuje szpitali, żeby nie zapchać jednego ER!), Staging Area i PIO (strefa prasy).",
+      "Podstawą szybkiej segregacji w USA jest metoda START (Simple Triage and Rapid Treatment - „30-2-CAN DO”): każda osoba oceniana jest w maksymalnie 30 sekund wyłącznie pod kątem chodzenia, oddechu, perfuzji (tętno/nawrót) i prostych poleceń!",
     ],
     purpose:
       "Zwieńczenie wszystkich umiejętności Station 18: perfekcyjne dowodzenie ICS na ogromnym zdarzeniu, dyscyplina segregacji START bez przyklejania się do jednego pacjenta, płynny transport z bilansem miejsc szpitalnych oraz współpraca ze wszystkimi służbami San Andreas.",
@@ -4213,16 +4213,16 @@ export const CAT15_ARTICLES = [
       { name: "Megafon + taśmy perimeter + radiotelefony na kanale Tac", note: "Szybkie oddzielenie chodzących (Zielonych) na bezpieczny plac!" },
     ],
     flowchart: {
-      title: "Schemat decyzyjny — MCI / START Triage (Vinewood Blvd)",
+      title: "Schemat decyzyjny - MCI / START Triage (Vinewood Blvd)",
       nodes: [
-        { id: "mci1", label: "Przyjazd — NATYCHMIAST ogłosić MCI + 14 poszkodowanych!", type: "start", detail: "Wyznaczyć Staging Area 2 przecznice dalej; Unified Command z LSPD.", yesTo: "mci2" },
+        { id: "mci1", label: "Przyjazd - NATYCHMIAST ogłosić MCI + 14 poszkodowanych!", type: "start", detail: "Wyznaczyć Staging Area 2 przecznice dalej; Unified Command z LSPD.", yesTo: "mci2" },
         { id: "mci2", label: "Komenda przez megafon: „Kto może chodzić -> Zielony punkt!”", type: "process", detail: "Jednym ruchem oddziela 4 Zielonych od strefy chaosu!", yesTo: "mci3" },
         { id: "mci3", label: "START Triage pozostałych (30 s/osoba: 30-2-CAN DO)", type: "process", detail: "Tylko drożność dróg oddechowych i masywne krwotoki!", yesTo: "mci4" },
         { id: "mci4", label: "Czy oddycha po udrożnieniu dróg oddechowych?", type: "decision", yesTo: "mci5", noTo: "mci6" },
-        { id: "mci6", label: "CZARNY (Deceased/Expectant) — zasłonić, przejść dalej!", type: "warning", detail: "Nie zaczynać długiego RKO podczas aktywnego MCI!", yesTo: "mci7" },
+        { id: "mci6", label: "CZARNY (Deceased/Expectant) - zasłonić, przejść dalej!", type: "warning", detail: "Nie zaczynać długiego RKO podczas aktywnego MCI!", yesTo: "mci7" },
         { id: "mci5", label: "RR > 30 OR brak tętna prom. OR nie spełnia poleceń?", type: "decision", yesTo: "mci8", noTo: "mci9" },
-        { id: "mci8", label: "CZERWONY (Immediate) — transport PRIORYTET #1!", type: "warning", detail: "Wstrząs, uraz klatki/głowy — stabilizacja + ER.", yesTo: "mci10" },
-        { id: "mci9", label: "ŻÓŁTY (Delayed) — leczenie i transport #2", type: "process", detail: "Złamania, rany bez wstrząsu — monitorować!", yesTo: "mci10" },
+        { id: "mci8", label: "CZERWONY (Immediate) - transport PRIORYTET #1!", type: "warning", detail: "Wstrząs, uraz klatki/głowy - stabilizacja + ER.", yesTo: "mci10" },
+        { id: "mci9", label: "ŻÓŁTY (Delayed) - leczenie i transport #2", type: "process", detail: "Złamania, rany bez wstrząsu - monitorować!", yesTo: "mci10" },
         { id: "mci7", label: "Kolejni ranni ocenieni -> przeniesienie do plandek", type: "process", yesTo: "mci10" },
         { id: "mci10", label: "Transport Officer rozdziela szpitale (Bed Count) + koniec", type: "end", detail: "Bilans 14/14, sprawdzenie wraku, debriefing CISD." },
       ],
@@ -4237,15 +4237,15 @@ export const CAT15_ARTICLES = [
         ],
       },
       {
-        title: "2. Krok 1 START — „Walking Wounded” (Zieloni)",
-        desc: "Triage Officer staje z megafonem i woła: „Jeśli możesz wstać i chodzić o własnych siłach — idź teraz do policjanta przy latarni po prawej!”. Czterech lekko poturbowanych uczestników jarmarku przechodzi do bezpiecznej strefy Zielonej — natychmiast czyści to plac boju.",
+        title: "2. Krok 1 START - „Walking Wounded” (Zieloni)",
+        desc: "Triage Officer staje z megafonem i woła: „Jeśli możesz wstać i chodzić o własnych siłach - idź teraz do policjanta przy latarni po prawej!”. Czterech lekko poturbowanych uczestników jarmarku przechodzi do bezpiecznej strefy Zielonej - natychmiast czyści to plac boju.",
         checklist: [
           "Pamiętać: osoby „Zielone” również muszą później przejść krótkie badanie, bo adrenalina maskuje urazy!",
         ],
       },
       {
-        title: "3. Segregacja pozostałych 10 poszkodowanych (30–2–CAN DO)",
-        desc: "Zespół Triage idzie metodycznie od wraku autokaru wzdłuż stoisk (maks. 30 sekund przy osobie, bez prowadzenia długiego RKO!). Przy każdym zakłada kolorową opaskę START: 3 Czerwonych (Immediate), 5 Żółtych (Delayed) oraz 2 Czarnych (brak oddechu nawet po udrożnieniu głowy — dyskretnie przykryci kocem).",
+        title: "3. Segregacja pozostałych 10 poszkodowanych (30-2-CAN DO)",
+        desc: "Zespół Triage idzie metodycznie od wraku autokaru wzdłuż stoisk (maks. 30 sekund przy osobie, bez prowadzenia długiego RKO!). Przy każdym zakłada kolorową opaskę START: 3 Czerwonych (Immediate), 5 Żółtych (Delayed) oraz 2 Czarnych (brak oddechu nawet po udrożnieniu głowy - dyskretnie przykryci kocem).",
         checklist: [
           "Wykonywać w czasie triage tylko 2 rzeczy: udrożnienie dróg oddechowych i opaskę uciskową na tryskającą krew!",
           "Sprawdzić także wnętrze i spód autokaru (czy nikt nie jest uwięziony pod kołem lub w tylnych rzędach!).",
@@ -4269,8 +4269,8 @@ export const CAT15_ARTICLES = [
       },
     ],
     table: {
-      caption: "System segregacji START — Vinewood Blvd MCI (14 poszkodowanych)",
-      headers: ["Kolor START", "Kryterium (30–2–CAN DO)", "Liczba", "Priorytet działania"],
+      caption: "System segregacji START - Vinewood Blvd MCI (14 poszkodowanych)",
+      headers: ["Kolor START", "Kryterium (30-2-CAN DO)", "Liczba", "Priorytet działania"],
       rows: [
         ["Zielony (Minor)", "Chodzi samodzielnie", "4", "Oddzielenie na bok, opieka BLS na końcu"],
         ["Żółty (Delayed)", "Oddech < 30, tętno prom. OK, spełnia polecenia", "5", "Plandeka żółta, transport jako II kolejność"],
@@ -4282,25 +4282,25 @@ export const CAT15_ARTICLES = [
       level: "danger",
       title: "Zasady przetrwania w MCI",
       items: [
-        "Wciągnięcie pierwszego oficera w leczenie jednej osoby niszczy dowodzenie całym zdarzeniem — IC NIE dotyka pacjenta!",
+        "Wciągnięcie pierwszego oficera w leczenie jednej osoby niszczy dowodzenie całym zdarzeniem - IC NIE dotyka pacjenta!",
         "Prowadzenie długiego RKO na osobie Czarnej w momencie, gdy trzech Czerwonych umiera obok bez pomocy, jest tragicznym błędem taktycznym.",
         "Wysyłanie wszystkich Czerwonych do jednego szpitala paraliżuje SOR (obowiązkowy Bed Count!).",
         "Brak wyłączenia/kontroli pod kołami autokaru może zostawić uwięzioną osobę bez opieki.",
       ],
     },
     rpExample: {
-      title: "Vinewood Boulevard — „Autokar na wieczornym jarmarku”",
+      title: "Vinewood Boulevard - „Autokar na wieczornym jarmarku”",
       dispatch:
-        "MASS CASUALTY INCIDENT (MCI Level 2) — Vinewood Boulevard outside Oriental Theater. Charter bus jumped curb into outdoor food festival. Multiple victims down, bus leaking fluids, large panicked crowd. Full County/City response.",
+        "MASS CASUALTY INCIDENT (MCI Level 2) - Vinewood Boulevard outside Oriental Theater. Charter bus jumped curb into outdoor food festival. Multiple victims down, bus leaking fluids, large panicked crowd. Full County/City response.",
       radio: [
-        "Engine 18: „Dispatch, Engine 18 arriving Vinewood Blvd. Confirming MCI Level 2! Charter bus into crowded market, estimated 14+ patients. Establishing Vinewood Command — DO NOT send units into boulevard, stage at Hawick Ave!”",
+        "Engine 18: „Dispatch, Engine 18 arriving Vinewood Blvd. Confirming MCI Level 2! Charter bus into crowded market, estimated 14+ patients. Establishing Vinewood Command - DO NOT send units into boulevard, stage at Hawick Ave!”",
         "Triage Officer: „Command, START triage complete. 3 Red, 5 Yellow, 4 Green, 2 Black. Green walking wounded directed to LSPD corner. Requesting 3 ALS ambulances immediately to Treatment entrance.”",
         "Transport Officer: „Pillbox ER confirms capacity for 2 Red, 2 Yellow. Mount Zonah accepts 1 Red, 3 Yellow. Rescue 18 departing with Red Tag #01 to Pillbox Hill.”",
         "Vinewood Command: „Unified Command update: all 12 living patients transported, 2 Black secured behind privacy screens for Coroner. Bus confirmed clear underneath. Initiating CISD debrief for crews.”",
       ],
       narrative: [
-        "Przez pierwsze minuty panuje ogłuszający zgiełk — krzyki, klaksony i rozrzucone stoły jarmarku. Jedno spokojne polecenie przez megafon („Wszyscy, którzy mogą chodzić — do policjanta pod latarnią!”) natychmiast wprowadza porządek.",
-        "Na tablicy Transport Officera każda czerwona i żółta kartka otrzymuje konkretny ambulans i szpital — zero dublowania, zero chaosu, zero przeoczonego pacjenta pod zderzakiem.",
+        "Przez pierwsze minuty panuje ogłuszający zgiełk - krzyki, klaksony i rozrzucone stoły jarmarku. Jedno spokojne polecenie przez megafon („Wszyscy, którzy mogą chodzić - do policjanta pod latarnią!”) natychmiast wprowadza porządek.",
+        "Na tablicy Transport Officera każda czerwona i żółta kartka otrzymuje konkretny ambulans i szpital - zero dublowania, zero chaosu, zero przeoczonego pacjenta pod zderzakiem.",
       ],
       rpNote:
         "Ukoronowanie całej kategorii 15! W FiveM RP takie zdarzenie wygląda obłędnie, gdy gracze świadomie utrzymują dyscyplinę: pierwsze auto obejmuje IC (nie biega z bandażem!), Triage używa etykiet START, a Transport Officer uczciwie pyta szpitale o wolne łóżka.",
@@ -4308,14 +4308,14 @@ export const CAT15_ARTICLES = [
     commonMistakes: [
       "Pierwszy dowódca zamiast dowodzić rzuca się do bandażowania jednego rannego.",
       "Rozpoczęcie 20-minutowego RKO w trakcie aktywnego MCI (brak segregacji START).",
-      "Chaos na jednym kanale radiowym i brak Staging Area — karetki blokują własny wyjazd!",
+      "Chaos na jednym kanale radiowym i brak Staging Area - karetki blokują własny wyjazd!",
       "Wysyłanie wszystkich poszkodowanych do jednego szpitala bez pytania o wolne miejsca (Bed Count).",
       "Pominięcie psychicznego wsparcia ratowników (debriefing CISD) i ochrony przed mediami/gapiami.",
     ],
     relatedIds: ["cat15-wypadek-wielopojazdowy", "cat15-pozar-autobusu", "cat15-katastrofa-budowlana"],
     sourceIds: ["fema_nims", "fema_ics_forms", "nhtsa_ems", "redcross", "aha_cpr", "safd_rp"],
     scenarioMeta: {
-      incidentType: "Zdarzenie z wieloma poszkodowanymi (MCI Level 2 — 14 osób)",
+      incidentType: "Zdarzenie z wieloma poszkodowanymi (MCI Level 2 - 14 osób)",
       priority: "Krytyczny",
       units: ["Battalion 18 (IC)", "Engine 18", "Engine 19", "Squad 18", "Ladder 18", "Rescue 18", "Rescue 19", "Rescue 20+", "LSPD", "Coroner"],
       hazards: [
@@ -4325,7 +4325,7 @@ export const CAT15_ARTICLES = [
         "Przeciążenie jednego szpitala bez koordynacji Bed Count",
         "Silny uraz psychiczny u uczestników i ratowników (CISD)",
       ],
-      commandStructure: "Pełny Unified Command (Vinewood Command — SAFD + LSPD; Triage, Treatment, Transport, Staging, Safety, PIO)",
+      commandStructure: "Pełny Unified Command (Vinewood Command - SAFD + LSPD; Triage, Treatment, Transport, Staging, Safety, PIO)",
       agencies: ["SAFD", "EMS (wiele ambulansów)", "LSPD (kordon, świadek, tłum)", "Szpitale (Bed Count)", "Biuro Koronera"],
       completionCriteria: [
         "Pełny bilans 14/14: wszyscy żywi poszkodowani w odpowiednich szpitalach.",
