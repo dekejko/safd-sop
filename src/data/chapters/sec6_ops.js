@@ -168,7 +168,7 @@ export const SEC6_CHAPTERS = [
     sections: [
       {
         id: "ch-602-s1",
-        title: "Czego musi nauczyć się Probie (Station 18)",
+        title: "Czego musi nauczyć się Probie (Station 18 / Stacja 69)",
         type: "table",
         headers: ["Blok szkolenia", "Co sprawdzamy w praktyce", "Zaliczenie"],
         rows: [
@@ -178,6 +178,7 @@ export const SEC6_CHAPTERS = [
           ["Gaśnictwo", "Klasy pożarów, hydrant, linia gaśnicza, 2-In/2-Out", "Symulacja pożaru domu"],
           ["Wypadki drogowe", "Blocking, stabilizacja pojazdu, zasady bezpieczeństwa EV", "Symulacja MVC"],
           ["Podstawy medyczne BLS", "3S + c-ABCDE, RKO 100-120/min, AED, przekazanie MIST", "Scenariusz medyczny"],
+          ["Szkolenie z użycia drabiny", "Rozstawienie, asekuracja i praca z drabiny mechanicznej (osobny certyfikat po awansie na Firefighter)", "Egzamin praktyczny"],
         ]
       },
       {

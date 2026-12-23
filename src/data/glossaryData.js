@@ -284,19 +284,19 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Jaka jest różnica między EMT (BLS) a Paramedic (ALS)?",
-    a: "EMT (Emergency Medical Technician) działa w zakresie BLS: ocena XABCDE/SAMPLE, tlenoterapia, AED/CPR, tamowanie krwotoków, stabilizacja urazów (SMR) i wsparcie transportu. Paramedic realizuje poziom ALS: zaawansowane udrażnianie dróg oddechowych (np. intubacja), dostęp dożylny/doszpikowy (IV/IO), interpretacja 12-odprowadzeniowego EKG, defibrylacja ręczna oraz podawanie leków ratunkowych.",
+    a: "EMT (Emergency Medical Technician) działa w zakresie BLS: ocena XABCDE/SAMPLE, tlenoterapia, AED/CPR, tamowanie krwotoków, stabilizacja urazów (SMR) i wsparcie transportu. Certyfikowany Paramedic oraz Firefighter/Paramedic realizują poziom ALS: zaawansowane udrażnianie dróg oddechowych (np. intubacja), dostęp dożylny/doszpikowy (IV/IO), interpretacja 12-odprowadzeniowego EKG, defibrylacja ręczna oraz podawanie leków ratunkowych pod nadzorem Paramedic In Charge.",
   },
   {
-    q: "Jaka jest rola SAFD Station 18 i jakie pojazdy tam stacjonują?",
-    a: "Station 18 to główna remiza operacyjna obejmująca interwencje miejskie, techniczne, medyczne i podmiejskie/WUI. Typowy podział ról obejmuje: Engine (linia gaśnicza, pompa, zbiornik wody), Truck/Ladder (drabina, wentylacja, forcible entry, ratownictwo wysokościowe), Rescue/Squad (ratownictwo techniczne, MVC, HazMat light), Brush (tereny leśne i WUI), Tender (dowóz wody) oraz Ambulance/Rescue Ambulance (EMS).",
+    q: "Jaka jest rola SAFD Station 18 oraz Stacja 69 i jakie pojazdy tam stacjonują?",
+    a: "Station 18 i Stacja 69 to remizy operacyjne SAFD obejmujące interwencje miejskie, techniczne, medyczne i podmiejskie/WUI. Typowy podział ról obejmuje: Engine (linia gaśnicza, pompa, zbiornik wody), Truck/Ladder (drabina - wymagane Szkolenie z użycia drabiny, wentylacja, forcible entry), Rescue/Squad (ratownictwo techniczne, MVC, Search & Rescue), Brush (tereny leśne i WUI), Tender (dowóz wody) oraz Ambulance/Rescue Ambulance (EMS).",
   },
   {
     q: "Jak zgłaszać błędy w SOP lub propozycje aktualizacji procedur?",
-    a: "Każdą nieścisłość, przestarzałą normę lub sugestię usprawnienia rozgrywki zgłaszaj do Dowództwa Station 18 / Działu Szkolenia (Training Bureau) przez kanał ticketów lub forum wewnętrzne. Podaj nazwę artykułu/sekcji, opis problemu oraz ewentualne źródło (NFPA, NWCG, AHA, regulamin serwera).",
+    a: "Każdą nieścisłość, przestarzałą normę lub sugestię usprawnienia rozgrywki zgłaszaj do Command (Fire Chief / Chief Deputy / Deputy Chief / Assistant Chief / Battalion Chief) lub oficera stacji (Captain / Lieutenant) przez kanał ticketów lub forum wewnętrzne. Podaj nazwę rozdziału, opis problemu oraz ewentualne źródło (NFPA, NWCG, AHA, regulamin serwera).",
   },
   {
-    q: "Jakie szkolenia musi przejść nowy rekrut (Probie)?",
-    a: "Okres próbny obejmuje zaliczenie modułów teoretycznych z Podręcznika Probie, praktyczne sprawdzenie zakładania PPE i SCBA, łączności radiowej (Plain Text, CAN, LUNAR, MAYDAY), podstaw MVC/extrication, test egzaminacyjny z wynikiem co najmniej 80% oraz końcowy odbiór instruktorski (Final Probie Sign-Off).",
+    q: "Jakie szkolenia musi przejść nowy rekrut (Probationary Firefighter)?",
+    a: "Okres próbny obejmuje zaliczenie modułów teoretycznych z Podręcznika Probie, praktyczne sprawdzenie zakładania PPE i SCBA, łączności radiowej (Plain Text, CAN, LUNAR, MAYDAY), podstaw MVC/extrication, test egzaminacyjny z wynikiem co najmniej 80% oraz końcowy odbiór instruktorski (Final Probie Sign-Off). Certyfikacje takie jak Szkolenie z użycia drabiny, Search & Rescue lub HAZMAT zdobywa się po awansie na Firefighter.",
   },
   {
     q: "Kiedy na miejscu akcji uruchamia się Unified Command (Dowództwo Zunifikowane)?",

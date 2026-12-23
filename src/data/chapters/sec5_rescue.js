@@ -98,7 +98,7 @@ export const SEC5_CHAPTERS = [
         type: "alert",
         level: "danger",
         alertTitle: "Nie wchodź do Hot Zone bez przeszkolenia HazMat Technician",
-        content: "Zwykły strażak (Awareness / Operations) rozpoznaje zagrożenie z daleka, zabezpiecza strefę, ewakuuje ludzi i wzywa HazMat Team. Do strefy gorącej wchodzi wyłącznie wyspecjalizowany zespół w odpowiednim kombinezonie (Level A/B)."
+        content: "Zwykły strażak (Awareness / Operations) rozpoznaje zagrożenie z daleka, zabezpiecza strefę, ewakuuje ludzi i wzywa sekcję HAZMAT (nadzór: Lieutenant Of HAZMAT). Do strefy gorącej wchodzi wyłącznie wyspecjalizowany zespół w odpowiednim kombinezonie (Level A/B)."
       }
     ]
   },
@@ -119,7 +119,7 @@ export const SEC5_CHAPTERS = [
         type: "alert",
         level: "warning",
         alertTitle: "Wymagana certyfikacja",
-        content: "Poniższe działania wymagają specjalistycznych kursów (NFPA 1670/2500) i dedykowanego sprzętu. Zwykły zastęp zabezpiecza teren, utrzymuje kontakt z poszkodowanym i wzywa odpowiedni zespół (USAR / Air / Swiftwater)."
+        content: "Poniższe działania wymagają specjalistycznych kursów (NFPA 1670/2500) i dedykowanego sprzętu. Zwykły zastęp zabezpiecza teren, utrzymuje kontakt z poszkodowanym i wzywa sekcję Search & Rescue (nadzór: Lieutenant Of SAR) lub odpowiedni zespół specjalistyczny (USAR / Air / Swiftwater)."
       },
       {
         id: "ch-503-s2",

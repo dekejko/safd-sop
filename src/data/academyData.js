@@ -78,7 +78,7 @@ export const PROBIE_HANDBOOK = [
       "Stawiaj na jakość opisów (/me, /do), konsekwencję w odgrywaniu zmęczenia, masy sprzętu oraz ograniczeń widoczności w dymie.",
       "Unikaj „one-man army” - jeden strażak nie przeniesie sam ciężkiej linii, nie rozetnie auta i nie przeprowadzi pełnego przeszukania.",
       "Regularnie powtarzaj fiszki oraz podejdź do egzaminu końcowego (wymagane minimum 80% poprawnych odpowiedzi).",
-      "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter.",
+      "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter (dalsze uprawnienia: Szkolenie z użycia drabiny, Search & Rescue, HAZMAT lub EMS).",
     ],
   },
 ];
@@ -441,7 +441,7 @@ export const INSTRUCTOR_CHECKLISTS = [
       "Poprawne rozpoznanie zagrożeń HazMat (NFPA 704, strefy Hot/Warm/Cold, ERG) i podstaw WUI/LCES.",
       "Samodzielne i bezpieczne działanie jako członek roty podczas pełnego scenariusza pożaru budynku lub dużego MVC.",
       "Brak poważnych naruszeń dyscypliny, regulaminu BHP oraz standardów RP w trakcie okresu próbnego.",
-      "Finalny podpis Instruktora Prowadzącego oraz Oficera Dowodzącego Station 18 (awans na Firefighter).",
+      "Finalny podpis Instruktora Prowadzącego oraz Oficera Dowodzącego (Captain / Lieutenant) Station 18 lub Stacja 69 (awans na Firefighter).",
     ],
   },
 ];

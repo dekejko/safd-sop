@@ -59,7 +59,7 @@ export const SEC4_CHAPTERS = [
         type: "alert",
         level: "info",
         alertTitle: "Granica BLS vs ALS",
-        content: "Strażak/EMT nie wykonuje intubacji, wkłuć dożylnych (IV/IO) ani nie podaje zaawansowanych leków kardiologicznych. To domena Paramedica (ALS) - patrz rozdział 402."
+        content: "Strażak/EMT nie wykonuje intubacji, wkłuć dożylnych (IV/IO) ani nie podaje zaawansowanych leków kardiologicznych. To domena ról Paramedic (Paramedic In Charge, Certyfikowany Paramedic, Firefighter/Paramedic) - patrz rozdział 402."
       }
     ]
   },
@@ -79,11 +79,11 @@ export const SEC4_CHAPTERS = [
         id: "ch-402-s1",
         title: "EMT (BLS) vs Paramedic (ALS)",
         type: "table",
-        headers: ["Obszar", "Firefighter / EMT (BLS)", "Paramedic (ALS)"],
+        headers: ["Obszar", "Firefighter / EMT (BLS)", "Certyfikowany Paramedic / FF-Paramedic (ALS)"],
         rows: [
           ["Drogi oddechowe", "Udrożnienie ręczne, rurki OPA/NPA, tlen, BVM", "Wszystko z BLS + intubacja, zaawansowane drogi"],
           ["Krążenie i leki", "RKO, AED, tamowanie krwotoków, wybrane leki wg stanu (np. tlen, nalokson IN)", "Wkłucia IV/IO, monitor EKG, defibrylacja ręczna, leki ratunkowe (ACLS)"],
-          ["Decyzje kliniczne", "Stabilizacja i szybkie wezwanie ALS / transport", "Prowadzenie zaawansowanych procedur pod nadzorem dyrektora medycznego"],
+          ["Decyzje kliniczne", "Stabilizacja i szybkie wezwanie ALS / transport", "Prowadzenie procedur ALS pod nadzorem Paramedic In Charge / dyrektora medycznego"],
         ]
       },
       {

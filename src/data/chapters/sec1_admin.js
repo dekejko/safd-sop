@@ -6,18 +6,18 @@ export const SEC1_CHAPTERS = [
     title: "Organizacja SAFD, Chain of Command i Stopnie",
     shortTitle: "Organizacja i Stopnie",
     badge: "Administracja",
-    summary: "Struktura San Andreas Fire Department (Station 18), łańcuch dowodzenia, stopnie służbowe i podział na dywizje. Konkretnie, bez zbędnego tekstu.",
+    summary: "Struktura San Andreas Fire Department (Station 18 i Stacja 69), łańcuch dowodzenia, stopnie służbowe, stacje i uprawnienia zgodne z rolami Discord.",
     heroPhotoId: "fire_station",
-    tags: ["safd", "station 18", "beavers", "stopnie", "rangi", "chain of command", "dowodzenie", "dywizje", "struktura"],
+    tags: ["safd", "station 18", "stacja 69", "beavers", "stopnie", "rangi", "chain of command", "dowodzenie", "dywizje", "struktura", "chief deputy", "assistant chief", "lieutenant of sar", "lieutenant of hazmat", "paramedic in charge", "certyfikowany paramedic", "pracownik cywilny", "drabina", "szkolenie z uzycia drabiny"],
     sourceIds: ["lafd", "lacofd", "nfpa_1710", "safd_rp"],
     sections: [
       {
         id: "ch-101-s1",
-        title: "Czym jest SAFD - Station 18",
+        title: "Czym jest SAFD - Station 18 i Stacja 69",
         type: "text",
         content: [
-          "San Andreas Fire Department (SAFD) odpowiada za gaszenie pożarów, ratownictwo medyczne (EMS), ratownictwo techniczne, chemiczne (HazMat) oraz akcje poszukiwawczo-ratownicze na terenie stanu San Andreas.",
-          "Station 18 (maskotka: Beavers) to główna stacja operacyjna w tym podręczniku. Łączy szybkie reagowanie na wezwania miejskie, autostradowe oraz pożary terenów zielonych (WUI)."
+          "San Andreas Fire Department (SAFD) odpowiada za gaszenie pożarów, ratownictwo medyczne (EMS), ratownictwo techniczne, chemiczne (HAZMAT) oraz akcje poszukiwawczo-ratownicze (Search & Rescue) na terenie stanu San Andreas.",
+          "Jednostka operuje ze stacji Station 18 (główna baza podręcznika, maskotka: Beavers) oraz Stacja 69. Obie obsługują wezwania miejskie, autostradowe oraz pożary terenów zielonych (WUI)."
         ]
       },
       {
@@ -32,33 +32,39 @@ export const SEC1_CHAPTERS = [
         id: "ch-101-s3",
         title: "Stopnie służbowe SAFD",
         type: "table",
-        intro: "Układ wzorowany na amerykańskich departamentach (LAFD / DOSARP). Dokładna lista rang na serwerze może być uproszczona zgodnie z regulaminem.",
-        headers: ["Grupa", "Stopień (EN)", "Główna rola"],
+        intro: "Oficjalna hierarchia stopni i ról SAFD zgodna ze strukturą serwera (od dowództwa Command po okres próbny i personel cywilny).",
+        headers: ["Grupa", "Stopień / rola", "Główna odpowiedzialność"],
         rows: [
-          ["High Command", "Fire Chief", "Szef departamentu, polityka, awanse, decyzje końcowe"],
-          ["High Command", "Deputy Chief", "Zastępca szefa, nadzór nad operacjami i dywizjami"],
-          ["Command", "Battalion Chief (I / II)", "Dowódca batalionu, przejmuje IC na dużych zdarzeniach"],
-          ["Supervisory", "Captain (I / II)", "Dowódca stacji lub zmiany, nadzór nad wozami na akcji"],
-          ["Supervisory", "Lieutenant", "Zastępca dowódcy stacji, szkolenia, wsparcie IC"],
-          ["Specialist / Field", "Engineer / Apparatus Operator", "Kierowca-operator pompy, drabiny i sprzętu na wozie"],
-          ["Specialist / Field", "Firefighter III / Paramedic (PIC)", "Ratownik medyczny ALS, dowodzi medycznie nad EMT"],
-          ["Field Staff", "Firefighter II / Senior FF", "Doświadczony strażak, wspiera szkolenie młodszych"],
-          ["Field Staff", "Firefighter I / EMT", "Podstawowe działania gaśnicze, techniczne i BLS"],
-          ["Trainee", "Probationary Firefighter (Probie)", "Okres próbny, zawsze działa pod nadzorem starszego stopnia"],
+          ["Command", "Fire Chief", "Szef departamentu, polityka, awanse, decyzje końcowe"],
+          ["Command", "Chief Deputy", "Główny zastępca Fire Chief, nadzór nad pracą całego departamentu"],
+          ["Command", "Deputy Chief", "Zastępca szefa, nadzór nad operacjami i pionami specjalistycznymi"],
+          ["Command", "Assistant Chief", "Asystent szefa, koordynacja działań operacyjnych i administracyjnych"],
+          ["Command", "Battalion Chief", "Dowódca batalionu, przejmuje IC na dużych zdarzeniach"],
+          ["Oficerowie stacji / sekcji", "Captain", "Dowódca stacji lub zmiany, nadzór nad wozami i załogą na akcji"],
+          ["Oficerowie stacji / sekcji", "Lieutenant", "Zastępca dowódcy stacji, szkolenia, wsparcie IC"],
+          ["Oficerowie stacji / sekcji", "Lieutenant Of SAR", "Dowódca sekcji Search & Rescue, koordynacja poszukiwań i ratownictwa"],
+          ["Oficerowie stacji / sekcji", "Lieutenant Of HAZMAT", "Dowódca sekcji HAZMAT, nadzór nad akcjami chemicznymi i strefami"],
+          ["Pion medyczny (EMS)", "Paramedic In Charge", "Dowódca medyczny akcji, nadzór nad zespołami EMS"],
+          ["Pion medyczny (EMS)", "Certyfikowany Paramedic", "Ratownik medyczny z uprawnieniami ALS (EKG, leki, zaawansowane drogi)"],
+          ["Kadra operacyjna", "Engineer", "Kierowca-operator pompy, drabiny i sprzętu na pojeździe"],
+          ["Kadra operacyjna", "Firefighter/Paramedic", "Strażak z uprawnieniami Paramedic (działania gaśnicze i ALS)"],
+          ["Kadra operacyjna", "Firefighter", "Pełnoprawny strażak - działania gaśnicze, techniczne i BLS"],
+          ["Kadra operacyjna", "Probationary Firefighter", "Okres próbny, zawsze działa pod nadzorem starszego stopnia"],
+          ["Wsparcie", "Pracownik cywilny", "Wsparcie administracyjne, techniczne i logistyczne bez wyjazdów bojowych"],
         ]
       },
       {
         id: "ch-101-s4",
-        title: "Dywizje i specjalizacje",
+        title: "Dywizje, stacje i uprawnienia",
         type: "cards",
         cols: 3,
         items: [
-          { title: "Fire Suppression", badge: "Podstawa", desc: "Gaszenie pożarów budynków, pojazdów i obiektów. Trzon załóg Engine i Truck." },
-          { title: "EMS (BLS / ALS)", badge: "Medyczne", desc: "Ambulanse (RA) i zespoły ratownicze. Wyraźny podział na EMT (BLS) i Paramedic (ALS)." },
-          { title: "Technical Rescue / USAR", badge: "Szkolenie", desc: "Wypadki ciężkie, ratownictwo wysokościowe, wodne, zawalenia i przestrzenie zamknięte." },
-          { title: "Wildland / Brush", badge: "Teren", desc: "Pożary lasów, wzgórz i ochrona zabudowań na styku las-miasto (WUI)." },
-          { title: "HazMat", badge: "Szkolenie", desc: "Substancje chemiczne, wycieki, dekontaminacja, detekcja i strefy bezpieczeństwa." },
-          { title: "Training Division", badge: "Akademia", desc: "Szkolenia wstępne Probie, egzaminy praktyczne, certyfikacje i kontrola jakości." },
+          { title: "Search & Rescue", badge: "SAR", desc: "Poszukiwania zaginionych, ratownictwo wysokościowe, wodne i górskie. Sekcją kieruje Lieutenant Of SAR." },
+          { title: "HAZMAT", badge: "Chemiczne", desc: "Substancje niebezpieczne, wycieki, detekcja, strefy Hot/Warm/Cold i dekontaminacja. Nadzór: Lieutenant Of HAZMAT." },
+          { title: "Emergency Medical Services", badge: "EMS", desc: "Zespoły medyczne BLS/ALS: Paramedic In Charge, Certyfikowany Paramedic oraz Firefighter/Paramedic." },
+          { title: "Szkolenie z użycia drabiny", badge: "Certyfikat", desc: "Dodatkowe uprawnienie wymagane do bezpiecznej obsługi drabiny mechanicznej (Truck / Ladder Company)." },
+          { title: "Station 18 i Stacja 69", badge: "Stacje", desc: "Przydziały stacyjne SAFD. Role na Discordzie określają przypisanie do remizy (oraz dostęp służbowy - rola Dostęp)." },
+          { title: "Pracownik cywilny", badge: "Wsparcie", desc: "Zaplecze logistyczne, administracyjne i techniczne wspierające pracę obu stacji." },
         ]
       }
     ]
