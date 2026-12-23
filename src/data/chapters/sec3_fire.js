@@ -3,11 +3,11 @@ export const SEC3_CHAPTERS = [
     id: "ch-301",
     code: "301",
     groupId: "fire",
-    title: "Podstawy Pożarnictwa i Sprzęt Wodny",
-    shortTitle: "Podstawy i Woda",
-    badge: "Fizyka ognia",
-    summary: "Czworościan spalania, klasy pożarów USA (NFPA), flashover vs backdraft, kolory hydrantów (NFPA 291) oraz podstawowy sprzęt wodny.",
-    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "hydrant", "waz", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
+    title: "Podstawy Pożarnictwa, Węże i Hydranty",
+    shortTitle: "Węże, Hydranty i Ogień",
+    badge: "Fizyka i woda",
+    summary: "Najprościej o ogniu, rodzajach węży (LDH, 1 3/4\", 2 1/2\", leśny), kolorach hydrantów USA (NFPA 291), gaśnicy P.A.S.S. oraz Flashover vs Backdraft.",
+    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "ldh", "crosslay", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
     sourceIds: ["usfa", "nfpa_1001", "nfpa_1710"],
     sections: [
       {
@@ -32,24 +32,41 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-301-s3",
-        title: "Flashover vs Backdraft - kluczowe różnice",
+        title: "Flashover vs Backdraft - po ludzku",
         type: "table",
-        headers: ["Cecha", "Flashover (Rozgorzenie)", "Backdraft (Ciąg wsteczny)"],
+        headers: ["Cecha", "Flashover (nagły zapłon pokoju)", "Backdraft (wybuch po otwarciu drzwi)"],
         rows: [
-          ["Przyczyna", "Gwałtowne zapalenie się wszystkich powierzchni od wysokiej temperatury", "Nagły dopływ tlenu do nagrzanych, niedotlenionych gazów"],
-          ["Objawy", "Ciemny dym, płomienie pod sufitem (rollover), skokowy wzrost ciepła", "Pulsujący żółto-brązowy dym, gorące szyby, brak widocznego ognia"],
-          ["Działanie", "Chłodzenie gazów pożarowych i wycofanie przed pełnym rozgorzeniem", "Nie otwieraj gwałtownie drzwi; wentylacja od góry lub kontrola otworu"],
+          ["Co się dzieje?", "W pokoju robi się tak gorąco, że naraz zapalają się wszystkie meble, dywan i ściany.", "Ogień zjadł prawie cały tlen. Gdy nagle otworzysz drzwi i wpuścisz powietrze, dym wybucha."],
+          ["Po czym poznasz?", "Coraz gęstszy czarny dym, języki ognia pod sufitem i ogromny żar.", "Pulsujący żółto-brązowy dym, bardzo gorące okna, świst powietrza przy drzwiach."],
+          ["Co robić?", "Chłódź dym pod sufitem krótkimi strzałami wody lub wycofaj się na zewnątrz.", "Nie otwieraj gwałtownie drzwi! Najpierw zrób otwór u góry lub kontroluj dopływ powietrza."],
         ]
       },
       {
+        id: "ch-301-s4a",
+        title: "Rodzaje węży pożarniczych i skąd płynie woda",
+        type: "schematic",
+        schematicId: "fire_hoses_types",
+        caption: "Im grubszy wąż, tym więcej wody - ale trudniej z nim biegać"
+      },
+      {
+        id: "ch-301-s4b",
+        title: "Kolory hydrantów USA i gaśnica P.A.S.S.",
+        type: "schematic",
+        schematicId: "hydrant_pass_guide",
+        caption: "Wystarczy spojrzeć na kolor czapki hydrantu, żeby wiedzieć ile ma wody"
+      },
+      {
         id: "ch-301-s4",
-        title: "Hydranty, węże i prądownice",
+        title: "Sprzęt wodny i zjawiska pożarowe na zdjęciach",
         type: "cards",
         cols: 3,
         items: [
-          { title: "Hydranty USA (NFPA 291)", photoId: "fire_hydrant", badge: "Woda", desc: "Kolor nasady/czapki wskazuje orientacyjną wydajność przepływu w USA: niebieski = bardzo wysoka, zielony = dobra, pomarańczowy = średnia, czerwony = niska." },
-          { title: "Węże pożarnicze", photoId: "fire_hose", badge: "Linie", desc: "Linie gaśnicze (attack lines) służą do bezpośredniego gaszenia w środku; grube węże zasilające (LDH) doprowadzają wodę z hydrantu do pompy." },
-          { title: "Prądownice i gaśnice", photoId: "fire_extinguisher", badge: "Natarcie", desc: "Prądownica (nozzle) zmienia kształt strumienia (zwarty/rozproszony mgłowy). Gaśnicę przenośną obsługujesz wg zasady PASS (wyciągnij zawleczkę, celuj, naciśnij, zamiataj)." },
+          { title: "Hydrant USA (NFPA 291)", photoId: "fire_hydrant", badge: "Woda", desc: "Kolor czapki mówi o wydajności: niebieski = max, zielony = dobra, pomarańczowy = średnia, czerwony = słaba." },
+          { title: "Węże (LDH i linie natarcia)", photoId: "fire_hose", badge: "Linie", desc: "Gruby żółty/czerwony LDH bierze wodę z hydrantu. Wąż 1 3/4\" służy do gaszenia w środku domu lub auta." },
+          { title: "Prądownica (Nozzle)", photoId: "fire_nozzle", badge: "Strumień", desc: "Końcówka węża: przełączasz ją na strumień zwarty (daleki zasięg) albo rozproszony mgłowy (ochrona przed żarem)." },
+          { title: "Pompa na wozie (Engine)", photoId: "water_supply_pump", badge: "Zasilanie", desc: "Engine ma własny zbiornik (na szybki start) i pompę, która tłoczy wodę z hydrantu dalej do węży." },
+          { title: "Gaśnica przenośna (P.A.S.S.)", photoId: "fire_extinguisher", badge: "Mały ogień", desc: "Wyciągnij zawleczkę -> Celuj w podstawę ognia -> Naciśnij dźwignię -> Zamiataj z boku na bok." },
+          { title: "Rozgorzenie / trening ogniowy", photoId: "fire_flashover_training", badge: "Zagrożenie", desc: "Ogień i dym potrafią gwałtownie przyspieszyć. Dlatego do wnętrza wchodzisz zawsze w pełnym PPE i SCBA." },
         ]
       }
     ]
@@ -78,6 +95,24 @@ export const SEC3_CHAPTERS = [
           ["Magazyn", "Duża powierzchnia, regały, lekkie wiązary dachowe", "Wczesna decyzja o obronie z zewnątrz (defensive) i strefa zawalenia"],
           ["Garaż", "Paliwa, opony, butle gazowe, ładowarki EV", "Ochrona sąsiedniej ściany mieszkalnej, chłodzenie butli z dystansu"],
           ["Obiekt przemysłowy", "Chemikalia, maszyny, napięcie, ryzyko wybuchu", "Sprawdź tablice NFPA 704, wsparcie HazMat i wyłączenie mediów"],
+        ]
+      },
+      {
+        id: "ch-302-s1a",
+        title: "Strony budynku A-B-C-D i strefa zawalenia",
+        type: "schematic",
+        schematicId: "building_sides_abcd",
+        caption: "Zawsze liczysz zgodnie z ruchem wskazówek zegara: front to A (Alpha)"
+      },
+      {
+        id: "ch-302-s1b",
+        title: "Jak wygląda akcja w budynku - 4 proste kroki",
+        type: "steps",
+        steps: [
+          { title: "Obejście 360 i ocena dymu", desc: "Sprawdzasz front, boki i tył budynku (A-B-C-D), szukasz ludzi w oknach i decydujesz czy wchodzicie do środka.", photoId: "residential_house_fire" },
+          { title: "Wejście siłowe i linia z wodą", desc: "Najpierw przygotowana woda w wężu! Potem Truck otwiera drzwi (Halligan + topór) i para strażaków wchodzi w SCBA.", photoId: "forcible_entry" },
+          { title: "Wentylacja (dopiero na sygnał dowódcy)", desc: "Wypuszczenie gorącego dymu przez okno lub dach ułatwia widzenie, ale dopiero gdy w środku jest już woda.", photoId: "fire_ventilation_roof" },
+          { title: "Dogaszanie (Overhaul) i kamera TIC", desc: "Otwierasz podejrzane ściany/sufity i sprawdzasz kamerą termowizyjną czy nie tli się ogień (nadal w SCBA!).", photoId: "fire_overhaul" },
         ]
       },
       {
@@ -135,6 +170,17 @@ export const SEC3_CHAPTERS = [
     sourceIds: ["usfa_stats", "dot_erg", "nfpa_1001"],
     sections: [
       {
+        id: "ch-303-s0",
+        title: "Różne pojazdy - różne zagrożenia",
+        type: "photo_grid",
+        cols: 3,
+        items: [
+          { photoId: "car_fire", label: "Auto osobowe - podejście pod kątem 45 stopni" },
+          { photoId: "ev_fire_hazard", label: "Auto EV / hybryda - duże chłodzenie baterii" },
+          { photoId: "truck_bus_fire", label: "Ciężarówka / autobus - ładunek i ewakuacja" },
+        ]
+      },
+      {
         id: "ch-303-s1",
         title: "Szybkie porównanie typów pojazdów",
         type: "table",
@@ -162,6 +208,13 @@ export const SEC3_CHAPTERS = [
             { id: "v5", type: "end", label: "Przekazanie pomocy drogowej / strefa izolacji dla EV" },
           ]
         }
+      },
+      {
+        id: "ch-303-s3b",
+        title: "Gdzie jest bateria EV i akumulator 12V?",
+        type: "schematic",
+        schematicId: "car_battery_disconnect",
+        caption: "Pomarańczowych przewodów wysokiego napięcia nigdy nie dotykaj ani nie tnij!"
       },
       {
         id: "ch-303-s3",

@@ -6,9 +6,9 @@ export const SEC5_CHAPTERS = [
     title: "Wypadki Drogowe i Ratownictwo Techniczne",
     shortTitle: "Wypadki Drogowe (MVC)",
     badge: "Extrication",
-    summary: "Ustawienie wozu blokującego (blocking), stabilizacja pojazdu, praca sprzętem hydraulicznym i bezpieczna ewakuacja poszkodowanych.",
+    summary: "Wszystko o wypadku prosto i obrazkowo: słupki auta A-B-C-D, gdzie są akumulatory (12V i EV) i jak je bezpiecznie odłączyć, blocking oraz cięcie hydrauliczne.",
     heroPhotoId: "traffic_accident_extrication",
-    tags: ["wypadek", "wypadki drogowe", "mvc", "extrication", "stabilizacja", "sprzet hydrauliczny", "jaws of life", "blocking", "dachowanie", "autostrada", "ev"],
+    tags: ["wypadek", "wypadki drogowe", "mvc", "extrication", "slupki", "slupek a", "slupek b", "slupek c", "slupek d", "akumulator", "bateria", "odlaczenie akumulatora", "minus", "plus", "peel and peek", "poduszki", "srs", "stabilizacja", "sprzet hydrauliczny", "jaws of life", "blocking", "dachowanie", "autostrada", "ev"],
     sourceIds: ["nfpa_1670", "usfa", "osha_fire"],
     sections: [
       {
@@ -19,16 +19,53 @@ export const SEC5_CHAPTERS = [
         caption: "Pierwszy wóz gaśniczy osłania ratowników przed nadjeżdżającym ruchem pod kątem"
       },
       {
+        id: "ch-501-s1b",
+        title: "Słupki samochodu (A-B-C-D), poduszki SRS i gdzie ciąć",
+        type: "schematic",
+        schematicId: "car_anatomy_extrication",
+        caption: "Zanim dotkniesz nożycami słupka, ZAWSZE zdejmij plastik (Peel & Peek)"
+      },
+      {
+        id: "ch-501-s1c",
+        title: "Co to są słupki A, B, C, D? (po ludzku)",
+        type: "list",
+        items: [
+          { label: "Słupek A (przedni)", text: "Trzyma przednią szybę przy kierownicy. Zazwyczaj tutaj najłatwiej zacząć cięcie dachu." },
+          { label: "Słupek B (środkowy)", text: "Między przednimi a tylnymi drzwiami. Jest najgrubszy i bardzo często chowa napinacz pasa bezpieczeństwa." },
+          { label: "Słupek C (tylny)", text: "Przy tylnej szybie. Uwaga na naboje kurtyn powietrznych i siłowniki klapy bagażnika." },
+          { label: "Słupek D (tylny w SUV/kombi)", text: "Ostatni słupek przy bagażniku w dużych autach. Często idą tam grube wzmocnienia i przewody." },
+          { label: "Zasada Peel & Peek", text: "Zawsze ściągnij plastikową osłonę ze słupka i zajrzyj do środka, żeby nie przeciąć naboju poduszki powietrznej!" },
+        ]
+      },
+      {
+        id: "ch-501-s1d",
+        title: "Gdzie szukać akumulatora (12V i EV) i jak go odłączyć?",
+        type: "schematic",
+        schematicId: "car_battery_disconnect",
+        caption: "Najpierw CZARNY minus (-), dopiero potem CZERWONY plus (+)"
+      },
+      {
+        id: "ch-501-s1e",
+        title: "Odpinanie akumulatora - 4 proste kroki",
+        type: "list",
+        items: [
+          { label: "1. Wyłącz zapłon (i otwórz szyby/bagażnik)", text: "Najpierw opuść szyby jeśli jeszcze działa prąd. W aucie EV odsuń kluczyk ponad 5 metrów od pojazdu." },
+          { label: "2. Znajdź akumulator 12V", text: "Najczęściej pod maską. Jeśli go tam nie ma, sprawdź: bagażnik, pod fotelem/kanapą albo przednie nadkole." },
+          { label: "3. NAJPIERW CZARNY MINUS (-)", text: "Odkręcasz lub odcinasz najpierw czarny przewód masy (-) - dzięki temu klucz nie zrobi zwarcia z karoserią auta!" },
+          { label: "4. Zabezpiecz i dopiero PLUS (+)", text: "Zawiń zdjętą klemę taśmą lub odsuń na bok, żeby nie wróciła na styk. Potem dopiero czerwony plus (+) lub pętla Cut Loop." },
+        ]
+      },
+      {
         id: "ch-501-s2",
-        title: "6 kroków akcji przy wypadku drogowym",
+        title: "6 kroków akcji przy wypadku drogowym (ze zdjęciami)",
         type: "steps",
         steps: [
-          { title: "Zabezpiecz drogę i załóż kamizelkę ANSI", desc: "Wóz blokujący przed miejscem zdarzenia, pachołki, światła. Współpraca z SAHP/LSPD przy zamykaniu pasów." },
-          { title: "Oceń zagrożenia i liczbę poszkodowanych", desc: "Wyciek paliwa, pożar, napięcie (EV), pozycja aut, linie energetyczne. Rozwiń linię gaśniczą w gotowości jeśli jest ryzyko pożaru." },
-          { title: "Stabilizuj pojazd przed cięciem", desc: "Kliny schodkowe (step chocks), podpory (struts) przy dachowaniu lub aucie na boku. Dopiero potem wchodź do środka." },
-          { title: "Zabezpiecz pacjenta i dostęp", desc: "Jeden ratownik przy pacjencie (ochrona szyi, rozmowa, osłona przed szkłem/poduszką). Wybij szybę z dala od głowy lub usuń drzwi." },
-          { title: "Uwolnienie hydrauliczne", desc: "Nożyce/rozpieracz (Jaws of Life) tylko po sprawdzeniu gdzie są niewystrzelone poduszki i butle napinaczy (peel and peek)." },
-          { title: "Ewakuacja i przekazanie EMS", desc: "Ostrożne wysunięcie na deskę, przekazanie MIST załodze ambulansu, kontrola czystości jezdni." },
+          { title: "Zabezpiecz drogę i załóż kamizelkę ANSI", desc: "Wóz blokujący przed miejscem zdarzenia, pachołki, światła. Współpraca z SAHP/LSPD przy zamykaniu pasów.", photoId: "highway_crash_blocking" },
+          { title: "Stabilizuj pojazd przed wejściem", desc: "Kliny pod koła i podpory (struts) przy dachowaniu lub aucie na boku. Najpierw stabilizacja, potem cięcie!", photoId: "vehicle_stabilization" },
+          { title: "Wyłącz prąd i sprawdź zagrożenia", desc: "Wyciek paliwa, pożar, typ napędu (benzyna/LPG/EV). Odłącz najpierw czarny minus (-) na akumulatorze 12V.", photoId: "hydraulic_rescue_tool" },
+          { title: "Uwolnienie hydrauliczne (Peel & Peek)", desc: "Najpierw sprawdź klamki (Try before you pry), potem zdejmij plastik ze słupków A/B/C i użyj nożyc/rozpieraka.", photoId: "traffic_accident_extrication" },
+          { title: "Ochrona pacjenta podczas cięcia", desc: "Jeden ratownik cały czas przy osobie w środku: rozmowa, stabilizacja szyi i koc chroniący przed szkłem.", photoId: "emt_paramedic_care" },
+          { title: "Ewakuacja i przekazanie EMS", desc: "Delikatne wysunięcie na deskę, przekazanie MIST załodze ambulansu i sprzątnięcie jezdni.", photoId: "veh_ambulance" },
         ]
       },
       {
@@ -63,6 +100,25 @@ export const SEC5_CHAPTERS = [
         type: "schematic",
         schematicId: "nfpa_704",
         caption: "Skala 0 (brak) - 4 (ekstremalne). Dla transportu używaj tablic DOT i przewodnika ERG."
+      },
+      {
+        id: "ch-502-s1a",
+        title: "Prosta \"zasada kciuka\" (czy stoisz wystarczająco daleko?)",
+        type: "alert",
+        level: "info",
+        alertTitle: "Jak szybko ocenić dystans bez lornetki",
+        content: "Wyciągnij rękę przed siebie i podnieś kciuk. Jeśli kciuk NIE zasłania całego wycieku/chmury/cysterny - stoisz za blisko! Cofnij się pod wiatr i z góry."
+      },
+      {
+        id: "ch-502-s1b",
+        title: "Jak rozpoznać zagrożenie na zdjęciach",
+        type: "photo_grid",
+        cols: 3,
+        items: [
+          { photoId: "nfpa_704_diamond", label: "Diament NFPA 704 (budynki i magazyny)" },
+          { photoId: "hazmat_tanker_placard", label: "Tablica DOT na cysternie / ciężarówce" },
+          { photoId: "hazmat_decon", label: "Strefa mycia (dekontaminacja - Warm Zone)" },
+        ]
       },
       {
         id: "ch-502-s2",

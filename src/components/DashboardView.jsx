@@ -170,6 +170,51 @@ export default function DashboardView({
         </div>
       </div>
 
+      {/* BEGINNER 4-STEP STARTER */}
+      <div className="safd-glass-card rounded-[24px] p-4 sm:p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-600/20 text-emerald-300 border border-emerald-500/35">
+              Start dla początkujących
+            </span>
+            <h2 className={`text-sm sm:text-base font-black mt-1.5 ${isDark ? "text-white" : "text-slate-900"}`}>
+              Nowy w SAFD? Naucz się podstaw w 4 prostych krokach
+            </h2>
+          </div>
+          <button type="button" onClick={() => setActiveTab("diagrams")} className="text-xs font-semibold text-[#e5c158] hover:underline cursor-pointer">
+            Wszystkie schematy obrazkowe →
+          </button>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+          {[
+            { n: "1", id: "ch-101", title: "Remiza, dyżur i stopnie", desc: "Jak wygląda zwykła zmiana i kto dowodzi", c: "#ef4444" },
+            { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Prosta zasada nadawania i kody 10-x", c: "#38bdf8" },
+            { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "Grubości węży, kolory hydrantów, gaśnica", c: "#f97316" },
+            { n: "4", id: "ch-501", title: "Wypadek auta - słupki i aku", desc: "Gdzie są akumulatory, jak odpiąć, gdzie ciąć", c: "#22c55e" },
+          ].map((st) => (
+            <button
+              key={st.n}
+              type="button"
+              onClick={() => onSelectChapter(st.id)}
+              className="safd-glass-bento p-3.5 rounded-2xl text-left cursor-pointer group flex items-start gap-3"
+            >
+              <span
+                className="w-8 h-8 rounded-xl text-sm font-mono font-black flex items-center justify-center shrink-0 text-[#0b0708]"
+                style={{ backgroundColor: st.c }}
+              >
+                {st.n}
+              </span>
+              <div className="min-w-0">
+                <div className={`text-xs sm:text-[13px] font-black leading-snug ${isDark ? "text-white group-hover:text-[#e5c158]" : "text-slate-900"}`}>
+                  {st.title}
+                </div>
+                <p className="text-[11px] opacity-70 mt-0.5 leading-snug">{st.desc}</p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* QUICK ACCESS */}
       <div>
         <div className="flex items-center justify-between mb-2.5 px-1">

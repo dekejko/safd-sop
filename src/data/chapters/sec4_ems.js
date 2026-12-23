@@ -12,16 +12,23 @@ export const SEC4_CHAPTERS = [
     sourceIds: ["aha_cpr", "redcross", "nhtsa_ems"],
     sections: [
       {
+        id: "ch-401-s0",
+        title: "Prosta ściąga obrazkowa: RKO, AED i Staza",
+        type: "schematic",
+        schematicId: "cpr_quick_visual",
+        caption: "3 najważniejsze rzeczy ratujące życie w jednym obrazku"
+      },
+      {
         id: "ch-401-s1",
         title: "Schemat oceny pacjenta: 3S + c-ABCDE",
         type: "steps",
         steps: [
-          { title: "3S: Situation, Safety, Sitrep", desc: "Oceń bezpieczeństwo własne, miejsce zdarzenia i załóż rękawiczki/PPE. Wezwij wsparcie, jeśli jest potrzebne." },
-          { title: "c - Catastrophic Bleeding", desc: "Sprawdź i natychmiast zatamuj masywny krwotok (ucisk bezpośredni, opatrunek, staza taktyczna)." },
+          { title: "3S: Situation, Safety, Sitrep", desc: "Oceń bezpieczeństwo własne, miejsce zdarzenia i załóż rękawiczki/PPE. Wezwij wsparcie, jeśli jest potrzebne.", photoId: "emt_paramedic_care" },
+          { title: "c - Catastrophic Bleeding", desc: "Sprawdź i natychmiast zatamuj masywny krwotok (ucisk bezpośredni, opatrunek, staza taktyczna 5-7 cm nad raną)." },
           { title: "A - Airway (Drogi oddechowe)", desc: "Oceń przytomność. Udrożnij drogi oddechowe (w urazie: stabilizacja głowy i wysunięcie żuchwy)." },
-          { title: "B - Breathing (Oddech)", desc: "Oceń obecność, częstość i jakość oddechu. Chrapliwy lub brak oddechu u nieprzytomnego = natychmiastowe RKO." },
+          { title: "B - Breathing (Oddech)", desc: "Oceń obecność, częstość i jakość oddechu. Chrapliwy lub brak oddechu u nieprzytomnego = natychmiastowe RKO i AED.", photoId: "cpr_aed_training" },
           { title: "C - Circulation (Krążenie)", desc: "Sprawdź tętno, nawrót kapilarny, skórę (blada/zimna = możliwy wstrząs)." },
-          { title: "D - Disability & E - Exposure", desc: "Stan świadomości (AVPU), źrenice, test udaru FAST. Obejrzyj urazy od głowy do stóp i chroń przed wychłodzeniem." },
+          { title: "D - Disability & E - Exposure", desc: "Stan świadomości (AVPU), źrenice, test udaru FAST. Obejrzyj urazy od głowy do stóp i okryj przed wychłodzeniem." },
         ]
       },
       {
@@ -85,6 +92,12 @@ export const SEC4_CHAPTERS = [
           ["Krążenie i leki", "RKO, AED, tamowanie krwotoków, wybrane leki wg stanu (np. tlen, nalokson IN)", "Wkłucia IV/IO, monitor EKG, defibrylacja ręczna, leki ratunkowe (ACLS)"],
           ["Decyzje kliniczne", "Stabilizacja i szybkie wezwanie ALS / transport", "Prowadzenie procedur ALS pod nadzorem Paramedic In Charge / dyrektora medycznego"],
         ]
+      },
+      {
+        id: "ch-402-s1b",
+        title: "Segregacja medyczna w praktyce (MCI / START)",
+        type: "photo",
+        photoId: "ems_triage_drill"
       },
       {
         id: "ch-402-s2",

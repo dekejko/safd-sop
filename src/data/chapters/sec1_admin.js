@@ -21,6 +21,17 @@ export const SEC1_CHAPTERS = [
         ]
       },
       {
+        id: "ch-101-s1b",
+        title: "Jak wygląda zwykły dyżur (dla początkujących)",
+        type: "steps",
+        steps: [
+          { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz się w CAD/radiu, zakładasz mundur stacyjny i sprawdzasz na jaki wóz trafiasz.", photoId: "fire_station" },
+          { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA, alarm PASS, radio, latarkę, wodę i sprzęt w skrytkach wozu.", photoId: "equipment_inspection" },
+          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch ubierasz właściwe ubranie (bojówka do ognia/wypadku, stacyjny na EMS) i wyjeżdżasz w pasach.", photoId: "veh_fire_engine" },
+          { title: "Powrót, sprzątanie i raport", desc: "Tankujesz wóz, uzupełniasz sprzęt/butle, wpisujesz krótki raport ze zdarzenia i omawiasz akcję z załogą.", photoId: "fire_crew_briefing" },
+        ]
+      },
+      {
         id: "ch-101-s2",
         title: "Łańcuch dowodzenia (Chain of Command)",
         type: "alert",
@@ -90,6 +101,17 @@ export const SEC1_CHAPTERS = [
           { label: "Dyscyplina i kultura", text: "Profesjonalne podejście do obywateli i innych służb. W sytuacjach konfliktowych załatwiaj sprawę przez przełożonego." },
           { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, wpisz raport i zamelduj zejście ze służby (10-7)." },
           { label: "System ostrzeżeń (Strike System)", text: "Typowe sankcje RP: ostrzeżenie słowne -> wpis/strike -> zawieszenie -> degradacja lub wydalenie (wg regulaminu serwera)." },
+        ]
+      },
+      {
+        id: "ch-102-s1b",
+        title: "Jak wyglądają 3 główne rodzaje ubioru",
+        type: "photo_grid",
+        cols: 3,
+        items: [
+          { photoId: "honor_guard_ceremony", label: "Mundur stacyjny / galowy (dyżur, EMS, uroczystości)" },
+          { photoId: "ppe_turnout_gear", label: "Ubranie bojowe (pożary, dym, wypadki)" },
+          { photoId: "wildland_crew_line", label: "Ubranie leśne (pożary lasów i traw)" },
         ]
       },
       {

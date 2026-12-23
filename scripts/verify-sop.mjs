@@ -28,9 +28,14 @@ for (const ch of ALL_CHAPTERS) {
   if (!Array.isArray(ch.sections) || ch.sections.length === 0) err(`${lbl}: no sections`);
   for (const sec of ch.sections || []) {
     if (sec.photoId && !PHOTOS_REGISTRY[sec.photoId]) err(`${lbl} [${sec.title}]: unknown photoId ${sec.photoId}`);
-    if (sec.type === "cards" || sec.type === "callout_grid") {
+    if (sec.type === "cards" || sec.type === "callout_grid" || sec.type === "photo_grid") {
       for (const item of sec.items || []) {
-        if (item.photoId && !PHOTOS_REGISTRY[item.photoId]) err(`${lbl} [${item.title}]: unknown photoId ${item.photoId}`);
+        if (item.photoId && !PHOTOS_REGISTRY[item.photoId]) err(`${lbl} [${item.title || item.label}]: unknown photoId ${item.photoId}`);
+      }
+    }
+    if (sec.type === "steps") {
+      for (const st of sec.steps || []) {
+        if (st.photoId && !PHOTOS_REGISTRY[st.photoId]) err(`${lbl} [${sec.title}] step "${st.title}": unknown photoId ${st.photoId}`);
       }
     }
   }
@@ -51,7 +56,7 @@ function walk(dir) {
 }
 walk(process.cwd());
 
-for (const f of ["public/logo.png", "public/favicon.png"]) {
+for (const f of ["public/logo.png", "public/favicon.png", "public/bg-fire.jpg"]) {
   if (!fs.existsSync(path.resolve(f))) err(`Missing asset: ${f}`);
 }
 

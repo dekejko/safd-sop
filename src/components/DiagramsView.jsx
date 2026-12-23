@@ -19,7 +19,7 @@ export default function DiagramsView({ isDark, onOpenLightbox }) {
               Interaktywne Schematy i Plansze Szkoleniowe
             </h2>
             <p className="text-xs sm:text-sm opacity-75 mt-1">
-              14 autorskich plansz wektorowych opisanych po polsku - kliknij przycisk powiększenia, aby otworzyć schemat na pełnym ekranie.
+              {SCHEMATICS_CATALOG.length} autorskich plansz wektorowych opisanych po polsku - kliknij przycisk powiększenia, aby otworzyć schemat na pełnym ekranie.
             </p>
           </div>
           <button

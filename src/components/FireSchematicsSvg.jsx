@@ -15,6 +15,12 @@ export const SCHEMATICS_CATALOG = [
   { id: "radio_comm", title: "Schemat komunikacji radiowej (Zamknięta pętla / CAN)", category: "Łączność", desc: "Model wywołania, potwierdzenia, meldunku CAN i procedury MAYDAY LUNAR." },
   { id: "mvc_scene", title: "Organizacja zabezpieczenia wypadku drogowego", category: "Ratownictwo", desc: "Ustawienie wozu blokującego (blocking), strefy pracy, stabilizacja i ścieżka EMS." },
   { id: "lces_wildland", title: "System bezpieczeństwa LCES & Współpraca służb", category: "Wildland / ICS", desc: "Zasady LCES (CAL FIRE / NWCG) oraz Unified Command dla wielu agencji." },
+  { id: "car_anatomy_extrication", title: "Słupki samochodu (A-B-C-D), poduszki i gdzie ciąć", category: "Wypadki drogowe", desc: "Prosty schemat boczny auta: słupki A, B, C, D, strefy poduszek SRS i zasada Peel & Peek." },
+  { id: "car_battery_disconnect", title: "Akumulatory (12V i EV) - gdzie są i jak odłączyć", category: "Wypadki / EV", desc: "4 typowe miejsca akumulatora 12V, bateria HV w EV oraz kolejność odpinania minus-plus." },
+  { id: "fire_hoses_types", title: "Rodzaje węży pożarniczych i skąd płynie woda", category: "Gaśnictwo", desc: "Porównanie średnic LDH, 1 3/4\", 2 1/2\" i węża leśnego oraz przepływ od hydrantu do prądownicy." },
+  { id: "hydrant_pass_guide", title: "Kolory hydrantów USA i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Oznaczenia wydajności hydrantów NFPA 291 oraz 4 obrazkowe kroki użycia gaśnicy." },
+  { id: "building_sides_abcd", title: "Strony budynku A-B-C-D i strefa zawalenia", category: "Pożary budynków", desc: "Jak nazywamy ściany budynku w meldunku radiowym oraz gdzie ustawić Engine i Truck." },
+  { id: "cpr_quick_visual", title: "Prosta ściąga: RKO, AED i Staza", category: "EMS / Pierwsza pomoc", desc: "Parametry ucisków RKO, miejsca naklejenia elektrod AED oraz zasady zakładania stazy." },
 ];
 
 function SvgFrame({ title, subtitle, children }) {
@@ -453,6 +459,318 @@ export function FireSchematicSvg({ id }) {
           <text x="410" y="324" textAnchor="middle" fill="#e5c158" fontSize="12" fontWeight="900">UNIFIED COMMAND (WSPÓLNE DOWODZENIE)</text>
           <text x="410" y="346" textAnchor="middle" fill="#f3f4f6" fontSize="11">SAFD (Gaszenie / WUI) • LSSD / SAHP / LSPD (Ewakuacja i blokady dróg) • SASPR (Tereny parkowe) • EMS (Triage)</text>
           <text x="410" y="366" textAnchor="middle" fill="#9ca3af" fontSize="9.8">Zawsze ustanów LCES przed wejściem na linię pożaru.</text>
+        </SvgFrame>
+      );
+
+    case "car_anatomy_extrication":
+      return (
+        <SvgFrame title="SŁUPKI SAMOCHODU (A-B-C-D), PODUSZKI I STREFY CIĘCIA" subtitle="Prosty schemat boczny: gdzie wolno ciąć nożycami, a gdzie kryją się naboje poduszek (SRS)">
+          {/* Ground */}
+          <line x1="30" y1="268" x2="545" y2="268" stroke="#6b7280" strokeWidth="2" />
+          {/* Car body silhouette (side view SUV/sedan hybrid) */}
+          <path d="M55,244 L58,195 L155,180 L232,118 L435,118 L495,176 L518,192 L518,244 Z" fill="#1f2937" stroke="#e5e7eb" strokeWidth="2.5" strokeLinejoin="round" />
+          {/* Windows */}
+          <polygon points="172,179 237,128 292,128 292,179" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" strokeWidth="1.5" />
+          <polygon points="306,128 388,128 388,179 306,179" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" strokeWidth="1.5" />
+          <polygon points="402,128 430,128 476,174 402,179" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" strokeWidth="1.5" />
+          {/* Wheels */}
+          <circle cx="145" cy="246" r="28" fill="#111827" stroke="#9ca3af" strokeWidth="5" />
+          <circle cx="145" cy="246" r="11" fill="#374151" />
+          <circle cx="430" cy="246" r="28" fill="#111827" stroke="#9ca3af" strokeWidth="5" />
+          <circle cx="430" cy="246" r="11" fill="#374151" />
+          {/* Pillars highlighted */}
+          <line x1="168" y1="181" x2="233" y2="122" stroke="#22c55e" strokeWidth="7" strokeLinecap="round" />
+          <line x1="299" y1="181" x2="299" y2="122" stroke="#f59e0b" strokeWidth="9" strokeLinecap="round" />
+          <line x1="395" y1="181" x2="395" y2="122" stroke="#22c55e" strokeWidth="7" strokeLinecap="round" />
+          <line x1="435" y1="122" x2="485" y2="177" stroke="#ef4444" strokeWidth="7" strokeLinecap="round" />
+          {/* Red NO-CUT zones */}
+          <rect x="236" y="114" width="188" height="10" rx="4" fill="#ef4444" />
+          <rect x="291" y="183" width="16" height="32" rx="3" fill="#ef4444" stroke="#fecaca" strokeWidth="1" />
+          <rect x="448" y="210" width="46" height="22" rx="4" fill="#ef4444" opacity="0.85" />
+          <text x="471" y="224" textAnchor="middle" fill="#fff" fontSize="8" fontWeight="800">BAK</text>
+          {/* Green SAFE CUT markers */}
+          <circle cx="200" cy="151" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
+          <circle cx="299" cy="146" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
+          <circle cx="395" cy="150" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
+          {/* Labels pointing to pillars */}
+          <line x1="196" y1="118" x2="148" y2="82" stroke="#86efac" strokeWidth="1.5" />
+          <text x="144" y="75" textAnchor="end" fill="#86efac" fontSize="11.5" fontWeight="900">SŁUPEK A</text>
+          <text x="144" y="89" textAnchor="end" fill="#d1d5db" fontSize="9.5">Przy przedniej szybie</text>
+          <line x1="299" y1="114" x2="299" y2="90" stroke="#fde047" strokeWidth="1.5" />
+          <text x="299" y="72" textAnchor="middle" fill="#fde047" fontSize="11.5" fontWeight="900">SŁUPEK B</text>
+          <text x="299" y="85" textAnchor="middle" fill="#fca5a5" fontSize="9">Wzmocniony + napinacz pasa</text>
+          <line x1="395" y1="118" x2="395" y2="82" stroke="#86efac" strokeWidth="1.5" />
+          <text x="395" y="75" textAnchor="middle" fill="#86efac" fontSize="11.5" fontWeight="900">SŁUPEK C</text>
+          <line x1="472" y1="146" x2="500" y2="108" stroke="#fca5a5" strokeWidth="1.5" />
+          <text x="500" y="93" textAnchor="middle" fill="#fca5a5" fontSize="11.5" fontWeight="900">SŁUPEK D</text>
+          <text x="500" y="105" textAnchor="middle" fill="#d1d5db" fontSize="9">(kombi / SUV)</text>
+          {/* Roof curtain SRS label */}
+          <text x="330" y="111" textAnchor="middle" fill="#fca5a5" fontSize="8.5" fontWeight="800">KURTYNY / NABOJE SRS W DACHU</text>
+          {/* Legend panel on right */}
+          <rect x="560" y="70" width="235" height="236" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="578" y="96" fill="#e5c158" fontSize="11.5" fontWeight="900">ZNAKI I STREFY</text>
+          <rect x="578" y="110" width="18" height="10" rx="3" fill="#22c55e" />
+          <text x="604" y="119" fill="#f3f4f6" fontSize="10.2" fontWeight="700">Strefa bezpiecznego cięcia</text>
+          <text x="604" y="132" fill="#9ca3af" fontSize="9">Po zdjęciu plastiku (Peel &amp; Peek)</text>
+          <rect x="578" y="148" width="18" height="10" rx="3" fill="#f59e0b" />
+          <text x="604" y="157" fill="#fde047" fontSize="10.2" fontWeight="700">Słupek B (gruby)</text>
+          <text x="604" y="170" fill="#9ca3af" fontSize="9">Często wzmocniona stal</text>
+          <rect x="578" y="186" width="18" height="10" rx="3" fill="#ef4444" />
+          <text x="604" y="195" fill="#fca5a5" fontSize="10.2" fontWeight="700">ZAKAZ CIĘCIA</text>
+          <text x="604" y="208" fill="#9ca3af" fontSize="9">Naboje SRS, kurtyny, siłowniki</text>
+          <text x="604" y="220" fill="#9ca3af" fontSize="9">klapy, napinacze pasów i bak</text>
+          <rect x="578" y="236" width="199" height="54" rx="10" fill="rgba(220,38,38,0.18)" stroke="#ef4444" strokeWidth="1" />
+          <text x="590" y="254" fill="#fde68a" fontSize="10" fontWeight="900">1. Odsłoń • 2. Sprawdź • 3. Tnij</text>
+          <text x="590" y="270" fill="#e5e7eb" fontSize="9.2">Zawsze zdejmij plastik ze słupka,</text>
+          <text x="590" y="282" fill="#e5e7eb" fontSize="9.2">zanim przyłożysz nożyce!</text>
+          {/* Bottom simple rule bar */}
+          <rect x="30" y="318" width="765" height="80" rx="12" fill="#181214" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
+          <text x="48" y="343" fill="#e5c158" fontSize="11.5" fontWeight="900">ZASADA PEEL &amp; PEEK (ZDEJMIJ I SPRAWDŹ) - DLACZEGO TO TAKIE WAŻNE?</text>
+          <text x="48" y="364" fill="#f3f4f6" fontSize="10.5">• Poduszka powietrzna ma metalowy nabój z gazem pod wysokim ciśnieniem. Przecięcie go nożycami może rozerwać sprzęt lub zranić ratownika i pacjenta.</text>
+          <text x="48" y="382" fill="#d1d5db" fontSize="10.2">• Pamiętaj też o kolejności: najpierw stabilizacja auta (kliny/podpory), potem dostęp do szyby/drzwi, dopiero na końcu cięcie słupków.</text>
+        </SvgFrame>
+      );
+
+    case "car_battery_disconnect":
+      return (
+        <SvgFrame title="GDZIE SĄ AKUMULATORY (12V I EV) I JAK JE ODŁĄCZYĆ" subtitle="Najczęstsze lokalizacje w autach oraz prosta zasada: NAJPIERW CZARNY MINUS (-), POTEM CZERWONY PLUS (+)">
+          {/* Top-down car outline on left */}
+          <text x="200" y="76" textAnchor="middle" fill="#e5c158" fontSize="11" fontWeight="800">WIDOK AUTA Z GÓRY - 4 MIEJSCA AKU 12V</text>
+          <rect x="112" y="88" width="176" height="288" rx="34" fill="#1f2937" stroke="#e5e7eb" strokeWidth="2.5" />
+          {/* Hood / windshield / roof / trunk lines */}
+          <line x1="120" y1="158" x2="280" y2="158" stroke="#64748b" strokeWidth="1.5" />
+          <path d="M126,158 L136,192 L264,192 L274,158" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" strokeWidth="1.2" />
+          <rect x="136" y="192" width="128" height="106" rx="8" fill="rgba(249,115,22,0.16)" stroke="#f97316" strokeWidth="2" strokeDasharray="5 3" />
+          <text x="200" y="241" textAnchor="middle" fill="#fdba74" fontSize="10" fontWeight="900">PAKIET EV (HV)</text>
+          <text x="200" y="255" textAnchor="middle" fill="#fed7aa" fontSize="8.8">W PODŁODZE AUTA</text>
+          <text x="200" y="268" textAnchor="middle" fill="#fca5a5" fontSize="8.5" fontWeight="800">NIE PODPIERAĆ / NIE CIĄĆ</text>
+          {/* Orange HV cable running to front */}
+          <path d="M200,192 L200,136" stroke="#f97316" strokeWidth="4" />
+          <text x="210" y="172" fill="#fb923c" fontSize="8" fontWeight="800">KABEL HV</text>
+          <line x1="120" y1="318" x2="280" y2="318" stroke="#64748b" strokeWidth="1.5" />
+          {/* 4 numbered 12V battery markers */}
+          {[
+            { n: "1", x: 158, y: 122, c: "#22c55e" },
+            { n: "2", x: 242, y: 344, c: "#38bdf8" },
+            { n: "3", x: 162, y: 215, c: "#eab308" },
+            { n: "4", x: 118, y: 132, c: "#a855f7" },
+          ].map((p) => (
+            <g key={p.n}>
+              <circle cx={p.x} cy={p.y} r="13" fill={p.c} stroke="#0b0708" strokeWidth="2" />
+              <text x={p.x} y={p.y + 4.5} textAnchor="middle" fill="#0b0708" fontSize="12" fontWeight="900">{p.n}</text>
+            </g>
+          ))}
+          {/* Label front/back */}
+          <text x="200" y="106" textAnchor="middle" fill="#9ca3af" fontSize="9" fontWeight="700">PRZÓD (MASKA)</text>
+          <text x="200" y="366" textAnchor="middle" fill="#9ca3af" fontSize="9" fontWeight="700">TYŁ (BAGAŻNIK)</text>
+
+          {/* Right side top: Legend of 4 locations */}
+          <rect x="330" y="68" width="462" height="128" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="350" y="92" fill="#e5c158" fontSize="11.5" fontWeight="900">GDZIE SZUKAĆ AKUMULATORA 12V (I PĘTLI CUT LOOP)?</text>
+          {[
+            { n: "1", c: "#22c55e", t: "Pod maską (najczęściej)", d: "Zwykłe auta osobowe i dostawcze." },
+            { n: "2", c: "#38bdf8", t: "W bagażniku (podłoga / bok)", d: "Np. BMW, Mercedes, część aut USA i hybryd." },
+            { n: "3", c: "#eab308", t: "Pod fotelem / tylną kanapą", d: "SUV-y, vany (często Jeep, Dodge, Audi)." },
+            { n: "4", c: "#a855f7", t: "W nadkolu (przednie koło)", d: "Wybrane modele (np. Chrysler, Dodge)." },
+          ].map((item, i) => (
+            <g key={item.n}>
+              <circle cx={360 + (i % 2) * 222} cy={120 + Math.floor(i / 2) * 44} r="10" fill={item.c} />
+              <text x={360 + (i % 2) * 222} y={124 + Math.floor(i / 2) * 44} textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">{item.n}</text>
+              <text x={378 + (i % 2) * 222} y={118 + Math.floor(i / 2) * 44} fill="#fff" fontSize="10.2" fontWeight="800">{item.t}</text>
+              <text x={378 + (i % 2) * 222} y={132 + Math.floor(i / 2) * 44} fill="#9ca3af" fontSize="9">{item.d}</text>
+            </g>
+          ))}
+
+          {/* Right side bottom: 4 steps to safely disconnect */}
+          <rect x="330" y="210" width="462" height="176" rx="14" fill="#181214" stroke="#22c55e" strokeOpacity="0.55" strokeWidth="1.5" />
+          <text x="350" y="234" fill="#86efac" fontSize="11.5" fontWeight="900">JAK BEZPIECZNIE ODŁĄCZYĆ AKUMULATOR 12V? (4 KROKI)</text>
+          {[
+            { n: "1", t: "Wyłącz zapłon (w EV odsuń kluczyk >5 m)", d: "Włącz światła awaryjne? Najpierw odblokuj szyby/klapę." },
+            { n: "2", t: "NAJPIERW odkręć / przetnij CZARNY MINUS (-)", d: "Klucz przy masie nie zrobi zwarcia z karoserią auta!" },
+            { n: "3", t: "Zabezpiecz zdjętą klemę taśmą lub zawiń", d: "Aby nie dotknęła z powrotem bieguna akumulatora." },
+            { n: "4", t: "Dopiero teraz CZERWONY PLUS (+) (albo Cut Loop)", d: "W akcji ratowniczej stosuje się podwójne cięcie kabla." },
+          ].map((st, i) => (
+            <g key={st.n}>
+              <rect x="348" y={248 + i * 32} width="22" height="22" rx="6" fill={i === 1 ? "#ef4444" : "#22c55e"} />
+              <text x="359" y={263 + i * 32} textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">{st.n}</text>
+              <text x="380" y={258 + i * 32} fill="#f3f4f6" fontSize="10.2" fontWeight="800">{st.t}</text>
+              <text x="380" y={270 + i * 32} fill="#9ca3af" fontSize="9">{st.d}</text>
+            </g>
+          ))}
+          <text x="410" y="405" textAnchor="middle" fill="#fdba74" fontSize="9.6" fontWeight="700">Uwaga EV: pomarańczowe przewody niosą wysokie napięcie (400-800V) - NIGDY ich nie dotykaj ani nie tnij!</text>
+        </SvgFrame>
+      );
+
+    case "fire_hoses_types":
+      return (
+        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH I SKĄD PŁYNIE WODA" subtitle="Proste porównanie grubości i zastosowania - od największego zasilającego po lekki leśny">
+          {[
+            { name: "LDH - ZASILAJĄCY", size: "4\" - 5\" (bardzo gruby)", r: 29, c: "#eab308", use: "Doprowadza dużo wody z hydrantu do wozu (Engine). Nie biegasz z nim w ogniu." },
+            { name: "LINIA CIĘŻKA", size: "2 1/2\" (duży odrzut)", r: 21, c: "#ef4444", use: "Magazyny, hale, duże pożary i obrona z zewnątrz. Potrzeba 2-3 osób." },
+            { name: "LINIA NATARCIA (CROSSLAY)", size: "1 3/4\" (najczęstszy!)", r: 15, c: "#3b82f6", use: "Podstawowy wąż do domów, mieszkań i aut. Lekki i zwinny dla 2 strażaków." },
+            { name: "WĄŻ LEŚNY (WILDLAND)", size: "1\" - 1 1/2\" (lekki)", r: 10, c: "#22c55e", use: "Długie odcinki w las, góry i zarośla (z wozu Brush Truck)." },
+          ].map((h, i) => (
+            <g key={h.name}>
+              <rect x="28" y={70 + i * 62} width="764" height="52" rx="12" fill="#1b1114" stroke={h.c} strokeWidth="1.5" />
+              <circle cx="72" cy={96 + i * 62} r={h.r} fill={h.c} fillOpacity="0.22" stroke={h.c} strokeWidth="3.5" />
+              <text x="72" y={100 + i * 62} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="900">{i === 0 ? "5\"" : i === 1 ? "2.5\"" : i === 2 ? "1.75\"" : "1\""}</text>
+              <text x="118" y={91 + i * 62} fill="#fff" fontSize="12" fontWeight="900">{h.name}</text>
+              <text x="315" y={91 + i * 62} fill={h.c} fontSize="11" fontWeight="800">{h.size}</text>
+              <text x="118" y={110 + i * 62} fill="#d1d5db" fontSize="10.2">{h.use}</text>
+            </g>
+          ))}
+          {/* Flow bar at bottom */}
+          <rect x="28" y="328" width="764" height="72" rx="12" fill="#151014" stroke="#e5c158" strokeOpacity="0.5" strokeWidth="1.5" />
+          <text x="410" y="348" textAnchor="middle" fill="#e5c158" fontSize="10.5" fontWeight="900">JAK PŁYNIE WODA DO POŻARU?</text>
+          {[
+            { x: 48, w: 112, t: "1. HYDRANT", c: "#38bdf8" },
+            { x: 188, w: 122, t: "2. WĄŻ LDH (5\")", c: "#eab308" },
+            { x: 338, w: 130, t: "3. POMPA (ENGINE)", c: "#ef4444" },
+            { x: 496, w: 130, t: "4. LINIA 1 3/4\"", c: "#3b82f6" },
+            { x: 654, w: 120, t: "5. PRĄDOWNICA", c: "#22c55e" },
+          ].map((b, i) => (
+            <g key={b.t}>
+              <rect x={b.x} y="358" width={b.w} height="30" rx="8" fill="#23181c" stroke={b.c} strokeWidth="1.5" />
+              <text x={b.x + b.w / 2} y="377" textAnchor="middle" fill="#f3f4f6" fontSize="9.8" fontWeight="800">{b.t}</text>
+              {i < 4 && <line x1={b.x + b.w + 3} y1="373" x2={b.x + b.w + 25} y2="373" stroke="#e5c158" strokeWidth="2" markerEnd="url(#arr)" />}
+            </g>
+          ))}
+        </SvgFrame>
+      );
+
+    case "hydrant_pass_guide":
+      return (
+        <SvgFrame title="KOLORY HYDRANTÓW USA (NFPA 291) I GAŚNICA P.A.S.S." subtitle="Szybka ściąga: ile wody da hydrant oraz jak prawidłowo użyć gaśnicy">
+          {/* Left panel: Hydrants */}
+          <rect x="28" y="68" width="376" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="48" y="96" fill="#e5c158" fontSize="12" fontWeight="900">KOLOR CZAPKI HYDRANTU = ILOŚĆ WODY</text>
+          {[
+            { c: "#3b82f6", label: "NIEBIESKI", flow: "Bardzo dużo (1500+ GPM)", note: "Idealny na duże pożary" },
+            { c: "#22c55e", label: "ZIELONY", flow: "Dobra (1000-1499 GPM)", note: "Wystarczy na domy i bloki" },
+            { c: "#f97316", label: "POMARAŃCZOWY", flow: "Średnia (500-999 GPM)", note: "Mniejsze obiekty, wsparcie" },
+            { c: "#ef4444", label: "CZERWONY", flow: "Niska (< 500 GPM)", note: "Może brakować - wezwij cysternę!" },
+          ].map((h, i) => (
+            <g key={h.label}>
+              {/* Simple hydrant icon */}
+              <rect x="58" y={128 + i * 62} width="26" height="34" rx="4" fill="#d1d5db" />
+              <rect x="50" y={137 + i * 62} width="42" height="10" rx="3" fill="#9ca3af" />
+              <path d={`M55,${128 + i * 62} Q71,${108 + i * 62} 87,${128 + i * 62} Z`} fill={h.c} stroke="#fff" strokeWidth="1" />
+              <text x="108" y={133 + i * 62} fill={h.c} fontSize="11.5" fontWeight="900">{h.label}</text>
+              <text x="108" y={149 + i * 62} fill="#f3f4f6" fontSize="10.2" fontWeight="700">{h.flow}</text>
+              <text x="108" y={162 + i * 62} fill="#9ca3af" fontSize="9.2">{h.note}</text>
+            </g>
+          ))}
+          <text x="216" y="382" textAnchor="middle" fill="#bae6fd" fontSize="9.5" fontWeight="700">Wskazówka: otwórz krótko i przepłucz brudną wodę przed podpięciem LDH.</text>
+
+          {/* Right panel: P.A.S.S. */}
+          <rect x="420" y="68" width="372" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="440" y="96" fill="#e5c158" fontSize="12" fontWeight="900">OBSŁUGA GAŚNICY: ZASADA P.A.S.S.</text>
+          {[
+            { k: "P", t: "PULL - Wyciągnij zawleczkę", d: "Zerwij plombę i wyciągnij zabezpieczenie z rączki.", c: "#ef4444" },
+            { k: "A", t: "AIM - Celuj w podstawę ognia", d: "Nie w dym ani w czubki płomieni, tylko w to co się pali.", c: "#f97316" },
+            { k: "S", t: "SQUEEZE - Naciśnij dźwignię", d: "Wciśnij równym, pewnym chwytem z bezpiecznego dystansu.", c: "#eab308" },
+            { k: "S", t: "SWEEP - Zamiataj z boku na bok", d: "Przesuwaj strumień po podstawie ognia aż zgaśnie.", c: "#22c55e" },
+          ].map((s, i) => (
+            <g key={s.t}>
+              <rect x="438" y={114 + i * 64} width="336" height="52" rx="10" fill="#130b0d" stroke={s.c} strokeWidth="1.5" />
+              <circle cx="468" cy={140 + i * 64} r="17" fill={s.c} />
+              <text x="468" y={146 + i * 64} textAnchor="middle" fill="#0b0708" fontSize="16" fontWeight="900">{s.k}</text>
+              <text x="498" y={135 + i * 64} fill="#fff" fontSize="11" fontWeight="800">{s.t}</text>
+              <text x="498" y={152 + i * 64} fill="#d1d5db" fontSize="9.5">{s.d}</text>
+            </g>
+          ))}
+          <text x="606" y="382" textAnchor="middle" fill="#fca5a5" fontSize="9.5" fontWeight="700">Zawsze stań tyłem do wyjścia, żeby móc bezpiecznie uciec!</text>
+        </SvgFrame>
+      );
+
+    case "building_sides_abcd":
+      return (
+        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Dzięki tym nazwom każdy w radiu od razu wie, o której ścianie budynku mówisz">
+          {/* Collapse zone dashed */}
+          <rect x="195" y="78" width="430" height="232" rx="18" fill="rgba(239,68,68,0.08)" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="8 5" />
+          <text x="410" y="96" textAnchor="middle" fill="#fca5a5" fontSize="10" fontWeight="900">STREFA ZAWALENIA (1,5x WYSOKOŚĆ ŚCIANY)</text>
+          {/* Building box */}
+          <rect x="285" y="128" width="250" height="132" rx="10" fill="#271c20" stroke="#e5c158" strokeWidth="3" />
+          <text x="410" y="190" textAnchor="middle" fill="#fde68a" fontSize="16" fontWeight="900">BUDYNEK</text>
+          <text x="410" y="210" textAnchor="middle" fill="#d1d5db" fontSize="10">(widok z góry)</text>
+          {/* Side labels */}
+          <rect x="330" y="266" width="160" height="26" rx="8" fill="#ef4444" />
+          <text x="410" y="283" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">A - ALPHA (FRONT / WEJŚCIE)</text>
+          <rect x="165" y="180" width="110" height="26" rx="8" fill="#3b82f6" />
+          <text x="220" y="197" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">B - BRAVO (LEWA)</text>
+          <rect x="342" y="100" width="136" height="24" rx="8" fill="#f97316" />
+          <text x="410" y="116" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">C - CHARLIE (TYŁ)</text>
+          <rect x="545" y="180" width="116" height="26" rx="8" fill="#22c55e" />
+          <text x="603" y="197" textAnchor="middle" fill="#0b0708" fontSize="10.5" fontWeight="900">D - DELTA (PRAWA)</text>
+          {/* Street and vehicles */}
+          <rect x="28" y="328" width="764" height="62" rx="10" fill="#1f2937" stroke="#6b7280" strokeWidth="1.5" />
+          <line x1="28" y1="359" x2="792" y2="359" stroke="#facc15" strokeWidth="2" strokeDasharray="16 12" />
+          <text x="72" y="352" fill="#9ca3af" fontSize="10" fontWeight="800">ULICA</text>
+          {/* Engine & Truck positioned */}
+          <rect x="165" y="338" width="140" height="42" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
+          <text x="235" y="363" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (WODA)</text>
+          <rect x="495" y="338" width="160" height="42" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
+          <text x="575" y="363" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA)</text>
+          {/* Hydrant */}
+          <circle cx="95" cy="316" r="10" fill="#38bdf8" stroke="#fff" strokeWidth="2" />
+          <text x="95" y="302" textAnchor="middle" fill="#bae6fd" fontSize="9.5" fontWeight="800">HYDRANT</text>
+          <path d="M105,316 Q135,316 165,352" fill="none" stroke="#eab308" strokeWidth="3.5" />
+          <text x="148" y="405" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>
+        </SvgFrame>
+      );
+
+    case "cpr_quick_visual":
+      return (
+        <SvgFrame title="PROSTA ŚCIĄGA: RKO, ELEKTRODY AED I STAZA" subtitle="3 najważniejsze rzeczy ratujące życie - zapamiętaj liczby i miejsca przyłożenia">
+          {/* Card 1: CPR */}
+          <rect x="28" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#ef4444" strokeWidth="2" />
+          <text x="149" y="99" textAnchor="middle" fill="#fca5a5" fontSize="13" fontWeight="900">1. RKO (DOROSŁY)</text>
+          <circle cx="149" cy="166" r="44" fill="rgba(239,68,68,0.16)" stroke="#ef4444" strokeWidth="2.5" />
+          <text x="149" y="163" textAnchor="middle" fill="#fff" fontSize="20" fontWeight="900">30 : 2</text>
+          <text x="149" y="182" textAnchor="middle" fill="#fecaca" fontSize="9.5">uciski : wdechy</text>
+          <text x="48" y="242" fill="#e5c158" fontSize="11" fontWeight="800">• Tempo: 100 - 120 / min</text>
+          <text x="48" y="266" fill="#e5c158" fontSize="11" fontWeight="800">• Głębokość: 5 - 6 cm</text>
+          <text x="48" y="290" fill="#f3f4f6" fontSize="10.2">• Miejsce: środek klatki piersiowej</text>
+          <text x="48" y="314" fill="#f3f4f6" fontSize="10.2">• Pozwól klatce wrócić w górę</text>
+          <text x="48" y="338" fill="#fca5a5" fontSize="10.2" fontWeight="700">• Przerwy max &lt; 10 sekund</text>
+          <text x="48" y="362" fill="#9ca3af" fontSize="9.5">Zmieniaj osobę uciskającą co 2 min.</text>
+
+          {/* Card 2: AED */}
+          <rect x="289" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#38bdf8" strokeWidth="2" />
+          <text x="410" y="99" textAnchor="middle" fill="#7dd3fc" fontSize="13" fontWeight="900">2. ELEKTRODY AED</text>
+          {/* Simple torso drawing */}
+          <path d="M362,126 L458,126 Q470,126 470,145 L466,244 L354,244 L350,145 Q350,126 362,126 Z" fill="#1f2937" stroke="#9ca3af" strokeWidth="2" />
+          {/* Head circle */}
+          <circle cx="410" cy="113" r="10" fill="#374151" stroke="#9ca3af" strokeWidth="1.5" />
+          {/* Pad 1: right upper chest (viewer's left) */}
+          <rect x="364" y="138" width="32" height="24" rx="4" fill="#38bdf8" stroke="#fff" strokeWidth="1.5" />
+          <text x="380" y="154" textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">1</text>
+          {/* Pad 2: left lower side (viewer's right) */}
+          <rect x="426" y="192" width="30" height="34" rx="4" fill="#eab308" stroke="#fff" strokeWidth="1.5" />
+          <text x="441" y="213" textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">2</text>
+          <text x="309" y="272" fill="#7dd3fc" fontSize="10.2" fontWeight="800">1. Pod prawym obojczykiem</text>
+          <text x="309" y="294" fill="#fde047" fontSize="10.2" fontWeight="800">2. Lewy bok, pod pachą</text>
+          <text x="309" y="320" fill="#f3f4f6" fontSize="10">• Osusz mokrą klatkę piersiową</text>
+          <text x="309" y="342" fill="#fca5a5" fontSize="10" fontWeight="700">• NIE DOTYKAJ pacjenta przy analizie</text>
+          <text x="309" y="362" fill="#9ca3af" fontSize="9.5">i podczas wyładowania prądu!</text>
+
+          {/* Card 3: Tourniquet */}
+          <rect x="550" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#22c55e" strokeWidth="2" />
+          <text x="671" y="99" textAnchor="middle" fill="#86efac" fontSize="13" fontWeight="900">3. STAZA (KRWOTOK)</text>
+          {/* Simple arm/leg with tourniquet */}
+          <rect x="646" y="118" width="50" height="128" rx="22" fill="#374151" stroke="#9ca3af" strokeWidth="2" />
+          {/* Tourniquet band */}
+          <rect x="641" y="146" width="60" height="18" rx="4" fill="#111" stroke="#f59e0b" strokeWidth="2" />
+          <line x1="654" y1="155" x2="688" y2="155" stroke="#e5c158" strokeWidth="3" />
+          {/* Bleeding wound */}
+          <circle cx="671" cy="212" r="11" fill="#dc2626" />
+          <line x1="696" y1="155" x2="722" y2="155" stroke="#86efac" strokeWidth="1.5" />
+          <text x="726" y="159" fill="#86efac" fontSize="9.5" fontWeight="800">5-7 cm</text>
+          <text x="570" y="272" fill="#86efac" fontSize="10.2" fontWeight="800">• 5-7 cm NAD raną (bliżej serca)</text>
+          <text x="570" y="294" fill="#fca5a5" fontSize="10.2" fontWeight="800">• NIGDY na stawie (kolano/łokieć)</text>
+          <text x="570" y="318" fill="#f3f4f6" fontSize="10">• Kręć aż krwotok całkowicie ustanie</text>
+          <text x="570" y="340" fill="#fde047" fontSize="10" fontWeight="800">• ZAWSZE zapisz godzinę założenia!</text>
+          <text x="570" y="362" fill="#9ca3af" fontSize="9.5">Nie zdejmuj stazy - robi to lekarz.</text>
         </SvgFrame>
       );
 

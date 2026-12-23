@@ -164,7 +164,9 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-dvh flex flex-col relative z-10">
+    <div className="min-h-dvh flex flex-col relative">
+      <div className="safd-bg-photo" aria-hidden="true" />
+      <div className="relative z-10 min-h-dvh flex flex-col">
       <Navbar
         isDark={isDark}
         theme={theme}
@@ -383,6 +385,7 @@ export default function App() {
 
       <ToastNotification toast={toast} onClose={() => setToast(null)} />
       <ImageLightbox item={lightboxItem} onClose={() => setLightboxItem(null)} />
+      </div>
       <SpotlightSearchModal
         isOpen={spotlightOpen}
         onClose={() => setSpotlightOpen(false)}

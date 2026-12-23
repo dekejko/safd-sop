@@ -20,6 +20,16 @@ export const SEC2_CHAPTERS = [
         content: "FEMA NIMS zaleca używanie jasnego języka (Plain Text / Plain Language) podczas akcji z wieloma służbami. Kody 10-x i Code poniżej to praktyczne uproszczenie FiveM RP (wzorowane na LSFD / DOSARP) - dostosuj je do regulaminu swojego serwera."
       },
       {
+        id: "ch-201-s1b",
+        title: "Złota zasada radia dla każdego (3 kroki)",
+        type: "steps",
+        steps: [
+          { title: "Kogo wołasz", desc: "Najpierw powiedz nazwę odbiorcy (np. \"Dispatch\" albo \"Engine 18\")." },
+          { title: "Kto mówi", desc: "Potem podaj swój znak (np. \"tu Rescue 18\")." },
+          { title: "Krótka, jasna treść", desc: "Jedno lub dwa zdania bez zbędnych ozdobników. Zawsze poczekaj na krótkie potwierdzenie (np. 10-4)." },
+        ]
+      },
+      {
         id: "ch-201-s2",
         title: "Oznaczenia radiowe jednostek (Callsigns)",
         type: "table",
@@ -96,6 +106,14 @@ export const SEC2_CHAPTERS = [
     sourceIds: ["fema_nims", "fema_ics_forms", "osha_fire", "safd_rp"],
     sections: [
       {
+        id: "ch-202-s0",
+        title: "Najprostsza zasada dowodzenia",
+        type: "text",
+        content: [
+          "Na każdej akcji musi być tylko JEDEN główny dowódca (IC). Pierwszy wóz, który dojedzie na miejsce, przejmuje dowodzenie do momentu, aż na miejscu zjawi się wyższy stopniem (np. Captain lub Battalion Chief) i wyraźnie potwierdzi na radiu przejęcie."
+        ]
+      },
+      {
         id: "ch-202-s1",
         title: "Struktura ICS (FEMA NIMS)",
         type: "schematic",
@@ -120,6 +138,12 @@ export const SEC2_CHAPTERS = [
         type: "schematic",
         schematicId: "transfer_command",
         caption: "Dotychczasowy IC zostaje dowódcą aż do wyraźnego potwierdzenia przejęcia na radiu"
+      },
+      {
+        id: "ch-202-s4b",
+        title: "Wspólna praca wielu służb na jednym miejscu",
+        type: "photo",
+        photoId: "multi_agency_scene"
       },
       {
         id: "ch-202-s4",

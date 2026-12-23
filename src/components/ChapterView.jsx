@@ -389,17 +389,63 @@ export default function ChapterView({
             {/* STEPS */}
             {sec.type === "steps" && (
               <div className="space-y-3">
-                {(sec.steps || []).map((st, si) => (
-                  <div key={si} className={`pl-3.5 py-1 border-l-2 flex items-start gap-3 ${isDark ? "border-red-600/60" : "border-red-400"}`}>
-                    <span className="w-6 h-6 rounded-full bg-red-800 text-[#fde68a] border border-red-500/45 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
-                      {si + 1}
-                    </span>
-                    <div className="min-w-0">
-                      <h4 className={`font-bold text-sm ${isDark ? "text-white" : "text-slate-900"}`}>{st.title}</h4>
-                      <p className="text-xs sm:text-[13.5px] opacity-85 mt-0.5 leading-relaxed">{st.desc}</p>
+                {(sec.steps || []).map((st, si) => {
+                  const stepPhoto = st.photoId ? resolvePhoto(st.photoId) : null;
+                  return (
+                    <div
+                      key={si}
+                      className={`p-3 sm:p-3.5 rounded-2xl border-l-2 border flex flex-col sm:flex-row sm:items-center gap-3 ${
+                        isDark ? "border-white/10 border-l-red-500/75 bg-black/25" : "border-slate-200 border-l-red-500 bg-white"
+                      }`}
+                    >
+                      <div className="flex items-start gap-3 flex-1 min-w-0">
+                        <span className="w-6 h-6 rounded-full bg-red-800 text-[#fde68a] border border-red-500/45 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
+                          {si + 1}
+                        </span>
+                        <div className="min-w-0">
+                          <h4 className={`font-bold text-sm ${isDark ? "text-white" : "text-slate-900"}`}>{st.title}</h4>
+                          <p className="text-xs sm:text-[13.5px] opacity-85 mt-0.5 leading-relaxed">{st.desc}</p>
+                        </div>
+                      </div>
+                      {stepPhoto && (
+                        <button
+                          type="button"
+                          onClick={() => onOpenLightbox?.(stepPhoto)}
+                          className="group relative w-full sm:w-44 aspect-[16/10] rounded-xl overflow-hidden bg-black/45 border border-white/10 shrink-0 cursor-zoom-in block"
+                        >
+                          <img src={stepPhoto.url} alt={stepPhoto.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                        </button>
+                      )}
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
+              </div>
+            )}
+
+            {/* PHOTO GRID (no sources/credits, clean photos with short label) */}
+            {sec.type === "photo_grid" && (
+              <div className={`grid grid-cols-1 sm:grid-cols-2 ${sec.cols === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"} gap-3`}>
+                {(sec.items || []).map((item, pi) => {
+                  const p = item.photoId ? resolvePhoto(item.photoId) : null;
+                  if (!p) return null;
+                  return (
+                    <button
+                      key={pi}
+                      type="button"
+                      onClick={() => onOpenLightbox?.(p)}
+                      className={`group relative rounded-2xl overflow-hidden border aspect-[16/10] bg-black/45 block cursor-zoom-in text-left ${
+                        isDark ? "border-white/12" : "border-slate-200"
+                      }`}
+                    >
+                      <img src={p.url} alt={p.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                      {item.label && (
+                        <span className="absolute inset-x-0 bottom-0 px-3 py-2 bg-gradient-to-t from-black/85 via-black/50 to-transparent text-white text-xs font-bold leading-snug">
+                          {item.label}
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
             )}
 
@@ -409,8 +455,8 @@ export default function ChapterView({
             {/* SVG SCHEMATIC */}
             {sec.type === "schematic" && sec.schematicId && (
               <div className="space-y-2">
-                <div className="flex items-center justify-between text-xs">
-                  <span className="font-mono font-bold text-[#e5c158] uppercase tracking-wider">{sec.caption || "Schemat wizualny SVG"}</span>
+                <div className="flex items-center justify-between gap-3 text-xs">
+                  <span className="font-mono font-bold text-[#e5c158] uppercase tracking-wider min-w-0 leading-snug">{sec.caption || "Schemat wizualny SVG"}</span>
                   <button
                     type="button"
                     onClick={() =>
@@ -420,7 +466,7 @@ export default function ChapterView({
                         svgNode: <FireSchematicSvg id={sec.schematicId} />,
                       })
                     }
-                    className="text-[#e5c158] hover:underline inline-flex items-center gap-1 cursor-pointer"
+                    className="text-[#e5c158] hover:underline inline-flex items-center gap-1 cursor-pointer shrink-0"
                   >
                     <Maximize2 className="w-3.5 h-3.5" /> Powiększ
                   </button>
