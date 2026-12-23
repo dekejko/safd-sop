@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { X, ExternalLink, Camera, Info } from "lucide-react";
+import { X, Camera } from "lucide-react";
 
 export default function ImageLightbox({ item, onClose }) {
   useEffect(() => {
@@ -46,35 +46,16 @@ export default function ImageLightbox({ item, onClose }) {
             <img
               src={item.url}
               alt={item.alt || ""}
-              className="max-w-full max-h-[68dvh] object-contain rounded-xl"
+              className="max-w-full max-h-[78dvh] object-contain rounded-xl"
             />
           )}
         </div>
 
-        <div className="px-4 py-3 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-          <div className="flex items-start gap-2 min-w-0 opacity-85">
-            <Info className="w-3.5 h-3.5 text-[#e5c158] shrink-0 mt-0.5" />
-            <div className="min-w-0">
-              <p className="leading-snug">{item.caption || item.alt}</p>
-              {item.author && (
-                <p className="text-[11px] opacity-70 mt-0.5">
-                  Autor: {item.author} • Licencja: {item.license || "CC / Public Domain"} • Źródło: {item.provider || "Wikimedia Commons"}
-                </p>
-              )}
-            </div>
+        {item.svgNode && item.caption && (
+          <div className="px-4 py-3 border-t border-white/10 text-xs opacity-85">
+            <p className="leading-snug">{item.caption}</p>
           </div>
-          {item.sourceUrl && (
-            <a
-              href={item.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-red-600/20 hover:bg-red-600/35 border border-red-500/35 text-[#fde68a] font-semibold shrink-0 transition-colors"
-            >
-              <span>Źródło</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-          )}
-        </div>
+        )}
       </div>
     </div>
   );

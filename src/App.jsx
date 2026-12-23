@@ -370,7 +370,7 @@ export default function App() {
           </h4>
           <p className="text-[11px] opacity-70 max-w-2xl mx-auto leading-relaxed">{SAFD_METADATA.rpDisclaimer}</p>
           <div className="text-[10px] font-mono opacity-55">
-            {SAFD_METADATA.version} • Aktualizacja: {SAFD_METADATA.lastUpdated} • Zdjęcia: Wikimedia Commons (CC / Public Domain)
+            {SAFD_METADATA.version} • Aktualizacja: {SAFD_METADATA.lastUpdated}
           </div>
         </div>
       </footer>

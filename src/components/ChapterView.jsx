@@ -245,12 +245,6 @@ export default function ChapterView({
                 <Maximize2 className="w-3 h-3" /> Powiększ
               </span>
             </button>
-            <figcaption className={`px-3 py-2 text-[10.5px] flex flex-wrap items-center justify-between gap-1 ${isDark ? "text-gray-400" : "text-slate-600"}`}>
-              <span className="truncate">{heroPhoto.caption}</span>
-              <a href={heroPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#e5c158] hover:underline shrink-0">
-                {heroPhoto.license} <ExternalLink className="w-3 h-3" />
-              </a>
-            </figcaption>
           </figure>
         </div>
       )}
@@ -494,12 +488,6 @@ export default function ChapterView({
                       <Maximize2 className="w-3 h-3" /> Powiększ
                     </span>
                   </button>
-                  <figcaption className={`px-3 py-2 text-[10.5px] flex flex-wrap items-center justify-between gap-1 ${isDark ? "text-gray-400" : "text-slate-600"}`}>
-                    <span>{sec.caption || p.caption}</span>
-                    <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#e5c158] hover:underline shrink-0">
-                      {p.license} <ExternalLink className="w-3 h-3" />
-                    </a>
-                  </figcaption>
                 </figure>
               );
             })()}
