@@ -1,0 +1,23 @@
+{
+  "name": "SAFD SOP — San Andreas Fire Department",
+  "short_name": "SAFD SOP",
+  "description": "Portal Standard Operating Procedures jednostki San Andreas Fire Department — Station 18.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0708",
+  "theme_color": "#dc2626",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

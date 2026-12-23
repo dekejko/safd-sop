@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0708" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SAFD SOP" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>SAFD SOP — San Andreas Fire Department | Station 18</title>
+    <meta name="description" content="Oficjalny portal Standard Operating Procedures (SOP) jednostki San Andreas Fire Department (SAFD) — Station 18. Procedury gaśnicze, ratownictwo techniczne, EMS, HazMat, pożary lasów, łączność radiowa, pojazdy i szkolenia dla FiveM RP." />
+    <meta name="keywords" content="SAFD, San Andreas Fire Department, Station 18, SOP, Standard Operating Procedures, straż pożarna, FiveM RP, ICS, SCBA, HazMat, NFPA 704, EMS" />
+    <meta property="og:title" content="SAFD SOP — San Andreas Fire Department | Station 18" />
+    <meta property="og:description" content="Kompletne kompendium procedur operacyjnych SAFD Station 18 dla FiveM RolePlay, oparte na amerykańskich standardach FEMA, NFPA, OSHA, USFA, CAL FIRE i AHA." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("safd_theme");
+          var root = document.documentElement;
+          root.classList.remove("dark", "light", "theme-mono", "theme-contrast");
+          if (t === "light") {
+            root.classList.add("light");
+          } else if (t === "mono") {
+            root.classList.add("dark", "theme-mono");
+          } else if (t === "contrast") {
+            root.classList.add("dark", "theme-contrast");
+          } else {
+            root.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#e5c158] selection:text-black font-sans bg-[#0b0708] text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
