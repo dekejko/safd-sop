@@ -1,15 +1,16 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
-import { Search, X, BookOpen, Truck, Compass, BookMarked, ArrowRight } from "lucide-react";
+import { Search, X, BookOpen, Truck, Compass, BookMarked, ArrowRight, Siren } from "lucide-react";
 import { normalizeText } from "../utils/textHighlighter";
 import { GLOSSARY_TERMS, US_ACRONYMS } from "../data/glossaryData";
 import { SCHEMATICS_CATALOG } from "./FireSchematicsSvg";
+import { VEHICLES_CATALOG, CALLOUT_SCENARIOS } from "../data/sopData";
 
 export default function SpotlightSearchModal({
   isOpen,
   onClose,
-  articles = [],
-  categories = [],
-  onSelectArticle,
+  chapters = [],
+  groups = [],
+  onSelectChapter,
   onNavigateTab,
   isDark,
 }) {
@@ -26,82 +27,86 @@ export default function SpotlightSearchModal({
     }
   }, [isOpen]);
 
-  const catMap = useMemo(() => Object.fromEntries(categories.map((c) => [c.id, c])), [categories]);
+  const grpMap = useMemo(() => Object.fromEntries(groups.map((g) => [g.id, g])), [groups]);
 
   const results = useMemo(() => {
     const q = normalizeText(query);
     if (!q) {
-      return [
-        { type: "article", id: "cat03-scba", title: "Aparat ochrony dróg oddechowych SCBA", sub: "Kat. 03 • Wyposażenie strażaka", code: "3.6" },
-        { type: "article", id: "cat04-fire-engine", title: "Fire Engine (Podstawowy wóz gaśniczy)", sub: "Kat. 04 • Pojazdy SAFD", code: "4.1" },
-        { type: "article", id: "cat06-ics", title: "Incident Command System (ICS / NIMS)", sub: "Kat. 06 • System dowodzenia", code: "6.1" },
-        { type: "article", id: "cat10-rko-aed", title: "RKO i defibrylator AED (wytyczne AHA)", sub: "Kat. 10 • Ratownictwo medyczne", code: "10.7" },
-        { type: "article", id: "cat11-lces", title: "System bezpieczeństwa LCES (Wildland)", sub: "Kat. 11 • Pożary lasów", code: "11.9" },
-        { type: "article", id: "cat12-nfpa-704", title: "System oznakowania NFPA 704", sub: "Kat. 12 • HazMat", code: "12.4" },
-      ].filter((item) => articles.some((a) => a.id === item.id));
+      return chapters.slice(0, 8).map((ch) => ({
+        type: "chapter",
+        id: ch.id,
+        code: ch.code,
+        title: ch.title,
+        sub: `${grpMap[ch.groupId]?.title || ""} - ${ch.summary}`,
+      }));
     }
 
     const words = q.split(/\s+/).filter(Boolean);
-    const matches = [];
+    const out = [];
 
-    for (const art of articles) {
-      const cat = catMap[art.categoryId];
-      const titleN = normalizeText(art.title);
-      const tagsN = normalizeText((art.tags || []).join(" "));
-      const bodyN = normalizeText(`${art.summary || ""} ${(art.equipment || []).map((e) => e.name).join(" ")} ${cat?.title || ""}`);
+    for (const ch of chapters) {
+      const grp = grpMap[ch.groupId];
+      const titleN = normalizeText(`${ch.code} ${ch.title}`);
+      const tagsN = normalizeText((ch.tags || []).join(" "));
+      const secsN = normalizeText(`${ch.summary || ""} ${(ch.sections || []).map((s) => JSON.stringify(s)).join(" ")}`);
       let score = 0;
       let ok = true;
       for (const w of words) {
         if (titleN.includes(w)) score += 10;
-        else if (tagsN.includes(w)) score += 7;
-        else if (bodyN.includes(w)) score += 3;
+        else if (tagsN.includes(w)) score += 8;
+        else if (secsN.includes(w)) score += 4;
         else { ok = false; break; }
       }
       if (ok) {
-        matches.push({
-          type: art.categoryId === "cat-04" ? "vehicle" : "article",
-          id: art.id,
-          code: art.code,
-          title: art.title,
-          sub: `Kat. ${cat?.number || "??"} • ${cat?.title || ""} - ${art.summary}`,
-          score,
-        });
+        out.push({ type: "chapter", id: ch.id, code: ch.code, title: ch.title, sub: `${grp?.title || "SOP"} - ${ch.summary}`, score });
+      }
+    }
+
+    for (const v of VEHICLES_CATALOG) {
+      const hay = normalizeText(`${v.title} ${v.badge || ""} ${v.desc || ""}`);
+      if (words.every((w) => hay.includes(w))) {
+        out.push({ type: "vehicle", id: v.id, code: v.badge || "WOZ", title: v.title, sub: `Flota SAFD - ${v.desc}`, score: 7 });
+      }
+    }
+
+    for (const s of CALLOUT_SCENARIOS) {
+      const hay = normalizeText(`${s.title} ${s.category} ${s.dispatch} ${(s.steps || []).join(" ")}`);
+      if (words.every((w) => hay.includes(w))) {
+        out.push({ type: "scenario", id: s.id, code: s.priority, title: s.title, sub: `Wezwanie - ${s.dispatch}`, score: 6 });
       }
     }
 
     for (const sc of SCHEMATICS_CATALOG) {
       const hay = normalizeText(`${sc.title} ${sc.category} ${sc.desc}`);
       if (words.every((w) => hay.includes(w))) {
-        matches.push({ type: "diagram", id: sc.id, code: "SVG", title: sc.title, sub: `Schemat edukacyjny • ${sc.category}`, score: 4 });
+        out.push({ type: "diagram", id: sc.id, code: "SVG", title: sc.title, sub: `Schemat - ${sc.category}`, score: 4 });
       }
     }
 
     for (const ac of US_ACRONYMS) {
       const hay = normalizeText(`${ac.code} ${ac.full} ${ac.pl}`);
       if (words.every((w) => hay.includes(w))) {
-        matches.push({ type: "glossary", id: ac.code, code: ac.code, title: `${ac.code} - ${ac.full}`, sub: ac.pl, score: 5 });
+        out.push({ type: "glossary", id: ac.code, code: ac.code, title: `${ac.code} - ${ac.full}`, sub: ac.pl, score: 5 });
       }
     }
 
     for (const tm of GLOSSARY_TERMS) {
       const hay = normalizeText(`${tm.term} ${tm.en || ""} ${tm.def}`);
       if (words.every((w) => hay.includes(w))) {
-        matches.push({ type: "glossary", id: tm.term, code: "SŁOW", title: tm.term, sub: tm.def, score: 3 });
+        out.push({ type: "glossary", id: tm.term, code: "SŁOW", title: tm.term, sub: tm.def, score: 3 });
       }
     }
 
-    return matches.sort((a, b) => b.score - a.score).slice(0, 24);
-  }, [query, articles, catMap]);
+    return out.sort((a, b) => b.score - a.score).slice(0, 22);
+  }, [query, chapters, grpMap]);
 
   const handleChoose = (item) => {
     if (!item) return;
-    if (item.type === "article" || item.type === "vehicle") {
-      onSelectArticle?.(item.id, query.trim());
-    } else if (item.type === "diagram") {
-      onNavigateTab?.("diagrams");
-    } else {
-      onNavigateTab?.("glossary");
-    }
+    if (item.type === "chapter") onSelectChapter?.(item.id, query.trim());
+    else if (item.type === "vehicle") onNavigateTab?.("vehicles");
+    else if (item.type === "scenario") onNavigateTab?.("scenarios");
+    else if (item.type === "diagram") onNavigateTab?.("diagrams");
+    else onNavigateTab?.("glossary");
     onClose?.();
   };
 
@@ -125,14 +130,7 @@ export default function SpotlightSearchModal({
       <div className="relative z-10 w-full max-w-2xl safd-glass-modal rounded-3xl overflow-hidden flex flex-col max-h-[78dvh] animate-fadeIn">
         <div className={`p-3.5 sm:p-4 border-b flex items-center gap-3 ${isDark ? "border-white/10" : "border-slate-200"}`}>
           <Search className="w-5 h-5 text-[#e5c158] shrink-0" />
-          <input
-            ref={inputRef}
-            type="text"
-            value={query}
-            onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }}
-            placeholder="Wpisz np. SCBA, Fire Engine, flashover, RKO, NFPA 704, MAYDAY..."
-            className="flex-1 bg-transparent outline-none text-sm sm:text-[15px] placeholder:opacity-55"
-          />
+          <input ref={inputRef} type="text" value={query} onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }} placeholder="Szukaj: SCBA, 10-97, Fire Engine, RKO, NFPA 704, MAYDAY..." className="flex-1 bg-transparent outline-none text-sm sm:text-[15px] placeholder:opacity-55" />
           <button type="button" onClick={onClose} aria-label="Zamknij wyszukiwarkę" className="safd-glass-icon-btn w-8 h-8 rounded-full flex items-center justify-center cursor-pointer">
             <X className="w-4 h-4" />
           </button>
@@ -140,21 +138,12 @@ export default function SpotlightSearchModal({
 
         <div className="flex-1 overflow-y-auto p-2.5 space-y-1">
           {results.length === 0 ? (
-            <div className="py-10 text-center text-xs opacity-65">Brak wyników dla „{query}”. Spróbuj innego słowa lub skrótu.</div>
+            <div className="py-10 text-center text-xs opacity-65">Brak wyników dla „{query}”.</div>
           ) : (
             results.map((item, idx) => {
-              const Icon = item.type === "vehicle" ? Truck : item.type === "diagram" ? Compass : item.type === "glossary" ? BookMarked : BookOpen;
-              const isSel = idx === activeIdx;
+              const Icon = item.type === "vehicle" ? Truck : item.type === "scenario" ? Siren : item.type === "diagram" ? Compass : item.type === "glossary" ? BookMarked : BookOpen;
               return (
-                <button
-                  key={`${item.type}-${item.id}-${idx}`}
-                  type="button"
-                  onMouseEnter={() => setActiveIdx(idx)}
-                  onClick={() => handleChoose(item)}
-                  className={`w-full px-3.5 py-2.5 rounded-2xl text-left flex items-center justify-between gap-3 cursor-pointer ${
-                    isSel ? "safd-glass-tile-active" : "hover:bg-white/[0.06]"
-                  }`}
-                >
+                <button key={`${item.type}-${item.id}-${idx}`} type="button" onMouseEnter={() => setActiveIdx(idx)} onClick={() => handleChoose(item)} className={`w-full px-3.5 py-2.5 rounded-2xl text-left flex items-center justify-between gap-3 cursor-pointer ${idx === activeIdx ? "safd-glass-tile-active" : "hover:bg-white/[0.06]"}`}>
                   <div className="flex items-center gap-3 min-w-0 flex-1">
                     <span className="w-8 h-8 rounded-xl bg-red-600/20 text-[#e5c158] flex items-center justify-center shrink-0">
                       <Icon className="w-4 h-4" />
@@ -176,7 +165,7 @@ export default function SpotlightSearchModal({
 
         <div className={`px-4 py-2 border-t text-[10.5px] font-mono opacity-60 flex items-center justify-between ${isDark ? "border-white/10" : "border-slate-200"}`}>
           <span>↑↓ Nawigacja • Enter Otwórz • Esc Zamknij</span>
-          <span>{articles.length} art. SOP</span>
+          <span>{chapters.length} rozdziałów SOP</span>
         </div>
       </div>
     </div>

@@ -1,15 +1,15 @@
 import React, { useState, useEffect, useMemo } from "react";
 import BadgeLogo from "./BadgeLogo";
 import {
-  X, Home, BookOpen, Truck, GraduationCap, Compass, CheckSquare,
-  BookMarked, Brain, HelpCircle, Search, ChevronDown, ChevronRight, FileText,
+  X, Home, Truck, GraduationCap, Compass, CheckSquare,
+  BookMarked, Brain, Siren, Search, ChevronDown, ChevronRight, FileText,
 } from "lucide-react";
 
 const NAV_MODULES = [
-  { id: "dashboard", title: "Panel Główny", desc: "Kategorie i szybkie skróty", icon: Home, accent: "#f87171" },
-  { id: "vehicles", title: "Pojazdy SAFD", desc: "Baza 16 typów pojazdów", icon: Truck, accent: "#fb923c" },
-  { id: "scenarios", title: "Scenariusze RP", desc: "30 gotowych interwencji FiveM", icon: HelpCircle, accent: "#fbbf24" },
-  { id: "diagrams", title: "Schematy SVG", desc: "Grafiki edukacyjne i ICS", icon: Compass, accent: "#fb923c" },
+  { id: "dashboard", title: "Panel Główny", desc: "6 sekcji i szybkie skróty", icon: Home, accent: "#f87171" },
+  { id: "vehicles", title: "Pojazdy SAFD", desc: "Flota 16 typów wozów", icon: Truck, accent: "#fb923c" },
+  { id: "scenarios", title: "Wezwania Alarmowe", desc: "16 szybkich kart wezwań", icon: Siren, accent: "#fbbf24" },
+  { id: "diagrams", title: "Schematy SVG", desc: "14 grafik edukacyjnych", icon: Compass, accent: "#fb923c" },
   { id: "checklists", title: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8" },
   { id: "glossary", title: "Słownik & FAQ", desc: "Pojęcia, skróty USA, pytania", icon: BookMarked, accent: "#a78bfa" },
   { id: "academy", title: "Szkolenia i Akademia", desc: "Fiszki, egzamin, instruktorzy", icon: GraduationCap, accent: "#34d399" },
@@ -19,10 +19,10 @@ const NAV_MODULES = [
 export default function MobileDrawer({
   isOpen,
   onClose,
-  categories = [],
-  articles = [],
-  activeArticleId,
-  onSelectArticle,
+  groups = [],
+  chapters = [],
+  activeChapterId,
+  onSelectChapter,
   activeTab,
   setActiveTab,
   onOpenSpotlight,
@@ -32,7 +32,7 @@ export default function MobileDrawer({
   setTheme,
 }) {
   const [drawerTab, setDrawerTab] = useState(activeTab === "sop" ? "sop" : "menu");
-  const [expandedCat, setExpandedCat] = useState("cat-01");
+  const [expandedGrp, setExpandedGrp] = useState("admin");
   const [filter, setFilter] = useState("");
 
   useEffect(() => {
@@ -47,18 +47,16 @@ export default function MobileDrawer({
   }, [isOpen, onClose]);
 
   const q = filter.trim().toLowerCase();
-  const filteredCats = useMemo(() => {
-    return categories
-      .map((cat) => ({
-        ...cat,
-        items: articles.filter(
-          (a) =>
-            a.categoryId === cat.id &&
-            (!q || `${cat.title} ${a.code} ${a.title} ${(a.tags || []).join(" ")}`.toLowerCase().includes(q))
+  const filteredGroups = useMemo(() => {
+    return groups
+      .map((g) => ({
+        ...g,
+        items: chapters.filter(
+          (ch) => ch.groupId === g.id && (!q || `${g.title} ${ch.code} ${ch.title} ${(ch.tags || []).join(" ")}`.toLowerCase().includes(q))
         ),
       }))
-      .filter((c) => !q || c.items.length > 0);
-  }, [categories, articles, q]);
+      .filter((g) => !q || g.items.length > 0);
+  }, [groups, chapters, q]);
 
   if (!isOpen) return null;
 
@@ -84,27 +82,14 @@ export default function MobileDrawer({
 
         <div className="px-4 pt-3 pb-2 flex gap-2">
           <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-2 flex-1">
-            <button
-              type="button"
-              onClick={() => setDrawerTab("menu")}
-              className={`py-1.5 rounded-full text-xs font-bold cursor-pointer ${drawerTab === "menu" ? "bg-red-700 text-white" : "opacity-70"}`}
-            >
+            <button type="button" onClick={() => setDrawerTab("menu")} className={`py-1.5 rounded-full text-xs font-bold cursor-pointer ${drawerTab === "menu" ? "bg-red-700 text-white" : "opacity-70"}`}>
               Moduły
             </button>
-            <button
-              type="button"
-              onClick={() => setDrawerTab("sop")}
-              className={`py-1.5 rounded-full text-xs font-bold cursor-pointer ${drawerTab === "sop" ? "bg-red-700 text-white" : "opacity-70"}`}
-            >
-              Spis SOP (16)
+            <button type="button" onClick={() => setDrawerTab("sop")} className={`py-1.5 rounded-full text-xs font-bold cursor-pointer ${drawerTab === "sop" ? "bg-red-700 text-white" : "opacity-70"}`}>
+              Spis SOP ({chapters.length})
             </button>
           </div>
-          <button
-            type="button"
-            onClick={() => { onClose?.(); onOpenSpotlight?.(); }}
-            aria-label="Szukaj"
-            className="safd-glass-icon-btn w-10 h-9 rounded-full flex items-center justify-center cursor-pointer"
-          >
+          <button type="button" onClick={() => { onClose?.(); onOpenSpotlight?.(); }} aria-label="Szukaj" className="safd-glass-icon-btn w-10 h-9 rounded-full flex items-center justify-center cursor-pointer">
             <Search className="w-4 h-4 text-[#e5c158]" />
           </button>
         </div>
@@ -116,12 +101,7 @@ export default function MobileDrawer({
                 const Icon = m.icon;
                 const active = activeTab === m.id;
                 return (
-                  <button
-                    key={m.id}
-                    type="button"
-                    onClick={() => { setActiveTab(m.id); onClose?.(); }}
-                    className={`w-full p-3 rounded-2xl text-left flex items-center gap-3 cursor-pointer ${active ? "safd-glass-tile-active" : "safd-glass-tile"}`}
-                  >
+                  <button key={m.id} type="button" onClick={() => { setActiveTab(m.id); onClose?.(); }} className={`w-full p-3 rounded-2xl text-left flex items-center gap-3 cursor-pointer ${active ? "safd-glass-tile-active" : "safd-glass-tile"}`}>
                     <span className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0" style={{ backgroundColor: `${m.accent}22`, color: m.accent }}>
                       <Icon className="w-4 h-4" />
                     </span>
@@ -132,17 +112,13 @@ export default function MobileDrawer({
                   </button>
                 );
               })}
-              <button
-                type="button"
-                onClick={() => { onClose?.(); onOpenQuickTools?.("report"); }}
-                className="w-full p-3 rounded-2xl text-left flex items-center gap-3 cursor-pointer safd-glass-tile mt-2"
-              >
+              <button type="button" onClick={() => { onClose?.(); onOpenQuickTools?.("report"); }} className="w-full p-3 rounded-2xl text-left flex items-center gap-3 cursor-pointer safd-glass-tile mt-2">
                 <span className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 bg-[#e5c158]/20 text-[#e5c158]">
                   <FileText className="w-4 h-4" />
                 </span>
                 <div className="min-w-0">
                   <div className="text-sm font-bold leading-tight">Generator Raportu & MIST</div>
-                  <div className="text-[11px] opacity-65 truncate">Kopiuj na Discord / PDF / MAYDAY</div>
+                  <div className="text-[11px] opacity-65 truncate">Zdjęcia, linki, Discord, PDF, HTML</div>
                 </div>
               </button>
             </>
@@ -150,45 +126,22 @@ export default function MobileDrawer({
             <div className="space-y-2 pt-1">
               <div className="relative">
                 <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 opacity-50" />
-                <input
-                  type="text"
-                  value={filter}
-                  onChange={(e) => setFilter(e.target.value)}
-                  placeholder="Szukaj procedury..."
-                  className="safd-glass-input w-full pl-9 pr-8 py-2 rounded-full text-xs"
-                />
+                <input type="text" value={filter} onChange={(e) => setFilter(e.target.value)} placeholder="Szukaj rozdziału..." className="safd-glass-input w-full pl-9 pr-8 py-2 rounded-full text-xs" />
               </div>
-              {filteredCats.map((cat) => {
-                const open = !!q || expandedCat === cat.id;
+              {filteredGroups.map((g) => {
+                const open = !!q || expandedGrp === g.id;
                 return (
-                  <div key={cat.id} className="space-y-1">
-                    <button
-                      type="button"
-                      onClick={() => setExpandedCat(open && !q ? null : cat.id)}
-                      className="w-full px-3 py-2 rounded-xl safd-glass-tile flex items-center justify-between text-left cursor-pointer"
-                    >
-                      <span className="text-xs font-bold truncate">
-                        <span className="font-mono text-[#e5c158] mr-1.5">{cat.number}.</span>
-                        {cat.title}
-                      </span>
-                      <div className="flex items-center gap-1 shrink-0">
-                        <span className="text-[10px] font-mono opacity-65">{cat.items.length}</span>
-                        {open ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
-                      </div>
+                  <div key={g.id} className="space-y-1">
+                    <button type="button" onClick={() => setExpandedGrp(open && !q ? null : g.id)} className="w-full px-3 py-2 rounded-xl safd-glass-tile flex items-center justify-between text-left cursor-pointer">
+                      <span className="text-xs font-bold truncate"><span className="font-mono text-[#e5c158] mr-1.5">{g.code}</span>{g.title}</span>
+                      {open ? <ChevronDown className="w-3.5 h-3.5 shrink-0" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0" />}
                     </button>
                     {open && (
                       <div className="pl-2 space-y-0.5">
-                        {cat.items.map((art) => (
-                          <button
-                            key={art.id}
-                            type="button"
-                            onClick={() => { onSelectArticle(art.id); onClose?.(); }}
-                            className={`w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center gap-2 cursor-pointer ${
-                              activeArticleId === art.id ? "safd-glass-tile-active font-bold" : "hover:bg-white/[0.06]"
-                            }`}
-                          >
-                            <span className="font-mono text-[10px] opacity-60 shrink-0">{art.code}</span>
-                            <span className="truncate">{art.shortTitle || art.title}</span>
+                        {g.items.map((ch) => (
+                          <button key={ch.id} type="button" onClick={() => { onSelectChapter(ch.id); onClose?.(); }} className={`w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center gap-2 cursor-pointer ${activeChapterId === ch.id ? "safd-glass-tile-active font-bold" : "hover:bg-white/[0.06]"}`}>
+                            <span className="font-mono text-[10px] opacity-65 shrink-0">{ch.code}</span>
+                            <span className="truncate">{ch.shortTitle || ch.title}</span>
                           </button>
                         ))}
                       </div>
@@ -202,20 +155,8 @@ export default function MobileDrawer({
 
         <div className={`p-3 border-t ${isDark ? "border-white/10" : "border-slate-900/10"}`}>
           <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-4 gap-0.5">
-            {[
-              { id: "dark", label: "SAFD" },
-              { id: "mono", label: "Czerń" },
-              { id: "light", label: "Jasny" },
-              { id: "contrast", label: "AAA" },
-            ].map((t) => (
-              <button
-                key={t.id}
-                type="button"
-                onClick={() => setTheme?.(t.id)}
-                className={`py-1.5 rounded-full text-[10.5px] font-mono font-bold cursor-pointer ${
-                  theme === t.id ? "bg-red-700 text-white" : "opacity-75"
-                }`}
-              >
+            {[{ id: "dark", label: "SAFD" }, { id: "mono", label: "Czerń" }, { id: "light", label: "Jasny" }, { id: "contrast", label: "AAA" }].map((t) => (
+              <button key={t.id} type="button" onClick={() => setTheme?.(t.id)} className={`py-1.5 rounded-full text-[10.5px] font-mono font-bold cursor-pointer ${theme === t.id ? "bg-red-700 text-white" : "opacity-75"}`}>
                 {t.label}
               </button>
             ))}

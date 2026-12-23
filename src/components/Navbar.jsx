@@ -31,7 +31,7 @@ const SECONDARY_TABS = [
   { id: "checklists", label: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
   { id: "glossary", label: "Słownik & FAQ", desc: "Pojęcia, skróty USA i pytania", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
   { id: "probie", label: "Dla nowych", desc: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
-  { id: "scenarios", label: "Scenariusze", desc: "30 gotowych scenariuszy RP", icon: HelpCircle, accent: "#f472b6", accentRgb: "244, 114, 182" },
+  { id: "scenarios", label: "Wezwania", desc: "16 kart wezwań alarmowych", icon: HelpCircle, accent: "#f472b6", accentRgb: "244, 114, 182" },
 ];
 
 const ALL_TABS = [...PRIMARY_TABS, ...SECONDARY_TABS];
@@ -228,7 +228,7 @@ export default function Navbar({
                   <span className="text-[10px] font-mono uppercase tracking-wider font-bold opacity-65">
                     Moduły SAFD
                   </span>
-                  <span className="text-[10px] font-mono opacity-55">{totalArticles} art. SOP</span>
+                  <span className="text-[10px] font-mono opacity-55">{totalArticles} rozdz. SOP</span>
                 </div>
                 <div className="space-y-0.5">
                   {SECONDARY_TABS.map((item) => {
