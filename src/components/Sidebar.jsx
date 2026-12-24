@@ -20,8 +20,11 @@ export default function Sidebar({
   setTheme,
 }) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [expandedGroups, setExpandedGroups] = useState({ admin: true, comms: true, fire: true });
-  const [expandedChapters, setExpandedChapters] = useState({});
+  const [openGroupId, setOpenGroupId] = useState(() => {
+    const ch = chapters.find((c) => c.id === activeChapterId);
+    return ch?.groupId || groups[0]?.id || "admin";
+  });
+  const [openChapterId, setOpenChapterId] = useState(() => activeChapterId || null);
   const activeBtnRef = useRef(null);
   const scrollRef = useRef(null);
 
@@ -29,8 +32,8 @@ export default function Sidebar({
     if (!activeChapterId) return;
     const ch = chapters.find((c) => c.id === activeChapterId);
     if (ch) {
-      setExpandedGroups((prev) => ({ ...prev, [ch.groupId]: true }));
-      setExpandedChapters((prev) => ({ ...prev, [ch.id]: true }));
+      setOpenGroupId(ch.groupId);
+      setOpenChapterId(ch.id);
     }
   }, [activeChapterId, chapters]);
 
@@ -100,13 +103,13 @@ export default function Sidebar({
           if (q && grpChapters.length === 0) return null;
 
           const Icon = ICON_MAP[grp.icon] || Shield;
-          const isGrpOpen = !!q || !!expandedGroups[grp.id];
+          const isGrpOpen = !!q || openGroupId === grp.id;
 
           return (
             <div key={grp.id} className="space-y-1">
               <button
                 type="button"
-                onClick={() => setExpandedGroups((p) => ({ ...p, [grp.id]: !p[grp.id] }))}
+                onClick={() => setOpenGroupId((prev) => (prev === grp.id ? null : grp.id))}
                 className={`w-full px-2.5 py-2 rounded-xl flex items-center justify-between gap-2 text-left cursor-pointer border transition-colors ${
                   isDark ? "bg-white/[0.04] hover:bg-white/[0.08] border-white/[0.08] text-gray-100" : "bg-slate-900/[0.035] hover:bg-slate-900/[0.07] border-slate-900/10 text-slate-900"
                 }`}
@@ -127,7 +130,7 @@ export default function Sidebar({
                 <div className="pl-1.5 space-y-1">
                   {grpChapters.map((ch) => {
                     const isActive = activeTab === "sop" && activeChapterId === ch.id;
-                    const isChOpen = !!expandedChapters[ch.id];
+                    const isChOpen = openChapterId === ch.id;
                     const hasSecs = (ch.sections || []).length > 1;
                     return (
                       <div key={ch.id} ref={isActive ? activeBtnRef : null} className={`rounded-xl overflow-hidden ${isActive ? "safd-glass-tile-active" : "safd-glass-tile"}`}>
@@ -143,7 +146,7 @@ export default function Sidebar({
                           {hasSecs && (
                             <button
                               type="button"
-                              onClick={() => setExpandedChapters((p) => ({ ...p, [ch.id]: !p[ch.id] }))}
+                              onClick={() => setOpenChapterId((prev) => (prev === ch.id ? null : ch.id))}
                               aria-label="Rozwiń sekcje"
                               className="p-1 opacity-65 hover:opacity-100 cursor-pointer"
                             >

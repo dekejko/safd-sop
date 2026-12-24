@@ -34,6 +34,11 @@ export default function MobileDrawer({
 }) {
   const [drawerTab, setDrawerTab] = useState(activeTab === "sop" ? "sop" : "menu");
   const [expandedGrp, setExpandedGrp] = useState("admin");
+
+  useEffect(() => {
+    const ch = chapters.find((c) => c.id === activeChapterId);
+    if (ch?.groupId) setExpandedGrp(ch.groupId);
+  }, [activeChapterId, chapters]);
   const [filter, setFilter] = useState("");
 
   useEffect(() => {
