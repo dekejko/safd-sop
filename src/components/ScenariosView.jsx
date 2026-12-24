@@ -43,7 +43,7 @@ export default function ScenariosView({ scenarios = [], isDark, onOpenLightbox, 
         </div>
 
         <div className="flex flex-wrap gap-1.5">
-          {["Wszystkie", "Code 3", "Priorytet", "Krytyczny"].map((p) => (
+          {["Wszystkie", "Alarmowy", "Priorytet", "Krytyczny"].map((p) => (
             <button key={p} type="button" onClick={() => setFilterPriority(p)} className={`px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer ${filterPriority === p ? "safd-glass-pill-active font-bold" : "safd-glass-tile"}`}>
               {p}
             </button>
@@ -59,7 +59,7 @@ export default function ScenariosView({ scenarios = [], isDark, onOpenLightbox, 
               {photo && (
                 <button type="button" onClick={() => onOpenLightbox?.(photo)} className="aspect-[16/8] w-full overflow-hidden bg-black/50 relative block cursor-zoom-in group">
                   <img src={photo.url} alt={photo.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
-                  <span className={`absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold ${sc.priority === "Krytyczny" || sc.priority === "Code 3" ? "bg-red-600 text-white" : "bg-amber-500 text-black"}`}>
+                  <span className={`absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold ${sc.priority === "Krytyczny" || sc.priority === "Alarmowy" ? "bg-red-600 text-white" : "bg-amber-500 text-black"}`}>
                     {sc.priority}
                   </span>
                   <span className="absolute bottom-2 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-black/75 text-[#e5c158] border border-white/15">

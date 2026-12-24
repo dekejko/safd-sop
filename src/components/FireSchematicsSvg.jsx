@@ -17,8 +17,8 @@ export const SCHEMATICS_CATALOG = [
   { id: "lces_wildland", title: "System bezpieczeństwa LCES & Współpraca służb", category: "Wildland / ICS", desc: "Zasady LCES (CAL FIRE / NWCG) oraz Unified Command dla wielu agencji." },
   { id: "car_anatomy_extrication", title: "Słupki samochodu (A-B-C-D), poduszki i gdzie ciąć", category: "Wypadki drogowe", desc: "Prosty schemat boczny auta: słupki A, B, C, D, strefy poduszek SRS i zasada Peel & Peek." },
   { id: "car_battery_disconnect", title: "Akumulatory (12V i EV) - gdzie są i jak odłączyć", category: "Wypadki / EV", desc: "4 typowe miejsca akumulatora 12V, bateria HV w EV oraz kolejność odpinania minus-plus." },
-  { id: "fire_hoses_types", title: "Rodzaje węży pożarniczych i skąd płynie woda", category: "Gaśnictwo", desc: "Porównanie średnic LDH, 1 3/4\", 2 1/2\" i węża leśnego oraz przepływ od hydrantu do prądownicy." },
-  { id: "hydrant_pass_guide", title: "Kolory hydrantów USA i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Oznaczenia wydajności hydrantów NFPA 291 oraz 4 obrazkowe kroki użycia gaśnicy." },
+  { id: "fire_hoses_types", title: "Rodzaje węży pożarniczych (W-25, W-52, W-75, W-110)", category: "Gaśnictwo", desc: "Porównanie średnic W-25, W-52 (\"pięćdziesiątka\"), W-75 i W-110 (\"setka\") oraz przepływ wody." },
+  { id: "hydrant_pass_guide", title: "Hydranty (GTA 5 / SA) i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Jak działają hydranty w realiach GTA 5 oraz 4 obrazkowe kroki użycia gaśnicy." },
   { id: "building_sides_abcd", title: "Strony budynku A-B-C-D i strefa zawalenia", category: "Pożary budynków", desc: "Jak nazywamy ściany budynku w meldunku radiowym oraz gdzie ustawić Engine i Truck." },
   { id: "cpr_quick_visual", title: "Prosta ściąga: RKO, AED i Staza", category: "EMS / Pierwsza pomoc", desc: "Parametry ucisków RKO, miejsca naklejenia elektrod AED oraz zasady zakładania stazy." },
 ];
@@ -603,19 +603,19 @@ export function FireSchematicSvg({ id }) {
 
     case "fire_hoses_types":
       return (
-        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH I SKĄD PŁYNIE WODA" subtitle="Proste porównanie grubości i zastosowania - od największego zasilającego po lekki leśny">
+        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH (W-25, W-52, W-75, W-110)" subtitle="Proste oznaczenia w milimetrach - od najgrubszej 'setki' do lekkiej 'dwudziestki piątki'">
           {[
-            { name: "LDH - ZASILAJĄCY", size: "4\" - 5\" (bardzo gruby)", r: 29, c: "#eab308", use: "Doprowadza dużo wody z hydrantu do wozu (Engine). Nie biegasz z nim w ogniu." },
-            { name: "LINIA CIĘŻKA", size: "2 1/2\" (duży odrzut)", r: 21, c: "#ef4444", use: "Magazyny, hale, duże pożary i obrona z zewnątrz. Potrzeba 2-3 osób." },
-            { name: "LINIA NATARCIA (CROSSLAY)", size: "1 3/4\" (najczęstszy!)", r: 15, c: "#3b82f6", use: "Podstawowy wąż do domów, mieszkań i aut. Lekki i zwinny dla 2 strażaków." },
-            { name: "WĄŻ LEŚNY (WILDLAND)", size: "1\" - 1 1/2\" (lekki)", r: 10, c: "#22c55e", use: "Długie odcinki w las, góry i zarośla (z wozu Brush Truck)." },
+            { name: "W-110 (\"SETKA\") - ZASILAJĄCY", size: "110 mm (najgrubszy)", r: 29, c: "#eab308", use: "Doprowadza dużo wody z hydrantu / zbiornika do pompy wozu. Nie biegasz z nim w ogniu." },
+            { name: "W-75 (\"SIEDEMDZIESIĄTKA PIĄTKA\")", size: "75 mm (linia główna)", r: 21, c: "#ef4444", use: "Linia główna z pompy do rozdzielacza, zasilanie z hydrantu lub ciężkie natarcie na hale." },
+            { name: "W-52 (\"PIĘĆDZIESIĄTKA\") - NATARCIE", size: "52 mm (najczęstszy!)", r: 15, c: "#3b82f6", use: "Podstawowy wąż gaśniczy do domów, mieszkań i aut. Lekki i zwinny dla 2 strażaków." },
+            { name: "W-25 (\"DWUDZIESTKA PIĄTKA\")", size: "25 mm (lekki / leśny)", r: 10, c: "#22c55e", use: "Szybkie natarcie oraz długie odcinki w las, góry i zarośla (Brush Truck)." },
           ].map((h, i) => (
             <g key={h.name}>
               <rect x="28" y={70 + i * 62} width="764" height="52" rx="12" fill="#1b1114" stroke={h.c} strokeWidth="1.5" />
               <circle cx="72" cy={96 + i * 62} r={h.r} fill={h.c} fillOpacity="0.22" stroke={h.c} strokeWidth="3.5" />
-              <text x="72" y={100 + i * 62} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="900">{i === 0 ? "5\"" : i === 1 ? "2.5\"" : i === 2 ? "1.75\"" : "1\""}</text>
-              <text x="118" y={91 + i * 62} fill="#fff" fontSize="12" fontWeight="900">{h.name}</text>
-              <text x="315" y={91 + i * 62} fill={h.c} fontSize="11" fontWeight="800">{h.size}</text>
+              <text x="72" y={100 + i * 62} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="900">{i === 0 ? "110" : i === 1 ? "75" : i === 2 ? "52" : "25"}</text>
+              <text x="118" y={91 + i * 62} fill="#fff" fontSize="11.5" fontWeight="900">{h.name}</text>
+              <text x="385" y={91 + i * 62} fill={h.c} fontSize="10.8" fontWeight="800">{h.size}</text>
               <text x="118" y={110 + i * 62} fill="#d1d5db" fontSize="10.2">{h.use}</text>
             </g>
           ))}
@@ -624,14 +624,14 @@ export function FireSchematicSvg({ id }) {
           <text x="410" y="348" textAnchor="middle" fill="#e5c158" fontSize="10.5" fontWeight="900">JAK PŁYNIE WODA DO POŻARU?</text>
           {[
             { x: 48, w: 112, t: "1. HYDRANT", c: "#38bdf8" },
-            { x: 188, w: 122, t: "2. WĄŻ LDH (5\")", c: "#eab308" },
-            { x: 338, w: 130, t: "3. POMPA (ENGINE)", c: "#ef4444" },
-            { x: 496, w: 130, t: "4. LINIA 1 3/4\"", c: "#3b82f6" },
+            { x: 188, w: 132, t: "2. WĄŻ W-75 / W-110", c: "#eab308" },
+            { x: 348, w: 124, t: "3. POMPA (ENGINE)", c: "#ef4444" },
+            { x: 500, w: 126, t: "4. LINIA W-52", c: "#3b82f6" },
             { x: 654, w: 120, t: "5. PRĄDOWNICA", c: "#22c55e" },
           ].map((b, i) => (
             <g key={b.t}>
               <rect x={b.x} y="358" width={b.w} height="30" rx="8" fill="#23181c" stroke={b.c} strokeWidth="1.5" />
-              <text x={b.x + b.w / 2} y="377" textAnchor="middle" fill="#f3f4f6" fontSize="9.8" fontWeight="800">{b.t}</text>
+              <text x={b.x + b.w / 2} y="377" textAnchor="middle" fill="#f3f4f6" fontSize="9.6" fontWeight="800">{b.t}</text>
               {i < 4 && <line x1={b.x + b.w + 3} y1="373" x2={b.x + b.w + 25} y2="373" stroke="#e5c158" strokeWidth="2" markerEnd="url(#arr)" />}
             </g>
           ))}
@@ -640,27 +640,35 @@ export function FireSchematicSvg({ id }) {
 
     case "hydrant_pass_guide":
       return (
-        <SvgFrame title="KOLORY HYDRANTÓW USA (NFPA 291) I GAŚNICA P.A.S.S." subtitle="Szybka ściąga: ile wody da hydrant oraz jak prawidłowo użyć gaśnicy">
-          {/* Left panel: Hydrants */}
+        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Realia gry GTA 5: kolor hydrantu nie oznacza wydajności - poniżej proste podłączenie i gaśnica">
+          {/* Left panel: GTA 5 Hydrants */}
           <rect x="28" y="68" width="376" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="48" y="96" fill="#e5c158" fontSize="12" fontWeight="900">KOLOR CZAPKI HYDRANTU = ILOŚĆ WODY</text>
+          <text x="48" y="96" fill="#e5c158" fontSize="12" fontWeight="900">HYDRANTY W GTA 5 / SAN ANDREAS</text>
+          {/* Yellow GTA 5 hydrant icon + note */}
+          <rect x="46" y="110" width="340" height="72" rx="10" fill="rgba(234,179,8,0.10)" stroke="#eab308" strokeWidth="1.5" />
+          <rect x="70" y="132" width="22" height="36" rx="4" fill="#facc15" stroke="#a16207" strokeWidth="1.5" />
+          <rect x="63" y="140" width="36" height="9" rx="3" fill="#eab308" stroke="#a16207" strokeWidth="1" />
+          <path d="M68,132 Q81,115 94,132 Z" fill="#facc15" stroke="#a16207" strokeWidth="1.5" />
+          <rect x="66" y="164" width="30" height="6" rx="2" fill="#ca8a04" />
+          <text x="114" y="132" fill="#fde047" fontSize="11" fontWeight="900">Zazwyczaj żółte (czasem czerwone)</text>
+          <text x="114" y="149" fill="#f3f4f6" fontSize="9.8">W GTA 5 wszystkie hydranty wyglądają</text>
+          <text x="114" y="163" fill="#d1d5db" fontSize="9.8">podobnie - NIE oznaczają wydajności kolorem.</text>
+          {/* 4 simple steps */}
+          <text x="48" y="206" fill="#bae6fd" fontSize="10.5" fontWeight="900">JAK PODŁĄCZYĆ HYDRANT? (4 KROKI)</text>
           {[
-            { c: "#3b82f6", label: "NIEBIESKI", flow: "Bardzo dużo (1500+ GPM)", note: "Idealny na duże pożary" },
-            { c: "#22c55e", label: "ZIELONY", flow: "Dobra (1000-1499 GPM)", note: "Wystarczy na domy i bloki" },
-            { c: "#f97316", label: "POMARAŃCZOWY", flow: "Średnia (500-999 GPM)", note: "Mniejsze obiekty, wsparcie" },
-            { c: "#ef4444", label: "CZERWONY", flow: "Niska (< 500 GPM)", note: "Może brakować - wezwij cysternę!" },
-          ].map((h, i) => (
-            <g key={h.label}>
-              {/* Simple hydrant icon */}
-              <rect x="58" y={128 + i * 62} width="26" height="34" rx="4" fill="#d1d5db" />
-              <rect x="50" y={137 + i * 62} width="42" height="10" rx="3" fill="#9ca3af" />
-              <path d={`M55,${128 + i * 62} Q71,${108 + i * 62} 87,${128 + i * 62} Z`} fill={h.c} stroke="#fff" strokeWidth="1" />
-              <text x="108" y={133 + i * 62} fill={h.c} fontSize="11.5" fontWeight="900">{h.label}</text>
-              <text x="108" y={149 + i * 62} fill="#f3f4f6" fontSize="10.2" fontWeight="700">{h.flow}</text>
-              <text x="108" y={162 + i * 62} fill="#9ca3af" fontSize="9.2">{h.note}</text>
+            { n: "1", t: "Ustaw wóz obok hydrantu", d: "Nie zastawiaj go kołem ani drabiną." },
+            { n: "2", t: "Odkręć korek i krótko przepłucz", d: "Usuń piasek/osad przed podłączeniem węża." },
+            { n: "3", t: "Podepnij wąż zasilający W-75 / W-110", d: "Poprowadź linię prosto do pompy (Engine)." },
+            { n: "4", t: "Otwieraj zawór powoli do końca", d: "Poza miastem użyj cysterny Water Tender." },
+          ].map((st, i) => (
+            <g key={st.n}>
+              <circle cx="58" cy={230 + i * 38} r="11" fill="#38bdf8" />
+              <text x="58" y={234 + i * 38} textAnchor="middle" fill="#0b0708" fontSize="10.5" fontWeight="900">{st.n}</text>
+              <text x="78" y={228 + i * 38} fill="#fff" fontSize="10.2" fontWeight="800">{st.t}</text>
+              <text x="78" y={241 + i * 38} fill="#9ca3af" fontSize="9.2">{st.d}</text>
             </g>
           ))}
-          <text x="216" y="382" textAnchor="middle" fill="#bae6fd" fontSize="9.5" fontWeight="700">Wskazówka: otwórz krótko i przepłucz brudną wodę przed podpięciem LDH.</text>
+          <text x="216" y="383" textAnchor="middle" fill="#fde047" fontSize="9.3" fontWeight="700">Uwaga RP: na mapie w górach i na pustyni brakuje hydrantów!</text>
 
           {/* Right panel: P.A.S.S. */}
           <rect x="420" y="68" width="372" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />

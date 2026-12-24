@@ -27,7 +27,7 @@ export const DUTY_CHECKLISTS = [
       { label: "Stan opon, felg i nakrętek kół", note: "Prawidłowe ciśnienie, bieżnik, brak pęknięć i brak śladów luzowania się śrub." },
       { label: "Poziomy płynów i zbiorników", note: "Olej silnikowy, płyn chłodniczy, płyn do spryskiwaczy oraz minimum 3/4 zbiornika paliwa." },
       { label: "Test układu hamulcowego i pneumatyki", note: "Szczelność zbiorników powietrza, ciśnienie robocze i prawidłowe działanie hamulca postojowego." },
-      { label: "Oświetlenie drogowe, alarmowe (Code 3) i scena", note: "Światła mijania/drogowe, belka świetlna, kierunkowskazy, stroboskopy i reflektory pola pracy." },
+      { label: "Oświetlenie drogowe, alarmowe (sygnały świetlne) i scena", note: "Światła mijania/drogowe, belka świetlna, kierunkowskazy, stroboskopy i reflektory pola pracy." },
       { label: "Sygnały dźwiękowe (syrena, air horn, Q-siren)", note: "Krótki test poza porą ciszy nocnej oraz sprawdzenie wzmacniacza komunikatów (PA)." },
       { label: "Autopompa, zbiornik wody i koncentrat pianotwórczy", note: "Poziom wody (Booster Tank), poziom piany (Class A / AFFF-AR), działanie zaworu spustowego i zasysania." },
       { label: "Węże, prądownice i armatura wodna", note: "Prawidłowe ułożenie linii szybkiego natarcia (crosslay/preconnect), szczelność łączników, klucz hydrantowy." },
@@ -91,7 +91,7 @@ export const COMMANDER_CARDS = [
     desc: "Zwięzły standard meldowania z odcinka bojowego - maksymalna treść w kilkanaście sekund.",
     points: [
       "C - Conditions (Warunki): co widzisz i czujesz teraz (np. „Gęsty czarny dym na 2. piętrze, wysoka temperatura, zerowa widoczność”).",
-      "A - Actions (Działania): co dokładnie robi Twoja rota (np. „Prowadzimy przeszukanie prawego skrzydła i chłodzimy sufit linią 1¾””).",
+      "A - Actions (Działania): co dokładnie robi Twoja rota (np. „Prowadzimy przeszukanie prawego skrzydła i chłodzimy sufit linią W-52”).",
       "N - Needs (Potrzeby): czego potrzebujesz do wykonania zadania (np. „Potrzebujemy wentylacji na stronie C i drugiej linii wsparcia”).",
       "Zawsze zaczynaj i kończ wywołaniem radiowym (nadawca → odbiorca), unikając zbędnych ozdobników.",
       "Aktualizuj CAN przy każdej dużej zmianie warunków, odnalezieniu poszkodowanego lub osiągnięciu celu.",

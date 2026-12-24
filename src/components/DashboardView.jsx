@@ -31,7 +31,7 @@ function QuickCheatSheet({ isDark, onSelectChapter, onShowToast }) {
               <h3 className={`text-xs sm:text-sm font-black uppercase tracking-wider ${isDark ? "text-white" : "text-slate-900"}`}>
                 Szybka ściąga służbowa Station 18
               </h3>
-              <p className="text-[11px] opacity-65">Kody 10-x / Code, NFPA 704, 3S + c-ABCDE i LCES</p>
+              <p className="text-[11px] opacity-65">Clear Speech, NFPA 704, 3S + c-ABCDE i LCES</p>
             </div>
           </button>
           <button type="button" onClick={() => setExpanded((v) => !v)} className="safd-glass-icon-btn px-3 py-1.5 rounded-full text-xs font-mono font-bold flex items-center gap-1 cursor-pointer">
@@ -41,7 +41,7 @@ function QuickCheatSheet({ isDark, onSelectChapter, onShowToast }) {
         </div>
 
         <div className="safd-glass-segment p-1 rounded-2xl grid grid-cols-3 gap-1">
-          {[{ id: "codes", label: "Kody & MAYDAY" }, { id: "nfpa", label: "NFPA 704" }, { id: "ems", label: "c-ABCDE / LCES" }].map((t) => (
+          {[{ id: "codes", label: "Clear Speech & MAYDAY" }, { id: "nfpa", label: "NFPA 704" }, { id: "ems", label: "c-ABCDE / LCES" }].map((t) => (
             <button key={t.id} type="button" onClick={() => { setTab(t.id); setExpanded(true); }} className={`py-2 rounded-xl text-xs font-bold cursor-pointer ${expanded && tab === t.id ? "safd-glass-pill-active" : "opacity-75 hover:opacity-100"}`}>
               {t.label}
             </button>
@@ -54,9 +54,9 @@ function QuickCheatSheet({ isDark, onSelectChapter, onShowToast }) {
           {tab === "codes" && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <div className="safd-glass-callout p-3.5 rounded-2xl space-y-1 font-mono text-[11.5px]">
-                <div><strong className="text-[#e5c158]">10-4</strong> Przyjąłem • <strong className="text-[#e5c158]">10-7</strong> Poza służbą • <strong className="text-[#e5c158]">10-8</strong> W służbie</div>
-                <div><strong className="text-[#e5c158]">10-20</strong> Lokalizacja • <strong className="text-[#e5c158]">10-97</strong> Na miejscu</div>
-                <div><strong className="text-red-400">Code 0</strong> Krytyczne • <strong className="text-sky-300">Code 2</strong> Bez syren • <strong className="text-amber-300">Code 3</strong> Sygnały • <strong className="text-emerald-300">Code 4</strong> Opanowane</div>
+                <div><strong className="text-[#e5c158]">Zasada:</strong> wyłącznie czysta mowa (bez kodów radiowych).</div>
+                <div><strong className="text-sky-300">W służbie, dostępny</strong> • <strong className="text-gray-300">Poza służbą</strong> • <strong className="text-emerald-300">Przyjąłem</strong></div>
+                <div><strong className="text-amber-300">Wyjazd alarmowy na sygnałach</strong> • <strong className="text-white">Na miejscu</strong> • <strong className="text-emerald-300">Sytuacja opanowana</strong></div>
               </div>
               <div className="safd-glass-callout p-3.5 rounded-2xl space-y-2">
                 <div className="flex items-center justify-between gap-2">
@@ -84,7 +84,7 @@ function QuickCheatSheet({ isDark, onSelectChapter, onShowToast }) {
             </div>
           )}
           <div className="flex flex-wrap gap-3 text-[11px]">
-            <button type="button" onClick={() => onSelectChapter("ch-201")} className="text-[#e5c158] hover:underline cursor-pointer">→ 201 Radio i Kody</button>
+            <button type="button" onClick={() => onSelectChapter("ch-201")} className="text-[#e5c158] hover:underline cursor-pointer">→ 201 Radio (Clear Speech)</button>
             <button type="button" onClick={() => onSelectChapter("ch-401")} className="text-[#e5c158] hover:underline cursor-pointer">→ 401 BLS / RKO</button>
             <button type="button" onClick={() => onSelectChapter("ch-502")} className="text-[#e5c158] hover:underline cursor-pointer">→ 502 HazMat</button>
           </div>
@@ -115,7 +115,7 @@ export default function DashboardView({
   const quickLinks = [
     { label: "101 Stopnie i Struktura", id: "ch-101", desc: "Chain of Command" },
     { label: "103 PPE / SCBA i Sprzęt", id: "ch-103", desc: "Zdjęcia i schematy" },
-    { label: "201 Radio i Kody 10-x", id: "ch-201", desc: "Callsigns i MAYDAY" },
+    { label: "201 Radio (Clear Speech)", id: "ch-201", desc: "Callsigns i MAYDAY" },
     { label: "302 Pożary Budynków", id: "ch-302", desc: "Engine vs Truck, 2-In/2-Out" },
     { label: "401 BLS, RKO i AED", id: "ch-401", desc: "3S + c-ABCDE" },
     { label: "502 HazMat i NFPA 704", id: "ch-502", desc: "Strefy i ERG" },
@@ -163,7 +163,7 @@ export default function DashboardView({
             </div>
             <button type="button" onClick={() => onOpenSpotlight?.()} className="safd-glass-input px-4 py-2.5 rounded-full text-xs flex items-center gap-2.5 cursor-pointer hover:border-[#e5c158]/60 min-w-[230px]">
               <Search className="w-4 h-4 text-[#e5c158] shrink-0" />
-              <span className="opacity-70 flex-1 text-left">Szukaj: SCBA, 10-97, RKO...</span>
+              <span className="opacity-70 flex-1 text-left">Szukaj: SCBA, W-52, RKO...</span>
               <kbd className="text-[9.5px] font-mono px-1.5 py-0.5 rounded bg-white/10 opacity-70">Ctrl K</kbd>
             </button>
           </div>
@@ -188,8 +188,8 @@ export default function DashboardView({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           {[
             { n: "1", id: "ch-101", title: "Remiza, dyżur i stopnie", desc: "Jak wygląda zwykła zmiana i kto dowodzi", c: "#ef4444" },
-            { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Prosta zasada nadawania i kody 10-x", c: "#38bdf8" },
-            { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "Grubości węży, kolory hydrantów, gaśnica", c: "#f97316" },
+            { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Zasada Clear Speech (bez kodów)", c: "#38bdf8" },
+            { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "W-25 / W-52 / W-75 / W-110, hydranty, gaśnica", c: "#f97316" },
             { n: "4", id: "ch-501", title: "Wypadek auta - słupki i aku", desc: "Gdzie są akumulatory, jak odpiąć, gdzie ciąć", c: "#22c55e" },
           ].map((st) => (
             <button

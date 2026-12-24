@@ -279,8 +279,8 @@ export const FAQ_ITEMS = [
     a: "Portal opiera się na prawdziwych standardach amerykańskich (NFPA, NIMS/ICS, NWCG, OSHA, AHA), aby budować spójną i realistyczną rozgrywkę. W FiveM RP upraszczamy jednak czas trwania niektórych czynności (np. napełnianie butli, dekontaminacja, cięcie auta), liczbę wozów z jednego wezwania czy procedury formalne, gdy brakuje pełnej obsady - zachowując przy tym logikę bezpieczeństwa, kolejność działań i poprawną komunikację.",
   },
   {
-    q: "Czy używamy kodów radiowych (10-codes) czy Plain Text?",
-    a: "Zgodnie ze standardem NIMS/ICS w USA zalecamy czysty język angielski/polski (Plain Text) bez niejednoznacznych kodów dziesiętnych - zwłaszcza przy współpracy między służbami (SAFD, LSPD, BCSO, EMS). Jedynymi stałymi hasłami taktycznymi są uniwersalne sygnały alarmowe takie jak MAYDAY, PAR, CAN oraz kody statusów dyspozytorskich, jeśli serwer wymaga ich w CAD.",
+    q: "Czy używamy kodów radiowych?",
+    a: "Nie. W SAFD obowiązuje wyłącznie Clear Speech (czysta, zrozumiała mowa po polsku), bez kodów dziesiętnych ani liczbowych. Jedynymi stałymi hasłami taktycznymi są krótkie sygnały alarmowe takie jak MAYDAY, PAR oraz schemat CAN.",
   },
   {
     q: "Jaka jest różnica między EMT (BLS) a Paramedic (ALS)?",

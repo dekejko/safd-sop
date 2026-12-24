@@ -8,7 +8,7 @@ import { SEC6_CHAPTERS } from "./chapters/sec6_ops.js";
 
 export const SOP_GROUPS = [
   { id: "admin", code: "100", title: "Administracja i Organizacja", shortTitle: "Organizacja", icon: "Shield", accent: "#ef4444", description: "Stopnie, zasady służby, mundury, wyposażenie PPE/SCBA i flota pojazdów." },
-  { id: "comms", code: "200", title: "Łączność i Dowodzenie", shortTitle: "Radio i ICS", icon: "Radio", accent: "#38bdf8", description: "Znaki wywoławcze, kody 10-x / Code, Plain Text, ICS i współpraca służb." },
+  { id: "comms", code: "200", title: "Łączność i Dowodzenie", shortTitle: "Radio i ICS", icon: "Radio", accent: "#38bdf8", description: "Znaki wywoławcze, zasada Clear Speech (bez kodów), ICS i współpraca służb." },
   { id: "fire", code: "300", title: "Procedury Gaśnicze", shortTitle: "Gaśnictwo", icon: "Flame", accent: "#f97316", description: "Fizyka pożaru, budynki, pojazdy w tym EV oraz pożary lasów (LCES)." },
   { id: "ems", code: "400", title: "Ratownictwo Medyczne (EMS)", shortTitle: "EMS", icon: "HeartPulse", accent: "#fb7185", description: "Schemat 3S + c-ABCDE, RKO/AED (AHA), EMT vs Paramedic, START i MIST." },
   { id: "rescue", code: "500", title: "Ratownictwo i HazMat", shortTitle: "Ratownictwo", icon: "Biohazard", accent: "#a855f7", description: "Wypadki drogowe, sprzęt hydrauliczny, NFPA 704, ERG i ratownictwo specjalne." },

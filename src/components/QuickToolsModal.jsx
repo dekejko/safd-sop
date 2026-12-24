@@ -835,7 +835,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
                   ["author", "Sporządzający (stopień, callsign)", "np. Firefighter J. Nowak [E-18]"],
                   ["units", "Jednostki", "np. Engine 18, Truck 18, RA 18"],
                   ["patients", "Poszkodowani", "np. 1 osoba przekazana do EMS"],
-                  ["equipmentUsed", "Użyty sprzęt / środki", "np. SCBA, linia 1¾″, sprzęt hydrauliczny, AED"],
+                  ["equipmentUsed", "Użyty sprzęt / środki", "np. SCBA, linia W-52, sprzęt hydrauliczny, AED"],
                 ].map(([k, label, ph]) => (
                   <label key={k} className="block space-y-1">
                     <span className="font-mono text-[10.5px] font-bold text-[#e5c158] uppercase">{label}</span>

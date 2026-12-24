@@ -3,21 +3,21 @@ export const SEC2_CHAPTERS = [
     id: "ch-201",
     code: "201",
     groupId: "comms",
-    title: "Łączność Radiowa, Oznaczenia i Kody",
-    shortTitle: "Radio i Kody",
+    title: "Łączność Radiowa - Clear Speech i Meldunki",
+    shortTitle: "Radio (Clear Speech)",
     badge: "Łączność",
-    summary: "Znaki wywoławcze (wzór DOSARP), podstawowe kody 10-x i kody reakcji, zasada Plain Text (FEMA NIMS) oraz gotowe meldunki do kopiowania.",
+    summary: "Znaki wywoławcze, zasada Clear Speech (bez żadnych kodów radiowych), struktura meldunku oraz gotowe wzory do kopiowania.",
     heroPhotoId: "fire_dispatch",
-    tags: ["radio", "lacznosc", "kody", "10-4", "10-7", "10-8", "10-20", "10-97", "code 0", "code 2", "code 3", "code 4", "can", "mayday", "lunar", "callsign", "dispatch", "plain text"],
+    tags: ["radio", "lacznosc", "clear speech", "plain text", "can", "mayday", "lunar", "callsign", "dispatch", "meldunki"],
     sourceIds: ["fema_nims", "usfa", "safd_rp"],
     sections: [
       {
         id: "ch-201-s1",
-        title: "Plain Text czy kody? (Zasada USA)",
+        title: "Zasada bezwzględna: tylko Clear Speech",
         type: "alert",
         level: "info",
-        alertTitle: "Ważne - nie wszystkie służby używają tych samych kodów",
-        content: "FEMA NIMS zaleca używanie jasnego języka (Plain Text / Plain Language) podczas akcji z wieloma służbami. Kody 10-x i Code poniżej to praktyczne uproszczenie FiveM RP (wzorowane na LSFD / DOSARP) - dostosuj je do regulaminu swojego serwera."
+        alertTitle: "Bez kodów radiowych!",
+        content: "W SAFD używamy wyłącznie Clear Speech (czystej, zrozumiałej mowy po polsku) - ZERO kodów dziesiętnych ani liczbowych. Dzięki temu każdy strażak i inne służby rozumieją meldunek od razu, bez zgadywania i bez tabelki w ręku."
       },
       {
         id: "ch-201-s1b",
@@ -26,7 +26,7 @@ export const SEC2_CHAPTERS = [
         steps: [
           { title: "Kogo wołasz", desc: "Najpierw powiedz nazwę odbiorcy (np. \"Dispatch\" albo \"Engine 18\")." },
           { title: "Kto mówi", desc: "Potem podaj swój znak (np. \"tu Rescue 18\")." },
-          { title: "Krótka, jasna treść", desc: "Jedno lub dwa zdania bez zbędnych ozdobników. Zawsze poczekaj na krótkie potwierdzenie (np. 10-4)." },
+          { title: "Krótka, jasna treść", desc: "Jedno lub dwa zdania bez zbędnych ozdobników. Zawsze poczekaj na krótkie potwierdzenie (np. \"Przyjąłem\")." },
         ]
       },
       {
@@ -45,19 +45,19 @@ export const SEC2_CHAPTERS = [
       },
       {
         id: "ch-201-s3",
-        title: "Najczęściej używane kody radiowe",
+        title: "Podstawowe komunikaty Clear Speech",
         type: "table",
-        headers: ["Kod", "Znaczenie", "Kiedy używasz"],
+        headers: ["Co mówisz", "Kiedy używasz"],
         rows: [
-          ["10-4", "Zrozumiano / Przyjąłem", "Krótkie potwierdzenie komunikatu"],
-          ["10-7", "Poza służbą (Out of Service)", "Zejście ze służby, awaria lub serwis wozu"],
-          ["10-8", "W służbie / Dostępny", "Gotowość do przyjęcia wezwania"],
-          ["10-20", "Lokalizacja", "Pytanie lub podanie dokładnego położenia"],
-          ["10-97", "Na miejscu (On Scene)", "Dojazd pierwszego lub kolejnego wozu na miejsce"],
-          ["Code 0", "Ratownik w krytycznym zagrożeniu", "Natychmiastowa cisza radiowa i pełne wsparcie"],
-          ["Code 2", "Dojazd bez sygnałów", "Zwykły przejazd z zachowaniem przepisów ruchu"],
-          ["Code 3", "Dojazd alarmowy", "Światła i syreny aktywne, zachowaj ostrożność"],
-          ["Code 4", "Sytuacja opanowana", "Brak potrzeby dalszych posiłków na miejscu"],
+          ["\"Przyjąłem\" / \"Zrozumiano\"", "Krótkie potwierdzenie komunikatu"],
+          ["\"W służbie, dostępny\"", "Gotowość do przyjęcia wezwania"],
+          ["\"Poza służbą\"", "Zejście ze służby, tankowanie, awaria lub serwis wozu"],
+          ["\"Wyjeżdżamy alarmowo na sygnałach\"", "Wyjazd z włączonymi światłami i syrenami"],
+          ["\"Jedziemy bez sygnałów\"", "Zwykły dojazd z zachowaniem przepisów ruchu"],
+          ["\"Na miejscu zdarzenia\"", "Dojazd pierwszego lub kolejnego wozu na miejsce"],
+          ["\"Sytuacja opanowana\"", "Nie potrzeba już dodatkowych posiłków"],
+          ["\"Wracamy do remizy\"", "Zakończenie akcji i powrót do bazy"],
+          ["\"MAYDAY, MAYDAY, MAYDAY!\"", "Ratownik w krytycznym zagrożeniu - natychmiastowa cisza radiowa"],
         ]
       },
       {
@@ -74,11 +74,11 @@ export const SEC2_CHAPTERS = [
         items: [
           {
             label: "Potwierdzenie i wyjazd",
-            text: "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie, wyjeżdżamy Code 3 na [ulica / obiekt]."
+            text: "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie, wyjeżdżamy alarmowo na sygnałach na [ulica / obiekt]."
           },
           {
             label: "Meldunek przyjazdu (Size-Up)",
-            text: "Engine 18 na miejscu (10-97). Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
+            text: "Engine 18 na miejscu. Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
           },
           {
             label: "Meldunek CAN",

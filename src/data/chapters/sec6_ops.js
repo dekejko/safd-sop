@@ -16,7 +16,7 @@ export const SEC6_CHAPTERS = [
         type: "callout_grid",
         items: [
           {
-            id: "call-house", category: "Pożar budynku", priority: "Code 3", photoId: "residential_house_fire",
+            id: "call-house", category: "Pożar budynku", priority: "Alarmowy", photoId: "residential_house_fire",
             title: "Pożar domu jednorodzinnego",
             dispatch: "Zgłoszenie o gęstym dymie z dachu domu mieszkalnego w Mirror Park.",
             units: ["E18", "T18", "RA18", "B18"],
@@ -24,7 +24,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18 na miejscu. Pożar domu jednorodzinnego, widoczny dym z dachu. Wykonuję 360, obejmuję Mirror Park IC."
           },
           {
-            id: "call-apt", category: "Pożar budynku", priority: "Code 3", photoId: "highrise_fire",
+            id: "call-apt", category: "Pożar budynku", priority: "Alarmowy", photoId: "highrise_fire",
             title: "Pożar mieszkania / wieżowca",
             dispatch: "Alarm pożarowy i dym z 4. piętra budynku wielorodzinnego na Alta St.",
             units: ["E18", "T18", "E19", "B18", "RA18"],
@@ -40,7 +40,7 @@ export const SEC6_CHAPTERS = [
             radio: "B18: tryb defensywny, wszystkie roty na zewnątrz strefy zawalenia. Proszę o drugi alarm i wsparcie policji."
           },
           {
-            id: "call-car", category: "Pożar pojazdu", priority: "Code 3", photoId: "car_fire",
+            id: "call-car", category: "Pożar pojazdu", priority: "Alarmowy", photoId: "car_fire",
             title: "Pożar samochodu / pojazdu EV",
             dispatch: "Płonący samochód na poboczu w La Mesa, kierowca poza pojazdem.",
             units: ["E18", "LSPD/SAHP"],
@@ -56,7 +56,7 @@ export const SEC6_CHAPTERS = [
             radio: "Route 68 IC: strefa izolacji wokół stacji, E-Stop aktywny. Proszę o wsparcie LSSD do blokady drogi."
           },
           {
-            id: "call-wild", category: "Wildland", priority: "Code 3", photoId: "wildfire_california",
+            id: "call-wild", category: "Wildland", priority: "Alarmowy", photoId: "wildfire_california",
             title: "Pożar lasu / trawy (WUI)",
             dispatch: "Szybko rosnący pożar zarośli przy zboczu Mount Chiliad przy silnym wietrze.",
             units: ["BP18", "E3", "WT18", "B18", "FIRE1"],
@@ -87,7 +87,7 @@ export const SEC6_CHAPTERS = [
         type: "callout_grid",
         items: [
           {
-            id: "call-mvc", category: "Wypadek", priority: "Code 3", photoId: "vehicle_stabilization",
+            id: "call-mvc", category: "Wypadek", priority: "Alarmowy", photoId: "vehicle_stabilization",
             title: "Wypadek drogowy / dachowanie",
             dispatch: "Auto na dachu w Banham Canyon, kierowca uwięziony w środku.",
             units: ["E18", "R18", "RA18", "LSSD"],
@@ -111,7 +111,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18 na miejscu. Pacjent nieprzytomny bez oddechu, rozpoczęto RKO i podłączono AED."
           },
           {
-            id: "call-unresp", category: "EMS", priority: "Code 3", photoId: "medical_kit_ems",
+            id: "call-unresp", category: "EMS", priority: "Alarmowy", photoId: "medical_kit_ems",
             title: "Osoba nieprzytomna / duszność",
             dispatch: "Zgłoszenie o silnej duszności lub nieprzytomnej osobie przy Legion Square.",
             units: ["RA18", "E18"],
@@ -174,7 +174,7 @@ export const SEC6_CHAPTERS = [
         rows: [
           ["Podstawy i mundury", "Chain of Command, stopnie, dobór munduru i kontrola wozu", "Rozmowa + checklista"],
           ["PPE i SCBA", "Szybkie ubranie bojówki, sprawdzenie butli, maski i PASS", "Demonstracja na stacji"],
-          ["Łączność i ICS", "Kody 10-x / Code, meldunek Size-Up, CAN i MAYDAY LUNAR", "Ćwiczenie na radiu"],
+          ["Łączność i ICS", "Clear Speech (bez kodów), meldunek Size-Up, CAN i MAYDAY LUNAR", "Ćwiczenie na radiu"],
           ["Gaśnictwo", "Klasy pożarów, hydrant, linia gaśnicza, 2-In/2-Out", "Symulacja pożaru domu"],
           ["Wypadki drogowe", "Blocking, stabilizacja pojazdu, zasady bezpieczeństwa EV", "Symulacja MVC"],
           ["Podstawy medyczne BLS", "3S + c-ABCDE, RKO 100-120/min, AED, przekazanie MIST", "Scenariusz medyczny"],

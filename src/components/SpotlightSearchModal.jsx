@@ -130,7 +130,7 @@ export default function SpotlightSearchModal({
       <div className="relative z-10 w-full max-w-2xl safd-glass-modal rounded-3xl overflow-hidden flex flex-col max-h-[78dvh] animate-fadeIn">
         <div className={`p-3.5 sm:p-4 border-b flex items-center gap-3 ${isDark ? "border-white/10" : "border-slate-200"}`}>
           <Search className="w-5 h-5 text-[#e5c158] shrink-0" />
-          <input ref={inputRef} type="text" value={query} onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }} placeholder="Szukaj: SCBA, 10-97, Fire Engine, RKO, NFPA 704, MAYDAY..." className="flex-1 bg-transparent outline-none text-sm sm:text-[15px] placeholder:opacity-55" />
+          <input ref={inputRef} type="text" value={query} onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }} placeholder="Szukaj: SCBA, W-52, Fire Engine, RKO, NFPA 704, MAYDAY..." className="flex-1 bg-transparent outline-none text-sm sm:text-[15px] placeholder:opacity-55" />
           <button type="button" onClick={onClose} aria-label="Zamknij wyszukiwarkę" className="safd-glass-icon-btn w-8 h-8 rounded-full flex items-center justify-center cursor-pointer">
             <X className="w-4 h-4" />
           </button>

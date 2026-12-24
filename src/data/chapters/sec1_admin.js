@@ -99,7 +99,7 @@ export const SEC1_CHAPTERS = [
           { label: "Start służby", text: "Sprawdź status w CAD/radiu, dobierz właściwy mundur, wykonaj szybki przegląd wozu i SCBA." },
           { label: "Bezpieczeństwo przed szybkością", text: "Nie wyjeżdżaj bez pasów i bez potwierdzonego celu wezwania. Zero samowolnego self-dispatching na duże akcje bez zgody." },
           { label: "Dyscyplina i kultura", text: "Profesjonalne podejście do obywateli i innych służb. W sytuacjach konfliktowych załatwiaj sprawę przez przełożonego." },
-          { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, wpisz raport i zamelduj zejście ze służby (10-7)." },
+          { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, wpisz raport i zamelduj zejście ze służby na radiu." },
           { label: "System ostrzeżeń (Strike System)", text: "Typowe sankcje RP: ostrzeżenie słowne -> wpis/strike -> zawieszenie -> degradacja lub wydalenie (wg regulaminu serwera)." },
         ]
       },

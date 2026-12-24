@@ -6,8 +6,8 @@ export const SEC3_CHAPTERS = [
     title: "Podstawy Pożarnictwa, Węże i Hydranty",
     shortTitle: "Węże, Hydranty i Ogień",
     badge: "Fizyka i woda",
-    summary: "Najprościej o ogniu, rodzajach węży (LDH, 1 3/4\", 2 1/2\", leśny), kolorach hydrantów USA (NFPA 291), gaśnicy P.A.S.S. oraz Flashover vs Backdraft.",
-    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "ldh", "crosslay", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
+    summary: "Najprościej o ogniu, rodzajach węży (W-25, W-52, W-75, W-110), hydrantach w GTA 5, gaśnicy P.A.S.S. oraz Flashover vs Backdraft.",
+    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "w-25", "w-52", "w-75", "w-110", "piecdziesiatka", "setka", "rozdzielacz", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
     sourceIds: ["usfa", "nfpa_1001", "nfpa_1710"],
     sections: [
       {
@@ -50,10 +50,10 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-301-s4b",
-        title: "Kolory hydrantów USA i gaśnica P.A.S.S.",
+        title: "Hydranty w GTA 5 i gaśnica P.A.S.S.",
         type: "schematic",
         schematicId: "hydrant_pass_guide",
-        caption: "Wystarczy spojrzeć na kolor czapki hydrantu, żeby wiedzieć ile ma wody"
+        caption: "W GTA 5 kolor hydrantu nie oznacza wydajności - ważna jest kolejność podłączenia"
       },
       {
         id: "ch-301-s4",
@@ -61,8 +61,8 @@ export const SEC3_CHAPTERS = [
         type: "cards",
         cols: 3,
         items: [
-          { title: "Hydrant USA (NFPA 291)", photoId: "fire_hydrant", badge: "Woda", desc: "Kolor czapki mówi o wydajności: niebieski = max, zielony = dobra, pomarańczowy = średnia, czerwony = słaba." },
-          { title: "Węże (LDH i linie natarcia)", photoId: "fire_hose", badge: "Linie", desc: "Gruby żółty/czerwony LDH bierze wodę z hydrantu. Wąż 1 3/4\" służy do gaszenia w środku domu lub auta." },
+          { title: "Hydrant (GTA 5 / San Andreas)", photoId: "fire_hydrant", badge: "Woda", desc: "Na ulicach GTA 5 hydranty są zazwyczaj żółte (czasem czerwone) i nie oznaczają wydajności kolorem. Podepnij W-75 / W-110 do pompy, a poza miastem wezwij Water Tender." },
+          { title: "Węże (W-25, W-52, W-75, W-110)", photoId: "fire_hose", badge: "Linie", desc: "W-110 (\"setka\") i W-75 zasilają pompę / rozdzielacz. W-52 (\"pięćdziesiątka\") to najczęstszy wąż do domów i aut, a W-25 służy do lasów i szybkiego natarcia." },
           { title: "Prądownica (Nozzle)", photoId: "fire_nozzle", badge: "Strumień", desc: "Końcówka węża: przełączasz ją na strumień zwarty (daleki zasięg) albo rozproszony mgłowy (ochrona przed żarem)." },
           { title: "Pompa na wozie (Engine)", photoId: "water_supply_pump", badge: "Zasilanie", desc: "Engine ma własny zbiornik (na szybki start) i pompę, która tłoczy wodę z hydrantu dalej do węży." },
           { title: "Gaśnica przenośna (P.A.S.S.)", photoId: "fire_extinguisher", badge: "Mały ogień", desc: "Wyciągnij zawleczkę -> Celuj w podstawę ognia -> Naciśnij dźwignię -> Zamiataj z boku na bok." },

@@ -71,7 +71,7 @@ function CalloutGridBlock({ items = [], isDark, onOpenLightbox, onShowToast }) {
       {items.map((c, idx) => {
         const photo = c.photoId ? resolvePhoto(c.photoId) : null;
         const badgeCls =
-          c.priority === "Krytyczny" || c.priority === "Code 3"
+          c.priority === "Krytyczny" || c.priority === "Alarmowy"
             ? "bg-red-600 text-white"
             : c.priority === "Priorytet"
             ? "bg-amber-500 text-black"
