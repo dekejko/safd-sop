@@ -171,7 +171,7 @@ export const SEC1_CHAPTERS = [
     shortTitle: "Wyposażenie i SCBA",
     badge: "Sprzęt IRL",
     summary: "Wizualny przegląd wyposażenia strażaka: od ubrania bojowego i SCBA po narzędzia ręczne, kamerę termowizyjną i sprzęt hydrauliczny.",
-    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
+    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "r1", "torba r1", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
     sourceIds: ["nfpa_1971", "nfpa_1500", "osha_fire"],
     sections: [
       {
@@ -195,7 +195,7 @@ export const SEC1_CHAPTERS = [
         cols: 3,
         items: [
           { id: "eq-turnout", title: "Ubranie bojowe (Turnout Gear)", badge: "PPE", photoId: "ppe_turnout_gear", desc: "3 warstwy: ognioodporna zewnętrzna, membrana paroprzepuszczalna i podszewka termiczna. Chroni przed żarem i wodą." },
-          { id: "eq-helmet", title: "Hełm strażacki", badge: "PPE", photoId: "fire_helmet", desc: "Chroni głowę przed uderzeniami, spadającymi elementami i ciepłem. Kolory często oznaczają funkcję (np. biały = dowódca)." },
+          { id: "eq-helmet", title: "Hełm strażacki i maska", badge: "PPE", photoId: "fire_helmet", desc: "Hełm chroni głowę przed uderzeniami i żarem, a maska oddechowa zapewnia szczelność w zadymieniu (kolory oznaczają funkcję)." },
           { id: "eq-gloves", title: "Rękawice, buty i kominiarka", badge: "PPE", photoId: "fire_gloves_boots", desc: "Rękawice dają pewny chwyt i barierę termiczną; buty mają podnosek i wkładkę antyprzebiciową; kominiarka Nomex/PBI osłania szyję i uszy." },
           { id: "eq-scba", title: "Aparat SCBA + maska", badge: "Oddech", photoId: "scba_pack", desc: "Nadciśnieniowy aparat powietrzny obowiązkowy w każdym dymie i środowisku IDLH. Zawsze sprawdź manometr i szczelność maski przed wejściem." },
           { id: "eq-pass", title: "System PASS", badge: "Alarm", photoId: "pass_alarm", desc: "Wbudowany w SCBA alarm bezruchu (ok. 30 s). Emituje głośny sygnał dźwiękowy i światło, by ratownicy odnaleźli nieprzytomnego kolegę." },
@@ -210,7 +210,7 @@ export const SEC1_CHAPTERS = [
           { id: "eq-ppv", title: "Wentylator oddymiający (PPV)", badge: "Wentylacja", photoId: "eq_ppv_fan", desc: "Ustawiany przed wejściem do budynku, aby szybko wypchnąć dym po opanowaniu ognia (tylko na rozkaz dowódcy)." },
           { id: "eq-pump", title: "Motopompa przenośna", badge: "Woda", photoId: "eq_portable_pump", desc: "Przenośna pompa spalinowa do poboru wody ze zbiorników, stawów lub pompowania wody z zalanych pomieszczeń." },
           { id: "eq-stretcher", title: "Nosze ratownicze (EMS)", badge: "EMS", photoId: "eq_stretcher", desc: "Nosze na kółkach z blokadą do bezpiecznego transportu poszkodowanego do ambulansu." },
-          { id: "eq-ems", title: "Torba medyczna EMS / AED", badge: "Medyczne", photoId: "medical_kit_ems", desc: "Podstawowy zestaw BLS: opatrunki, staza taktyczna, kołnierz, worek AMBU (BVM), tlen i defibrylator AED." },
+          { id: "eq-ems", title: "Torba medyczna R1 / EMS / AED", badge: "Medyczne", photoId: "medical_kit_ems", desc: "Zestaw R1 / BLS: opatrunki, staza taktyczna, kołnierz, worek AMBU (BVM), tlen i defibrylator AED." },
         ]
       },
       {

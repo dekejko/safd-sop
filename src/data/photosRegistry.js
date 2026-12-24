@@ -135,25 +135,25 @@ export const PHOTOS_REGISTRY = {
   },
   "ppe_turnout_gear": {
     "id": "ppe_turnout_gear",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Annoux_vide-grenier_7_aout_2016_%281%29.jpg/1280px-Annoux_vide-grenier_7_aout_2016_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annoux_vide-grenier_7_aout_2016_(1).jpg",
-    "alt": "Ubranie ochronne (Turnout / Bunker Gear)",
-    "caption": "Ubranie ochronne (Turnout / Bunker Gear) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Ibex73",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-turnout-locker.jpg",
+    "sourceUrl": "",
+    "alt": "Ubranie ochronne (Turnout / Bunker Gear) w szafce SAFD",
+    "caption": "Ubranie ochronne (Turnout / Bunker Gear) w szafce SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "fire_helmet": {
     "id": "fire_helmet",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bombeiro_Sintra.jpg/1280px-Bombeiro_Sintra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombeiro_Sintra.jpg",
-    "alt": "Amerykański hełm strażacki",
-    "caption": "Amerykański hełm strażacki - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Pedro Simões from Lisboa, Portugal",
-    "license": "CC BY 2.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-helmet-mask.png",
+    "sourceUrl": "",
+    "alt": "Hełm strażacki i maska oddechowa w szafce SAFD",
+    "caption": "Hełm strażacki i maska oddechowa w szafce SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "fire_hood_nomex": {
     "id": "fire_hood_nomex",
@@ -179,14 +179,14 @@ export const PHOTOS_REGISTRY = {
   },
   "scba_mask": {
     "id": "scba_mask",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Defense.gov_News_Photo_050713-N-3143M-040.jpg/1280px-Defense.gov_News_Photo_050713-N-3143M-040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_050713-N-3143M-040.jpg",
-    "alt": "Maska pełnotwarzowa SCBA",
-    "caption": "Maska pełnotwarzowa SCBA - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Airman Damian Martinez, U.S. Navy",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-helmet-mask.png",
+    "sourceUrl": "",
+    "alt": "Maska oddechowa i hełm strażacki - wyposażenie SAFD",
+    "caption": "Maska oddechowa i hełm strażacki - wyposażenie SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "pass_alarm": {
     "id": "pass_alarm",
@@ -278,14 +278,14 @@ export const PHOTOS_REGISTRY = {
   },
   "medical_kit_ems": {
     "id": "medical_kit_ems",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2008-07-23_Durham_County_EMS_station_2.jpg/1280px-2008-07-23_Durham_County_EMS_station_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-07-23_Durham_County_EMS_station_2.jpg",
-    "alt": "Wyposażenie i torba medyczna EMS",
-    "caption": "Wyposażenie i torba medyczna EMS - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Ildar Sagdejev (Specious)",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-medbag-r1.jpg",
+    "sourceUrl": "",
+    "alt": "Torba medyczna R1 / EMS - wyposażenie SAFD",
+    "caption": "Torba medyczna R1 / EMS - wyposażenie SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "equipment_inspection": {
     "id": "equipment_inspection",
