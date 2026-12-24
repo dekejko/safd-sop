@@ -21,6 +21,16 @@ export const SEC1_CHAPTERS = [
         ]
       },
       {
+        id: "ch-101-s1a",
+        title: "Nasza remiza - Station 18",
+        type: "photo_grid",
+        cols: 2,
+        items: [
+          { photoId: "fire_station", label: "Budynek główny - SAFD Station 18" },
+          { photoId: "station18_sign", label: "Tablica wjazdowa - San Andreas Fire Department Station 18" },
+        ]
+      },
+      {
         id: "ch-101-s1b",
         title: "Jak wygląda zwykły dyżur (dla początkujących)",
         type: "steps",
@@ -87,8 +97,8 @@ export const SEC1_CHAPTERS = [
     title: "Zasady Służby, Umundurowanie i Jurysdykcja",
     shortTitle: "Służba i Mundury",
     badge: "Regulamin",
-    summary: "Najważniejsze zasady zachowania na służbie, dobór umundurowania (bez chodzenia w bojówce bez powodu) oraz obszar działania.",
-    tags: ["zasady", "mundur", "uniform", "turnout", "strike", "jurysdykcja", "sluzba", "regulamin"],
+    summary: "Najważniejsze zasady zachowania na służbie, aktualna szafka strojów SAFD (Class A/B/C oraz bojówki z SCBA lub bez) i obszar działania.",
+    tags: ["zasady", "mundur", "uniform", "turnout", "strike", "jurysdykcja", "sluzba", "regulamin", "class a", "class b", "class c", "scba", "hazmat", "engine", "ladder", "rescue squad", "tanker", "paramedic", "probationary", "marine unit", "general purpose", "engineer", "fire marshals", "air ops", "instructors"],
     sourceIds: ["lafd", "safd_rp"],
     sections: [
       {
@@ -109,23 +119,36 @@ export const SEC1_CHAPTERS = [
         type: "photo_grid",
         cols: 3,
         items: [
-          { photoId: "honor_guard_ceremony", label: "Mundur stacyjny / galowy (dyżur, EMS, uroczystości)" },
-          { photoId: "ppe_turnout_gear", label: "Ubranie bojowe (pożary, dym, wypadki)" },
-          { photoId: "wildland_crew_line", label: "Ubranie leśne (pożary lasów i traw)" },
+          { photoId: "honor_guard_ceremony", label: "Mundur stacyjny / galowy (Class A / B / C)" },
+          { photoId: "ppe_turnout_gear", label: "Ubranie bojowe (z SCBA lub bez)" },
+          { photoId: "eq_rotary_saw", label: "Strój roboczy na stacji / wyjazd techniczny (Station 18)" },
         ]
       },
       {
         id: "ch-102-s2",
-        title: "Umundurowanie - co kiedy nosić",
+        title: "Warianty strojów - kiedy wybrać co",
         type: "table",
-        intro: "Wzór amerykański (LSFD / LAFD): nie chodzimy cały dzień w pełnej bojówce (Turnout Gear) po stacji ani na zwykłe wizyty medyczne.",
-        headers: ["Zestaw", "Kiedy używasz", "Uwagi"],
+        intro: "Wiele strojów w naszej szafce posiada warianty Class A / B / C oraz wersję bojową Z aparatem SCBA lub BEZ aparatu SCBA. Zawsze dobieraj zestaw adekwatny do wezwania.",
+        headers: ["Wariant", "Kiedy używasz", "Uwagi"],
         rows: [
-          ["Class A (Galowy)", "Uroczystości, pogrzeby, promocje, sądy", "Pełna kurtka, krawat, odznaka, czapka"],
-          ["Class B / C (Stacyjny)", "Dyżur na stacji, wyjazdy BLS/EMS, kontrola", "Koszula lub polo SAFD, spodnie taktyczne, buty"],
-          ["Turnout / Bunker Gear", "Pożary budynków/pojazdów, wypadki drogowe", "Obowiązkowy przy ogniu, dymie i cięciu blachy"],
-          ["Wildland PPE (Żółty/Zielony)", "Pożary lasów, traw i zarośli (Brush)", "Lżejsze i oddychające - nigdy do wnętrza budynku"],
-          ["Kamizelka odblaskowa ANSI", "Działania na drodze lub autostradzie", "Zawsze na zewnątrz pojazdu w ruchu (wyjątek: pożar)"],
+          ["Class A", "Uroczystości, awanse, wizyty oficjalne", "Mundur galowy"],
+          ["Class B / C", "Dyżur na stacji, wyjazdy EMS, czynności służbowe bez zagrożenia ogniem", "Mundur stacyjny / koszula / polo"],
+          ["Bojówka BEZ SCBA", "Wypadki drogowe, zabezpieczenie terenu, cięcie blachy bez dymu", "Pełna ochrona przed urazami, swoboda ruchu"],
+          ["Bojówka Z SCBA", "Pożary budynków, pożary pojazdów, gęsty dym, gazy", "Obowiązkowo aparat oddechowy przed wejściem w dym"],
+        ]
+      },
+      {
+        id: "ch-102-s2b",
+        title: "Szafka strojów SAFD w grze - kategorie i role",
+        type: "table",
+        intro: "Dokładny podział strojów dostępnych w szafce SAFD na serwerze.",
+        headers: ["Kategoria", "Dostępne stroje w szafce", "Przeznaczenie / warianty"],
+        rows: [
+          ["Dowództwo (Command / Oficerowie)", "Fire Chief, Deputy Chief, Ass. Chief, Captain, Lieutenant", "Warianty Class A/B/C oraz bojówka (z SCBA lub bez)"],
+          ["SPEC", "Hazmat", "Działania chemiczne i strefa skażona"],
+          ["UNIT - Podstawowe wozy", "Engine, Ladder, Rescue Squad, Tanker", "Strój przypisany do załogi konkretnego typu wozu (z SCBA lub bez)"],
+          ["UNIT - Medyczne i operacyjne", "Paramedic, Engineer, Probationary, General Purpose", "Zespół EMS, kierowca-operator, kadet na okresie próbnym, strój ogólny"],
+          ["UNIT - Jednostki specjalne i szkolenie", "Marine Unit, Air Ops, Fire Marshals Off., Instructors", "Ratownictwo wodne, operacje lotnicze, dochodzenia pożarowe, instruktorzy"],
         ]
       },
       {
@@ -148,7 +171,7 @@ export const SEC1_CHAPTERS = [
     shortTitle: "Wyposażenie i SCBA",
     badge: "Sprzęt IRL",
     summary: "Wizualny przegląd wyposażenia strażaka: od ubrania bojowego i SCBA po narzędzia ręczne, kamerę termowizyjną i sprzęt hydrauliczny.",
-    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
+    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
     sourceIds: ["nfpa_1971", "nfpa_1500", "osha_fire"],
     sections: [
       {
@@ -181,7 +204,12 @@ export const SEC1_CHAPTERS = [
           { id: "eq-axe", title: "Topór strażacki", badge: "Ręczne", photoId: "fire_axe", desc: "Wersja płaska (Flathead) współgra z Halliganem jako młot; wersja z dziobem (Pickhead) służy do otwierania dachów i sufitów." },
           { id: "eq-tic", title: "Kamera termowizyjna (TIC)", badge: "Rozpoznanie", photoId: "thermal_camera", desc: "Pokazuje różnice temperatur w dymie: pomaga znaleźć ukryte zarzewia ognia, poszkodowanych oraz przegrzane baterie EV." },
           { id: "eq-gas", title: "Detektor wielogazowy", badge: "Pomiar", photoId: "gas_detector", desc: "Mierzy m.in. CO, O2, H2S oraz LEL (dolną granicę wybuchowości). Obowiązkowy przy zgłoszeniach zapachu gazu i alarmach CO." },
-          { id: "eq-hyd", title: "Sprzęt hydrauliczny (Jaws of Life)", badge: "Techniczne", photoId: "hydraulic_rescue_tool", desc: "Rozpieracze, nożyce i cylindry do wycinania drzwi, dachów i uwalniania poszkodowanych z rozbitych pojazdów." },
+          { id: "eq-hyd", title: "Rozpierak hydrauliczny (Jaws of Life)", badge: "Techniczne", photoId: "hydraulic_rescue_tool", desc: "Rozpieracze, nożyce i cylindry do otwierania drzwi, dachów i uwalniania poszkodowanych z rozbitych pojazdów." },
+          { id: "eq-saw", title: "Piła ratownicza (tarczowa)", badge: "Cięcie", photoId: "eq_rotary_saw", desc: "Cięcie metalu, kłódek, bram garażowych, blachy i otworów wentylacyjnych w dachu." },
+          { id: "eq-stabilizer", title: "Stabilizator pojazdu (Podpora)", badge: "Stabilizacja", photoId: "vehicle_stabilization", desc: "Teleskopowa podpora z pasem zapadkowym do zabezpieczenia rozbitego lub leżącego na boku auta przed cięciem." },
+          { id: "eq-ppv", title: "Wentylator oddymiający (PPV)", badge: "Wentylacja", photoId: "eq_ppv_fan", desc: "Ustawiany przed wejściem do budynku, aby szybko wypchnąć dym po opanowaniu ognia (tylko na rozkaz dowódcy)." },
+          { id: "eq-pump", title: "Motopompa przenośna", badge: "Woda", photoId: "eq_portable_pump", desc: "Przenośna pompa spalinowa do poboru wody ze zbiorników, stawów lub pompowania wody z zalanych pomieszczeń." },
+          { id: "eq-stretcher", title: "Nosze ratownicze (EMS)", badge: "EMS", photoId: "eq_stretcher", desc: "Nosze na kółkach z blokadą do bezpiecznego transportu poszkodowanego do ambulansu." },
           { id: "eq-ems", title: "Torba medyczna EMS / AED", badge: "Medyczne", photoId: "medical_kit_ems", desc: "Podstawowy zestaw BLS: opatrunki, staza taktyczna, kołnierz, worek AMBU (BVM), tlen i defibrylator AED." },
         ]
       },
@@ -204,8 +232,8 @@ export const SEC1_CHAPTERS = [
     title: "Flota Pojazdów SAFD",
     shortTitle: "Flota Pojazdów",
     badge: "16 typów",
-    summary: "Podział ról wszystkich typów wozów SAFD bez wymyślania fikcyjnych parametrów pomp czy zbiorników. Każde zdjęcie to rzeczywisty pojazd.",
-    tags: ["pojazdy", "flota", "engine", "ladder", "truck", "rescue", "heavy rescue", "battalion", "command", "brush", "wildland", "tender", "ambulance", "paramedic", "hazmat", "utility", "support", "air and light"],
+    summary: "Podział ról wszystkich typów wozów SAFD bez wymyślania fikcyjnych parametrów pomp czy zbiorników. Zdjęcia przedstawiają naszą flotę z serwera i pojazdy referencyjne.",
+    tags: ["pojazdy", "flota", "engine", "engine 46", "ladder", "ladder 7", "truck", "rescue", "heavy rescue", "battalion", "battalion 15", "command", "ofc", "st18", "brush", "wildland", "tender", "ambulance", "paramedic", "hazmat", "utility", "support", "air and light"],
     sourceIds: ["nfpa_1901", "nfpa_1710", "lafd", "lacofd", "calfire"],
     sections: [
       {
@@ -221,31 +249,32 @@ export const SEC1_CHAPTERS = [
         type: "table",
         headers: ["Pojazd", "Znak", "Typowa obsada", "Główne zadanie"],
         rows: [
-          ["Fire Engine (Pumper)", "E18", "3-4 osoby", "Woda, pompa, linie gaśnicze, pierwsza pomoc BLS"],
-          ["Ladder / Truck Company", "T18", "4 osoby", "Drabina, wentylacja dachu, wyważanie drzwi, SAR"],
+          ["Fire Engine (Engine 46)", "E46", "3-4 osoby", "Woda, pompa, linie gaśnicze, pierwsza pomoc BLS"],
+          ["Ladder Truck (Ladder 7 - st.18)", "L7 / st.18", "4 osoby", "Drabina, wentylacja dachu, wyważanie drzwi, SAR"],
           ["Light Force / Task Force", "LF / TF", "Zespół", "Połączenie Trucka + Engine (LF) lub dodatkowego Engine (TF)"],
           ["Rescue / Heavy Rescue", "R18", "2-4 osoby", "Sprzęt hydrauliczny, stabilizacja, ratownictwo techniczne"],
           ["Brush / Wildland Engine", "BP / E3", "2-4 osoby", "Terenowy dojazd w góry i lasy, ochrona WUI"],
           ["Water Tender", "WT18", "1-2 osoby", "Dowóz dużej ilości wody tam, gdzie nie ma hydrantów"],
           ["Ambulance / Paramedic (RA)", "RA18 / M18", "2 osoby", "Transport medyczny BLS oraz zaawansowana pomoc ALS"],
-          ["Battalion / Command Vehicle", "B18 / CM18", "1-2 osoby", "Dowodzenie akcją ICS, łączność, planowanie"],
+          ["Battalion Chief (Battalion 15)", "B15", "1-2 osoby", "Dowódca batalionu, przejęcie IC, łączność i rozpoznanie"],
+          ["Office of the Fire Chief (OFC ST18)", "OFC ST18", "1-2 osoby", "Pojazd dowódczy Office of the Fire Chief, koordynacja ICS"],
           ["HazMat Unit", "HM18", "2-4 osoby", "Wykrywanie i neutralizacja substancji niebezpiecznych"],
           ["Air & Light / Support / Utility", "AL / U / S", "1-2 osoby", "Butle SCBA, oświetlenie, logistyka i Rehab"],
         ]
       },
       {
         id: "ch-104-s3",
-        title: "Przegląd pojazdów ze zdjęciami IRL",
+        title: "Przegląd pojazdów ze zdjęciami floty",
         type: "cards",
         cols: 3,
         items: [
-          { id: "veh-fire-engine", title: "Fire Engine (Pumper)", badge: "E18", meta: "Obsada: 3-4 osoby", photoId: "veh_fire_engine", desc: "Podstawowy wóz gaśniczy. Zabiera wodę, węże, prądownice i podstawowy sprzęt medyczny." },
-          { id: "veh-ladder-truck", title: "Ladder Truck", badge: "T18", meta: "Obsada: 4 osoby", photoId: "veh_ladder_truck", desc: "Drabina mechaniczna do pracy na wysokości, wentylacji dachowej i akcji ratowniczych." },
+          { id: "veh-fire-engine", title: "Fire Engine (Engine 46)", badge: "E46", meta: "Obsada: 3-4 osoby", photoId: "veh_fire_engine", desc: "Podstawowy wóz gaśniczy. Zabiera wodę, węże, prądownice i podstawowy sprzęt medyczny." },
+          { id: "veh-ladder-truck", title: "Ladder Truck (Ladder 7 - st.18)", badge: "L7 / st.18", meta: "Obsada: 4 osoby", photoId: "veh_ladder_truck", desc: "Drabina mechaniczna do pracy na wysokości, wentylacji dachowej i akcji ratowniczych." },
           { id: "veh-truck-company", title: "Truck Company (Tiller)", badge: "T18", meta: "Obsada: 4 osoby", photoId: "veh_truck_company", desc: "Zwrotna drabina przegubowa do wąskich ulic. Nie ma dużej pompy - skupia się na wsparciu i otwieraniu." },
           { id: "veh-rescue-truck", title: "Rescue Truck", badge: "R18", meta: "Obsada: 2-4 osoby", photoId: "veh_rescue_truck", desc: "Szybki wóz techniczny na wypadki drogowe, stabilizację i uwalnianie poszkodowanych." },
           { id: "veh-heavy-rescue", title: "Heavy Rescue (US&R)", badge: "HR18", meta: "Obsada: 4 osoby", photoId: "veh_heavy_rescue", desc: "Ciężkie ratownictwo: katastrofy budowlane, wykopaliska, zawalenia i złożone wypadki ciężarówek." },
-          { id: "veh-battalion", title: "Battalion Chief Vehicle", badge: "B18", meta: "Obsada: 1-2 osoby", photoId: "veh_battalion_chief", desc: "SUV dowódcy batalionu z radiostacjami i tablicą dowodzenia ICS do przejęcia roli IC." },
-          { id: "veh-command", title: "Command Vehicle", badge: "CM18", meta: "Obsada: 2+ osoby", photoId: "veh_command_vehicle", desc: "Mobilne centrum dowodzenia na wielogodzinne lub wieloagencyjne zdarzenia i pożary lasów." },
+          { id: "veh-battalion", title: "Battalion Chief (Battalion 15)", badge: "B15", meta: "Obsada: 1-2 osoby", photoId: "veh_battalion_chief", desc: "Pickup dowódcy batalionu z radiostacjami i wyposażeniem ICS do przejęcia roli IC." },
+          { id: "veh-command", title: "Office of the Fire Chief (OFC ST18)", badge: "OFC ST18", meta: "Obsada: 1-2 osoby", photoId: "veh_command_vehicle", desc: "Pojazd dowódczy Office of the Fire Chief do nadzoru i koordynacji dużych zdarzeń." },
           { id: "veh-brush", title: "Brush Truck", badge: "BP18", meta: "Obsada: 2 osoby", photoId: "veh_brush_truck", desc: "Lekki wóz 4x4 do szybkiego ataku w trudnym terenie, kanionach i na szlakach." },
           { id: "veh-wildland", title: "Wildland Fire Engine", badge: "Type 3", meta: "Obsada: 3-4 osoby", photoId: "veh_wildland_engine", desc: "Uterenowiony wóz gaśniczy (wzór CAL FIRE) do obrony zabudowań WUI i linii pożarowej." },
           { id: "veh-tender", title: "Water Tender", badge: "WT18", meta: "Obsada: 1-2 osoby", photoId: "veh_water_tender", desc: "Cysterna wodna do wahadłowego dowozu wody (Water Shuttle) poza miastem." },

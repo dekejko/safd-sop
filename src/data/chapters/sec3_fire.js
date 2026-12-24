@@ -122,7 +122,7 @@ export const SEC3_CHAPTERS = [
         steps: [
           { title: "Obejście 360 i ocena dymu", desc: "Sprawdzasz front, boki i tył budynku (A-B-C-D), szukasz ludzi w oknach i decydujesz czy wchodzicie do środka.", photoId: "residential_house_fire" },
           { title: "Wejście siłowe i linia z wodą", desc: "Najpierw przygotowana woda w wężu! Potem Truck otwiera drzwi (Halligan + topór) i para strażaków wchodzi w SCBA.", photoId: "forcible_entry" },
-          { title: "Wentylacja (dopiero na sygnał dowódcy)", desc: "Wypuszczenie gorącego dymu przez okno lub dach ułatwia widzenie, ale dopiero gdy w środku jest już woda.", photoId: "fire_ventilation_roof" },
+          { title: "Wentylacja (dopiero na sygnał dowódcy)", desc: "Wypuszczenie gorącego dymu przez okno, dach lub wentylatorem PPV ułatwia widzenie, ale dopiero gdy w środku jest już woda.", photoId: "eq_ppv_fan" },
           { title: "Dogaszanie (Overhaul) i kamera TIC", desc: "Otwierasz podejrzane ściany/sufity i sprawdzasz kamerą termowizyjną czy nie tli się ogień (nadal w SCBA!).", photoId: "fire_overhaul" },
         ]
       },

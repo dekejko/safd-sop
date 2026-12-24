@@ -14,13 +14,13 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_station": {
     "id": "fire_station",
-    "url": "/gta5/station-elburro.webp",
+    "url": "/gta5/station18-exterior.jpg",
     "sourceUrl": "",
-    "alt": "Remiza strażacka w Los Santos (GTA 5)",
-    "caption": "Remiza strażacka w Los Santos (GTA 5)",
+    "alt": "Remiza SAFD Station 18 (widok budynku)",
+    "caption": "Remiza SAFD Station 18 (widok budynku)",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD Server",
     "verifiedDate": "2026-12-24"
   },
   "fire_crew_briefing": {
@@ -223,14 +223,15 @@ export const PHOTOS_REGISTRY = {
   },
   "halligan_tool": {
     "id": "halligan_tool",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Adz_and_Pick_End_of_Halligan_Tool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adz_and_Pick_End_of_Halligan_Tool.jpg",
-    "alt": "Narzędzie Halligan (Halligan Bar)",
-    "caption": "Narzędzie Halligan (Halligan Bar) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Skipatrolkid",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-halligan.jpg",
+    "sourceUrl": "",
+    "alt": "Halligan Tool - wyposażenie SAFD Station 18",
+    "caption": "Halligan Tool - wyposażenie SAFD Station 18",
+    "fit": "contain",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "forcible_entry": {
     "id": "forcible_entry",
@@ -267,14 +268,15 @@ export const PHOTOS_REGISTRY = {
   },
   "hydraulic_rescue_tool": {
     "id": "hydraulic_rescue_tool",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Stra%C5%BC12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stra%C5%BC12.JPG",
-    "alt": "Sprzęt hydrauliczny (Jaws of Life)",
-    "caption": "Sprzęt hydrauliczny (Jaws of Life) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Reytan",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-spreader.jpg",
+    "sourceUrl": "",
+    "alt": "Rozpierak hydrauliczny (Jaws of Life) - wyposażenie SAFD",
+    "caption": "Rozpierak hydrauliczny (Jaws of Life) - wyposażenie SAFD",
+    "fit": "contain",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "medical_kit_ems": {
     "id": "medical_kit_ems",
@@ -300,14 +302,14 @@ export const PHOTOS_REGISTRY = {
   },
   "veh_fire_engine": {
     "id": "veh_fire_engine",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DC_Fire_Trucks_and_Firefighters_-_2010-06-05.jpg/1280px-DC_Fire_Trucks_and_Firefighters_-_2010-06-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DC_Fire_Trucks_and_Firefighters_-_2010-06-05.jpg",
-    "alt": "Fire Engine - wóz gaśniczy (Pumper)",
-    "caption": "Fire Engine - wóz gaśniczy (Pumper) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Tim1965",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/fleet-engine.jpg",
+    "sourceUrl": "",
+    "alt": "Fire Engine (Engine 46) - wóz gaśniczy SAFD",
+    "caption": "Fire Engine (Engine 46) - wóz gaśniczy SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "veh_rescue_truck": {
     "id": "veh_rescue_truck",
@@ -487,14 +489,14 @@ export const PHOTOS_REGISTRY = {
   },
   "vehicle_stabilization": {
     "id": "vehicle_stabilization",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Desincarceration_demibloc_avant.jpeg/1280px-Desincarceration_demibloc_avant.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desincarceration_demibloc_avant.jpeg",
-    "alt": "Stabilizacja i dostęp do pojazdu",
-    "caption": "Stabilizacja i dostęp do pojazdu - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Wikimedia Commons Contributor",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/eq-stabilizer.jpg",
+    "sourceUrl": "",
+    "alt": "Podpora stabilizacyjna (Stabilizator pojazdu) - wyposażenie SAFD",
+    "caption": "Podpora stabilizacyjna (Stabilizator pojazdu) - wyposażenie SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "cpr_aed_training": {
     "id": "cpr_aed_training",
@@ -696,14 +698,14 @@ export const PHOTOS_REGISTRY = {
   },
   "veh_ladder_truck": {
     "id": "veh_ladder_truck",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Berufsfeuerwehr_Linz_Teleskopkran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berufsfeuerwehr_Linz_Teleskopkran.jpg",
-    "alt": "Ladder Truck - drabina mechaniczna",
-    "caption": "Ladder Truck - drabina mechaniczna - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Christian Wirth",
-    "license": "CC BY-SA 2.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/fleet-ladder.jpg",
+    "sourceUrl": "",
+    "alt": "Ladder Truck (Ladder 7 / st.18) - wóz drabiniasty SAFD",
+    "caption": "Ladder Truck (Ladder 7 / st.18) - wóz drabiniasty SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "veh_truck_company": {
     "id": "veh_truck_company",
@@ -718,25 +720,25 @@ export const PHOTOS_REGISTRY = {
   },
   "veh_battalion_chief": {
     "id": "veh_battalion_chief",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Emergency_Vehicle_on_fullerton_and_Lake_Shore_Drive_Chicago_Feb_2_2011.JPG/1280px-Emergency_Vehicle_on_fullerton_and_Lake_Shore_Drive_Chicago_Feb_2_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emergency_Vehicle_on_fullerton_and_Lake_Shore_Drive_Chicago_Feb_2_2011.JPG",
-    "alt": "Battalion Chief Vehicle - dowódca batalionu",
-    "caption": "Battalion Chief Vehicle - dowódca batalionu - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Victorgrigas at English Wikipedia",
-    "license": "CC0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/fleet-battalion.jpg",
+    "sourceUrl": "",
+    "alt": "Battalion Chief (Battalion 15) - pojazd dowódcy batalionu SAFD",
+    "caption": "Battalion Chief (Battalion 15) - pojazd dowódcy batalionu SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "veh_command_vehicle": {
     "id": "veh_command_vehicle",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/An_aerial_view_shows_tornado_damage_in_Moore%2C_Okla.%2C_May_21%2C_2013_130521-Z-BB392-093.jpg/1280px-An_aerial_view_shows_tornado_damage_in_Moore%2C_Okla.%2C_May_21%2C_2013_130521-Z-BB392-093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_aerial_view_shows_tornado_damage_in_Moore,_Okla.,_May_21,_2013_130521-Z-BB392-093.jpg",
-    "alt": "Command Vehicle - mobilne centrum dowodzenia",
-    "caption": "Command Vehicle - mobilne centrum dowodzenia - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "MAJ Geoff Legler",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/fleet-ofc.jpg",
+    "sourceUrl": "",
+    "alt": "Office of the Fire Chief (OFC ST18) - pojazd dowódczy SAFD",
+    "caption": "Office of the Fire Chief (OFC ST18) - pojazd dowódczy SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
   },
   "veh_ambulance": {
     "id": "veh_ambulance",
@@ -879,6 +881,63 @@ export const PHOTOS_REGISTRY = {
     "author": "",
     "license": "",
     "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
+  },
+  "station18_sign": {
+    "id": "station18_sign",
+    "url": "/gta5/station18-sign.jpg",
+    "sourceUrl": "",
+    "alt": "Tablica wjazdowa San Andreas Fire Department - Station 18",
+    "caption": "Tablica wjazdowa San Andreas Fire Department - Station 18",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
+  },
+  "eq_rotary_saw": {
+    "id": "eq_rotary_saw",
+    "url": "/gta5/eq-saw.jpg",
+    "sourceUrl": "",
+    "alt": "Piła tarczowa / ratownicza - wyposażenie SAFD Station 18",
+    "caption": "Piła tarczowa / ratownicza - wyposażenie SAFD Station 18",
+    "fit": "contain",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
+  },
+  "eq_ppv_fan": {
+    "id": "eq_ppv_fan",
+    "url": "/gta5/eq-ppv-fan.jpg",
+    "sourceUrl": "",
+    "alt": "Wentylator oddymiający (PPV) - wyposażenie SAFD",
+    "caption": "Wentylator oddymiający (PPV) - wyposażenie SAFD",
+    "fit": "contain",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
+  },
+  "eq_portable_pump": {
+    "id": "eq_portable_pump",
+    "url": "/gta5/eq-water-pump.jpg",
+    "sourceUrl": "",
+    "alt": "Motopompa przenośna - wyposażenie SAFD",
+    "caption": "Motopompa przenośna - wyposażenie SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
+    "verifiedDate": "2026-12-24"
+  },
+  "eq_stretcher": {
+    "id": "eq_stretcher",
+    "url": "/gta5/eq-stretcher.jpg",
+    "sourceUrl": "",
+    "alt": "Nosze ratownicze (EMS Stretcher) - wyposażenie SAFD",
+    "caption": "Nosze ratownicze (EMS Stretcher) - wyposażenie SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Server",
     "verifiedDate": "2026-12-24"
   }
 };

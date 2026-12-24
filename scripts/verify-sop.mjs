@@ -82,6 +82,19 @@ for (const f of [
   "public/gta5/mount-chiliad.webp",
   "public/gta5/senora-freeway.webp",
   "public/gta5/firetruck-gtav.webp",
+  "public/gta5/station18-exterior.jpg",
+  "public/gta5/station18-sign.jpg",
+  "public/gta5/eq-saw.jpg",
+  "public/gta5/eq-stabilizer.jpg",
+  "public/gta5/eq-ppv-fan.jpg",
+  "public/gta5/eq-water-pump.jpg",
+  "public/gta5/eq-spreader.jpg",
+  "public/gta5/eq-stretcher.jpg",
+  "public/gta5/eq-halligan.jpg",
+  "public/gta5/fleet-ofc.jpg",
+  "public/gta5/fleet-battalion.jpg",
+  "public/gta5/fleet-engine.jpg",
+  "public/gta5/fleet-ladder.jpg",
 ]) {
   if (!fs.existsSync(path.resolve(f))) err(`Missing asset: ${f}`);
 }

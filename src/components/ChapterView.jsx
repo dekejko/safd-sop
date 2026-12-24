@@ -334,7 +334,16 @@ export default function ChapterView({
                           onClick={() => onOpenLightbox?.(photo)}
                           className="relative aspect-[16/10] w-full overflow-hidden bg-black/50 block cursor-zoom-in group"
                         >
-                          <img src={photo.url} alt={photo.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                          <img
+                            src={photo.url}
+                            alt={photo.alt}
+                            loading="lazy"
+                            className={
+                              photo.fit === "contain"
+                                ? "w-full h-full object-contain bg-[#0c0d11] transition-transform duration-300 group-hover:scale-105"
+                                : "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            }
+                          />
                           {card.badge && (
                             <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-black/75 text-[#e5c158] border border-white/15">
                               {card.badge}
@@ -404,7 +413,16 @@ export default function ChapterView({
                           onClick={() => onOpenLightbox?.(stepPhoto)}
                           className="group relative w-full sm:w-44 aspect-[16/10] rounded-xl overflow-hidden bg-black/45 border border-white/10 shrink-0 cursor-zoom-in block"
                         >
-                          <img src={stepPhoto.url} alt={stepPhoto.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                          <img
+                            src={stepPhoto.url}
+                            alt={stepPhoto.alt}
+                            loading="lazy"
+                            className={
+                              stepPhoto.fit === "contain"
+                                ? "w-full h-full object-contain bg-[#0c0d11] transition-transform duration-300 group-hover:scale-105"
+                                : "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            }
+                          />
                         </button>
                       )}
                     </div>
@@ -428,7 +446,16 @@ export default function ChapterView({
                         isDark ? "border-white/12" : "border-slate-200"
                       }`}
                     >
-                      <img src={p.url} alt={p.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                      <img
+                        src={p.url}
+                        alt={p.alt}
+                        loading="lazy"
+                        className={
+                          p.fit === "contain"
+                            ? "w-full h-full object-contain bg-[#0c0d11] transition-transform duration-300 group-hover:scale-105"
+                            : "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        }
+                      />
                       {item.label && (
                         <span className="absolute inset-x-0 bottom-0 px-3 py-2 bg-gradient-to-t from-black/85 via-black/50 to-transparent text-white text-xs font-bold leading-snug">
                           {item.label}
