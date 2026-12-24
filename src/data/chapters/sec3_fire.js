@@ -7,7 +7,7 @@ export const SEC3_CHAPTERS = [
     shortTitle: "Węże, Hydranty i Ogień",
     badge: "Fizyka i woda",
     summary: 'Najprościej o ogniu, amerykańskich średnicach węży (1", 1.75", 2.5", 5" LDH), hydrantach w San Andreas, gaśnicy P.A.S.S. oraz Flashover vs Backdraft.',
-    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "1.75", "2.5", "5 ldh", "ldh", "attack line", "supply line", "rozdzielacz", "wye", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
+    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "1.75", "2.5", "5 ldh", "ldh", "attack line", "supply line", "cisnienie", "bary", "bar", "pompa", "water hammer", "maksymalne cisnienie", "rozdzielacz", "wye", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
     sourceIds: ["usfa", "nfpa_1001", "nfpa_1710"],
     sections: [
       {
@@ -47,6 +47,31 @@ export const SEC3_CHAPTERS = [
         type: "schematic",
         schematicId: "fire_hoses_types",
         caption: "Im grubszy wąż, tym więcej wody - ale trudniej z nim biegać"
+      },
+      {
+        id: "ch-301-s4c",
+        title: "Ciśnienie wody w wężach i ochrona pompy (w barach)",
+        type: "table",
+        intro: "Orientacyjne wartości ciśnienia roboczego na wyjściu z pompy wozu (Engine) według standardów NFPA 1961 i praktyki pożarniczej. Przekroczenie limitu grozi rozerwaniem węża, wyrwaniem łącznika lub uszkodzeniem uszczelnień pompy.",
+        headers: ["Linia / typ węża", "Zalecane ciśnienie robocze", "Maksimum bezpieczeństwa", "Ryzyko przekroczenia"],
+        rows: [
+          ['5" LDH (Linia zasilająca z hydrantu / cysterny)', "3 - 7 bar (50 - 100 PSI)", "12 - 13 bar (ok. 185 PSI)", "Rozerwanie węża zasilającego, uszkodzenie zaworu wlotowego pompy"],
+          ['2.5" (Ciężkie natarcie / zasilanie rozdzielacza)', "7 - 11 bar (100 - 160 PSI)", "15 - 16 bar (ok. 220 - 250 PSI)", "Utrata panowania nad linią, pęknięcie węża przy łączniku"],
+          ['1.75" (Podstawowa linia natarcia - domy, auta)', "7 - 10 bar (100 - 150 PSI)", "15 - 16 bar (ok. 220 - 250 PSI)", "Silny odrzut prądownicy (przewrócenie roty), pęknięcie węża"],
+          ['1" / 1.5" (Linia leśna / szybkie natarcie)', "5 - 8 bar (70 - 115 PSI)", "10 - 12 bar (ok. 150 - 175 PSI)", "Przetarcie lub rozerwanie lekkiego węża w terenie"],
+        ]
+      },
+      {
+        id: "ch-301-s4d",
+        title: "Ochrona pompy i wozu - na co uważać",
+        type: "alert",
+        level: "warning",
+        alertTitle: "Maksymalne ciśnienie i uderzenie wodne (Water Hammer)",
+        items: [
+          "Sama pompa wozu nie wybucha jak ładunek wybuchowy, ale praca powyżej 15 - 16 bar oraz gwałtowne skoki ciśnienia mogą rozerwać wąż, wyrwać łączniki pod ciśnieniem i uszkodzić zawory lub uszczelnienia pompy.",
+          "Zawsze otwieraj i zamykaj prądownicę oraz zawory na panelu pompy powoli - nagłe zamknięcie przy dużym przepływie wywołuje uderzenie wodne (Water Hammer).",
+          "Operator pompy (Engineer) pilnuje manometrów oraz regulatora ciśnienia (Pressure Governor), a przy zamkniętej prądownicy na własnym zbiorniku włącza obieg chłodzenia pompy (Pump Cooler), aby nie przegrzać układu."
+        ]
       },
       {
         id: "ch-301-s4b",
