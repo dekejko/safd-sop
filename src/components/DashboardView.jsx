@@ -116,10 +116,7 @@ export default function DashboardView({
                     <Icon className="w-5 h-5" />
                   </span>
                   <div className="min-w-0">
-                    <span className="text-[10px] font-mono font-bold text-[#e5c158] block leading-none">
-                      {grp.code} • {grpChs.length} rozdz.
-                    </span>
-                    <div className={`text-sm font-black truncate mt-1 ${isDark ? "text-white group-hover:text-[#e5c158]" : "text-slate-900"}`}>
+                    <div className={`text-sm font-black truncate ${isDark ? "text-white group-hover:text-[#e5c158]" : "text-slate-900"}`}>
                       {grp.title}
                     </div>
                   </div>
