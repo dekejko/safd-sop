@@ -2,24 +2,18 @@ import React, { useState } from "react";
 import {
   Star,
   Share2,
-  Shield,
   AlertTriangle,
   Info,
   Copy,
   Check,
   Maximize2,
-  ExternalLink,
-  ChevronDown,
-  ChevronUp,
   Radio,
   Truck,
   Users,
-  BookOpen,
   Siren,
 } from "lucide-react";
 import { HighlightText } from "../utils/textHighlighter";
 import { resolvePhoto } from "../data/photosRegistry";
-import { resolveSources } from "../data/sourcesRegistry";
 import FlowchartRenderer from "./FlowchartRenderer";
 import { FireSchematicSvg } from "./FireSchematicsSvg";
 
@@ -151,12 +145,9 @@ export default function ChapterView({
   onShowToast,
   highlightQuery = "",
 }) {
-  const [sourcesOpen, setSourcesOpen] = useState(false);
-
   if (!chapter) return null;
 
   const heroPhoto = chapter.heroPhotoId ? resolvePhoto(chapter.heroPhotoId) : null;
-  const sources = resolveSources(chapter.sourceIds || []);
 
   const fontClass =
     fontScale === "sm"
@@ -539,41 +530,6 @@ export default function ChapterView({
             })()}
           </section>
         ))}
-
-        {/* Compact Collapsible Sources Footer */}
-        {sources.length > 0 && (
-          <div className={`pt-4 border-t no-print ${isDark ? "border-white/10" : "border-slate-200"}`}>
-            <button
-              type="button"
-              onClick={() => setSourcesOpen((v) => !v)}
-              className="flex items-center gap-2 text-xs font-mono font-bold text-[#e5c158] cursor-pointer hover:opacity-90"
-            >
-              <BookOpen className="w-3.5 h-3.5" />
-              <span>Źródła i odniesienia ({sources.length})</span>
-              {sourcesOpen ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
-            </button>
-            {sourcesOpen && (
-              <div className="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 animate-fadeIn">
-                {sources.map((src) => (
-                  <div key={src.id} className="safd-glass-tile p-2.5 rounded-xl text-[11px] flex items-center justify-between gap-2">
-                    <div className="min-w-0">
-                      <div className="font-bold flex items-center gap-1 truncate">
-                        <Shield className="w-3 h-3 text-[#e5c158] shrink-0" />
-                        <span className="truncate">{src.institution}</span>
-                      </div>
-                      <div className="opacity-70 truncate">{src.title}</div>
-                    </div>
-                    {src.url && (
-                      <a href={src.url} target="_blank" rel="noopener noreferrer" className="text-[#e5c158] hover:underline shrink-0">
-                        <ExternalLink className="w-3.5 h-3.5" />
-                      </a>
-                    )}
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
       </div>
     </article>
   );
