@@ -28,11 +28,9 @@ const PRIMARY_TABS = [
 ];
 
 const SECONDARY_TABS = [
-  { id: "diagrams", label: "Schematy", desc: "Grafiki edukacyjne SVG", icon: Compass, accent: "#fb923c", accentRgb: "251, 146, 60" },
   { id: "checklists", label: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
   { id: "glossary", label: "Słownik & FAQ", desc: "Pojęcia, skróty USA i pytania", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
   { id: "probie", label: "Dla nowych", desc: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
-  { id: "scenarios", label: "Wezwania", desc: "16 kart wezwań alarmowych", icon: HelpCircle, accent: "#f472b6", accentRgb: "244, 114, 182" },
 ];
 
 const ALL_TABS = [...PRIMARY_TABS, ...SECONDARY_TABS];
