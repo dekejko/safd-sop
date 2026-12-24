@@ -62,9 +62,9 @@ export const SEC5_CHAPTERS = [
         steps: [
           { title: "Zabezpiecz drogę i załóż kamizelkę ANSI", desc: "Wóz blokujący przed miejscem zdarzenia, pachołki, światła. Współpraca z SAHP/LSPD przy zamykaniu pasów.", photoId: "highway_crash_blocking" },
           { title: "Stabilizuj pojazd przed wejściem", desc: "Kliny pod koła i podpory (struts) przy dachowaniu lub aucie na boku. Najpierw stabilizacja, potem cięcie!", photoId: "vehicle_stabilization" },
-          { title: "Wyłącz prąd i sprawdź zagrożenia", desc: "Wyciek paliwa, pożar, typ napędu (benzyna/LPG/EV). Odłącz najpierw czarny minus (-) na akumulatorze 12V.", photoId: "hydraulic_rescue_tool" },
+          { title: "Wyłącz prąd i sprawdź zagrożenia", desc: "Wyciek paliwa, pożar, typ napędu (benzyna/LPG/EV). Odłącz najpierw czarny minus (-) na akumulatorze 12V.", photoId: "car_battery_12v" },
           { title: "Uwolnienie hydrauliczne (Peel & Peek)", desc: "Najpierw sprawdź klamki (Try before you pry), potem zdejmij plastik ze słupków A/B/C i użyj nożyc/rozpieraka.", photoId: "traffic_accident_extrication" },
-          { title: "Ochrona pacjenta podczas cięcia", desc: "Jeden ratownik cały czas przy osobie w środku: rozmowa, stabilizacja szyi i koc chroniący przed szkłem.", photoId: "emt_paramedic_care" },
+          { title: "Ochrona pacjenta podczas cięcia", desc: "Jeden ratownik cały czas przy osobie w środku: rozmowa, stabilizacja szyi i koc chroniący przed szkłem.", photoId: "patient_protection_extrication" },
           { title: "Ewakuacja i przekazanie EMS", desc: "Delikatne wysunięcie na deskę/nosze, przekazanie MIST załodze ambulansu i sprzątnięcie jezdni.", photoId: "eq_stretcher" },
         ]
       },

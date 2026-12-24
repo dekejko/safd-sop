@@ -37,7 +37,7 @@ export const SEC1_CHAPTERS = [
         steps: [
           { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz się w CAD/radiu, zakładasz mundur stacyjny i sprawdzasz na jaki wóz trafiasz.", photoId: "fire_station" },
           { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA, alarm PASS, radio, latarkę, wodę i sprzęt w skrytkach wozu.", photoId: "equipment_inspection" },
-          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch ubierasz właściwe ubranie (bojówka do ognia/wypadku, stacyjny na EMS) i wyjeżdżasz w pasach.", photoId: "veh_fire_engine" },
+          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch ubierasz właściwe ubranie (bojówka do ognia/wypadku, stacyjny na EMS) i wyjeżdżasz w pasach.", photoId: "alarm_turnout" },
           { title: "Powrót, sprzątanie i raport", desc: "Tankujesz wóz, uzupełniasz sprzęt/butle, wpisujesz krótki raport ze zdarzenia i omawiasz akcję z załogą.", photoId: "fire_crew_briefing" },
         ]
       },
@@ -171,7 +171,7 @@ export const SEC1_CHAPTERS = [
     shortTitle: "Wyposażenie i SCBA",
     badge: "Sprzęt",
     summary: "Wizualny przegląd wyposażenia strażaka: od ubrania bojowego i SCBA po narzędzia ręczne, kamerę termowizyjną i sprzęt hydrauliczny.",
-    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "r1", "torba r1", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
+    tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "kolory helmow", "helmet colors", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "r1", "torba r1", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
     sourceIds: ["nfpa_1971", "nfpa_1500", "osha_fire"],
     sections: [
       {
@@ -187,6 +187,18 @@ export const SEC1_CHAPTERS = [
         type: "schematic",
         schematicId: "scba_diagram",
         caption: "SCBA (Self-Contained Breathing Apparatus) - powietrze sprężone, nie czysty tlen"
+      },
+      {
+        id: "ch-103-s2b",
+        title: "Kolory hełmów (Helmet Colors - tradycja USA)",
+        type: "table",
+        intro: "Kolor hełmu pozwala natychmiast rozpoznać rolę i szczebel dowodzenia na miejscu zdarzenia.",
+        headers: ["Kolor hełmu", "Stopień / rola", "Zastosowanie"],
+        rows: [
+          ["Czarny / Żółty", "Firefighter / Probationary Firefighter", "Załoga bojowa, strażacy operacyjni oraz kadeci na okresie próbnym"],
+          ["Czerwony / Pomarańczowy", "Captain / Lieutenant", "Oficerowie stacji, dowódcy zastępów i sekcji (w tym SAR / HAZMAT)"],
+          ["Biały", "Chief / Command", "Dowództwo departamentu (Fire Chief, Chief Deputy, Deputy Chief, Assistant Chief, Battalion Chief)"],
+        ]
       },
       {
         id: "ch-103-s3",

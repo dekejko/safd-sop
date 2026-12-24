@@ -72,7 +72,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18: wykryto podwyższone CO, budynek ewakuowany. Trwa przewietrzanie, czekamy na technika gazowego."
           },
           {
-            id: "call-haz", category: "HazMat", priority: "Krytyczny", photoId: "hazmat_decon",
+            id: "call-haz", category: "HazMat", priority: "Krytyczny", photoId: "hazmat_chemical_spill",
             title: "Wyciek substancji chemicznej",
             dispatch: "Rozlana nieznana substancja z beczek przy zakładzie w La Puerta.",
             units: ["E18", "HM18", "B18", "RA18", "LSPD"],
@@ -111,7 +111,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18 na miejscu. Pacjent nieprzytomny bez oddechu, rozpoczęto RKO i podłączono AED."
           },
           {
-            id: "call-unresp", category: "EMS", priority: "Alarmowy", photoId: "medical_kit_ems",
+            id: "call-unresp", category: "EMS", priority: "Alarmowy", photoId: "ems_unconscious_care",
             title: "Osoba nieprzytomna / duszność",
             dispatch: "Zgłoszenie o silnej duszności lub nieprzytomnej osobie przy Legion Square.",
             units: ["RA18", "E18"],
@@ -119,7 +119,7 @@ export const SEC6_CHAPTERS = [
             radio: "RA18: pacjent z silną dusznością, przytomny. Podajemy tlen, prosimy o wsparcie Paramedica."
           },
           {
-            id: "call-elev", category: "Techniczne", priority: "Priorytet", photoId: "fire_crew_briefing",
+            id: "call-elev", category: "Techniczne", priority: "Priorytet", photoId: "elevator_rescue",
             title: "Osoba uwięziona w windzie",
             dispatch: "Dwie osoby utknęły między 2. a 3. piętrem w Arcadius Center.",
             units: ["T18", "E18"],

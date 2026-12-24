@@ -25,14 +25,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_crew_briefing": {
     "id": "fire_crew_briefing",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg/1280px-A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg",
-    "alt": "Odprawa załogi strażackiej",
-    "caption": "Odprawa załogi strażackiej",
+    "url": "/guides/scene-post-incident-report.jpg",
+    "sourceUrl": "",
+    "alt": "Powrót z interwencji, uzupełnianie sprzętu i raport",
+    "caption": "Powrót z interwencji, uzupełnianie sprzętu i raport",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "honor_guard_ceremony": {
     "id": "honor_guard_ceremony",
@@ -69,14 +69,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_flashover_training": {
     "id": "fire_flashover_training",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg/1280px-Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg",
-    "alt": "Trening zjawisk pożarowych (flashover)",
-    "caption": "Trening zjawisk pożarowych (flashover)",
+    "url": "/guides/scene-flashover-room.jpg",
+    "sourceUrl": "",
+    "alt": "Zjawisko flashover i praca w komorze ogniowej",
+    "caption": "Zjawisko flashover i praca w komorze ogniowej",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "fire_extinguisher": {
     "id": "fire_extinguisher",
@@ -113,25 +113,25 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_nozzle": {
     "id": "fire_nozzle",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street%2C_Dublin.jpg/1280px-Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street%2C_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street,_Dublin.jpg",
-    "alt": "Prądownica i prąd gaśniczy",
-    "caption": "Prądownica i prąd gaśniczy",
+    "url": "/guides/scene-fire-nozzle.jpg",
+    "sourceUrl": "",
+    "alt": "Prądownica mgłowa z uchwytem pistoletowym",
+    "caption": "Prądownica mgłowa z uchwytem pistoletowym",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "water_supply_pump": {
     "id": "water_supply_pump",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Matjiesfontein_village_fire_engine.JPG/1280px-Matjiesfontein_village_fire_engine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matjiesfontein_village_fire_engine.JPG",
-    "alt": "Wóz gaśniczy i układ wodny",
-    "caption": "Wóz gaśniczy i układ wodny",
+    "url": "/guides/scene-engine-pump-panel.jpg",
+    "sourceUrl": "",
+    "alt": "Panel operatora pompy na wozie Fire Engine",
+    "caption": "Panel operatora pompy na wozie Fire Engine",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "ppe_turnout_gear": {
     "id": "ppe_turnout_gear",
@@ -190,14 +190,14 @@ export const PHOTOS_REGISTRY = {
   },
   "pass_alarm": {
     "id": "pass_alarm",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Decontamination_shower%2C_Exercise_Desert_Sailor%2C_Feb._27%2C_2008.jpg/1280px-Decontamination_shower%2C_Exercise_Desert_Sailor%2C_Feb._27%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decontamination_shower,_Exercise_Desert_Sailor,_Feb._27,_2008.jpg",
-    "alt": "Zestaw SCBA z systemem bezpieczeństwa PASS",
-    "caption": "Zestaw SCBA z systemem bezpieczeństwa PASS",
+    "url": "/guides/scene-pass-alarm.jpg",
+    "sourceUrl": "",
+    "alt": "System PASS i manometr na szelkach aparatu SCBA",
+    "caption": "System PASS i manometr na szelkach aparatu SCBA",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "fire_flashlight": {
     "id": "fire_flashlight",
@@ -256,14 +256,14 @@ export const PHOTOS_REGISTRY = {
   },
   "gas_detector": {
     "id": "gas_detector",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/DraegerSensor_Ex_open.jpg/1280px-DraegerSensor_Ex_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DraegerSensor_Ex_open.jpg",
-    "alt": "Wielogazowy detektor gazów",
-    "caption": "Wielogazowy detektor gazów",
+    "url": "/guides/scene-gas-detector.jpg",
+    "sourceUrl": "",
+    "alt": "Pomiar gazów detektorem wielogazowym w budynku",
+    "caption": "Pomiar gazów detektorem wielogazowym w budynku",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "hydraulic_rescue_tool": {
     "id": "hydraulic_rescue_tool",
@@ -289,14 +289,14 @@ export const PHOTOS_REGISTRY = {
   },
   "equipment_inspection": {
     "id": "equipment_inspection",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fire_drill_-_rescue_rope_LCCN2014699206.jpg/1280px-Fire_drill_-_rescue_rope_LCCN2014699206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire_drill_-_rescue_rope_LCCN2014699206.jpg",
-    "alt": "Kontrola wyposażenia na pojeździe",
-    "caption": "Kontrola wyposażenia na pojeździe",
+    "url": "/guides/scene-scba-inspection.jpg",
+    "sourceUrl": "",
+    "alt": "Kontrola wyposażenia i butli SCBA na wozie",
+    "caption": "Kontrola wyposażenia i butli SCBA na wozie",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "veh_fire_engine": {
     "id": "veh_fire_engine",
@@ -465,21 +465,21 @@ export const PHOTOS_REGISTRY = {
   },
   "traffic_accident_extrication": {
     "id": "traffic_accident_extrication",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Federkoerner.jpg/1280px-Federkoerner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federkoerner.jpg",
-    "alt": "Wypadek drogowy i uwalnianie poszkodowanego",
-    "caption": "Wypadek drogowy i uwalnianie poszkodowanego",
+    "url": "/guides/scene-hydraulic-extrication.jpg",
+    "sourceUrl": "",
+    "alt": "Uwolnienie hydrauliczne i cięcie słupków pojazdu",
+    "caption": "Uwolnienie hydrauliczne i cięcie słupków pojazdu",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "highway_crash_blocking": {
     "id": "highway_crash_blocking",
-    "url": "/gta5/senora-freeway.webp",
+    "url": "/guides/scene-highway-blocking.jpg",
     "sourceUrl": "",
-    "alt": "Autostrada Senora Freeway w stanie San Andreas",
-    "caption": "Autostrada Senora Freeway w stanie San Andreas",
+    "alt": "Zabezpieczenie autostrady i blokowanie wozem gaśniczym",
+    "caption": "Zabezpieczenie autostrady i blokowanie wozem gaśniczym",
     "author": "",
     "license": "",
     "provider": "SAFD",
@@ -498,14 +498,14 @@ export const PHOTOS_REGISTRY = {
   },
   "cpr_aed_training": {
     "id": "cpr_aed_training",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/AED_at_Mairie_Voellerdingen.jpg/1280px-AED_at_Mairie_Voellerdingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AED_at_Mairie_Voellerdingen.jpg",
-    "alt": "Defibrylator AED i resuscytacja krążeniowo-oddechowa",
-    "caption": "Defibrylator AED i resuscytacja krążeniowo-oddechowa",
+    "url": "/guides/scene-cpr-aed.jpg",
+    "sourceUrl": "",
+    "alt": "Resuscytacja krążeniowo-oddechowa (RKO) i defibrylator AED",
+    "caption": "Resuscytacja krążeniowo-oddechowa (RKO) i defibrylator AED",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "emt_paramedic_care": {
     "id": "emt_paramedic_care",
@@ -531,14 +531,14 @@ export const PHOTOS_REGISTRY = {
   },
   "wildfire_california": {
     "id": "wildfire_california",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/140515-N-DX364-679_%2814241492273%29.jpg/1280px-140515-N-DX364-679_%2814241492273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:140515-N-DX364-679_(14241492273).jpg",
-    "alt": "Pożar lasu w Kalifornii",
-    "caption": "Pożar lasu w Kalifornii",
+    "url": "/guides/scene-wildfire-wui.jpg",
+    "sourceUrl": "",
+    "alt": "Pożar lasu i zarośli (Wildland / WUI)",
+    "caption": "Pożar lasu i zarośli (Wildland / WUI)",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "wildland_crew_line": {
     "id": "wildland_crew_line",
@@ -597,14 +597,14 @@ export const PHOTOS_REGISTRY = {
   },
   "rope_rescue": {
     "id": "rope_rescue",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Beispielaufbau_ERHT_Feuerwehr.jpg/1280px-Beispielaufbau_ERHT_Feuerwehr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beispielaufbau_ERHT_Feuerwehr.jpg",
-    "alt": "Ratownictwo wysokościowe i linowe",
-    "caption": "Ratownictwo wysokościowe i linowe",
+    "url": "/guides/scene-rope-rescue.jpg",
+    "sourceUrl": "",
+    "alt": "Ratownictwo wysokościowe i system dwulinowy",
+    "caption": "Ratownictwo wysokościowe i system dwulinowy",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "water_swiftwater_rescue": {
     "id": "water_swiftwater_rescue",
@@ -619,14 +619,14 @@ export const PHOTOS_REGISTRY = {
   },
   "confined_space_rescue": {
     "id": "confined_space_rescue",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/HART%2C_High_Angle_Rescue_Team.JPG/1280px-HART%2C_High_Angle_Rescue_Team.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HART,_High_Angle_Rescue_Team.JPG",
-    "alt": "Ratownictwo w przestrzeniach zamkniętych",
-    "caption": "Ratownictwo w przestrzeniach zamkniętych",
+    "url": "/guides/scene-confined-space.jpg",
+    "sourceUrl": "",
+    "alt": "Ratownictwo w przestrzeniach zamkniętych (trójnóg i pomiar gazów)",
+    "caption": "Ratownictwo w przestrzeniach zamkniętych (trójnóg i pomiar gazów)",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "usar_rubble_rescue": {
     "id": "usar_rubble_rescue",
@@ -663,25 +663,25 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_dispatch": {
     "id": "fire_dispatch",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/21-02-2011_Optimizan_el_servicio_070_para_atender_a_m%C3%A1s_tapatios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:21-02-2011_Optimizan_el_servicio_070_para_atender_a_m%C3%A1s_tapatios.jpg",
+    "url": "/guides/scene-fire-dispatch.jpg",
+    "sourceUrl": "",
     "alt": "Stanowisko dyspozytorskie 911 / Fire Dispatch",
     "caption": "Stanowisko dyspozytorskie 911 / Fire Dispatch",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "fire_gloves_boots": {
     "id": "fire_gloves_boots",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG/1280px-10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG",
-    "alt": "Środki ochrony osobistej strażaka",
-    "caption": "Środki ochrony osobistej strażaka",
+    "url": "/guides/scene-gloves-boots-hood.jpg",
+    "sourceUrl": "",
+    "alt": "Kominiarka Nomex, rękawice i wyposażenie ochronne strażaka",
+    "caption": "Kominiarka Nomex, rękawice i wyposażenie ochronne strażaka",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "fire_radio": {
     "id": "fire_radio",
@@ -773,14 +773,14 @@ export const PHOTOS_REGISTRY = {
   },
   "car_fire": {
     "id": "car_fire",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Car_on_Fire.jpg/1280px-Car_on_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Car_on_Fire.jpg",
-    "alt": "Pożar samochodu osobowego",
-    "caption": "Pożar samochodu osobowego",
+    "url": "/guides/scene-car-ev-fire.jpg",
+    "sourceUrl": "",
+    "alt": "Gaszenie pożaru samochodu pod kątem 45 stopni w SCBA",
+    "caption": "Gaszenie pożaru samochodu pod kątem 45 stopni w SCBA",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "truck_bus_fire": {
     "id": "truck_bus_fire",
@@ -828,14 +828,14 @@ export const PHOTOS_REGISTRY = {
   },
   "multi_agency_scene": {
     "id": "multi_agency_scene",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LAFD_Firefighters.jpg/1280px-LAFD_Firefighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAFD_Firefighters.jpg",
+    "url": "/guides/scene-multi-agency.jpg",
+    "sourceUrl": "",
     "alt": "Współpraca służb na miejscu zdarzenia",
     "caption": "Współpraca służb na miejscu zdarzenia",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "ems_triage_drill": {
     "id": "ems_triage_drill",
@@ -964,6 +964,72 @@ export const PHOTOS_REGISTRY = {
     "sourceUrl": "",
     "alt": "Strój roboczy na stacji / wyjazd techniczny (Station 18)",
     "caption": "Strój roboczy na stacji / wyjazd techniczny (Station 18)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "alarm_turnout": {
+    "id": "alarm_turnout",
+    "url": "/guides/scene-alarm-turnout.jpg",
+    "sourceUrl": "",
+    "alt": "Wyjazd wozu gaśniczego na alarm",
+    "caption": "Wyjazd wozu gaśniczego na alarm",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "car_battery_12v": {
+    "id": "car_battery_12v",
+    "url": "/guides/car-battery-bay.jpg",
+    "sourceUrl": "",
+    "alt": "Akumulator 12V pod maską pojazdu (odłączanie klemy minus)",
+    "caption": "Akumulator 12V pod maską pojazdu (odłączanie klemy minus)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "patient_protection_extrication": {
+    "id": "patient_protection_extrication",
+    "url": "/guides/scene-patient-protection.jpg",
+    "sourceUrl": "",
+    "alt": "Ochrona poszkodowanego kocem ochronnym podczas cięcia auta",
+    "caption": "Ochrona poszkodowanego kocem ochronnym podczas cięcia auta",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "hazmat_chemical_spill": {
+    "id": "hazmat_chemical_spill",
+    "url": "/guides/scene-hazmat-spill.jpg",
+    "sourceUrl": "",
+    "alt": "Działania HazMat w kombinezonach ochronnych przy wycieku",
+    "caption": "Działania HazMat w kombinezonach ochronnych przy wycieku",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "ems_unconscious_care": {
+    "id": "ems_unconscious_care",
+    "url": "/guides/scene-ems-unconscious.jpg",
+    "sourceUrl": "",
+    "alt": "Pomoc osobie nieprzytomnej i podanie tlenu (EMS)",
+    "caption": "Pomoc osobie nieprzytomnej i podanie tlenu (EMS)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
+  },
+  "elevator_rescue": {
+    "id": "elevator_rescue",
+    "url": "/guides/scene-elevator-rescue.jpg",
+    "sourceUrl": "",
+    "alt": "Uwalnianie osób uwięzionych w windzie",
+    "caption": "Uwalnianie osób uwięzionych w windzie",
     "author": "",
     "license": "",
     "provider": "SAFD",
