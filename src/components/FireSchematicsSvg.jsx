@@ -464,161 +464,189 @@ export function FireSchematicSvg({ id }) {
 
     case "car_anatomy_extrication":
       return (
-        <SvgFrame title="SŁUPKI SAMOCHODU (A-B-C-D), PODUSZKI I STREFY CIĘCIA" subtitle="Prosty schemat boczny: gdzie wolno ciąć nożycami, a gdzie kryją się naboje poduszek (SRS)">
-          {/* Ground */}
-          <line x1="30" y1="268" x2="545" y2="268" stroke="#6b7280" strokeWidth="2" />
-          {/* Car body silhouette (side view SUV/sedan hybrid) */}
-          <path d="M55,244 L58,195 L155,180 L232,118 L435,118 L495,176 L518,192 L518,244 Z" fill="#1f2937" stroke="#e5e7eb" strokeWidth="2.5" strokeLinejoin="round" />
-          {/* Windows */}
-          <polygon points="172,179 237,128 292,128 292,179" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" strokeWidth="1.5" />
-          <polygon points="306,128 388,128 388,179 306,179" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" strokeWidth="1.5" />
-          <polygon points="402,128 430,128 476,174 402,179" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" strokeWidth="1.5" />
-          {/* Wheels */}
-          <circle cx="145" cy="246" r="28" fill="#111827" stroke="#9ca3af" strokeWidth="5" />
-          <circle cx="145" cy="246" r="11" fill="#374151" />
-          <circle cx="430" cy="246" r="28" fill="#111827" stroke="#9ca3af" strokeWidth="5" />
-          <circle cx="430" cy="246" r="11" fill="#374151" />
-          {/* Pillars highlighted */}
-          <line x1="168" y1="181" x2="233" y2="122" stroke="#22c55e" strokeWidth="7" strokeLinecap="round" />
-          <line x1="299" y1="181" x2="299" y2="122" stroke="#f59e0b" strokeWidth="9" strokeLinecap="round" />
-          <line x1="395" y1="181" x2="395" y2="122" stroke="#22c55e" strokeWidth="7" strokeLinecap="round" />
-          <line x1="435" y1="122" x2="485" y2="177" stroke="#ef4444" strokeWidth="7" strokeLinecap="round" />
-          {/* Red NO-CUT zones */}
-          <rect x="236" y="114" width="188" height="10" rx="4" fill="#ef4444" />
-          <rect x="291" y="183" width="16" height="32" rx="3" fill="#ef4444" stroke="#fecaca" strokeWidth="1" />
-          <rect x="448" y="210" width="46" height="22" rx="4" fill="#ef4444" opacity="0.85" />
-          <text x="471" y="224" textAnchor="middle" fill="#fff" fontSize="8" fontWeight="800">BAK</text>
-          {/* Green SAFE CUT markers */}
-          <circle cx="200" cy="151" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
-          <circle cx="299" cy="146" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
-          <circle cx="395" cy="150" r="7" fill="none" stroke="#86efac" strokeWidth="2.5" strokeDasharray="3 2" />
-          {/* Labels pointing to pillars */}
-          <line x1="196" y1="118" x2="148" y2="82" stroke="#86efac" strokeWidth="1.5" />
-          <text x="144" y="75" textAnchor="end" fill="#86efac" fontSize="11.5" fontWeight="900">SŁUPEK A</text>
-          <text x="144" y="89" textAnchor="end" fill="#d1d5db" fontSize="9.5">Przy przedniej szybie</text>
-          <line x1="299" y1="114" x2="299" y2="90" stroke="#fde047" strokeWidth="1.5" />
-          <text x="299" y="72" textAnchor="middle" fill="#fde047" fontSize="11.5" fontWeight="900">SŁUPEK B</text>
-          <text x="299" y="85" textAnchor="middle" fill="#fca5a5" fontSize="9">Wzmocniony + napinacz pasa</text>
-          <line x1="395" y1="118" x2="395" y2="82" stroke="#86efac" strokeWidth="1.5" />
-          <text x="395" y="75" textAnchor="middle" fill="#86efac" fontSize="11.5" fontWeight="900">SŁUPEK C</text>
-          <line x1="472" y1="146" x2="500" y2="108" stroke="#fca5a5" strokeWidth="1.5" />
-          <text x="500" y="93" textAnchor="middle" fill="#fca5a5" fontSize="11.5" fontWeight="900">SŁUPEK D</text>
-          <text x="500" y="105" textAnchor="middle" fill="#d1d5db" fontSize="9">(kombi / SUV)</text>
-          {/* Roof curtain SRS label */}
-          <text x="330" y="111" textAnchor="middle" fill="#fca5a5" fontSize="8.5" fontWeight="800">KURTYNY / NABOJE SRS W DACHU</text>
+        <SvgFrame title="SŁUPKI SAMOCHODU (A-B-C-D), PODUSZKI I STREFY CIĘCIA" subtitle="Prawdziwe zdjęcie SUV-a z naniesionymi słupkami, strefami kurtyn SRS i bezpiecznym cięciem">
+          <defs>
+            <clipPath id="clipCarSide"><rect x="28" y="68" width="516" height="238" rx="12" /></clipPath>
+          </defs>
+          {/* Real Ford Explorer photo cropped neatly with exact SVG overlay coordinate space */}
+          <g clipPath="url(#clipCarSide)">
+            <svg x="28" y="68" width="516" height="238" viewBox="120 110 1120 520" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/car-side-alt.jpg" x="0" y="0" width="1280" height="960" />
+              <rect x="0" y="0" width="1280" height="960" fill="rgba(11,7,8,0.16)" />
+              {/* Roof SRS red danger bar */}
+              <line x1="690" y1="210" x2="1095" y2="230" stroke="#ef4444" strokeWidth="14" strokeLinecap="round" strokeOpacity="0.9" />
+              {/* Pillar highlight lines matching actual SUV pillars */}
+              <line x1="600" y1="365" x2="682" y2="215" stroke="#22c55e" strokeWidth="16" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="900" y1="368" x2="895" y2="216" stroke="#f59e0b" strokeWidth="18" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="1055" y1="348" x2="1038" y2="225" stroke="#22c55e" strokeWidth="15" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="1152" y1="336" x2="1110" y2="232" stroke="#ef4444" strokeWidth="16" strokeLinecap="round" strokeOpacity="0.92" />
+              {/* Safe cut circles */}
+              <circle cx="641" cy="290" r="19" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
+              <circle cx="897" cy="276" r="19" fill="none" stroke="#fde047" strokeWidth="6" strokeDasharray="8 6" />
+              <circle cx="1046" cy="285" r="19" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
+              {/* Badges directly above pillars */}
+              <rect x="618" y="138" width="90" height="44" rx="12" fill="#16a34a" stroke="#fff" strokeWidth="3" />
+              <text x="663" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">A</text>
+              <rect x="835" y="138" width="130" height="44" rx="12" fill="#d97706" stroke="#fff" strokeWidth="3" />
+              <text x="900" y="168" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">B (PAS)</text>
+              <rect x="985" y="138" width="84" height="44" rx="12" fill="#16a34a" stroke="#fff" strokeWidth="3" />
+              <text x="1027" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">C</text>
+              <rect x="1084" y="138" width="84" height="44" rx="12" fill="#dc2626" stroke="#fff" strokeWidth="3" />
+              <text x="1126" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">D</text>
+            </svg>
+          </g>
+          <rect x="28" y="68" width="516" height="238" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
+          <rect x="38" y="274" width="210" height="22" rx="6" fill="rgba(0,0,0,0.78)" />
+          <text x="48" y="289" fill="#fca5a5" fontSize="9.5" fontWeight="800">CZERWONA LINIA = KURTYNY SRS</text>
+
           {/* Legend panel on right */}
-          <rect x="560" y="70" width="235" height="236" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="578" y="96" fill="#e5c158" fontSize="11.5" fontWeight="900">ZNAKI I STREFY</text>
+          <rect x="560" y="68" width="235" height="238" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="578" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">ZNAKI I STREFY</text>
           <rect x="578" y="110" width="18" height="10" rx="3" fill="#22c55e" />
-          <text x="604" y="119" fill="#f3f4f6" fontSize="10.2" fontWeight="700">Strefa bezpiecznego cięcia</text>
-          <text x="604" y="132" fill="#9ca3af" fontSize="9">Po zdjęciu plastiku (Peel &amp; Peek)</text>
+          <text x="604" y="119" fill="#f3f4f6" fontSize="10.2" fontWeight="700">Słupki A / C - bezpieczne</text>
+          <text x="604" y="132" fill="#9ca3af" fontSize="9">Tnij po zdjęciu plastiku</text>
           <rect x="578" y="148" width="18" height="10" rx="3" fill="#f59e0b" />
           <text x="604" y="157" fill="#fde047" fontSize="10.2" fontWeight="700">Słupek B (gruby)</text>
-          <text x="604" y="170" fill="#9ca3af" fontSize="9">Często wzmocniona stal</text>
+          <text x="604" y="170" fill="#9ca3af" fontSize="9">Wzmocniony + napinacz pasa</text>
           <rect x="578" y="186" width="18" height="10" rx="3" fill="#ef4444" />
           <text x="604" y="195" fill="#fca5a5" fontSize="10.2" fontWeight="700">ZAKAZ CIĘCIA</text>
-          <text x="604" y="208" fill="#9ca3af" fontSize="9">Naboje SRS, kurtyny, siłowniki</text>
-          <text x="604" y="220" fill="#9ca3af" fontSize="9">klapy, napinacze pasów i bak</text>
+          <text x="604" y="208" fill="#9ca3af" fontSize="9">Kurtyny SRS, słupek D (siłownik),</text>
+          <text x="604" y="220" fill="#9ca3af" fontSize="9">napinacze pasów i okolice baku</text>
           <rect x="578" y="236" width="199" height="54" rx="10" fill="rgba(220,38,38,0.18)" stroke="#ef4444" strokeWidth="1" />
           <text x="590" y="254" fill="#fde68a" fontSize="10" fontWeight="900">1. Odsłoń • 2. Sprawdź • 3. Tnij</text>
           <text x="590" y="270" fill="#e5e7eb" fontSize="9.2">Zawsze zdejmij plastik ze słupka,</text>
           <text x="590" y="282" fill="#e5e7eb" fontSize="9.2">zanim przyłożysz nożyce!</text>
+
           {/* Bottom simple rule bar */}
-          <rect x="30" y="318" width="765" height="80" rx="12" fill="#181214" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
-          <text x="48" y="343" fill="#e5c158" fontSize="11.5" fontWeight="900">ZASADA PEEL &amp; PEEK (ZDEJMIJ I SPRAWDŹ) - DLACZEGO TO TAKIE WAŻNE?</text>
-          <text x="48" y="364" fill="#f3f4f6" fontSize="10.5">• Poduszka powietrzna ma metalowy nabój z gazem pod wysokim ciśnieniem. Przecięcie go nożycami może rozerwać sprzęt lub zranić ratownika i pacjenta.</text>
-          <text x="48" y="382" fill="#d1d5db" fontSize="10.2">• Pamiętaj też o kolejności: najpierw stabilizacja auta (kliny/podpory), potem dostęp do szyby/drzwi, dopiero na końcu cięcie słupków.</text>
+          <rect x="28" y="318" width="767" height="80" rx="12" fill="#181214" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
+          <text x="48" y="343" fill="#e5c158" fontSize="11.5" fontWeight="900">ZASADA PEEL &amp; PEEK (ZDEJMIJ I SPRAWDŹ) - NAJWAŻNIEJSZE PRZY CIĘCIU</text>
+          <text x="48" y="364" fill="#f3f4f6" fontSize="10.4">• Pod plastikową osłoną w słupku i dachu może być metalowy nabój poduszki powietrznej pod dużym ciśnieniem.</text>
+          <text x="48" y="382" fill="#d1d5db" fontSize="10.2">• Zawsze najpierw stabilizuj auto (kliny/podpory), potem sprawdź klamki (Try before you pry), na końcu tnij słupki.</text>
         </SvgFrame>
       );
 
     case "car_battery_disconnect":
       return (
-        <SvgFrame title="GDZIE SĄ AKUMULATORY (12V I EV) I JAK JE ODŁĄCZYĆ" subtitle="Najczęstsze lokalizacje w autach oraz prosta zasada: NAJPIERW CZARNY MINUS (-), POTEM CZERWONY PLUS (+)">
-          {/* Top-down car outline on left */}
-          <text x="200" y="76" textAnchor="middle" fill="#e5c158" fontSize="11" fontWeight="800">WIDOK AUTA Z GÓRY - 4 MIEJSCA AKU 12V</text>
-          <rect x="112" y="88" width="176" height="288" rx="34" fill="#1f2937" stroke="#e5e7eb" strokeWidth="2.5" />
-          {/* Hood / windshield / roof / trunk lines */}
-          <line x1="120" y1="158" x2="280" y2="158" stroke="#64748b" strokeWidth="1.5" />
-          <path d="M126,158 L136,192 L264,192 L274,158" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" strokeWidth="1.2" />
-          <rect x="136" y="192" width="128" height="106" rx="8" fill="rgba(249,115,22,0.16)" stroke="#f97316" strokeWidth="2" strokeDasharray="5 3" />
-          <text x="200" y="241" textAnchor="middle" fill="#fdba74" fontSize="10" fontWeight="900">PAKIET EV (HV)</text>
-          <text x="200" y="255" textAnchor="middle" fill="#fed7aa" fontSize="8.8">W PODŁODZE AUTA</text>
-          <text x="200" y="268" textAnchor="middle" fill="#fca5a5" fontSize="8.5" fontWeight="800">NIE PODPIERAĆ / NIE CIĄĆ</text>
-          {/* Orange HV cable running to front */}
-          <path d="M200,192 L200,136" stroke="#f97316" strokeWidth="4" />
-          <text x="210" y="172" fill="#fb923c" fontSize="8" fontWeight="800">KABEL HV</text>
-          <line x1="120" y1="318" x2="280" y2="318" stroke="#64748b" strokeWidth="1.5" />
-          {/* 4 numbered 12V battery markers */}
-          {[
-            { n: "1", x: 158, y: 122, c: "#22c55e" },
-            { n: "2", x: 242, y: 344, c: "#38bdf8" },
-            { n: "3", x: 162, y: 215, c: "#eab308" },
-            { n: "4", x: 118, y: 132, c: "#a855f7" },
-          ].map((p) => (
-            <g key={p.n}>
-              <circle cx={p.x} cy={p.y} r="13" fill={p.c} stroke="#0b0708" strokeWidth="2" />
-              <text x={p.x} y={p.y + 4.5} textAnchor="middle" fill="#0b0708" fontSize="12" fontWeight="900">{p.n}</text>
-            </g>
-          ))}
-          {/* Label front/back */}
-          <text x="200" y="106" textAnchor="middle" fill="#9ca3af" fontSize="9" fontWeight="700">PRZÓD (MASKA)</text>
-          <text x="200" y="366" textAnchor="middle" fill="#9ca3af" fontSize="9" fontWeight="700">TYŁ (BAGAŻNIK)</text>
+        <SvgFrame title="GDZIE SĄ AKUMULATORY (12V I EV) I JAK JE ODŁĄCZYĆ" subtitle="Prawdziwe zdjęcie komory silnika + przekrój pakietu HV (EV / hybryda) i kolejność odpinania">
+          <defs>
+            <clipPath id="clipBatBay"><rect x="28" y="68" width="320" height="206" rx="12" /></clipPath>
+            <clipPath id="clipEvPack"><rect x="28" y="284" width="320" height="104" rx="12" /></clipPath>
+          </defs>
+          {/* Real battery in engine bay with pixel-accurate callouts on + and - */}
+          <g clipPath="url(#clipBatBay)">
+            <svg x="28" y="68" width="320" height="206" viewBox="260 220 680 480" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/car-battery-bay.jpg" x="0" y="0" width="1280" height="853" />
+              <rect x="0" y="0" width="1280" height="853" fill="rgba(0,0,0,0.14)" />
+              {/* Minus clamp (real metal terminal near bottom-right of battery) */}
+              <circle cx="696" cy="566" r="40" fill="none" stroke="#22c55e" strokeWidth="10" />
+              <line x1="736" y1="566" x2="800" y2="600" stroke="#22c55e" strokeWidth="6" />
+              <rect x="752" y="592" width="166" height="58" rx="12" fill="#15803d" stroke="#fff" strokeWidth="3" />
+              <text x="835" y="618" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">1. MINUS (-)</text>
+              <text x="835" y="639" textAnchor="middle" fill="#dcfce7" fontSize="15" fontWeight="800">NAJPIERW!</text>
+              {/* Plus clamp (real red cable & terminal near top-middle of battery) */}
+              <circle cx="618" cy="396" r="36" fill="none" stroke="#ef4444" strokeWidth="10" />
+              <line x1="654" y1="396" x2="740" y2="355" stroke="#ef4444" strokeWidth="6" />
+              <rect x="730" y="314" width="170" height="58" rx="12" fill="#b91c1c" stroke="#fff" strokeWidth="3" />
+              <text x="815" y="340" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">2. PLUS (+)</text>
+              <text x="815" y="361" textAnchor="middle" fill="#fee2e2" fontSize="15" fontWeight="800">DOP. POTEM</text>
+            </svg>
+          </g>
+          <rect x="28" y="68" width="320" height="206" rx="12" fill="none" stroke="#22c55e" strokeOpacity="0.65" strokeWidth="1.5" />
+          <rect x="38" y="76" width="178" height="22" rx="6" fill="rgba(0,0,0,0.82)" />
+          <text x="46" y="91" fill="#86efac" fontSize="9.5" fontWeight="800">KOMORA SILNIKA - AKU 12V</text>
 
-          {/* Right side top: Legend of 4 locations */}
-          <rect x="330" y="68" width="462" height="128" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="350" y="92" fill="#e5c158" fontSize="11.5" fontWeight="900">GDZIE SZUKAĆ AKUMULATORA 12V (I PĘTLI CUT LOOP)?</text>
+          {/* Real cutaway EV/hybrid HV battery */}
+          <g clipPath="url(#clipEvPack)">
+            <svg x="28" y="284" width="320" height="104" viewBox="0 0 1280 518" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/ev-battery.jpg" x="0" y="0" width="1280" height="518" />
+              <rect x="0" y="0" width="1280" height="518" fill="rgba(0,0,0,0.28)" />
+            </svg>
+          </g>
+          <rect x="28" y="284" width="320" height="104" rx="12" fill="none" stroke="#f97316" strokeWidth="2" />
+          <rect x="38" y="356" width="298" height="24" rx="6" fill="rgba(124,45,18,0.92)" />
+          <text x="187" y="372" textAnchor="middle" fill="#fed7aa" fontSize="9.5" fontWeight="900">PAKIET HV (EV / HYBRYDA) - NIE PODPIERAĆ, NIE CIĄĆ!</text>
+
+          {/* Right side top: 4 places where 12V battery hides */}
+          <rect x="364" y="68" width="428" height="128" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="382" y="92" fill="#e5c158" fontSize="11.5" fontWeight="900">GDZIE SZUKAĆ AKUMULATORA 12V?</text>
           {[
             { n: "1", c: "#22c55e", t: "Pod maską (najczęściej)", d: "Zwykłe auta osobowe i dostawcze." },
-            { n: "2", c: "#38bdf8", t: "W bagażniku (podłoga / bok)", d: "Np. BMW, Mercedes, część aut USA i hybryd." },
-            { n: "3", c: "#eab308", t: "Pod fotelem / tylną kanapą", d: "SUV-y, vany (często Jeep, Dodge, Audi)." },
-            { n: "4", c: "#a855f7", t: "W nadkolu (przednie koło)", d: "Wybrane modele (np. Chrysler, Dodge)." },
+            { n: "2", c: "#38bdf8", t: "W bagażniku (podłoga / bok)", d: "BMW, Mercedes, część hybryd i aut USA." },
+            { n: "3", c: "#eab308", t: "Pod fotelem / tylną kanapą", d: "SUV-y i vany (np. Jeep, Dodge, Audi)." },
+            { n: "4", c: "#a855f7", t: "W przednim nadkolu", d: "Wybrane modele (np. Chrysler, Dodge)." },
           ].map((item, i) => (
             <g key={item.n}>
-              <circle cx={360 + (i % 2) * 222} cy={120 + Math.floor(i / 2) * 44} r="10" fill={item.c} />
-              <text x={360 + (i % 2) * 222} y={124 + Math.floor(i / 2) * 44} textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">{item.n}</text>
-              <text x={378 + (i % 2) * 222} y={118 + Math.floor(i / 2) * 44} fill="#fff" fontSize="10.2" fontWeight="800">{item.t}</text>
-              <text x={378 + (i % 2) * 222} y={132 + Math.floor(i / 2) * 44} fill="#9ca3af" fontSize="9">{item.d}</text>
+              <circle cx={392 + (i % 2) * 206} cy={120 + Math.floor(i / 2) * 44} r="10" fill={item.c} />
+              <text x={392 + (i % 2) * 206} y={124 + Math.floor(i / 2) * 44} textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">{item.n}</text>
+              <text x={408 + (i % 2) * 206} y={118 + Math.floor(i / 2) * 44} fill="#fff" fontSize="9.9" fontWeight="800">{item.t}</text>
+              <text x={408 + (i % 2) * 206} y={132 + Math.floor(i / 2) * 44} fill="#9ca3af" fontSize="8.8">{item.d}</text>
             </g>
           ))}
 
-          {/* Right side bottom: 4 steps to safely disconnect */}
-          <rect x="330" y="210" width="462" height="176" rx="14" fill="#181214" stroke="#22c55e" strokeOpacity="0.55" strokeWidth="1.5" />
-          <text x="350" y="234" fill="#86efac" fontSize="11.5" fontWeight="900">JAK BEZPIECZNIE ODŁĄCZYĆ AKUMULATOR 12V? (4 KROKI)</text>
+          {/* Right side bottom: 4 steps */}
+          <rect x="364" y="210" width="428" height="178" rx="14" fill="#181214" stroke="#22c55e" strokeOpacity="0.55" strokeWidth="1.5" />
+          <text x="382" y="234" fill="#86efac" fontSize="11.5" fontWeight="900">JAK BEZPIECZNIE ODŁĄCZYĆ PRĄD? (4 KROKI)</text>
           {[
-            { n: "1", t: "Wyłącz zapłon (w EV odsuń kluczyk >5 m)", d: "Włącz światła awaryjne? Najpierw odblokuj szyby/klapę." },
-            { n: "2", t: "NAJPIERW odkręć / przetnij CZARNY MINUS (-)", d: "Klucz przy masie nie zrobi zwarcia z karoserią auta!" },
-            { n: "3", t: "Zabezpiecz zdjętą klemę taśmą lub zawiń", d: "Aby nie dotknęła z powrotem bieguna akumulatora." },
-            { n: "4", t: "Dopiero teraz CZERWONY PLUS (+) (albo Cut Loop)", d: "W akcji ratowniczej stosuje się podwójne cięcie kabla." },
+            { n: "1", t: "Wyłącz zapłon (w EV odsuń kluczyk >5 m)", d: "Najpierw opuść szyby / otwórz klapę, jeśli działa prąd." },
+            { n: "2", t: "NAJPIERW odkręć / przetnij CZARNY MINUS (-)", d: "Dzięki temu klucz nie zrobi zwarcia z karoserią auta!" },
+            { n: "3", t: "Zawiń lub zaizoluj zdjętą klemę", d: "Aby nie dotknęła z powrotem bieguna akumulatora." },
+            { n: "4", t: "Potem CZERWONY PLUS (+) lub pętla Cut Loop", d: "W ratownictwie stosuje się podwójne cięcie przewodu." },
           ].map((st, i) => (
             <g key={st.n}>
-              <rect x="348" y={248 + i * 32} width="22" height="22" rx="6" fill={i === 1 ? "#ef4444" : "#22c55e"} />
-              <text x="359" y={263 + i * 32} textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">{st.n}</text>
-              <text x="380" y={258 + i * 32} fill="#f3f4f6" fontSize="10.2" fontWeight="800">{st.t}</text>
-              <text x="380" y={270 + i * 32} fill="#9ca3af" fontSize="9">{st.d}</text>
+              <rect x="382" y={248 + i * 32} width="22" height="22" rx="6" fill={i === 1 ? "#ef4444" : "#22c55e"} />
+              <text x="393" y={263 + i * 32} textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">{st.n}</text>
+              <text x="412" y={258 + i * 32} fill="#f3f4f6" fontSize="9.9" fontWeight="800">{st.t}</text>
+              <text x="412" y={270 + i * 32} fill="#9ca3af" fontSize="8.8">{st.d}</text>
             </g>
           ))}
-          <text x="410" y="405" textAnchor="middle" fill="#fdba74" fontSize="9.6" fontWeight="700">Uwaga EV: pomarańczowe przewody niosą wysokie napięcie (400-800V) - NIGDY ich nie dotykaj ani nie tnij!</text>
+          <text x="410" y="406" textAnchor="middle" fill="#fdba74" fontSize="9.6" fontWeight="700">Uwaga EV: pomarańczowe przewody niosą wysokie napięcie (400-800V) - NIGDY ich nie dotykaj ani nie tnij!</text>
         </SvgFrame>
       );
 
     case "fire_hoses_types":
       return (
-        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH (W-25, W-52, W-75, W-110)" subtitle="Proste oznaczenia w milimetrach - od najgrubszej 'setki' do lekkiej 'dwudziestki piątki'">
+        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH (W-25, W-52, W-75, W-110)" subtitle="Prawdziwe zdjęcia węży + proste oznaczenia w milimetrach od 'setki' do 'dwudziestki piątki'">
+          <defs>
+            <clipPath id="clipHose75"><rect x="28" y="70" width="212" height="118" rx="12" /></clipPath>
+            <clipPath id="clipHoseRack"><rect x="28" y="198" width="212" height="118" rx="12" /></clipPath>
+          </defs>
+          {/* Real red W-75 coiled hose photo */}
+          <g clipPath="url(#clipHose75)">
+            <svg x="28" y="70" width="212" height="118" viewBox="80 60 1120 740" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/fire-hose-75.jpg" x="0" y="0" width="1280" height="853" />
+            </svg>
+          </g>
+          <rect x="28" y="70" width="212" height="118" rx="12" fill="none" stroke="#ef4444" strokeWidth="1.5" />
+          <rect x="36" y="160" width="150" height="20" rx="5" fill="rgba(0,0,0,0.82)" />
+          <text x="44" y="174" fill="#fca5a5" fontSize="9" fontWeight="800">W-75 (łącznik Storz)</text>
+
+          {/* Real folded white attack hose photo */}
+          <g clipPath="url(#clipHoseRack)">
+            <svg x="28" y="198" width="212" height="118" viewBox="280 120 680 580" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/fire-hose-action.jpg" x="0" y="0" width="1280" height="853" />
+            </svg>
+          </g>
+          <rect x="28" y="198" width="212" height="118" rx="12" fill="none" stroke="#3b82f6" strokeWidth="1.5" />
+          <rect x="36" y="288" width="166" height="20" rx="5" fill="rgba(0,0,0,0.82)" />
+          <text x="44" y="302" fill="#93c5fd" fontSize="9" fontWeight="800">Linia natarcia W-52</text>
+
+          {/* 4 Polish hose rows on right */}
           {[
-            { name: "W-110 (\"SETKA\") - ZASILAJĄCY", size: "110 mm (najgrubszy)", r: 29, c: "#eab308", use: "Doprowadza dużo wody z hydrantu / zbiornika do pompy wozu. Nie biegasz z nim w ogniu." },
-            { name: "W-75 (\"SIEDEMDZIESIĄTKA PIĄTKA\")", size: "75 mm (linia główna)", r: 21, c: "#ef4444", use: "Linia główna z pompy do rozdzielacza, zasilanie z hydrantu lub ciężkie natarcie na hale." },
-            { name: "W-52 (\"PIĘĆDZIESIĄTKA\") - NATARCIE", size: "52 mm (najczęstszy!)", r: 15, c: "#3b82f6", use: "Podstawowy wąż gaśniczy do domów, mieszkań i aut. Lekki i zwinny dla 2 strażaków." },
-            { name: "W-25 (\"DWUDZIESTKA PIĄTKA\")", size: "25 mm (lekki / leśny)", r: 10, c: "#22c55e", use: "Szybkie natarcie oraz długie odcinki w las, góry i zarośla (Brush Truck)." },
+            { name: "W-110 (\"SETKA\")", size: "110 mm • zasilający", r: 21, c: "#eab308", use: "Dużo wody z hydrantu/zbiornika do pompy wozu." },
+            { name: "W-75 (\"SIEDEMDZIESIĄTKA PIĄTKA\")", size: "75 mm • linia główna", r: 17, c: "#ef4444", use: "Z pompy do rozdzielacza lub ciężkie natarcie na hale." },
+            { name: "W-52 (\"PIĘĆDZIESIĄTKA\")", size: "52 mm • najczęstszy!", r: 13, c: "#3b82f6", use: "Podstawowy wąż do domów, mieszkań i aut (2 osoby)." },
+            { name: "W-25 (\"DWUDZIESTKA PIĄTKA\")", size: "25 mm • lekki / leśny", r: 9, c: "#22c55e", use: "Szybkie natarcie oraz długie odcinki w las i góry." },
           ].map((h, i) => (
             <g key={h.name}>
-              <rect x="28" y={70 + i * 62} width="764" height="52" rx="12" fill="#1b1114" stroke={h.c} strokeWidth="1.5" />
-              <circle cx="72" cy={96 + i * 62} r={h.r} fill={h.c} fillOpacity="0.22" stroke={h.c} strokeWidth="3.5" />
-              <text x="72" y={100 + i * 62} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="900">{i === 0 ? "110" : i === 1 ? "75" : i === 2 ? "52" : "25"}</text>
-              <text x="118" y={91 + i * 62} fill="#fff" fontSize="11.5" fontWeight="900">{h.name}</text>
-              <text x="385" y={91 + i * 62} fill={h.c} fontSize="10.8" fontWeight="800">{h.size}</text>
-              <text x="118" y={110 + i * 62} fill="#d1d5db" fontSize="10.2">{h.use}</text>
+              <rect x="254" y={70 + i * 63} width="538" height="54" rx="12" fill="#1b1114" stroke={h.c} strokeWidth="1.5" />
+              <circle cx="290" cy={97 + i * 63} r={h.r} fill={h.c} fillOpacity="0.22" stroke={h.c} strokeWidth="3" />
+              <text x="290" y={100.5 + i * 63} textAnchor="middle" fill="#fff" fontSize="7.8" fontWeight="900">{i === 0 ? "110" : i === 1 ? "75" : i === 2 ? "52" : "25"}</text>
+              <text x="326" y={90 + i * 63} fill="#fff" fontSize="11" fontWeight="900">{h.name}</text>
+              <text x="776" y={90 + i * 63} textAnchor="end" fill={h.c} fontSize="10" fontWeight="800">{h.size}</text>
+              <text x="326" y={110 + i * 63} fill="#d1d5db" fontSize="9.8">{h.use}</text>
             </g>
           ))}
+
           {/* Flow bar at bottom */}
           <rect x="28" y="328" width="764" height="72" rx="12" fill="#151014" stroke="#e5c158" strokeOpacity="0.5" strokeWidth="1.5" />
           <text x="410" y="348" textAnchor="middle" fill="#e5c158" fontSize="10.5" fontWeight="900">JAK PŁYNIE WODA DO POŻARU?</text>
@@ -640,145 +668,167 @@ export function FireSchematicSvg({ id }) {
 
     case "hydrant_pass_guide":
       return (
-        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Realia gry GTA 5: kolor hydrantu nie oznacza wydajności - poniżej proste podłączenie i gaśnica">
-          {/* Left panel: GTA 5 Hydrants */}
+        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Prawdziwy żółty hydrant oraz realna gaśnica ABC z naniesioną zasadą użycia P.A.S.S.">
+          <defs>
+            <clipPath id="clipHydrant"><rect x="44" y="106" width="128" height="232" rx="10" /></clipPath>
+            <clipPath id="clipExt"><rect x="436" y="106" width="132" height="232" rx="10" /></clipPath>
+          </defs>
+          {/* Left panel: GTA 5 Yellow Hydrant */}
           <rect x="28" y="68" width="376" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="48" y="96" fill="#e5c158" fontSize="12" fontWeight="900">HYDRANTY W GTA 5 / SAN ANDREAS</text>
-          {/* Yellow GTA 5 hydrant icon + note */}
-          <rect x="46" y="110" width="340" height="72" rx="10" fill="rgba(234,179,8,0.10)" stroke="#eab308" strokeWidth="1.5" />
-          <rect x="70" y="132" width="22" height="36" rx="4" fill="#facc15" stroke="#a16207" strokeWidth="1.5" />
-          <rect x="63" y="140" width="36" height="9" rx="3" fill="#eab308" stroke="#a16207" strokeWidth="1" />
-          <path d="M68,132 Q81,115 94,132 Z" fill="#facc15" stroke="#a16207" strokeWidth="1.5" />
-          <rect x="66" y="164" width="30" height="6" rx="2" fill="#ca8a04" />
-          <text x="114" y="132" fill="#fde047" fontSize="11" fontWeight="900">Zazwyczaj żółte (czasem czerwone)</text>
-          <text x="114" y="149" fill="#f3f4f6" fontSize="9.8">W GTA 5 wszystkie hydranty wyglądają</text>
-          <text x="114" y="163" fill="#d1d5db" fontSize="9.8">podobnie - NIE oznaczają wydajności kolorem.</text>
-          {/* 4 simple steps */}
-          <text x="48" y="206" fill="#bae6fd" fontSize="10.5" fontWeight="900">JAK PODŁĄCZYĆ HYDRANT? (4 KROKI)</text>
+          <text x="48" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">HYDRANT W GTA 5 / SAN ANDREAS</text>
+          <g clipPath="url(#clipHydrant)">
+            <svg x="44" y="106" width="128" height="232" viewBox="700 660 470 760" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/hydrant-yellow.jpg" x="0" y="0" width="1280" height="1920" />
+              {/* Subtle callout circles on cap (valve nut) & front nozzle */}
+              <circle cx="955" cy="708" r="24" fill="none" stroke="#38bdf8" strokeWidth="12" />
+              <circle cx="885" cy="1012" r="46" fill="none" stroke="#eab308" strokeWidth="12" />
+            </svg>
+          </g>
+          <rect x="44" y="106" width="128" height="232" rx="10" fill="none" stroke="#eab308" strokeWidth="1.5" />
+          <text x="186" y="124" fill="#fde047" fontSize="10.2" fontWeight="900">Zazwyczaj żółte!</text>
+          <text x="186" y="140" fill="#d1d5db" fontSize="9">Kolor w GTA 5 NIE oznacza</text>
+          <text x="186" y="152" fill="#d1d5db" fontSize="9">wydajności jak w realu.</text>
           {[
-            { n: "1", t: "Ustaw wóz obok hydrantu", d: "Nie zastawiaj go kołem ani drabiną." },
-            { n: "2", t: "Odkręć korek i krótko przepłucz", d: "Usuń piasek/osad przed podłączeniem węża." },
-            { n: "3", t: "Podepnij wąż zasilający W-75 / W-110", d: "Poprowadź linię prosto do pompy (Engine)." },
-            { n: "4", t: "Otwieraj zawór powoli do końca", d: "Poza miastem użyj cysterny Water Tender." },
+            { n: "1", t: "Nie zastawiaj hydrantu", d: "Stań wozem obok niego." },
+            { n: "2", t: "Krótko przepłucz", d: "Otwórz korek na chwilę." },
+            { n: "3", t: "Podepnij W-75 / W-110", d: "Od hydrantu do pompy." },
+            { n: "4", t: "Otwieraj powoli", d: "Poza miastem: Water Tender." },
           ].map((st, i) => (
             <g key={st.n}>
-              <circle cx="58" cy={230 + i * 38} r="11" fill="#38bdf8" />
-              <text x="58" y={234 + i * 38} textAnchor="middle" fill="#0b0708" fontSize="10.5" fontWeight="900">{st.n}</text>
-              <text x="78" y={228 + i * 38} fill="#fff" fontSize="10.2" fontWeight="800">{st.t}</text>
-              <text x="78" y={241 + i * 38} fill="#9ca3af" fontSize="9.2">{st.d}</text>
+              <circle cx="196" cy={180 + i * 40} r="10" fill="#38bdf8" />
+              <text x="196" y={184 + i * 40} textAnchor="middle" fill="#0b0708" fontSize="9.8" fontWeight="900">{st.n}</text>
+              <text x="212" y={178 + i * 40} fill="#fff" fontSize="9.8" fontWeight="800">{st.t}</text>
+              <text x="212" y={191 + i * 40} fill="#9ca3af" fontSize="8.8">{st.d}</text>
             </g>
           ))}
-          <text x="216" y="383" textAnchor="middle" fill="#fde047" fontSize="9.3" fontWeight="700">Uwaga RP: na mapie w górach i na pustyni brakuje hydrantów!</text>
+          <text x="216" y="380" textAnchor="middle" fill="#fde047" fontSize="9.3" fontWeight="700">Uwaga: niebieskie kółko = zawór u góry • żółte = złącze węża</text>
 
-          {/* Right panel: P.A.S.S. */}
+          {/* Right panel: Real ABC Fire Extinguisher cropped from fire-hose-action.jpg */}
           <rect x="420" y="68" width="372" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="440" y="96" fill="#e5c158" fontSize="12" fontWeight="900">OBSŁUGA GAŚNICY: ZASADA P.A.S.S.</text>
+          <text x="440" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">OBSŁUGA GAŚNICY: ZASADA P.A.S.S.</text>
+          <g clipPath="url(#clipExt)">
+            <svg x="436" y="106" width="132" height="232" viewBox="965 290 305 560" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/fire-hose-action.jpg" x="0" y="0" width="1280" height="853" />
+              {/* P - pin & safety area */}
+              <circle cx="1095" cy="390" r="24" fill="#ef4444" fillOpacity="0.82" stroke="#fff" strokeWidth="4" />
+              <text x="1095" y="398" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">P</text>
+              {/* S - squeeze lever */}
+              <circle cx="1136" cy="378" r="24" fill="#eab308" fillOpacity="0.88" stroke="#fff" strokeWidth="4" />
+              <text x="1136" y="386" textAnchor="middle" fill="#0b0708" fontSize="22" fontWeight="900">S</text>
+              {/* A - aim nozzle */}
+              <circle cx="992" cy="605" r="24" fill="#f97316" fillOpacity="0.88" stroke="#fff" strokeWidth="4" />
+              <text x="992" y="613" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">A</text>
+            </svg>
+          </g>
+          <rect x="436" y="106" width="132" height="232" rx="10" fill="none" stroke="#ef4444" strokeWidth="1.5" />
           {[
-            { k: "P", t: "PULL - Wyciągnij zawleczkę", d: "Zerwij plombę i wyciągnij zabezpieczenie z rączki.", c: "#ef4444" },
-            { k: "A", t: "AIM - Celuj w podstawę ognia", d: "Nie w dym ani w czubki płomieni, tylko w to co się pali.", c: "#f97316" },
-            { k: "S", t: "SQUEEZE - Naciśnij dźwignię", d: "Wciśnij równym, pewnym chwytem z bezpiecznego dystansu.", c: "#eab308" },
-            { k: "S", t: "SWEEP - Zamiataj z boku na bok", d: "Przesuwaj strumień po podstawie ognia aż zgaśnie.", c: "#22c55e" },
+            { k: "P", t: "PULL - Wyciągnij zawleczkę", d: "Zerwij plombę i wysuń bolec.", c: "#ef4444" },
+            { k: "A", t: "AIM - Celuj w podstawę", d: "W to co się pali, nie w dym.", c: "#f97316" },
+            { k: "S", t: "SQUEEZE - Naciśnij dźwignię", d: "Równym chwytem z dystansu.", c: "#eab308" },
+            { k: "S", t: "SWEEP - Zamiataj na boki", d: "Przesuwaj strumień aż zgaśnie.", c: "#22c55e" },
           ].map((s, i) => (
             <g key={s.t}>
-              <rect x="438" y={114 + i * 64} width="336" height="52" rx="10" fill="#130b0d" stroke={s.c} strokeWidth="1.5" />
-              <circle cx="468" cy={140 + i * 64} r="17" fill={s.c} />
-              <text x="468" y={146 + i * 64} textAnchor="middle" fill="#0b0708" fontSize="16" fontWeight="900">{s.k}</text>
-              <text x="498" y={135 + i * 64} fill="#fff" fontSize="11" fontWeight="800">{s.t}</text>
-              <text x="498" y={152 + i * 64} fill="#d1d5db" fontSize="9.5">{s.d}</text>
+              <rect x="578" y={110 + i * 58} width="198" height="48" rx="10" fill="#130b0d" stroke={s.c} strokeWidth="1.5" />
+              <circle cx="600" cy={134 + i * 58} r="13" fill={s.c} />
+              <text x="600" y={139 + i * 58} textAnchor="middle" fill="#0b0708" fontSize="13" fontWeight="900">{s.k}</text>
+              <text x="620" y={130 + i * 58} fill="#fff" fontSize="9.6" fontWeight="800">{s.t}</text>
+              <text x="620" y={145 + i * 58} fill="#d1d5db" fontSize="8.8">{s.d}</text>
             </g>
           ))}
-          <text x="606" y="382" textAnchor="middle" fill="#fca5a5" fontSize="9.5" fontWeight="700">Zawsze stań tyłem do wyjścia, żeby móc bezpiecznie uciec!</text>
+          <text x="606" y="380" textAnchor="middle" fill="#fca5a5" fontSize="9.3" fontWeight="700">Zawsze stań tyłem do wyjścia, żeby móc bezpiecznie uciec!</text>
         </SvgFrame>
       );
 
     case "building_sides_abcd":
       return (
-        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Dzięki tym nazwom każdy w radiu od razu wie, o której ścianie budynku mówisz">
-          {/* Collapse zone dashed */}
-          <rect x="195" y="78" width="430" height="232" rx="18" fill="rgba(239,68,68,0.08)" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="8 5" />
-          <text x="410" y="96" textAnchor="middle" fill="#fca5a5" fontSize="10" fontWeight="900">STREFA ZAWALENIA (1,5x WYSOKOŚĆ ŚCIANY)</text>
-          {/* Building box */}
-          <rect x="285" y="128" width="250" height="132" rx="10" fill="#271c20" stroke="#e5c158" strokeWidth="3" />
-          <text x="410" y="190" textAnchor="middle" fill="#fde68a" fontSize="16" fontWeight="900">BUDYNEK</text>
-          <text x="410" y="210" textAnchor="middle" fill="#d1d5db" fontSize="10">(widok z góry)</text>
-          {/* Side labels */}
-          <rect x="330" y="266" width="160" height="26" rx="8" fill="#ef4444" />
-          <text x="410" y="283" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">A - ALPHA (FRONT / WEJŚCIE)</text>
-          <rect x="165" y="180" width="110" height="26" rx="8" fill="#3b82f6" />
-          <text x="220" y="197" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">B - BRAVO (LEWA)</text>
-          <rect x="342" y="100" width="136" height="24" rx="8" fill="#f97316" />
-          <text x="410" y="116" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">C - CHARLIE (TYŁ)</text>
-          <rect x="545" y="180" width="116" height="26" rx="8" fill="#22c55e" />
-          <text x="603" y="197" textAnchor="middle" fill="#0b0708" fontSize="10.5" fontWeight="900">D - DELTA (PRAWA)</text>
-          {/* Street and vehicles */}
-          <rect x="28" y="328" width="764" height="62" rx="10" fill="#1f2937" stroke="#6b7280" strokeWidth="1.5" />
-          <line x1="28" y1="359" x2="792" y2="359" stroke="#facc15" strokeWidth="2" strokeDasharray="16 12" />
-          <text x="72" y="352" fill="#9ca3af" fontSize="10" fontWeight="800">ULICA</text>
-          {/* Engine & Truck positioned */}
-          <rect x="165" y="338" width="140" height="42" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
-          <text x="235" y="363" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (WODA)</text>
-          <rect x="495" y="338" width="160" height="42" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
-          <text x="575" y="363" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA)</text>
-          {/* Hydrant */}
-          <circle cx="95" cy="316" r="10" fill="#38bdf8" stroke="#fff" strokeWidth="2" />
-          <text x="95" y="302" textAnchor="middle" fill="#bae6fd" fontSize="9.5" fontWeight="800">HYDRANT</text>
-          <path d="M105,316 Q135,316 165,352" fill="none" stroke="#eab308" strokeWidth="3.5" />
-          <text x="148" y="405" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>
+        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Prawdziwy dom z Los Angeles - dzięki tym nazwom każdy w radiu od razu wie, gdzie pracujesz">
+          <defs>
+            <clipPath id="clipHouse"><rect x="148" y="88" width="524" height="222" rx="14" /></clipPath>
+          </defs>
+          {/* Outer red dashed collapse zone */}
+          <rect x="122" y="72" width="576" height="248" rx="18" fill="rgba(239,68,68,0.08)" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="8 5" />
+          <text x="410" y="66" textAnchor="middle" fill="#fca5a5" fontSize="9.8" fontWeight="900">STREFA ZAWALENIA = 1,5x WYSOKOŚĆ ŚCIANY</text>
+          {/* Real LA house photo */}
+          <g clipPath="url(#clipHouse)">
+            <svg x="148" y="88" width="524" height="222" viewBox="60 30 1160 720" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/house-real.jpg" x="0" y="0" width="1280" height="853" />
+              <rect x="0" y="0" width="1280" height="853" fill="rgba(11,7,8,0.22)" />
+            </svg>
+          </g>
+          <rect x="148" y="88" width="524" height="222" rx="14" fill="none" stroke="#e5c158" strokeWidth="2" />
+          {/* A/B/C/D badges */}
+          <rect x="316" y="294" width="188" height="26" rx="8" fill="#ef4444" stroke="#fff" strokeWidth="1.5" />
+          <text x="410" y="311" textAnchor="middle" fill="#fff" fontSize="10.8" fontWeight="900">A - ALPHA (FRONT / ULICA)</text>
+          <rect x="28" y="184" width="136" height="28" rx="8" fill="#3b82f6" stroke="#fff" strokeWidth="1.5" />
+          <text x="96" y="202" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">B - BRAVO (LEWA)</text>
+          <rect x="328" y="76" width="164" height="24" rx="8" fill="#f97316" stroke="#fff" strokeWidth="1.5" />
+          <text x="410" y="92" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">C - CHARLIE (TYŁ)</text>
+          <rect x="656" y="184" width="136" height="28" rx="8" fill="#22c55e" stroke="#fff" strokeWidth="1.5" />
+          <text x="724" y="202" textAnchor="middle" fill="#0b0708" fontSize="10.2" fontWeight="900">D - DELTA (PRAWA)</text>
+          {/* Street & apparatus bar */}
+          <rect x="28" y="332" width="764" height="58" rx="10" fill="#1f2937" stroke="#6b7280" strokeWidth="1.5" />
+          <line x1="28" y1="361" x2="792" y2="361" stroke="#facc15" strokeWidth="2" strokeDasharray="16 12" />
+          <circle cx="92" cy="350" r="11" fill="#facc15" stroke="#fff" strokeWidth="2" />
+          <text x="92" y="378" textAnchor="middle" fill="#fde047" fontSize="8.8" fontWeight="800">HYDRANT</text>
+          <rect x="172" y="340" width="165" height="40" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
+          <text x="254" y="364" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (W-75 -&gt; W-52)</text>
+          <rect x="492" y="340" width="175" height="40" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
+          <text x="579" y="364" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA / WEJŚCIE)</text>
+          <text x="410" y="407" textAnchor="middle" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>
         </SvgFrame>
       );
 
     case "cpr_quick_visual":
       return (
-        <SvgFrame title="PROSTA ŚCIĄGA: RKO, ELEKTRODY AED I STAZA" subtitle="3 najważniejsze rzeczy ratujące życie - zapamiętaj liczby i miejsca przyłożenia">
+        <SvgFrame title="PROSTA ŚCIĄGA: RKO, ELEKTRODY AED I STAZA" subtitle="Prawdziwy defibrylator AED (z ekranem klejenia elektrod) oraz realne zakładanie stazy taktycznej">
+          <defs>
+            <clipPath id="clipAed"><rect x="301" y="108" width="218" height="140" rx="10" /></clipPath>
+            <clipPath id="clipTq"><rect x="562" y="108" width="218" height="140" rx="10" /></clipPath>
+          </defs>
           {/* Card 1: CPR */}
           <rect x="28" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#ef4444" strokeWidth="2" />
           <text x="149" y="99" textAnchor="middle" fill="#fca5a5" fontSize="13" fontWeight="900">1. RKO (DOROSŁY)</text>
-          <circle cx="149" cy="166" r="44" fill="rgba(239,68,68,0.16)" stroke="#ef4444" strokeWidth="2.5" />
-          <text x="149" y="163" textAnchor="middle" fill="#fff" fontSize="20" fontWeight="900">30 : 2</text>
-          <text x="149" y="182" textAnchor="middle" fill="#fecaca" fontSize="9.5">uciski : wdechy</text>
-          <text x="48" y="242" fill="#e5c158" fontSize="11" fontWeight="800">• Tempo: 100 - 120 / min</text>
-          <text x="48" y="266" fill="#e5c158" fontSize="11" fontWeight="800">• Głębokość: 5 - 6 cm</text>
-          <text x="48" y="290" fill="#f3f4f6" fontSize="10.2">• Miejsce: środek klatki piersiowej</text>
-          <text x="48" y="314" fill="#f3f4f6" fontSize="10.2">• Pozwól klatce wrócić w górę</text>
-          <text x="48" y="338" fill="#fca5a5" fontSize="10.2" fontWeight="700">• Przerwy max &lt; 10 sekund</text>
-          <text x="48" y="362" fill="#9ca3af" fontSize="9.5">Zmieniaj osobę uciskającą co 2 min.</text>
+          <circle cx="149" cy="176" r="52" fill="rgba(239,68,68,0.16)" stroke="#ef4444" strokeWidth="3" />
+          <text x="149" y="172" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">30 : 2</text>
+          <text x="149" y="192" textAnchor="middle" fill="#fecaca" fontSize="10">uciski : wdechy</text>
+          <text x="48" y="254" fill="#e5c158" fontSize="11" fontWeight="800">• Tempo: 100 - 120 / min</text>
+          <text x="48" y="278" fill="#e5c158" fontSize="11" fontWeight="800">• Głębokość: 5 - 6 cm</text>
+          <text x="48" y="302" fill="#f3f4f6" fontSize="10.2">• Miejsce: środek klatki piersiowej</text>
+          <text x="48" y="326" fill="#f3f4f6" fontSize="10.2">• Pozwól klatce wrócić w górę</text>
+          <text x="48" y="350" fill="#fca5a5" fontSize="10.2" fontWeight="700">• Przerwy max &lt; 10 sekund</text>
+          <text x="48" y="372" fill="#9ca3af" fontSize="9.4">Zmieniaj osobę uciskającą co 2 min.</text>
 
-          {/* Card 2: AED */}
+          {/* Card 2: Real AED photo */}
           <rect x="289" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#38bdf8" strokeWidth="2" />
-          <text x="410" y="99" textAnchor="middle" fill="#7dd3fc" fontSize="13" fontWeight="900">2. ELEKTRODY AED</text>
-          {/* Simple torso drawing */}
-          <path d="M362,126 L458,126 Q470,126 470,145 L466,244 L354,244 L350,145 Q350,126 362,126 Z" fill="#1f2937" stroke="#9ca3af" strokeWidth="2" />
-          {/* Head circle */}
-          <circle cx="410" cy="113" r="10" fill="#374151" stroke="#9ca3af" strokeWidth="1.5" />
-          {/* Pad 1: right upper chest (viewer's left) */}
-          <rect x="364" y="138" width="32" height="24" rx="4" fill="#38bdf8" stroke="#fff" strokeWidth="1.5" />
-          <text x="380" y="154" textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">1</text>
-          {/* Pad 2: left lower side (viewer's right) */}
-          <rect x="426" y="192" width="30" height="34" rx="4" fill="#eab308" stroke="#fff" strokeWidth="1.5" />
-          <text x="441" y="213" textAnchor="middle" fill="#0b0708" fontSize="10" fontWeight="900">2</text>
-          <text x="309" y="272" fill="#7dd3fc" fontSize="10.2" fontWeight="800">1. Pod prawym obojczykiem</text>
-          <text x="309" y="294" fill="#fde047" fontSize="10.2" fontWeight="800">2. Lewy bok, pod pachą</text>
+          <text x="410" y="99" textAnchor="middle" fill="#7dd3fc" fontSize="13" fontWeight="900">2. DEFIBRYLATOR AED</text>
+          <g clipPath="url(#clipAed)">
+            <svg x="301" y="108" width="218" height="140" viewBox="220 260 760 460" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/aed-real.jpg" x="0" y="0" width="1280" height="963" />
+            </svg>
+          </g>
+          <rect x="301" y="108" width="218" height="140" rx="10" fill="none" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="309" y="274" fill="#7dd3fc" fontSize="10.2" fontWeight="800">1. Pod prawym obojczykiem</text>
+          <text x="309" y="296" fill="#fde047" fontSize="10.2" fontWeight="800">2. Lewy bok, pod pachą</text>
           <text x="309" y="320" fill="#f3f4f6" fontSize="10">• Osusz mokrą klatkę piersiową</text>
-          <text x="309" y="342" fill="#fca5a5" fontSize="10" fontWeight="700">• NIE DOTYKAJ pacjenta przy analizie</text>
-          <text x="309" y="362" fill="#9ca3af" fontSize="9.5">i podczas wyładowania prądu!</text>
+          <text x="309" y="344" fill="#fca5a5" fontSize="10" fontWeight="700">• NIE DOTYKAJ pacjenta przy analizie</text>
+          <text x="309" y="366" fill="#9ca3af" fontSize="9.4">i podczas wyładowania prądu!</text>
 
-          {/* Card 3: Tourniquet */}
+          {/* Card 3: Real Tourniquet photo */}
           <rect x="550" y="72" width="242" height="318" rx="14" fill="#1b1114" stroke="#22c55e" strokeWidth="2" />
           <text x="671" y="99" textAnchor="middle" fill="#86efac" fontSize="13" fontWeight="900">3. STAZA (KRWOTOK)</text>
-          {/* Simple arm/leg with tourniquet */}
-          <rect x="646" y="118" width="50" height="128" rx="22" fill="#374151" stroke="#9ca3af" strokeWidth="2" />
-          {/* Tourniquet band */}
-          <rect x="641" y="146" width="60" height="18" rx="4" fill="#111" stroke="#f59e0b" strokeWidth="2" />
-          <line x1="654" y1="155" x2="688" y2="155" stroke="#e5c158" strokeWidth="3" />
-          {/* Bleeding wound */}
-          <circle cx="671" cy="212" r="11" fill="#dc2626" />
-          <line x1="696" y1="155" x2="722" y2="155" stroke="#86efac" strokeWidth="1.5" />
-          <text x="726" y="159" fill="#86efac" fontSize="9.5" fontWeight="800">5-7 cm</text>
-          <text x="570" y="272" fill="#86efac" fontSize="10.2" fontWeight="800">• 5-7 cm NAD raną (bliżej serca)</text>
-          <text x="570" y="294" fill="#fca5a5" fontSize="10.2" fontWeight="800">• NIGDY na stawie (kolano/łokieć)</text>
-          <text x="570" y="318" fill="#f3f4f6" fontSize="10">• Kręć aż krwotok całkowicie ustanie</text>
-          <text x="570" y="340" fill="#fde047" fontSize="10" fontWeight="800">• ZAWSZE zapisz godzinę założenia!</text>
-          <text x="570" y="362" fill="#9ca3af" fontSize="9.5">Nie zdejmuj stazy - robi to lekarz.</text>
+          <g clipPath="url(#clipTq)">
+            <svg x="562" y="108" width="218" height="140" viewBox="120 480 540 380" preserveAspectRatio="xMidYMid slice">
+              <image href="/guides/tourniquet-real.jpg" x="0" y="0" width="1280" height="905" />
+            </svg>
+          </g>
+          <rect x="562" y="108" width="218" height="140" rx="10" fill="none" stroke="#22c55e" strokeWidth="1.5" />
+          <rect x="570" y="220" width="120" height="20" rx="5" fill="rgba(0,0,0,0.82)" />
+          <text x="578" y="234" fill="#86efac" fontSize="9.2" fontWeight="900">5-7 cm NAD RANĄ</text>
+          <text x="570" y="274" fill="#86efac" fontSize="10.2" fontWeight="800">• 5-7 cm NAD raną (bliżej serca)</text>
+          <text x="570" y="296" fill="#fca5a5" fontSize="10.2" fontWeight="800">• NIGDY na stawie (kolano/łokieć)</text>
+          <text x="570" y="320" fill="#f3f4f6" fontSize="10">• Kręć aż krwotok całkowicie ustanie</text>
+          <text x="570" y="344" fill="#fde047" fontSize="10" fontWeight="800">• ZAWSZE zapisz godzinę założenia!</text>
+          <text x="570" y="366" fill="#9ca3af" fontSize="9.4">Nie zdejmuj stazy - robi to lekarz.</text>
         </SvgFrame>
       );
 

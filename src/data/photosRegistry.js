@@ -509,14 +509,14 @@ export const PHOTOS_REGISTRY = {
   },
   "emt_paramedic_care": {
     "id": "emt_paramedic_care",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/LAFD_USAR_-_5.JPG/1280px-LAFD_USAR_-_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAFD_USAR_-_5.JPG",
-    "alt": "Działania ratownicze EMT / Paramedic",
-    "caption": "Działania ratownicze EMT / Paramedic - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Manafan5 at en.wikipedia",
-    "license": "CC0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Paramedics_extract_a_patient_in_a_car_accident.jpg/1280px-Paramedics_extract_a_patient_in_a_car_accident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paramedics_extract_a_patient_in_a_car_accident.jpg",
+    "alt": "Ratownicy medyczni i strażacy udzielają pomocy przy wypadku drogowym",
+    "caption": "Ratownicy medyczni i strażacy podczas ewakuacji poszkodowanego z pojazdu",
+    "author": "Wikimedia Commons Contributor",
+    "license": "CC BY-SA 4.0",
     "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "verifiedDate": "2026-12-24"
   },
   "first_aid_bandaging": {
     "id": "first_aid_bandaging",

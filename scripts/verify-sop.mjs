@@ -56,7 +56,20 @@ function walk(dir) {
 }
 walk(process.cwd());
 
-for (const f of ["public/logo.png", "public/favicon.png", "public/bg-fire.jpg"]) {
+for (const f of [
+  "public/logo.png",
+  "public/favicon.png",
+  "public/bg-fire.jpg",
+  "public/guides/car-side-alt.jpg",
+  "public/guides/car-battery-bay.jpg",
+  "public/guides/ev-battery.jpg",
+  "public/guides/fire-hose-75.jpg",
+  "public/guides/fire-hose-action.jpg",
+  "public/guides/hydrant-yellow.jpg",
+  "public/guides/aed-real.jpg",
+  "public/guides/tourniquet-real.jpg",
+  "public/guides/house-real.jpg",
+]) {
   if (!fs.existsSync(path.resolve(f))) err(`Missing asset: ${f}`);
 }
 
