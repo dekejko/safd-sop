@@ -174,7 +174,7 @@ export const SEC6_CHAPTERS = [
         rows: [
           ["Podstawy i mundury", "Chain of Command, stopnie, dobór munduru i kontrola wozu", "Rozmowa + checklista"],
           ["PPE i SCBA", "Szybkie ubranie bojówki, sprawdzenie butli, maski i PASS", "Demonstracja na stacji"],
-          ["Łączność i ICS", "Clear Speech (bez kodów), meldunek Size-Up, CAN i MAYDAY LUNAR", "Ćwiczenie na radiu"],
+          ["Łączność i ICS", "Clear Speech + Kody 1, 2, 3, 4, 6, 7, Size-Up, CAN i MAYDAY LUNAR", "Ćwiczenie na radiu"],
           ["Gaśnictwo", "Klasy pożarów, hydrant, linia gaśnicza, 2-In/2-Out", "Symulacja pożaru domu"],
           ["Wypadki drogowe", "Blocking, stabilizacja pojazdu, zasady bezpieczeństwa EV", "Symulacja MVC"],
           ["Podstawy medyczne BLS", "3S + c-ABCDE, RKO 100-120/min, AED, przekazanie MIST", "Scenariusz medyczny"],

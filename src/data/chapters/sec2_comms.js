@@ -6,18 +6,18 @@ export const SEC2_CHAPTERS = [
     title: "Łączność Radiowa - Clear Speech i Meldunki",
     shortTitle: "Radio (Clear Speech)",
     badge: "Łączność",
-    summary: "Znaki wywoławcze, zasada Clear Speech (bez żadnych kodów radiowych), struktura meldunku oraz gotowe wzory do kopiowania.",
+    summary: "Znaki wywoławcze, zasada Clear Speech (bez kodów 10-x), używane w SAFD kody statusu (Kod 1, 2, 3, 4, 6, 7) oraz gotowe wzory meldunków.",
     heroPhotoId: "fire_dispatch",
-    tags: ["radio", "lacznosc", "clear speech", "plain text", "can", "mayday", "lunar", "callsign", "dispatch", "meldunki"],
+    tags: ["radio", "lacznosc", "clear speech", "plain text", "kod 1", "kod 2", "kod 3", "kod 4", "kod 6", "kod 7", "code 1", "code 2", "code 3", "code 4", "code 6", "code 7", "can", "mayday", "lunar", "callsign", "dispatch", "meldunki"],
     sourceIds: ["fema_nims", "usfa", "safd_rp"],
     sections: [
       {
         id: "ch-201-s1",
-        title: "Zasada bezwzględna: tylko Clear Speech",
+        title: "Zasada łączności: Clear Speech + Kody 1, 2, 3, 4, 6, 7",
         type: "alert",
         level: "info",
-        alertTitle: "Bez kodów radiowych!",
-        content: "W SAFD używamy wyłącznie Clear Speech (czystej, zrozumiałej mowy po polsku) - ZERO kodów dziesiętnych ani liczbowych. Dzięki temu każdy strażak i inne służby rozumieją meldunek od razu, bez zgadywania i bez tabelki w ręku."
+        alertTitle: "Czysta mowa + 6 kodów statusu",
+        content: "W SAFD mówimy w Clear Speech (czystą, zrozumiałą mową po polsku, bez kodów dziesiętnych 10-x). Do szybkiego określenia priorytetu dojazdu i statusu używamy wyłącznie kodów: Kod 1, Kod 2, Kod 3, Kod 4, Kod 6 oraz Kod 7."
       },
       {
         id: "ch-201-s1b",
@@ -45,19 +45,18 @@ export const SEC2_CHAPTERS = [
       },
       {
         id: "ch-201-s3",
-        title: "Podstawowe komunikaty Clear Speech",
+        title: "Podstawowe komunikaty Clear Speech - Kody 1, 2, 3, 4, 6, 7",
         type: "table",
-        headers: ["Co mówisz", "Kiedy używasz"],
+        headers: ["Kod / komunikat", "Znaczenie", "Kiedy używasz"],
         rows: [
-          ["\"Przyjąłem\" / \"Zrozumiano\"", "Krótkie potwierdzenie komunikatu"],
-          ["\"W służbie, dostępny\"", "Gotowość do przyjęcia wezwania"],
-          ["\"Poza służbą\"", "Zejście ze służby, tankowanie, awaria lub serwis wozu"],
-          ["\"Wyjeżdżamy alarmowo na sygnałach\"", "Wyjazd z włączonymi światłami i syrenami"],
-          ["\"Jedziemy bez sygnałów\"", "Zwykły dojazd z zachowaniem przepisów ruchu"],
-          ["\"Na miejscu zdarzenia\"", "Dojazd pierwszego lub kolejnego wozu na miejsce"],
-          ["\"Sytuacja opanowana\"", "Nie potrzeba już dodatkowych posiłków"],
-          ["\"Wracamy do remizy\"", "Zakończenie akcji i powrót do bazy"],
-          ["\"MAYDAY, MAYDAY, MAYDAY!\"", "Ratownik w krytycznym zagrożeniu - natychmiastowa cisza radiowa"],
+          ["Kod 1", "Dojazd rutynowy", "Zwykły przejazd bez świateł i bez syreny, zgodnie z przepisami"],
+          ["Kod 2", "Dojazd pilny (bez syreny)", "Pilny dojazd priorytetowy bez syreny (ew. same światła / krótki sygnał na skrzyżowaniu)"],
+          ["Kod 3", "Dojazd alarmowy", "Włączone światła błyskowe i syrena dźwiękowa (pożar, wypadek, zagrożenie życia)"],
+          ["Kod 4", "Sytuacja opanowana", "Zdarzenie pod kontrolą, nie potrzeba dalszego wsparcia na miejscu"],
+          ["Kod 6", "Na miejscu / w terenie", "Załoga dotarła, wysiada z pojazdu i prowadzi rozpoznanie lub działania"],
+          ["Kod 7", "Przerwa na posiłek", "Jednostka chwilowo niedostępna (przerwa / posiłek)"],
+          ["Przyjąłem / W służbie / Poza służbą", "Zwykła mowa (Clear Speech)", "Potwierdzenia i zwykłe komunikaty bez kodów 10-x"],
+          ["MAYDAY x3", "Ratownik w zagrożeniu", "Krytyczne zagrożenie życia strażaka - natychmiastowa cisza radiowa"],
         ]
       },
       {
@@ -74,11 +73,11 @@ export const SEC2_CHAPTERS = [
         items: [
           {
             label: "Potwierdzenie i wyjazd",
-            text: "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie, wyjeżdżamy alarmowo na sygnałach na [ulica / obiekt]."
+            text: "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie, wyjeżdżamy Kod 3 na [ulica / obiekt]."
           },
           {
             label: "Meldunek przyjazdu (Size-Up)",
-            text: "Engine 18 na miejscu. Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
+            text: "Engine 18 na miejscu (Kod 6). Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
           },
           {
             label: "Meldunek CAN",

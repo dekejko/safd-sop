@@ -280,7 +280,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Czy używamy kodów radiowych?",
-    a: "Nie. W SAFD obowiązuje wyłącznie Clear Speech (czysta, zrozumiała mowa po polsku), bez kodów dziesiętnych ani liczbowych. Jedynymi stałymi hasłami taktycznymi są krótkie sygnały alarmowe takie jak MAYDAY, PAR oraz schemat CAN.",
+    a: "W SAFD obowiązuje Clear Speech (czysta mowa po polsku, bez kodów dziesiętnych 10-x). Do szybkiego określenia priorytetu dojazdu i statusu używamy wyłącznie kodów: Kod 1 (rutynowy), Kod 2 (pilny bez syreny), Kod 3 (alarmowy - światła i syrena), Kod 4 (sytuacja opanowana), Kod 6 (na miejscu / w terenie) oraz Kod 7 (przerwa na posiłek). Dodatkowo działają uniwersalne hasła MAYDAY, PAR i schemat CAN.",
   },
   {
     q: "Jaka jest różnica między EMT (BLS) a Paramedic (ALS)?",

@@ -54,9 +54,9 @@ function QuickCheatSheet({ isDark, onSelectChapter, onShowToast }) {
           {tab === "codes" && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <div className="safd-glass-callout p-3.5 rounded-2xl space-y-1 font-mono text-[11.5px]">
-                <div><strong className="text-[#e5c158]">Zasada:</strong> wyłącznie czysta mowa (bez kodów radiowych).</div>
-                <div><strong className="text-sky-300">W służbie, dostępny</strong> • <strong className="text-gray-300">Poza służbą</strong> • <strong className="text-emerald-300">Przyjąłem</strong></div>
-                <div><strong className="text-amber-300">Wyjazd alarmowy na sygnałach</strong> • <strong className="text-white">Na miejscu</strong> • <strong className="text-emerald-300">Sytuacja opanowana</strong></div>
+                <div><strong className="text-[#e5c158]">Clear Speech</strong> (bez kodów 10-x) + 6 kodów statusu:</div>
+                <div><strong className="text-sky-300">Kod 1</strong> Rutynowy • <strong className="text-amber-200">Kod 2</strong> Pilny bez syreny • <strong className="text-red-400">Kod 3</strong> Światła + syrena</div>
+                <div><strong className="text-emerald-300">Kod 4</strong> Opanowane • <strong className="text-white">Kod 6</strong> Na miejscu / w terenie • <strong className="text-gray-300">Kod 7</strong> Posiłek</div>
               </div>
               <div className="safd-glass-callout p-3.5 rounded-2xl space-y-2">
                 <div className="flex items-center justify-between gap-2">
@@ -188,7 +188,7 @@ export default function DashboardView({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           {[
             { n: "1", id: "ch-101", title: "Remiza, dyżur i stopnie", desc: "Jak wygląda zwykła zmiana i kto dowodzi", c: "#ef4444" },
-            { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Zasada Clear Speech (bez kodów)", c: "#38bdf8" },
+            { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Clear Speech + Kody 1, 2, 3, 4, 6, 7", c: "#38bdf8" },
             { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "W-25 / W-52 / W-75 / W-110, hydranty, gaśnica", c: "#f97316" },
             { n: "4", id: "ch-501", title: "Wypadek auta - słupki i aku", desc: "Gdzie są akumulatory, jak odpiąć, gdzie ciąć", c: "#22c55e" },
           ].map((st) => (
