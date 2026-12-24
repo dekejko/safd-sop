@@ -1,33 +1,23 @@
-import React, { useState, useMemo, useEffect, lazy, Suspense } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
 import MobileDrawer from "./components/MobileDrawer";
 import TacticalHeroSection from "./components/TacticalHeroSection";
 import ChapterView from "./components/ChapterView";
 import DashboardView from "./components/DashboardView";
+import VehiclesView from "./components/VehiclesView";
+import ScenariosView from "./components/ScenariosView";
+import DiagramsView from "./components/DiagramsView";
+import GlossaryView from "./components/GlossaryView";
+import ChecklistsView from "./components/ChecklistsView";
+import AcademyView from "./components/AcademyView";
+import QuickToolsModal from "./components/QuickToolsModal";
 import ToastNotification from "./components/ToastNotification";
 import BadgeLogo from "./components/BadgeLogo";
 import ImageLightbox from "./components/ImageLightbox";
 import SpotlightSearchModal from "./components/SpotlightSearchModal";
 import { SOP_GROUPS, ALL_CHAPTERS, VEHICLES_CATALOG, CALLOUT_SCENARIOS, SAFD_METADATA } from "./data/sopData";
 import { ArrowUp, BookOpen, ChevronLeft, ChevronRight, FileText } from "lucide-react";
-
-const VehiclesView = lazy(() => import("./components/VehiclesView"));
-const ScenariosView = lazy(() => import("./components/ScenariosView"));
-const DiagramsView = lazy(() => import("./components/DiagramsView"));
-const GlossaryView = lazy(() => import("./components/GlossaryView"));
-const ChecklistsView = lazy(() => import("./components/ChecklistsView"));
-const AcademyView = lazy(() => import("./components/AcademyView"));
-const QuickToolsModal = lazy(() => import("./components/QuickToolsModal"));
-
-function ModuleLoader() {
-  return (
-    <div className="py-20 flex flex-col items-center justify-center gap-3 text-center">
-      <div className="w-8 h-8 rounded-full border-2 border-[#e5c158] border-t-transparent animate-spin" />
-      <span className="text-xs font-mono uppercase tracking-wider text-[#e5c158]/80">Ładowanie modułu SAFD...</span>
-    </div>
-  );
-}
 
 export default function App() {
   const [activeTab, setActiveTab] = useState("dashboard");
@@ -291,39 +281,27 @@ export default function App() {
             )}
 
             {activeTab === "vehicles" && (
-              <Suspense fallback={<ModuleLoader />}>
-                <VehiclesView vehicles={VEHICLES_CATALOG} isDark={isDark} onOpenLightbox={setLightboxItem} />
-              </Suspense>
+              <VehiclesView vehicles={VEHICLES_CATALOG} isDark={isDark} onOpenLightbox={setLightboxItem} />
             )}
 
             {activeTab === "scenarios" && (
-              <Suspense fallback={<ModuleLoader />}>
-                <ScenariosView scenarios={CALLOUT_SCENARIOS} isDark={isDark} onOpenLightbox={setLightboxItem} onShowToast={showToast} />
-              </Suspense>
+              <ScenariosView scenarios={CALLOUT_SCENARIOS} isDark={isDark} onOpenLightbox={setLightboxItem} onShowToast={showToast} />
             )}
 
             {activeTab === "diagrams" && (
-              <Suspense fallback={<ModuleLoader />}>
-                <DiagramsView isDark={isDark} onOpenLightbox={setLightboxItem} />
-              </Suspense>
+              <DiagramsView isDark={isDark} onOpenLightbox={setLightboxItem} />
             )}
 
             {activeTab === "glossary" && (
-              <Suspense fallback={<ModuleLoader />}>
-                <GlossaryView isDark={isDark} />
-              </Suspense>
+              <GlossaryView isDark={isDark} />
             )}
 
             {activeTab === "checklists" && (
-              <Suspense fallback={<ModuleLoader />}>
-                <ChecklistsView isDark={isDark} />
-              </Suspense>
+              <ChecklistsView isDark={isDark} />
             )}
 
             {(activeTab === "academy" || activeTab === "probie") && (
-              <Suspense fallback={<ModuleLoader />}>
-                <AcademyView isDark={isDark} initialTab={activeTab === "probie" ? "probie" : "flashcards"} />
-              </Suspense>
+              <AcademyView isDark={isDark} initialTab={activeTab === "probie" ? "probie" : "flashcards"} />
             )}
           </main>
 
@@ -396,9 +374,7 @@ export default function App() {
         isDark={isDark}
       />
       {quickToolsOpen && (
-        <Suspense fallback={null}>
-          <QuickToolsModal isOpen={quickToolsOpen} onClose={() => setQuickToolsOpen(false)} initialTab={quickToolsTab} isDark={isDark} onShowToast={showToast} />
-        </Suspense>
+        <QuickToolsModal isOpen={quickToolsOpen} onClose={() => setQuickToolsOpen(false)} initialTab={quickToolsTab} isDark={isDark} onShowToast={showToast} />
       )}
     </div>
   );
