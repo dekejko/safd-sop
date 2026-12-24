@@ -95,6 +95,11 @@ for (const f of [
   "public/gta5/fleet-battalion.jpg",
   "public/gta5/fleet-engine.jpg",
   "public/gta5/fleet-ladder.jpg",
+  "public/gta5/fleet-tanker88.jpg",
+  "public/gta5/fleet-rescue1.jpg",
+  "public/gta5/fleet-squad8.jpg",
+  "public/gta5/fleet-command-post.jpg",
+  "public/gta5/fleet-guardian.jpg",
 ]) {
   if (!fs.existsSync(path.resolve(f))) err(`Missing asset: ${f}`);
 }

@@ -35,12 +35,11 @@ export const SEC2_CHAPTERS = [
         type: "table",
         headers: ["Skrót", "Typ jednostki", "Skrót", "Typ jednostki"],
         rows: [
-          ["E18", "Engine (wóz gaśniczy)", "B18", "Battalion Chief (dowódca)"],
-          ["T18", "Truck / Ladder (drabina)", "CM18", "Command Vehicle (sztab)"],
-          ["LF18", "Light Force (Truck + Engine)", "BP18", "Brush Patrol (terenowy)"],
-          ["TF18", "Task Force (LF + Engine)", "WT18", "Water Tender (cysterna)"],
-          ["R18 / HR18", "Rescue / Heavy Rescue", "HM18", "HazMat Unit (chemiczny)"],
-          ["RA18 / M18", "Ambulans / Paramedic", "FIRE1", "Śmigłowiec / Air Ops"],
+          ["Engine 46 (E46)", "Wóz gaśniczy (Engine)", "Battalion 15 (B15)", "Dowódca batalionu"],
+          ["Ladder 7 (L7)", "Wóz drabiniasty (st.18)", "OFC ST18", "Office of the Fire Chief"],
+          ["Tanker 88 (T88)", "Cysterna wodna (Tanker)", "Command ST18", "Mobilne centrum dowodzenia"],
+          ["Rescue 1 (R1)", "Ciężki wóz ratowniczy", "Guardian", "Śmigłowiec Air Ops / SAR"],
+          ["Squad 8 (SQ8)", "Wóz HazMat / Rescue Squad", "RA / Medic", "Karetka EMS (wkrótce)"],
         ]
       },
       {
