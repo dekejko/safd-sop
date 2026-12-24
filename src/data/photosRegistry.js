@@ -234,14 +234,14 @@ export const PHOTOS_REGISTRY = {
   },
   "forcible_entry": {
     "id": "forcible_entry",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg/1280px-US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg",
-    "alt": "Wyważanie drzwi i narzędzia ręczne",
-    "caption": "Wyważanie drzwi i narzędzia ręczne",
+    "url": "/guides/scene-forcible-entry.jpg",
+    "sourceUrl": "",
+    "alt": "Wejście siłowe (Halligan i topór strażacki)",
+    "caption": "Wejście siłowe (Halligan i topór strażacki)",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "thermal_camera": {
     "id": "thermal_camera",
@@ -443,14 +443,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_overhaul": {
     "id": "fire_overhaul",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2026_LA_Warehouse_Fire_on_June_19.jpg/1280px-2026_LA_Warehouse_Fire_on_June_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_LA_Warehouse_Fire_on_June_19.jpg",
-    "alt": "Dogaszanie i kontrola pogorzeliska",
-    "caption": "Dogaszanie i kontrola pogorzeliska",
+    "url": "/guides/scene-tic-overhaul.jpg",
+    "sourceUrl": "",
+    "alt": "Kamera termowizyjna (TIC) do kontroli pogorzeliska i dogaszania",
+    "caption": "Kamera termowizyjna (TIC) do kontroli pogorzeliska i dogaszania",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "ev_fire_hazard": {
     "id": "ev_fire_hazard",
@@ -542,25 +542,25 @@ export const PHOTOS_REGISTRY = {
   },
   "wildland_crew_line": {
     "id": "wildland_crew_line",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg/1280px-Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg",
-    "alt": "Strażacy leśni budujący linię obrony",
-    "caption": "Strażacy leśni budujący linię obrony",
+    "url": "/guides/scene-wildfire-wui.jpg",
+    "sourceUrl": "",
+    "alt": "Atak z ziemi i linia gaśnicza w pożarze lasu",
+    "caption": "Atak z ziemi i linia gaśnicza w pożarze lasu",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "wildland_air_drop": {
     "id": "wildland_air_drop",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ecc_floor_duo.jpg/1280px-Ecc_floor_duo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecc_floor_duo.jpg",
-    "alt": "Zrzut środka gaśniczego z powietrza",
-    "caption": "Zrzut środka gaśniczego z powietrza",
+    "url": "/guides/scene-wildland-airdrop.jpg",
+    "sourceUrl": "",
+    "alt": "Wsparcie z powietrza - zrzut środka gaśniczego (retardant)",
+    "caption": "Wsparcie z powietrza - zrzut środka gaśniczego (retardant)",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "wui_structure_protection": {
     "id": "wui_structure_protection",
