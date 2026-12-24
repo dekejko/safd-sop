@@ -6,8 +6,8 @@ export const SEC3_CHAPTERS = [
     title: "Podstawy Pożarnictwa, Węże i Hydranty",
     shortTitle: "Węże, Hydranty i Ogień",
     badge: "Fizyka i woda",
-    summary: "Najprościej o ogniu, rodzajach węży (W-25, W-52, W-75, W-110), hydrantach w GTA 5, gaśnicy P.A.S.S. oraz Flashover vs Backdraft.",
-    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "w-25", "w-52", "w-75", "w-110", "piecdziesiatka", "setka", "rozdzielacz", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
+    summary: 'Najprościej o ogniu, amerykańskich średnicach węży (1", 1.75", 2.5", 5" LDH), hydrantach w San Andreas, gaśnicy P.A.S.S. oraz Flashover vs Backdraft.',
+    tags: ["pozar", "spalanie", "trojkat", "czworoscian", "klasy pozarow", "flashover", "backdraft", "dym", "gasnica", "pass", "hydrant", "waz", "weze", "1.75", "2.5", "5 ldh", "ldh", "attack line", "supply line", "rozdzielacz", "wye", "pradownica", "woda", "promieniowanie", "konwekcja", "przewodzenie"],
     sourceIds: ["usfa", "nfpa_1001", "nfpa_1710"],
     sections: [
       {
@@ -50,10 +50,10 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-301-s4b",
-        title: "Hydranty w GTA 5 i gaśnica P.A.S.S.",
+        title: "Hydranty w San Andreas i gaśnica P.A.S.S.",
         type: "schematic",
         schematicId: "hydrant_pass_guide",
-        caption: "W GTA 5 kolor hydrantu nie oznacza wydajności - ważna jest kolejność podłączenia"
+        caption: "Zawsze przepłucz hydrant i sprawdź ciśnienie przed podłączeniem linii 5\" LDH / 2.5\""
       },
       {
         id: "ch-301-s4",
@@ -61,8 +61,8 @@ export const SEC3_CHAPTERS = [
         type: "cards",
         cols: 3,
         items: [
-          { title: "Hydrant (GTA 5 / San Andreas)", photoId: "fire_hydrant", badge: "Woda", desc: "Na ulicach GTA 5 hydranty są zazwyczaj żółte (czasem czerwone) i nie oznaczają wydajności kolorem. Podepnij W-75 / W-110 do pompy, a poza miastem wezwij Water Tender." },
-          { title: "Węże (W-25, W-52, W-75, W-110)", photoId: "fire_hose", badge: "Linie", desc: "W-110 (\"setka\") i W-75 zasilają pompę / rozdzielacz. W-52 (\"pięćdziesiątka\") to najczęstszy wąż do domów i aut, a W-25 służy do lasów i szybkiego natarcia." },
+          { title: "Hydrant (San Andreas)", photoId: "fire_hydrant", badge: "Woda", desc: 'Na ulicach San Andreas hydranty są zazwyczaj żółte (na terenach prywatnych także czerwone). Podepnij linię zasilającą 5" LDH lub 2.5" do pompy, a poza miastem wezwij Tanker 88.' },
+          { title: 'Węże (1", 1.75", 2.5", 5" LDH)', photoId: "fire_hose", badge: "Linie", desc: '5" LDH (Large Diameter Hose) i 2.5" zasilają pompę lub ciężkie natarcie. 1.75" (Attack Line) to podstawowy wąż do domów i aut, a 1"/1.5" służy do lasów i szybkiego natarcia.' },
           { title: "Prądownica (Nozzle)", photoId: "fire_nozzle", badge: "Strumień", desc: "Końcówka węża: przełączasz ją na strumień zwarty (daleki zasięg) albo rozproszony mgłowy (ochrona przed żarem)." },
           { title: "Pompa na wozie (Engine)", photoId: "water_supply_pump", badge: "Zasilanie", desc: "Engine ma własny zbiornik (na szybki start) i pompę, która tłoczy wodę z hydrantu dalej do węży." },
           { title: "Gaśnica przenośna (P.A.S.S.)", photoId: "fire_extinguisher", badge: "Mały ogień", desc: "Wyciągnij zawleczkę -> Celuj w podstawę ognia -> Naciśnij dźwignię -> Zamiataj z boku na bok." },
@@ -85,7 +85,7 @@ export const SEC3_CHAPTERS = [
     sections: [
       {
         id: "ch-302-s0",
-        title: "Typowe budynki w GTA 5 / San Andreas",
+        title: "Typowe budynki w stanie San Andreas",
         type: "photo_grid",
         cols: 3,
         items: [

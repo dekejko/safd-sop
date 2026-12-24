@@ -261,7 +261,7 @@ function AttachmentsSection({
       <div className="space-y-2.5 pt-1">
         <span className="font-mono text-[10.5px] font-bold text-[#e5c158] uppercase tracking-wider flex items-center gap-1.5">
           <LinkIcon className="w-3.5 h-3.5" />
-          Linki do zdjęć / nagrań (URL) - Imgur, Medal, YouTube, Discord
+          Linki do zdjęć / nagrań (URL) - dokumentacja z miejsca zdarzenia
         </span>
         <div className="grid grid-cols-1 sm:grid-cols-[1fr_190px_auto] gap-2">
           <input
@@ -468,7 +468,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
       photos.forEach((ph, idx) => {
         parts.push(`• Zdjęcie #${idx + 1}: ${ph.caption || ph.name}`);
       });
-      parts.push("*(Wgraj te pliki jako załączniki na Discordzie lub pobierz raport HTML/PDF ze zdjęciami)*");
+      parts.push("*(Dołącz załączniki lub pobierz raport HTML/PDF ze zdjęciami)*");
     }
     return parts.join("\n");
   };
@@ -492,7 +492,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
       `• Świadkowie / uwagi końcowe: ${report.notes || "-"}`,
     ];
     const attach = buildAttachmentsMarkdown(reportPhotos, reportLinks);
-    return `${lines.join("\n")}${attach}\n*(Dokumentacja RP - FiveM)*`;
+    return `${lines.join("\n")}${attach}\n*(San Andreas Fire Department - Dokumentacja operacyjna)*`;
   };
 
   const buildMistMd = () => {
@@ -505,7 +505,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
       `• SAMPLE (alergie, leki, wywiad): ${mist.sample || "-"}`,
     ];
     const attach = buildAttachmentsMarkdown(mistPhotos, mistLinks);
-    return `${lines.join("\n")}${attach}\n*(Uproszczenie na potrzeby FiveM RP)*`;
+    return `${lines.join("\n")}${attach}\n*(San Andreas Fire Department - Karta MIST)*`;
   };
 
   const buildPrintableHtml = (mode) => {
@@ -633,7 +633,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
     <div>
       <div class="org">San Andreas Fire Department • Station 18</div>
       <h1>${escapeHtml(title)}</h1>
-      <div class="sub">Wygenerowano: ${escapeHtml(formatNow())} • Dokumentacja FiveM RolePlay</div>
+      <div class="sub">Wygenerowano: ${escapeHtml(formatNow())} • Dokumentacja operacyjna SAFD</div>
     </div>
   </header>
   <table><tbody>${tableRowsHtml}</tbody></table>
@@ -644,7 +644,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
     <div class="sig-box">Podpis sporządzającego: ${escapeHtml(isReport ? report.author || "-" : "Ratownik SAFD")}</div>
     <div class="sig-box">Dowódca zmiany / IC: ${escapeHtml(isReport ? report.ic || "-" : "Przejmujący pacjent")}</div>
   </div>
-  <div class="footer">San Andreas Fire Department • Station 18 • Dokument uproszczony na potrzeby FiveM RolePlay</div>
+  <div class="footer">San Andreas Fire Department • Station 18 • Dokumentacja wewnętrzna</div>
 </body>
 </html>`;
   };
@@ -685,7 +685,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
   const handleCopy = (text) => {
     navigator.clipboard?.writeText(text).catch(() => {});
     setCopied(true);
-    onShowToast?.("Skopiowano do schowka (format Discord Markdown).");
+    onShowToast?.("Skopiowano raport do schowka (Markdown).");
     setTimeout(() => setCopied(false), 1800);
   };
 
@@ -835,7 +835,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
                   ["author", "Sporządzający (stopień, callsign)", "np. Firefighter J. Nowak [E-18]"],
                   ["units", "Jednostki", "np. Engine 18, Truck 18, RA 18"],
                   ["patients", "Poszkodowani", "np. 1 osoba przekazana do EMS"],
-                  ["equipmentUsed", "Użyty sprzęt / środki", "np. SCBA, linia W-52, sprzęt hydrauliczny, AED"],
+                  ["equipmentUsed", "Użyty sprzęt / środki", 'np. SCBA, linia 1.75", sprzęt hydrauliczny, AED'],
                 ].map(([k, label, ph]) => (
                   <label key={k} className="block space-y-1">
                     <span className="font-mono text-[10.5px] font-bold text-[#e5c158] uppercase">{label}</span>
@@ -929,7 +929,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
                   onClick={() => handleCopy(buildReportMd())}
                   className="px-4 py-2 rounded-full bg-red-700 hover:bg-red-600 text-white font-bold flex items-center gap-1.5 cursor-pointer"
                 >
-                  {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />} Kopiuj na Discorda
+                  {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />} Kopiuj raport
                 </button>
                 <button
                   type="button"

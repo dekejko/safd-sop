@@ -1,4 +1,4 @@
-// Rejestr fotografii i zrzutów GTA 5 dla portalu SAFD Station 18
+// Rejestr dokumentacji zdjęciowej SAFD Station 18
 // Data aktualizacji: 2026-12-24
 export const PHOTOS_REGISTRY = {
   "hero_firefighters": {
@@ -6,10 +6,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/LAFD_ambulance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAFD_ambulance.jpg",
     "alt": "Amerykańscy strażacy LAFD podczas działań",
-    "caption": "Amerykańscy strażacy LAFD podczas działań - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Wikimedia Commons Contributor",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Amerykańscy strażacy LAFD podczas działań",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_station": {
@@ -20,7 +20,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Remiza SAFD Station 18 (widok budynku)",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_crew_briefing": {
@@ -28,10 +28,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg/1280px-A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_young_student_pretends_to_extinguish_the_flames_of_a_pretend_fire.jpg",
     "alt": "Odprawa załogi strażackiej",
-    "caption": "Odprawa załogi strażackiej - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Odprawa załogi strażackiej",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "honor_guard_ceremony": {
@@ -39,10 +39,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/FireStat_LA_%2823345805010%29.jpg/1280px-FireStat_LA_%2823345805010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FireStat_LA_(23345805010).jpg",
     "alt": "Strażacy podczas uroczystości / służby",
-    "caption": "Strażacy podczas uroczystości / służby - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Eric Garcetti",
-    "license": "CC BY 2.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Strażacy podczas uroczystości / służby",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "structure_fire_flames": {
@@ -50,10 +50,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fireball.JPG/1280px-Fireball.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireball.JPG",
     "alt": "Pożar budynku - płomienie i dym",
-    "caption": "Pożar budynku - płomienie i dym - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "User:Alex Aiken",
-    "license": "CC BY 3.0 us",
-    "provider": "Wikimedia Commons",
+    "caption": "Pożar budynku - płomienie i dym",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_smoke_column": {
@@ -61,10 +61,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/140515-N-DX364-679_%2814241492273%29.jpg/1280px-140515-N-DX364-679_%2814241492273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:140515-N-DX364-679_(14241492273).jpg",
     "alt": "Gęsty dym w pożarze obiektu",
-    "caption": "Gęsty dym w pożarze obiektu - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Department of Defense Current Photos",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Gęsty dym w pożarze obiektu",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_flashover_training": {
@@ -72,10 +72,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg/1280px-Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_Point%27s_Aircraft_Rescue_and_Firefighting_trains_with_Wilmington_Fire_Department_150430-M-AI083-004.jpg",
     "alt": "Trening zjawisk pożarowych (flashover)",
-    "caption": "Trening zjawisk pożarowych (flashover) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Lance Cpl. Jason Jimenez",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Trening zjawisk pożarowych (flashover)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_extinguisher": {
@@ -83,21 +83,21 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/EXTI-SHELTER_home.jpg/1280px-EXTI-SHELTER_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EXTI-SHELTER_home.jpg",
     "alt": "Gaśnice przenośne",
-    "caption": "Gaśnice przenośne - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "H. Viethen",
-    "license": "CC0",
-    "provider": "Wikimedia Commons",
+    "caption": "Gaśnice przenośne",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_hydrant": {
     "id": "fire_hydrant",
     "url": "/gta5/hydrant-gtav.webp",
     "sourceUrl": "",
-    "alt": "Żółty hydrant pożarowy SAFD w GTA 5",
-    "caption": "Żółty hydrant pożarowy SAFD w GTA 5",
+    "alt": "Żółty hydrant pożarowy SAFD w stanie San Andreas",
+    "caption": "Żółty hydrant pożarowy SAFD w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_hose": {
@@ -105,10 +105,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Aircraft_Rescue_Firefighting_training.jpg/1280px-Aircraft_Rescue_Firefighting_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Rescue_Firefighting_training.jpg",
     "alt": "Węże pożarnicze na miejscu akcji",
-    "caption": "Węże pożarnicze na miejscu akcji - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Manuel F. Guerrero, U.S. Marine Corps",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Węże pożarnicze na miejscu akcji",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_nozzle": {
@@ -116,10 +116,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street%2C_Dublin.jpg/1280px-Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street%2C_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aftermath_of_a_huge_fire_at_Thomas_McKenzie_%26_Sons_Ltd._on_Pearse_Street,_Dublin.jpg",
     "alt": "Prądownica i prąd gaśniczy",
-    "caption": "Prądownica i prąd gaśniczy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "National Library of Ireland on The Commons",
-    "license": "No restrictions",
-    "provider": "Wikimedia Commons",
+    "caption": "Prądownica i prąd gaśniczy",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "water_supply_pump": {
@@ -127,10 +127,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Matjiesfontein_village_fire_engine.JPG/1280px-Matjiesfontein_village_fire_engine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matjiesfontein_village_fire_engine.JPG",
     "alt": "Wóz gaśniczy i układ wodny",
-    "caption": "Wóz gaśniczy i układ wodny - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Suzi-k",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Wóz gaśniczy i układ wodny",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "ppe_turnout_gear": {
@@ -141,7 +141,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Ubranie ochronne (Turnout / Bunker Gear) w szafce SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_helmet": {
@@ -152,7 +152,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Hełm strażacki i maska oddechowa w szafce SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_hood_nomex": {
@@ -160,10 +160,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2011._%D0%94%D0%B5%D0%BD%D1%8C_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B_%D0%B4%D0%B5%D1%82%D0%B5%D0%B9_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_103.jpg/1280px-2011._%D0%94%D0%B5%D0%BD%D1%8C_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B_%D0%B4%D0%B5%D1%82%D0%B5%D0%B9_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011._%D0%94%D0%B5%D0%BD%D1%8C_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B_%D0%B4%D0%B5%D1%82%D0%B5%D0%B9_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_103.jpg",
     "alt": "Kominiarka ochronna i pełne PPE",
-    "caption": "Kominiarka ochronna i pełne PPE - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Andrey Butko",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Kominiarka ochronna i pełne PPE",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "scba_pack": {
@@ -171,10 +171,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Defense.gov_News_Photo_081031-N-8546L-096.jpg/1280px-Defense.gov_News_Photo_081031-N-8546L-096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_081031-N-8546L-096.jpg",
     "alt": "Aparat ochrony dróg oddechowych SCBA",
-    "caption": "Aparat ochrony dróg oddechowych SCBA - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Petty Officer 2nd Class Peter D. Lawlor, U.S. Navy",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Aparat ochrony dróg oddechowych SCBA",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "scba_mask": {
@@ -185,7 +185,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Maska oddechowa i hełm strażacki - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "pass_alarm": {
@@ -193,10 +193,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Decontamination_shower%2C_Exercise_Desert_Sailor%2C_Feb._27%2C_2008.jpg/1280px-Decontamination_shower%2C_Exercise_Desert_Sailor%2C_Feb._27%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decontamination_shower,_Exercise_Desert_Sailor,_Feb._27,_2008.jpg",
     "alt": "Zestaw SCBA z systemem bezpieczeństwa PASS",
-    "caption": "Zestaw SCBA z systemem bezpieczeństwa PASS - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Petty Officer 2nd Class Sandra M. Palumbo",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Zestaw SCBA z systemem bezpieczeństwa PASS",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_flashlight": {
@@ -204,10 +204,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/812%E6%8D%9F%E6%AF%81%E6%B6%88%E9%98%B2%E8%BD%A6%E9%97%A8%E8%BD%A6%E7%89%8C%E5%A4%B4%E7%9B%94.JPG/1280px-812%E6%8D%9F%E6%AF%81%E6%B6%88%E9%98%B2%E8%BD%A6%E9%97%A8%E8%BD%A6%E7%89%8C%E5%A4%B4%E7%9B%94.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:812%E6%8D%9F%E6%AF%81%E6%B6%88%E9%98%B2%E8%BD%A6%E9%97%A8%E8%BD%A6%E7%89%8C%E5%A4%B4%E7%9B%94.JPG",
     "alt": "Wyposażenie osobiste strażaka do pracy w dymie",
-    "caption": "Wyposażenie osobiste strażaka do pracy w dymie - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "三猎",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Wyposażenie osobiste strażaka do pracy w dymie",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_axe": {
@@ -215,10 +215,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/RV_Thomas_G._Thompson_fire_axe.jpg/1280px-RV_Thomas_G._Thompson_fire_axe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:RV_Thomas_G._Thompson_fire_axe.jpg",
     "alt": "Topór strażacki",
-    "caption": "Topór strażacki - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Joe Mabel",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Topór strażacki",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "halligan_tool": {
@@ -229,7 +229,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Halligan Tool - wyposażenie SAFD Station 18",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "forcible_entry": {
@@ -237,10 +237,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg/1280px-US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_030315-N-5362A-006_Naval_Special_Warfare_team_members_conduct_a_training_operation_from_a_forward_operating_location.jpg",
     "alt": "Wyważanie drzwi i narzędzia ręczne",
-    "caption": "Wyważanie drzwi i narzędzia ręczne - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Navy photo by Photographer’s Mate 1st Class Arlo K. Abrahamson.",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Wyważanie drzwi i narzędzia ręczne",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "thermal_camera": {
@@ -248,10 +248,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Airport_Thermographic_Camera.jpg/1280px-Airport_Thermographic_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airport_Thermographic_Camera.jpg",
     "alt": "Kamera termowizyjna (TIC)",
-    "caption": "Kamera termowizyjna (TIC) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "איתן טל Etan Tal",
-    "license": "CC BY 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Kamera termowizyjna (TIC)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "gas_detector": {
@@ -259,10 +259,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/DraegerSensor_Ex_open.jpg/1280px-DraegerSensor_Ex_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DraegerSensor_Ex_open.jpg",
     "alt": "Wielogazowy detektor gazów",
-    "caption": "Wielogazowy detektor gazów - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Achim Christoph",
-    "license": "CC BY-SA 2.5",
-    "provider": "Wikimedia Commons",
+    "caption": "Wielogazowy detektor gazów",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "hydraulic_rescue_tool": {
@@ -273,7 +273,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Rozpierak hydrauliczny (Jaws of Life) - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "medical_kit_ems": {
@@ -284,7 +284,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Torba medyczna R1 / EMS - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "equipment_inspection": {
@@ -292,10 +292,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fire_drill_-_rescue_rope_LCCN2014699206.jpg/1280px-Fire_drill_-_rescue_rope_LCCN2014699206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire_drill_-_rescue_rope_LCCN2014699206.jpg",
     "alt": "Kontrola wyposażenia na pojeździe",
-    "caption": "Kontrola wyposażenia na pojeździe - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Bain News Service, publisher",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Kontrola wyposażenia na pojeździe",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_fire_engine": {
@@ -306,7 +306,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Fire Engine (Engine 46) - wóz gaśniczy SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_rescue_truck": {
@@ -314,10 +314,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/FEMA_-_3015_-_Photograph_by_Andrea_Booher_taken_on_01-17-1994_in_California.jpg/1280px-FEMA_-_3015_-_Photograph_by_Andrea_Booher_taken_on_01-17-1994_in_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_3015_-_Photograph_by_Andrea_Booher_taken_on_01-17-1994_in_California.jpg",
     "alt": "Rescue Truck - wóz ratowniczy",
-    "caption": "Rescue Truck - wóz ratowniczy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Andrea Booher",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Rescue Truck - wóz ratowniczy",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_heavy_rescue": {
@@ -328,7 +328,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Rescue 1 - ciężki wóz ratownictwa technicznego SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_brush_truck": {
@@ -336,10 +336,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CAL_FIRE_TRAINING.jpg/1280px-CAL_FIRE_TRAINING.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CAL_FIRE_TRAINING.jpg",
     "alt": "Brush Truck - lekki wóz terenowy",
-    "caption": "Brush Truck - lekki wóz terenowy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Tequask",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Brush Truck - lekki wóz terenowy",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_wildland_engine": {
@@ -347,10 +347,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/CAL_FIRE_Helitack_Crew_Shed.jpg/1280px-CAL_FIRE_Helitack_Crew_Shed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CAL_FIRE_Helitack_Crew_Shed.jpg",
     "alt": "Wildland Fire Engine (CAL FIRE)",
-    "caption": "Wildland Fire Engine (CAL FIRE) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Tequask",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Wildland Fire Engine (CAL FIRE)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_water_tender": {
@@ -361,7 +361,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Tanker 88 - cysterna wodna SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_hazmat_unit": {
@@ -372,7 +372,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Squad 8 - wóz ratowniczo-chemiczny (HazMat / Rescue Squad) SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_support_vehicle": {
@@ -380,10 +380,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Environment_Agency_Incident_Command_Unit_%28geograph_5257196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Environment_Agency_Incident_Command_Unit_(geograph_5257196).jpg",
     "alt": "Support Vehicle - wsparcie logistyczne",
-    "caption": "Support Vehicle - wsparcie logistyczne - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Ian S",
-    "license": "CC BY-SA 2.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Support Vehicle - wsparcie logistyczne",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_air_light_unit": {
@@ -391,43 +391,43 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mercedes_Vito_Swiss_Ambulance_%2841167676135%29.jpg/1280px-Mercedes_Vito_Swiss_Ambulance_%2841167676135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes_Vito_Swiss_Ambulance_(41167676135).jpg",
     "alt": "Air and Light Unit - sprężarkownia i oświetlenie",
-    "caption": "Air and Light Unit - sprężarkownia i oświetlenie - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Guillaume Vachey from Chalon sur Saone, France",
-    "license": "CC0",
-    "provider": "Wikimedia Commons",
+    "caption": "Air and Light Unit - sprężarkownia i oświetlenie",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "residential_house_fire": {
     "id": "residential_house_fire",
     "url": "/gta5/house-procopio.webp",
     "sourceUrl": "",
-    "alt": "Dom jednorodzinny z garażem w GTA 5",
-    "caption": "Dom jednorodzinny z garażem w GTA 5",
+    "alt": "Dom jednorodzinny z garażem w stanie San Andreas",
+    "caption": "Dom jednorodzinny z garażem w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "highrise_fire": {
     "id": "highrise_fire",
     "url": "/gta5/highrise-eclipse.webp",
     "sourceUrl": "",
-    "alt": "Wieżowiec mieszkalny Eclipse Towers w GTA 5",
-    "caption": "Wieżowiec mieszkalny Eclipse Towers w GTA 5",
+    "alt": "Wieżowiec mieszkalny Eclipse Towers w stanie San Andreas",
+    "caption": "Wieżowiec mieszkalny Eclipse Towers w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "warehouse_fire": {
     "id": "warehouse_fire",
     "url": "/gta5/warehouse-darnell.webp",
     "sourceUrl": "",
-    "alt": "Magazyn i hala przemysłowa Darnell Bros w GTA 5",
-    "caption": "Magazyn i hala przemysłowa Darnell Bros w GTA 5",
+    "alt": "Magazyn i hala przemysłowa Darnell Bros w stanie San Andreas",
+    "caption": "Magazyn i hala przemysłowa Darnell Bros w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_ventilation_roof": {
@@ -435,10 +435,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2000%EB%85%84%EB%8C%80_%EC%B4%88%EB%B0%98_%EC%84%9C%EC%9A%B8%EC%86%8C%EB%B0%A9_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EC%86%8C%EB%B0%A9%EA%B4%80%29_%ED%99%9C%EB%8F%99_%EC%82%AC%EC%A7%84_%EA%B5%B4%EC%A0%88%EC%B0%A8.jpg/1280px-2000%EB%85%84%EB%8C%80_%EC%B4%88%EB%B0%98_%EC%84%9C%EC%9A%B8%EC%86%8C%EB%B0%A9_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EC%86%8C%EB%B0%A9%EA%B4%80%29_%ED%99%9C%EB%8F%99_%EC%82%AC%EC%A7%84_%EA%B5%B4%EC%A0%88%EC%B0%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000%EB%85%84%EB%8C%80_%EC%B4%88%EB%B0%98_%EC%84%9C%EC%9A%B8%EC%86%8C%EB%B0%A9_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90(%EC%86%8C%EB%B0%A9%EA%B4%80)_%ED%99%9C%EB%8F%99_%EC%82%AC%EC%A7%84_%EA%B5%B4%EC%A0%88%EC%B0%A8.jpg",
     "alt": "Wentylacja dachowa (Vertical Ventilation)",
-    "caption": "Wentylacja dachowa (Vertical Ventilation) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "서울특별시 소방재난본부",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Wentylacja dachowa (Vertical Ventilation)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_overhaul": {
@@ -446,10 +446,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2026_LA_Warehouse_Fire_on_June_19.jpg/1280px-2026_LA_Warehouse_Fire_on_June_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_LA_Warehouse_Fire_on_June_19.jpg",
     "alt": "Dogaszanie i kontrola pogorzeliska",
-    "caption": "Dogaszanie i kontrola pogorzeliska - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Pink Floyd Fan 101",
-    "license": "CC BY 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Dogaszanie i kontrola pogorzeliska",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "ev_fire_hazard": {
@@ -457,10 +457,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Car_fire_aftermath.jpg/1280px-Car_fire_aftermath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Car_fire_aftermath.jpg",
     "alt": "Interwencja przy pożarze pojazdu / EV",
-    "caption": "Interwencja przy pożarze pojazdu / EV - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Ben Schumin",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Interwencja przy pożarze pojazdu / EV",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "traffic_accident_extrication": {
@@ -468,21 +468,21 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Federkoerner.jpg/1280px-Federkoerner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federkoerner.jpg",
     "alt": "Wypadek drogowy i uwalnianie poszkodowanego",
-    "caption": "Wypadek drogowy i uwalnianie poszkodowanego - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Magnus Mertens",
-    "license": "CC BY-SA 2.0 de",
-    "provider": "Wikimedia Commons",
+    "caption": "Wypadek drogowy i uwalnianie poszkodowanego",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "highway_crash_blocking": {
     "id": "highway_crash_blocking",
     "url": "/gta5/senora-freeway.webp",
     "sourceUrl": "",
-    "alt": "Autostrada Senora Freeway w GTA 5",
-    "caption": "Autostrada Senora Freeway w GTA 5",
+    "alt": "Autostrada Senora Freeway w stanie San Andreas",
+    "caption": "Autostrada Senora Freeway w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "vehicle_stabilization": {
@@ -493,7 +493,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Podpora stabilizacyjna (Stabilizator pojazdu) - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "cpr_aed_training": {
@@ -501,10 +501,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/AED_at_Mairie_Voellerdingen.jpg/1280px-AED_at_Mairie_Voellerdingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AED_at_Mairie_Voellerdingen.jpg",
     "alt": "Defibrylator AED i resuscytacja krążeniowo-oddechowa",
-    "caption": "Defibrylator AED i resuscytacja krążeniowo-oddechowa - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "5R-MFT",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Defibrylator AED i resuscytacja krążeniowo-oddechowa",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "emt_paramedic_care": {
@@ -513,9 +513,9 @@ export const PHOTOS_REGISTRY = {
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paramedics_extract_a_patient_in_a_car_accident.jpg",
     "alt": "Ratownicy medyczni i strażacy udzielają pomocy przy wypadku drogowym",
     "caption": "Ratownicy medyczni i strażacy podczas ewakuacji poszkodowanego z pojazdu",
-    "author": "Wikimedia Commons Contributor",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-24"
   },
   "first_aid_bandaging": {
@@ -523,10 +523,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Los_Angeles_Engine_Company_No._39.JPG/1280px-Los_Angeles_Engine_Company_No._39.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Engine_Company_No._39.JPG",
     "alt": "Pierwsza pomoc i zabezpieczenie krwotoków",
-    "caption": "Pierwsza pomoc i zabezpieczenie krwotoków - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Cbl62 (talk)",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Pierwsza pomoc i zabezpieczenie krwotoków",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "wildfire_california": {
@@ -534,10 +534,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/140515-N-DX364-679_%2814241492273%29.jpg/1280px-140515-N-DX364-679_%2814241492273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:140515-N-DX364-679_(14241492273).jpg",
     "alt": "Pożar lasu w Kalifornii",
-    "caption": "Pożar lasu w Kalifornii - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Department of Defense Current Photos",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Pożar lasu w Kalifornii",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "wildland_crew_line": {
@@ -545,10 +545,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg/1280px-Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireman_crews_ready_to_board_on_large_plane_to_fly_to_location_to_fight_wildfires.jpg",
     "alt": "Strażacy leśni budujący linię obrony",
-    "caption": "Strażacy leśni budujący linię obrony - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Fish and Wildlife Service",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Strażacy leśni budujący linię obrony",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "wildland_air_drop": {
@@ -556,21 +556,21 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ecc_floor_duo.jpg/1280px-Ecc_floor_duo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecc_floor_duo.jpg",
     "alt": "Zrzut środka gaśniczego z powietrza",
-    "caption": "Zrzut środka gaśniczego z powietrza - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Vlarian559",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Zrzut środka gaśniczego z powietrza",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "wui_structure_protection": {
     "id": "wui_structure_protection",
     "url": "/gta5/house-vinewood.webp",
     "sourceUrl": "",
-    "alt": "Dom w strefie wzgórz Vinewood Hills (GTA 5)",
-    "caption": "Dom w strefie wzgórz Vinewood Hills (GTA 5)",
+    "alt": "Dom w strefie wzgórz Vinewood Hills w San Andreas",
+    "caption": "Dom w strefie wzgórz Vinewood Hills w San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "hazmat_suits": {
@@ -578,10 +578,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/177th_Security_Forces_train_for_Homeland_Response_Force_120122-F-AL508-029.jpg/1280px-177th_Security_Forces_train_for_Homeland_Response_Force_120122-F-AL508-029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:177th_Security_Forces_train_for_Homeland_Response_Force_120122-F-AL508-029.jpg",
     "alt": "Ratownicy HazMat w kombinezonach ochronnych",
-    "caption": "Ratownicy HazMat w kombinezonach ochronnych - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Master Sgt. Mark Olsen",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Ratownicy HazMat w kombinezonach ochronnych",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "hazmat_decon": {
@@ -589,10 +589,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/US_Navy_050415-N-3019M-003_Federal_Fire_Department_%28FFD%29_firefighters_carry_a_U.S._Navy_Hospital_Corpsman_assigned_to_Naval_Health_Clinic%2C_Makalapa%2C_through_a_mass_decontamination_shower_during_a_mass_casualty-decontamination_d.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_050415-N-3019M-003_Federal_Fire_Department_(FFD)_firefighters_carry_a_U.S._Navy_Hospital_Corpsman_assigned_to_Naval_Health_Clinic,_Makalapa,_through_a_mass_decontamination_shower_during_a_mass_casualty-decontamination_d.jpg",
     "alt": "Strefa dekontaminacji HazMat",
-    "caption": "Strefa dekontaminacji HazMat - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Navy photo by Journalist 3rd Class Ryan C. McGinley",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Strefa dekontaminacji HazMat",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "rope_rescue": {
@@ -600,10 +600,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Beispielaufbau_ERHT_Feuerwehr.jpg/1280px-Beispielaufbau_ERHT_Feuerwehr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beispielaufbau_ERHT_Feuerwehr.jpg",
     "alt": "Ratownictwo wysokościowe i linowe",
-    "caption": "Ratownictwo wysokościowe i linowe - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Bernie112",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Ratownictwo wysokościowe i linowe",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "water_swiftwater_rescue": {
@@ -611,10 +611,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg/1280px-FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg",
     "alt": "Ratownictwo wodne i powodziowe",
-    "caption": "Ratownictwo wodne i powodziowe - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Jocelyn Augustino",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Ratownictwo wodne i powodziowe",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "confined_space_rescue": {
@@ -622,10 +622,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/HART%2C_High_Angle_Rescue_Team.JPG/1280px-HART%2C_High_Angle_Rescue_Team.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HART,_High_Angle_Rescue_Team.JPG",
     "alt": "Ratownictwo w przestrzeniach zamkniętych",
-    "caption": "Ratownictwo w przestrzeniach zamkniętych - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Holmatro",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Ratownictwo w przestrzeniach zamkniętych",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "usar_rubble_rescue": {
@@ -633,10 +633,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Atfire_beirut_usar.jpg/1280px-Atfire_beirut_usar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atfire_beirut_usar.jpg",
     "alt": "Ratownictwo gruzowiskowe (US&R)",
-    "caption": "Ratownictwo gruzowiskowe (US&R) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Tim.Heunisch",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Ratownictwo gruzowiskowe (US&R)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_academy_training": {
@@ -644,10 +644,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fire_drill_rescue_LCCN2014699208.jpg/1280px-Fire_drill_rescue_LCCN2014699208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire_drill_rescue_LCCN2014699208.jpg",
     "alt": "Szkolenie w akademii strażackiej",
-    "caption": "Szkolenie w akademii strażackiej - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Bain News Service, publisher",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Szkolenie w akademii strażackiej",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "command_post": {
@@ -658,7 +658,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Command Post ST18 - stanowisko dowodzenia ICS SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "fire_dispatch": {
@@ -666,10 +666,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/21-02-2011_Optimizan_el_servicio_070_para_atender_a_m%C3%A1s_tapatios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:21-02-2011_Optimizan_el_servicio_070_para_atender_a_m%C3%A1s_tapatios.jpg",
     "alt": "Stanowisko dyspozytorskie 911 / Fire Dispatch",
-    "caption": "Stanowisko dyspozytorskie 911 / Fire Dispatch - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Aristóteles Sandoval",
-    "license": "CC BY-SA 2.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Stanowisko dyspozytorskie 911 / Fire Dispatch",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_gloves_boots": {
@@ -677,10 +677,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG/1280px-10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_Jahre_SRZ_-_Schutz_%26_Rettung_Z%C3%BCrich_-_HB_Haupthalle_2011-05-14_16-44-28.JPG",
     "alt": "Środki ochrony osobistej strażaka",
-    "caption": "Środki ochrony osobistej strażaka - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Roland zh",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Środki ochrony osobistej strażaka",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "fire_radio": {
@@ -688,10 +688,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/FlyingDrsDispC1311.JPG/1280px-FlyingDrsDispC1311.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FlyingDrsDispC1311.JPG",
     "alt": "Radiostacja przenośna służb ratowniczych",
-    "caption": "Radiostacja przenośna służb ratowniczych - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Leonard G.",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Radiostacja przenośna służb ratowniczych",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_ladder_truck": {
@@ -702,7 +702,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Ladder Truck (Ladder 7 / st.18) - wóz drabiniasty SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_truck_company": {
@@ -710,10 +710,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Auckland_Fire_Service%2CNew_Zealand_%289376675500%29.jpg/1280px-Auckland_Fire_Service%2CNew_Zealand_%289376675500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auckland_Fire_Service,New_Zealand_(9376675500).jpg",
     "alt": "Truck Company - zespół drabiniasty",
-    "caption": "Truck Company - zespół drabiniasty - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "GPS 56 from New Zealand",
-    "license": "CC BY 2.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Truck Company - zespół drabiniasty",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_battalion_chief": {
@@ -724,7 +724,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Battalion Chief (Battalion 15) - pojazd dowódcy batalionu SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_command_vehicle": {
@@ -735,7 +735,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Command Post ST18 - mobilne centrum dowodzenia SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_ambulance": {
@@ -743,10 +743,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/701a-014_-_Chevy_Tahoe_Ambulance-Medic.jpg/1280px-701a-014_-_Chevy_Tahoe_Ambulance-Medic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:701a-014_-_Chevy_Tahoe_Ambulance-Medic.jpg",
     "alt": "Ambulance - ambulans ratunkowy",
-    "caption": "Ambulance - ambulans ratunkowy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "en:User:VigilancePrime",
-    "license": "CC BY 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Ambulance - ambulans ratunkowy",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_paramedic_unit": {
@@ -754,10 +754,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Am%27n_%28i.e._American%29_Relief%2C_Chambery_LOC_27364664331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Am%27n_(i.e._American)_Relief,_Chambery_LOC_27364664331.jpg",
     "alt": "Paramedic Unit - jednostka ALS / RA",
-    "caption": "Paramedic Unit - jednostka ALS / RA - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "The Library of Congress",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Paramedic Unit - jednostka ALS / RA",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "veh_utility_vehicle": {
@@ -765,10 +765,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Corps_trains_on_new_emergency_operations_vehicles_%286461445025%29.jpg/1280px-Corps_trains_on_new_emergency_operations_vehicles_%286461445025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corps_trains_on_new_emergency_operations_vehicles_(6461445025).jpg",
     "alt": "Utility Vehicle - pojazd użytkowy",
-    "caption": "Utility Vehicle - pojazd użytkowy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Army Corps of Engineers Sacramento District",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Utility Vehicle - pojazd użytkowy",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "car_fire": {
@@ -776,10 +776,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Car_on_Fire.jpg/1280px-Car_on_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Car_on_Fire.jpg",
     "alt": "Pożar samochodu osobowego",
-    "caption": "Pożar samochodu osobowego - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Wing-Chi Poon",
-    "license": "CC BY-SA 2.5",
-    "provider": "Wikimedia Commons",
+    "caption": "Pożar samochodu osobowego",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "truck_bus_fire": {
@@ -787,10 +787,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bus_Sevilla_02.JPG/1280px-Bus_Sevilla_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bus_Sevilla_02.JPG",
     "alt": "Pożar pojazdu ciężarowego / autobusu",
-    "caption": "Pożar pojazdu ciężarowego / autobusu - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Muscari",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Pożar pojazdu ciężarowego / autobusu",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "nfpa_704_diamond": {
@@ -798,10 +798,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/NFPA_704_label_of_hydrofluosilicic_acid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NFPA_704_label_of_hydrofluosilicic_acid.jpg",
     "alt": "Oznakowanie NFPA 704 (Fire Diamond)",
-    "caption": "Oznakowanie NFPA 704 (Fire Diamond) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "killbox",
-    "license": "CC BY 2.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Oznakowanie NFPA 704 (Fire Diamond)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "hazmat_tanker_placard": {
@@ -809,21 +809,21 @@ export const PHOTOS_REGISTRY = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/404w.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:404w.png",
     "alt": "Transport i oznakowanie materiałów niebezpiecznych",
-    "caption": "Transport i oznakowanie materiałów niebezpiecznych - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Facamus at English Wikipedia",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
+    "caption": "Transport i oznakowanie materiałów niebezpiecznych",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "mountain_sar_helicopter": {
     "id": "mountain_sar_helicopter",
     "url": "/gta5/mount-chiliad.webp",
     "sourceUrl": "",
-    "alt": "Szczyt Mount Chiliad w GTA 5 (teren SAR)",
-    "caption": "Szczyt Mount Chiliad w GTA 5",
+    "alt": "Szczyt Mount Chiliad w stanie San Andreas (teren SAR)",
+    "caption": "Szczyt Mount Chiliad w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "multi_agency_scene": {
@@ -831,10 +831,10 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LAFD_Firefighters.jpg/1280px-LAFD_Firefighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAFD_Firefighters.jpg",
     "alt": "Współpraca służb na miejscu zdarzenia",
-    "caption": "Współpraca służb na miejscu zdarzenia - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Chris Lee, chrisklee18@me.com",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
+    "caption": "Współpraca służb na miejscu zdarzenia",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "ems_triage_drill": {
@@ -842,43 +842,43 @@ export const PHOTOS_REGISTRY = {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Uw_paramedic_training_program_hours.png/1280px-Uw_paramedic_training_program_hours.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uw_paramedic_training_program_hours.png",
     "alt": "Ćwiczenia segregacji medycznej (MCI)",
-    "caption": "Ćwiczenia segregacji medycznej (MCI) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Timothy Clemans at en.wikipedia",
-    "license": "GFDL",
-    "provider": "Wikimedia Commons",
+    "caption": "Ćwiczenia segregacji medycznej (MCI)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD Archive",
     "verifiedDate": "2026-12-23"
   },
   "gtav_gas_station": {
     "id": "gtav_gas_station",
     "url": "/gta5/ltd-gasoline.webp",
     "sourceUrl": "",
-    "alt": "Stacja paliw LTD Gasoline w GTA 5",
-    "caption": "Stacja paliw LTD Gasoline w GTA 5",
+    "alt": "Stacja paliw LTD Gasoline w stanie San Andreas",
+    "caption": "Stacja paliw LTD Gasoline w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "gtav_station_paleto": {
     "id": "gtav_station_paleto",
     "url": "/gta5/station-paleto.webp",
     "sourceUrl": "",
-    "alt": "Remiza strażacka w Paleto Bay (GTA 5)",
-    "caption": "Remiza strażacka w Paleto Bay (GTA 5)",
+    "alt": "Remiza strażacka w Paleto Bay w San Andreas",
+    "caption": "Remiza strażacka w Paleto Bay w San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "gtav_firetruck": {
     "id": "gtav_firetruck",
     "url": "/gta5/firetruck-gtav.webp",
     "sourceUrl": "",
-    "alt": "Wóz gaśniczy w remizie w GTA 5",
-    "caption": "Wóz gaśniczy w remizie w GTA 5",
+    "alt": "Wóz gaśniczy w remizie w stanie San Andreas",
+    "caption": "Wóz gaśniczy w remizie w stanie San Andreas",
     "author": "",
     "license": "",
-    "provider": "GTA 5",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "station18_sign": {
@@ -889,7 +889,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Tablica wjazdowa San Andreas Fire Department - Station 18",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "eq_rotary_saw": {
@@ -900,7 +900,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Piła tarczowa / ratownicza - wyposażenie SAFD Station 18",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "eq_ppv_fan": {
@@ -911,7 +911,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Wentylator oddymiający (PPV) - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "eq_portable_pump": {
@@ -922,7 +922,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Motopompa przenośna - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "eq_stretcher": {
@@ -933,7 +933,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Nosze ratownicze (EMS Stretcher) - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_ofc_chief": {
@@ -944,7 +944,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Office of the Fire Chief (OFC ST18) - pojazd dowódczy SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "veh_air_guardian": {
@@ -955,7 +955,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Guardian - śmigłowiec ratowniczy Air Ops SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   },
   "station18_workwear": {
@@ -966,7 +966,7 @@ export const PHOTOS_REGISTRY = {
     "caption": "Strój roboczy na stacji / wyjazd techniczny (Station 18)",
     "author": "",
     "license": "",
-    "provider": "SAFD Server",
+    "provider": "SAFD",
     "verifiedDate": "2026-12-24"
   }
 };

@@ -17,8 +17,8 @@ export const SCHEMATICS_CATALOG = [
   { id: "lces_wildland", title: "System bezpieczeństwa LCES & Współpraca służb", category: "Wildland / ICS", desc: "Zasady LCES (CAL FIRE / NWCG) oraz Unified Command dla wielu agencji." },
   { id: "car_anatomy_extrication", title: "Słupki samochodu (A-B-C-D), poduszki i gdzie ciąć", category: "Wypadki drogowe", desc: "Prosty schemat boczny auta: słupki A, B, C, D, strefy poduszek SRS i zasada Peel & Peek." },
   { id: "car_battery_disconnect", title: "Akumulatory (12V i EV) - gdzie są i jak odłączyć", category: "Wypadki / EV", desc: "4 typowe miejsca akumulatora 12V, bateria HV w EV oraz kolejność odpinania minus-plus." },
-  { id: "fire_hoses_types", title: "Rodzaje węży pożarniczych (W-25, W-52, W-75, W-110)", category: "Gaśnictwo", desc: "Porównanie średnic W-25, W-52 (\"pięćdziesiątka\"), W-75 i W-110 (\"setka\") oraz przepływ wody." },
-  { id: "hydrant_pass_guide", title: "Hydranty (GTA 5 / SA) i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Jak działają hydranty w realiach GTA 5 oraz 4 obrazkowe kroki użycia gaśnicy." },
+  { id: "fire_hoses_types", title: 'Amerykańskie węże pożarnicze (1" / 1.75" / 2.5" / 5" LDH)', category: "Gaśnictwo", desc: 'Standard NFPA 1961: porównanie średnic w calach (1", 1.75", 2.5", 5" LDH) oraz przepływ wody.' },
+  { id: "hydrant_pass_guide", title: "Hydranty w San Andreas i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Zasady podłączania hydrantu w stanie San Andreas oraz 4 obrazkowe kroki użycia gaśnicy." },
   { id: "building_sides_abcd", title: "Strony budynku A-B-C-D i strefa zawalenia", category: "Pożary budynków", desc: "Jak nazywamy ściany budynku w meldunku radiowym oraz gdzie ustawić Engine i Truck." },
   { id: "cpr_quick_visual", title: "Prosta ściąga: RKO, AED i Staza", category: "EMS / Pierwsza pomoc", desc: "Parametry ucisków RKO, miejsca naklejenia elektrod AED oraz zasady zakładania stazy." },
 ];
@@ -668,12 +668,12 @@ export function FireSchematicSvg({ id }) {
 
     case "fire_hoses_types":
       return (
-        <SvgFrame title="RODZAJE WĘŻY POŻARNICZYCH (W-25, W-52, W-75, W-110)" subtitle="Prawdziwe zdjęcia węży + proste oznaczenia w milimetrach od 'setki' do 'dwudziestki piątki'">
+        <SvgFrame title='AMERYKAŃSKIE WĘŻE POŻARNICZE (1" / 1.75" / 2.5" / 5" LDH)' subtitle="Standardowe średnice w calach (NFPA / LAFD) od linii zasilającej LDH po linię leśną">
           <defs>
             <clipPath id="clipHose75"><rect x="28" y="70" width="212" height="118" rx="12" /></clipPath>
             <clipPath id="clipHoseRack"><rect x="28" y="198" width="212" height="118" rx="12" /></clipPath>
           </defs>
-          {/* Real red W-75 coiled hose photo */}
+          {/* Real red coiled supply hose photo */}
           <g clipPath="url(#clipHose75)">
             <svg x="28" y="70" width="212" height="118" viewBox="80 60 1120 740" preserveAspectRatio="xMidYMid slice">
               <image href="/guides/fire-hose-75.jpg" x="0" y="0" width="1280" height="853" />
@@ -681,7 +681,7 @@ export function FireSchematicSvg({ id }) {
           </g>
           <rect x="28" y="70" width="212" height="118" rx="12" fill="none" stroke="#ef4444" strokeWidth="1.5" />
           <rect x="36" y="160" width="150" height="20" rx="5" fill="rgba(0,0,0,0.82)" />
-          <text x="44" y="174" fill="#fca5a5" fontSize="9" fontWeight="800">W-75 (łącznik Storz)</text>
+          <text x="44" y="174" fill="#fca5a5" fontSize="9" fontWeight="800">Linia zasilająca 5&quot; LDH</text>
 
           {/* Real folded white attack hose photo */}
           <g clipPath="url(#clipHoseRack)">
@@ -691,19 +691,19 @@ export function FireSchematicSvg({ id }) {
           </g>
           <rect x="28" y="198" width="212" height="118" rx="12" fill="none" stroke="#3b82f6" strokeWidth="1.5" />
           <rect x="36" y="288" width="166" height="20" rx="5" fill="rgba(0,0,0,0.82)" />
-          <text x="44" y="302" fill="#93c5fd" fontSize="9" fontWeight="800">Linia natarcia W-52</text>
+          <text x="44" y="302" fill="#93c5fd" fontSize="9" fontWeight="800">Linia natarcia 1.75&quot;</text>
 
-          {/* 4 Polish hose rows on right */}
+          {/* 4 US hose rows on right */}
           {[
-            { name: "W-110 (\"SETKA\")", size: "110 mm • zasilający", r: 21, c: "#eab308", use: "Dużo wody z hydrantu/zbiornika do pompy wozu." },
-            { name: "W-75 (\"SIEDEMDZIESIĄTKA PIĄTKA\")", size: "75 mm • linia główna", r: 17, c: "#ef4444", use: "Z pompy do rozdzielacza lub ciężkie natarcie na hale." },
-            { name: "W-52 (\"PIĘĆDZIESIĄTKA\")", size: "52 mm • najczęstszy!", r: 13, c: "#3b82f6", use: "Podstawowy wąż do domów, mieszkań i aut (2 osoby)." },
-            { name: "W-25 (\"DWUDZIESTKA PIĄTKA\")", size: "25 mm • lekki / leśny", r: 9, c: "#22c55e", use: "Szybkie natarcie oraz długie odcinki w las i góry." },
+            { name: '5" LDH (Supply Line)', label: '5"', size: "127 mm • zasilający", r: 21, c: "#eab308", use: "Duża ilość wody z hydrantu lub cysterny do pompy wozu." },
+            { name: '2.5" (Heavy Attack / Standpipe)', label: '2.5"', size: "64 mm • ciężkie natarcie", r: 17, c: "#ef4444", use: "Magazyny, duże pożary, rozdzielacz (Wye) i piony hydrantowe." },
+            { name: '1.75" (Attack / Crosslay)', label: '1.75"', size: "45 mm • najczęstszy!", r: 13, c: "#3b82f6", use: "Podstawowy wąż do domów, mieszkań i pojazdów (obsługa 2 os.)." },
+            { name: '1" / 1.5" (Booster / Forestry)', label: '1"', size: "25-38 mm • leśny", r: 9, c: "#22c55e", use: "Szybkie natarcie na trawy, pożary lasów i dogaszanie." },
           ].map((h, i) => (
             <g key={h.name}>
               <rect x="254" y={70 + i * 63} width="538" height="54" rx="12" fill="#1b1114" stroke={h.c} strokeWidth="1.5" />
               <circle cx="290" cy={97 + i * 63} r={h.r} fill={h.c} fillOpacity="0.22" stroke={h.c} strokeWidth="3" />
-              <text x="290" y={100.5 + i * 63} textAnchor="middle" fill="#fff" fontSize="7.8" fontWeight="900">{i === 0 ? "110" : i === 1 ? "75" : i === 2 ? "52" : "25"}</text>
+              <text x="290" y={100.5 + i * 63} textAnchor="middle" fill="#fff" fontSize="7.4" fontWeight="900">{h.label}</text>
               <text x="326" y={90 + i * 63} fill="#fff" fontSize="11" fontWeight="900">{h.name}</text>
               <text x="776" y={90 + i * 63} textAnchor="end" fill={h.c} fontSize="10" fontWeight="800">{h.size}</text>
               <text x="326" y={110 + i * 63} fill="#d1d5db" fontSize="9.8">{h.use}</text>
@@ -715,9 +715,9 @@ export function FireSchematicSvg({ id }) {
           <text x="410" y="348" textAnchor="middle" fill="#e5c158" fontSize="10.5" fontWeight="900">JAK PŁYNIE WODA DO POŻARU?</text>
           {[
             { x: 48, w: 112, t: "1. HYDRANT", c: "#38bdf8" },
-            { x: 188, w: 132, t: "2. WĄŻ W-75 / W-110", c: "#eab308" },
+            { x: 188, w: 132, t: '2. WĄŻ 5" LDH', c: "#eab308" },
             { x: 348, w: 124, t: "3. POMPA (ENGINE)", c: "#ef4444" },
-            { x: 500, w: 126, t: "4. LINIA W-52", c: "#3b82f6" },
+            { x: 500, w: 126, t: '4. LINIA 1.75"', c: "#3b82f6" },
             { x: 654, w: 120, t: "5. PRĄDOWNICA", c: "#22c55e" },
           ].map((b, i) => (
             <g key={b.t}>
@@ -731,31 +731,31 @@ export function FireSchematicSvg({ id }) {
 
     case "hydrant_pass_guide":
       return (
-        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Prawdziwy żółty hydrant SAFD z GTA 5 oraz realna gaśnica ABC z zasadą P.A.S.S.">
+        <SvgFrame title="HYDRANTY W SAN ANDREAS I GAŚNICA P.A.S.S." subtitle="Zasady podłączenia hydrantu miejskiego oraz obsługa gaśnicy ABC według zasady P.A.S.S.">
           <defs>
             <clipPath id="clipHydrant"><rect x="44" y="106" width="128" height="232" rx="10" /></clipPath>
             <clipPath id="clipExt"><rect x="436" y="106" width="132" height="232" rx="10" /></clipPath>
           </defs>
-          {/* Left panel: Real GTA 5 yellow SAFD Fire Hydrant (1280x720) */}
+          {/* Left panel: San Andreas yellow SAFD Fire Hydrant */}
           <rect x="28" y="68" width="376" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="48" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">HYDRANT W GTA 5 / SAN ANDREAS</text>
+          <text x="48" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">HYDRANT W STANIE SAN ANDREAS</text>
           <g clipPath="url(#clipHydrant)">
             <svg x="44" y="106" width="128" height="232" viewBox="468 48 344 624">
               <image href="/gta5/hydrant-gtav.webp" x="0" y="0" width="1280" height="720" />
-              {/* Callout circles on real GTA 5 hydrant top valve nut & front outlet cap */}
+              {/* Callout circles on hydrant top valve nut & front outlet cap */}
               <circle cx="634" cy="96" r="24" fill="none" stroke="#38bdf8" strokeWidth="11" />
               <circle cx="738" cy="296" r="44" fill="none" stroke="#eab308" strokeWidth="11" />
             </svg>
           </g>
           <rect x="44" y="106" width="128" height="232" rx="10" fill="none" stroke="#eab308" strokeWidth="1.5" />
-          <text x="186" y="124" fill="#fde047" fontSize="10.2" fontWeight="900">Zazwyczaj żółte!</text>
-          <text x="186" y="140" fill="#d1d5db" fontSize="9">Kolor w GTA 5 NIE oznacza</text>
-          <text x="186" y="152" fill="#d1d5db" fontSize="9">wydajności jak w realu.</text>
+          <text x="186" y="124" fill="#fde047" fontSize="10.2" fontWeight="900">Hydranty miejskie SA</text>
+          <text x="186" y="140" fill="#d1d5db" fontSize="9">Zawsze przepłucz krótko i</text>
+          <text x="186" y="152" fill="#d1d5db" fontSize="9">sprawdź ciśnienie przed podpięciem.</text>
           {[
             { n: "1", t: "Nie zastawiaj hydrantu", d: "Stań wozem obok niego." },
-            { n: "2", t: "Krótko przepłucz", d: "Otwórz korek na chwilę." },
-            { n: "3", t: "Podepnij W-75 / W-110", d: "Od hydrantu do pompy." },
-            { n: "4", t: "Otwieraj powoli", d: "Poza miastem: Water Tender." },
+            { n: "2", t: "Krótko przepłucz", d: "Otwórz pokrywę na chwilę." },
+            { n: "3", t: 'Podepnij 5" LDH / 2.5"', d: "Od hydrantu do pompy." },
+            { n: "4", t: "Otwieraj powoli", d: "Poza miastem: Tanker 88." },
           ].map((st, i) => (
             <g key={st.n}>
               <circle cx="196" cy={180 + i * 40} r="10" fill="#38bdf8" />
@@ -804,16 +804,16 @@ export function FireSchematicSvg({ id }) {
 
     case "building_sides_abcd":
       return (
-        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Widok z góry z GTA 5 - A zawsze od drogi, dalej zgodnie ze wskazówkami zegara">
+        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Widok z góry - ściana A zawsze od ulicy, dalej zgodnie ze wskazówkami zegara">
           <defs>
             <clipPath id="clipHouseAerial"><rect x="172" y="76" width="476" height="246" rx="14" /></clipPath>
           </defs>
-          {/* Real GTA 5 aerial view (1280x720) cropped 1:1 with central standalone building and road along bottom */}
+          {/* Aerial view cropped 1:1 with central standalone building and road along bottom */}
           <g clipPath="url(#clipHouseAerial)">
             <svg x="172" y="76" width="476" height="246" viewBox="80 88 1120 578">
               <image href="/gta5/house-aerial-gtav.webp" x="0" y="0" width="1280" height="720" />
               <rect x="0" y="0" width="1280" height="720" fill="rgba(11,7,8,0.10)" />
-              {/* Single clean red dashed collapse zone framing the real standalone GTA 5 building */}
+              {/* Single clean red dashed collapse zone framing the standalone building */}
               <rect
                 x="442"
                 y="162"
@@ -846,7 +846,7 @@ export function FireSchematicSvg({ id }) {
           <circle cx="92" cy="353" r="11" fill="#facc15" stroke="#fff" strokeWidth="2" />
           <text x="92" y="381" textAnchor="middle" fill="#fde047" fontSize="8.8" fontWeight="800">HYDRANT</text>
           <rect x="172" y="344" width="165" height="38" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
-          <text x="254" y="367" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (W-75 -&gt; W-52)</text>
+          <text x="254" y="367" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (5&quot; LDH -&gt; 1.75&quot;)</text>
           <rect x="492" y="344" width="175" height="38" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
           <text x="579" y="367" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA / WEJŚCIE)</text>
           <text x="410" y="408" textAnchor="middle" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>

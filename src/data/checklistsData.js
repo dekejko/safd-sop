@@ -91,7 +91,7 @@ export const COMMANDER_CARDS = [
     desc: "Zwięzły standard meldowania z odcinka bojowego - maksymalna treść w kilkanaście sekund.",
     points: [
       "C - Conditions (Warunki): co widzisz i czujesz teraz (np. „Gęsty czarny dym na 2. piętrze, wysoka temperatura, zerowa widoczność”).",
-      "A - Actions (Działania): co dokładnie robi Twoja rota (np. „Prowadzimy przeszukanie prawego skrzydła i chłodzimy sufit linią W-52”).",
+      "A - Actions (Działania): co dokładnie robi Twoja rota (np. „Prowadzimy przeszukanie prawego skrzydła i chłodzimy sufit linią 1.75\\\"\").",
       "N - Needs (Potrzeby): czego potrzebujesz do wykonania zadania (np. „Potrzebujemy wentylacji na stronie C i drugiej linii wsparcia”).",
       "Zawsze zaczynaj i kończ wywołaniem radiowym (nadawca → odbiorca), unikając zbędnych ozdobników.",
       "Aktualizuj CAN przy każdej dużej zmianie warunków, odnalezieniu poszkodowanego lub osiągnięciu celu.",

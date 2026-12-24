@@ -6,7 +6,7 @@ export const SEC1_CHAPTERS = [
     title: "Organizacja SAFD, Chain of Command i Stopnie",
     shortTitle: "Organizacja i Stopnie",
     badge: "Administracja",
-    summary: "Struktura San Andreas Fire Department (Station 18 i Stacja 69), łańcuch dowodzenia, stopnie służbowe, stacje i uprawnienia zgodne z rolami Discord.",
+    summary: "Struktura San Andreas Fire Department (Station 18 i Stacja 69), łańcuch dowodzenia, stopnie służbowe, stacje i uprawnienia operacyjne.",
     heroPhotoId: "fire_station",
     tags: ["safd", "station 18", "stacja 69", "beavers", "stopnie", "rangi", "chain of command", "dowodzenie", "dywizje", "struktura", "chief deputy", "assistant chief", "lieutenant of sar", "lieutenant of hazmat", "paramedic in charge", "certyfikowany paramedic", "pracownik cywilny", "drabina", "szkolenie z uzycia drabiny"],
     sourceIds: ["lafd", "lacofd", "nfpa_1710", "safd_rp"],
@@ -53,7 +53,7 @@ export const SEC1_CHAPTERS = [
         id: "ch-101-s3",
         title: "Stopnie służbowe SAFD",
         type: "table",
-        intro: "Oficjalna hierarchia stopni i ról SAFD zgodna ze strukturą serwera (od dowództwa Command po okres próbny i personel cywilny).",
+        intro: "Oficjalna hierarchia stopni i ról SAFD (od dowództwa Command po okres próbny i personel cywilny).",
         headers: ["Grupa", "Stopień / rola", "Główna odpowiedzialność"],
         rows: [
           ["Command", "Fire Chief", "Szef departamentu, polityka, awanse, decyzje końcowe"],
@@ -84,7 +84,7 @@ export const SEC1_CHAPTERS = [
           { title: "HAZMAT", badge: "Chemiczne", desc: "Substancje niebezpieczne, wycieki, detekcja, strefy Hot/Warm/Cold i dekontaminacja. Nadzór: Lieutenant Of HAZMAT." },
           { title: "Emergency Medical Services", badge: "EMS", desc: "Zespoły medyczne BLS/ALS: Paramedic In Charge, Certyfikowany Paramedic oraz Firefighter/Paramedic." },
           { title: "Szkolenie z użycia drabiny", badge: "Certyfikat", desc: "Dodatkowe uprawnienie wymagane do bezpiecznej obsługi drabiny mechanicznej (Truck / Ladder Company)." },
-          { title: "Station 18 i Stacja 69", badge: "Stacje", desc: "Przydziały stacyjne SAFD. Role na Discordzie określają przypisanie do remizy (oraz dostęp służbowy - rola Dostęp)." },
+          { title: "Station 18 i Stacja 69", badge: "Stacje", desc: "Przydziały stacyjne SAFD określają przypisanie do remizy, pełnione dyżury oraz dostęp do stref operacyjnych." },
           { title: "Pracownik cywilny", badge: "Wsparcie", desc: "Zaplecze logistyczne, administracyjne i techniczne wspierające pracę obu stacji." },
         ]
       }
@@ -110,7 +110,7 @@ export const SEC1_CHAPTERS = [
           { label: "Bezpieczeństwo przed szybkością", text: "Nie wyjeżdżaj bez pasów i bez potwierdzonego celu wezwania. Zero samowolnego self-dispatching na duże akcje bez zgody." },
           { label: "Dyscyplina i kultura", text: "Profesjonalne podejście do obywateli i innych służb. W sytuacjach konfliktowych załatwiaj sprawę przez przełożonego." },
           { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, wpisz raport i zamelduj zejście ze służby na radiu." },
-          { label: "System ostrzeżeń (Strike System)", text: "Typowe sankcje RP: ostrzeżenie słowne -> wpis/strike -> zawieszenie -> degradacja lub wydalenie (wg regulaminu serwera)." },
+          { label: "System ostrzeżeń (Strike System)", text: "Kary dyscyplinarne SAFD: upomnienie słowne -> wpis dyscyplinarny (strike) -> zawieszenie -> degradacja lub wydalenie ze służby." },
         ]
       },
       {
@@ -139,9 +139,9 @@ export const SEC1_CHAPTERS = [
       },
       {
         id: "ch-102-s2b",
-        title: "Szafka strojów SAFD w grze - kategorie i role",
+        title: "Katalog umundurowania SAFD - kategorie i role",
         type: "table",
-        intro: "Dokładny podział strojów dostępnych w szafce SAFD na serwerze.",
+        intro: "Podział zestawów umundurowania dostępnych w szatni SAFD dla poszczególnych stopni, sekcji i załóg.",
         headers: ["Kategoria", "Dostępne stroje w szafce", "Przeznaczenie / warianty"],
         rows: [
           ["Dowództwo (Command / Oficerowie)", "Fire Chief, Deputy Chief, Ass. Chief, Captain, Lieutenant", "Warianty Class A/B/C oraz bojówka (z SCBA lub bez)"],
@@ -158,7 +158,7 @@ export const SEC1_CHAPTERS = [
         items: [
           { label: "Miasto Los Santos", text: "Gęsta zabudowa, wieżowce, port, lotnisko, stacje paliw. Krótkie czasy dojazdu, większa rola drabin (Truck) i hydrantów." },
           { label: "Blaine County i Paleto Bay", text: "Dłuższe dojazdy, rzadsza sieć hydrantów (ważne cysterny Water Tender), częste pożary lasów i wypadki na Route 68 / Great Ocean Hwy." },
-          { label: "Autostrady i tereny górskie", text: "Współpraca z SAHP / LSSD / SASPR (zależnie od regulaminu serwera). W górach priorytetem są jednostki terenowe Brush i śmigłowiec." },
+          { label: "Autostrady i tereny górskie", text: "Współpraca z SAHP / LSSD / SASPR zgodnie z właściwością terytorialną. W górach priorytetem są jednostki terenowe Brush i śmigłowiec." },
         ]
       }
     ]
@@ -169,7 +169,7 @@ export const SEC1_CHAPTERS = [
     groupId: "admin",
     title: "Wyposażenie Osobiste (PPE / SCBA) i Sprzęt",
     shortTitle: "Wyposażenie i SCBA",
-    badge: "Sprzęt IRL",
+    badge: "Sprzęt",
     summary: "Wizualny przegląd wyposażenia strażaka: od ubrania bojowego i SCBA po narzędzia ręczne, kamerę termowizyjną i sprzęt hydrauliczny.",
     tags: ["wyposazenie", "ppe", "scba", "pass", "helm", "ubranie", "turnout", "halligan", "topor", "tic", "kamera", "detektor", "hydrauliczny", "rozpierak", "pila", "stabilizator", "podpora", "wentylator", "ppv", "motopompa", "pompa", "nosze", "r1", "torba r1", "narzedzia", "sprzet", "kominiarka", "rekawice", "buty", "latarka"],
     sourceIds: ["nfpa_1971", "nfpa_1500", "osha_fire"],
@@ -232,7 +232,7 @@ export const SEC1_CHAPTERS = [
     title: "Flota Pojazdów SAFD",
     shortTitle: "Flota Pojazdów",
     badge: "9 wozów + EMS",
-    summary: "Aktualna flota pojazdów SAFD na serwerze: 9 jednostek gaśniczych, ratowniczych, dowódczych i lotniczych oraz planowane karetki EMS (wkrótce).",
+    summary: "Aktualna flota pojazdów SAFD: 9 jednostek gaśniczych, ratowniczych, dowódczych i lotniczych oraz planowane karetki EMS (wkrótce).",
     tags: ["pojazdy", "flota", "engine", "engine 46", "ladder", "ladder 7", "tanker", "tanker 88", "rescue", "rescue 1", "squad 8", "command post", "ofc", "st18", "battalion", "battalion 15", "guardian", "air ops", "smiglowiec", "karetka", "ambulans", "ems", "hazmat"],
     sourceIds: ["nfpa_1901", "nfpa_1710", "lafd", "lacofd", "calfire"],
     sections: [
@@ -249,7 +249,7 @@ export const SEC1_CHAPTERS = [
         type: "alert",
         level: "info",
         alertTitle: "Aktualizacja floty",
-        content: "Karetki EMS (BLS / ALS) dojdą do floty SAFD jako kolejne pojazdy - na razie nie ma ich jeszcze na serwerze."
+        content: "Karetki EMS (BLS / ALS) dojdą do floty SAFD w ramach kolejnej dostawy pojazdów transportowych."
       },
       {
         id: "ch-104-s2",
@@ -284,7 +284,7 @@ export const SEC1_CHAPTERS = [
           { id: "veh-ofc", title: "Office of the Fire Chief (OFC ST18)", badge: "OFC ST18", meta: "Obsada: 1-2 osoby", photoId: "veh_ofc_chief", desc: "Pojazd dowódczy Office of the Fire Chief (najwyższe dowództwo Command) do nadzoru i koordynacji akcji." },
           { id: "veh-battalion", title: "Battalion Chief (Battalion 15)", badge: "BATTALION 15", meta: "Obsada: 1-2 osoby", photoId: "veh_battalion_chief", desc: "Pickup dowódcy batalionu do szybkiego dojazdu, rozpoznania i przejęcia roli Incident Commander (IC)." },
           { id: "veh-guardian", title: "Air Ops Helicopter (Guardian)", badge: "GUARDIAN / AIR OPS", meta: "Obsada: 2-3 osoby", photoId: "veh_air_guardian", desc: "Śmigłowiec ratowniczy SAFD Air Ops do poszukiwań górskich (SAR), rozpoznania pożarów lasów i wsparcia z powietrza." },
-          { id: "veh-ambulance", title: "Ambulance / Karetka EMS (wkrótce)", badge: "EMS (wkrótce)", meta: "Obsada: 2 ratowników", photoId: "veh_ambulance", desc: "Karetki pogotowia (BLS / ALS) do zabezpieczenia i transportu poszkodowanych - w planach do dodania na serwer." },
+          { id: "veh-ambulance", title: "Ambulance / Karetka EMS (wkrótce)", badge: "EMS (wkrótce)", meta: "Obsada: 2 ratowników", photoId: "veh_ambulance", desc: "Karetki pogotowia (BLS / ALS) do zabezpieczenia i transportu poszkodowanych - w planach wdrożenia do floty SAFD." },
         ]
       }
     ]

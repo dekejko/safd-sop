@@ -177,12 +177,12 @@ export const SOURCES_REGISTRY = {
   },
   safd_rp: {
     id: "safd_rp",
-    institution: "SAFD Station 18 - Dokumentacja Wewnętrzna FiveM RP",
-    title: "Uproszczenie na potrzeby FiveM RP (dostosowanie realiów USA do rozgrywki serwerowej)",
+    institution: "SAFD Station 18 - Dokumentacja Wewnętrzna",
+    title: "Wytyczne operacyjne San Andreas Fire Department",
     url: "",
     published: "Grudzień 2026",
-    verifiedDate: "2026-12-23",
-    isRpNote: true,
+    verifiedDate: "2026-12-24",
+    isRpNote: false,
   },
 };
 

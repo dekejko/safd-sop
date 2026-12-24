@@ -151,7 +151,7 @@ export default function DashboardView({
                 Standard Operating Procedures (SOP)
               </p>
               <p className="text-xs sm:text-sm opacity-80 mt-2 max-w-2xl leading-relaxed">
-                Krótko, konkretnie i wizualnie: tylko wiedza potrzebna do służby w SAFD. Tabele, zdjęcia IRL, schematy SVG i 16 gotowych kart wezwań alarmowych.
+                Krótko, konkretnie i wizualnie: wiedza potrzebna do służby w SAFD. Tabele, zdjęcia operacyjne, schematy i 16 kart wezwań alarmowych.
               </p>
             </div>
           </div>
@@ -163,7 +163,7 @@ export default function DashboardView({
             </div>
             <button type="button" onClick={() => onOpenSpotlight?.()} className="safd-glass-input px-4 py-2.5 rounded-full text-xs flex items-center gap-2.5 cursor-pointer hover:border-[#e5c158]/60 min-w-[230px]">
               <Search className="w-4 h-4 text-[#e5c158] shrink-0" />
-              <span className="opacity-70 flex-1 text-left">Szukaj: SCBA, W-52, RKO...</span>
+              <span className="opacity-70 flex-1 text-left">Szukaj: SCBA, 1.75&quot;, RKO...</span>
               <kbd className="text-[9.5px] font-mono px-1.5 py-0.5 rounded bg-white/10 opacity-70">Ctrl K</kbd>
             </button>
           </div>
@@ -189,7 +189,7 @@ export default function DashboardView({
           {[
             { n: "1", id: "ch-101", title: "Remiza, dyżur i stopnie", desc: "Jak wygląda zwykła zmiana i kto dowodzi", c: "#ef4444" },
             { n: "2", id: "ch-201", title: "Radio - co i jak mówić", desc: "Clear Speech + Kody 1, 2, 3, 4, 6, 7", c: "#38bdf8" },
-            { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "W-25 / W-52 / W-75 / W-110, hydranty, gaśnica", c: "#f97316" },
+            { n: "3", id: "ch-301", title: "Węże, hydranty i gaszenie", desc: "Linie 1\" / 1.75\" / 2.5\" / 5\" LDH, hydranty, gaśnica", c: "#f97316" },
             { n: "4", id: "ch-501", title: "Wypadek auta - słupki i aku", desc: "Gdzie są akumulatory, jak odpiąć, gdzie ciąć", c: "#22c55e" },
           ].map((st) => (
             <button

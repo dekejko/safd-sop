@@ -161,7 +161,7 @@ export default function ChecklistsView({ isDark }) {
               <tr>
                 <th className="px-4 py-3 font-bold">Typ interwencji</th>
                 <th className="px-4 py-3 font-bold">Priorytet</th>
-                <th className="px-4 py-3 font-bold">Sugerowane siły (RP)</th>
+                <th className="px-4 py-3 font-bold">Sugerowane siły</th>
                 <th className="px-4 py-3 font-bold">Kluczowe zagrożenia</th>
                 <th className="px-4 py-3 font-bold">Wsparcie zewnętrzne</th>
               </tr>

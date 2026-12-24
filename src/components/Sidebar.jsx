@@ -57,7 +57,7 @@ export default function Sidebar({
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Szukaj w SOP (np. W-52, SCBA)..."
+            placeholder='Szukaj w SOP (np. 1.75", SCBA)...'
             className="safd-glass-input w-full pl-9 pr-8 py-2 rounded-full text-[12.5px]"
           />
           {searchQuery && (

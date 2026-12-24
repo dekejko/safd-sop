@@ -147,7 +147,7 @@ export const SEC2_CHAPTERS = [
         id: "ch-202-s4",
         title: "Podział ról między służbami (Unified Command)",
         type: "table",
-        intro: "Nie każda służba istnieje na każdym serwerze FiveM. Dostosuj podział do regulaminu serwera.",
+        intro: "Zakres współpracy dostosowuje się do aktualnie dostępnych na miejscu jednostek i agencji stanu San Andreas.",
         headers: ["Służba", "Główna odpowiedzialność na wspólnym zdarzeniu"],
         rows: [
           ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, ocena zagrożeń i dowodzenie ogniowe"],

@@ -275,8 +275,8 @@ export const US_ACRONYMS = [
 
 export const FAQ_ITEMS = [
   {
-    q: "Czym różnią się realne procedury USA od realiów FiveM RP w SAFD Station 18?",
-    a: "Portal opiera się na prawdziwych standardach amerykańskich (NFPA, NIMS/ICS, NWCG, OSHA, AHA), aby budować spójną i realistyczną rozgrywkę. W FiveM RP upraszczamy jednak czas trwania niektórych czynności (np. napełnianie butli, dekontaminacja, cięcie auta), liczbę wozów z jednego wezwania czy procedury formalne, gdy brakuje pełnej obsady - zachowując przy tym logikę bezpieczeństwa, kolejność działań i poprawną komunikację.",
+    q: "Na jakich standardach opierają się procedury SAFD Station 18?",
+    a: "Dokumentacja operacyjna SAFD opiera się na oficjalnych amerykańskich standardach pożarniczych i ratowniczych: NFPA, FEMA NIMS/ICS, NWCG, OSHA, AHA, NHTSA oraz DOT ERG, dostosowanych do warunków stanu San Andreas i zasobów naszych stacji.",
   },
   {
     q: "Czy używamy kodów radiowych?",
@@ -292,7 +292,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Jak zgłaszać błędy w SOP lub propozycje aktualizacji procedur?",
-    a: "Każdą nieścisłość, przestarzałą normę lub sugestię usprawnienia rozgrywki zgłaszaj do Command (Fire Chief / Chief Deputy / Deputy Chief / Assistant Chief / Battalion Chief) lub oficera stacji (Captain / Lieutenant) przez kanał ticketów lub forum wewnętrzne. Podaj nazwę rozdziału, opis problemu oraz ewentualne źródło (NFPA, NWCG, AHA, regulamin serwera).",
+    a: "Każdą nieścisłość lub propozycję aktualizacji procedury zgłaszaj bezpośrednio do Command (Fire Chief / Chief Deputy / Deputy Chief / Assistant Chief / Battalion Chief) lub oficera stacji (Captain / Lieutenant) drogą służbową. Podaj numer rozdziału, opis sytuacji oraz odniesienie do właściwego standardu (NFPA, NWCG, AHA).",
   },
   {
     q: "Jakie szkolenia musi przejść nowy rekrut (Probationary Firefighter)?",
@@ -303,16 +303,16 @@ export const FAQ_ITEMS = [
     a: "Zawsze wtedy, gdy zdarzenie wymaga skoordynowanych działań wielu służb lub jurysdykcji - np. duży wypadek drogowy z zablokowaną autostradą (SAFD + LSPD/SAHP), zdarzenie masowe (MCI), pożar WUI na granicy powiatów czy wyciek HazMat. Dowódcy służb pracują razem w jednym punkcie Command Post nad wspólnym planem działań.",
   },
   {
-    q: "Kiedy w RP musimy bezwzględnie zakładać aparat SCBA?",
+    q: "Kiedy musimy bezwzględnie zakładać aparat SCBA?",
     a: "Przy każdym wejściu do zadymionego budynku, podczas pożarów pojazdów (szczególnie EV i wnętrza), w pobliżu nieznanych gazów/dymów (HazMat) oraz podczas fazy overhaul, gdy nadal występują toksyczne opary CO i cyjanowodoru. Zasada: „Jeśli czujesz dym lub nie wiesz, czym oddychasz - zakładasz maskę”.",
   },
   {
-    q: "Jak postępujemy przy pożarze pojazdu elektrycznego (EV) w realiach RP?",
+    q: "Jak postępujemy przy pożarze pojazdu elektrycznego (EV)?",
     a: "Podchodzimy z wiatrem i z ukosa (z dala od osi przedniej/tylnej), odcinamy lub potwierdzamy wyłączenie układu wysokiego napięcia, sprawdzamy temperaturę baterii kamerą TIC i używamy dużych ilości wody do chłodzenia pakietu ogniw (nie licząc na szybkie ugaszenie pianą czy gaśnicą proszkową). Po stłumieniu ognia monitorujemy pojazd pod kątem ponownego zapłonu (re-ignition) i informujemy pomoc drogową.",
   },
   {
     q: "Czy w każdym pożarze musimy wyznaczać RIT/RIC?",
-    a: "W działaniach wewnętrznych w atmosferze IDLH tak - wymaga tego zasada OSHA 2-In/2-Out. Jeśli na serwerze w danym momencie na służbie jest tylko jeden wóz z 2-3 osobami, informujemy dyspozytora o ograniczeniu zasobów, priorytetyzujemy bezpieczeństwo i stosujemy strategię defensywną, chyba że potwierdzono bezpośrednie zagrożenie życia do natychmiastowego ratunku.",
+    a: "W działaniach wewnętrznych w atmosferze IDLH tak - wymaga tego zasada OSHA 2-In/2-Out. Jeśli w danym momencie na miejscu jest tylko jeden zastęp z 2-3 strażakami, dowódca informuje Dispatch o ograniczeniu zasobów, priorytetyzuje bezpieczeństwo załogi i stosuje strategię defensywną do czasu przyjazdu wsparcia (chyba że potwierdzono bezpośrednie zagrożenie życia wymagające natychmiastowego ratunku).",
   },
   {
     q: "Do czego służy meldunek CAN i jak często go nadawać?",
@@ -332,7 +332,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Czy można opuścić miejsce zdarzenia bez wykonania dokumentacji (PCR / raportu akcji)?",
-    a: "W RP każdy incydent zakończony pomocą medyczną powinien mieć krótki wpis PCR (dane pacjenta, MIST/SAMPLE, wykonane procedury, przekazanie), a każdy poważniejszy pożar lub akcja techniczna - podstawowy raport w systemie CAD lub na Discordzie/panelu frakcji. Ułatwia to kontynuację wątków i analizę poakcyjną (AAR).",
+    a: "Każdy incydent zakończony pomocą medyczną musi posiadać wpis PCR (dane pacjenta, MIST/SAMPLE, wykonane procedury, przekazanie), a każdy poważniejszy pożar lub akcja techniczna wymaga raportu końcowego w systemie CAD / dokumentacji stacji. Umożliwia to ciągłość opieki i analizę poakcyjną (AAR).",
   },
   {
     q: "Jak wygląda współpraca SAFD z LSPD/BCSO na miejscu wypadku drogowego (MVC)?",
@@ -340,7 +340,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Jak długo trwa standardowa faza Probie i jak awansować na pełnego strażaka?",
-    a: "Czas trwania zależy od aktywności na służbie i tempa opanowania materiału (najczęściej od kilku dni do kilku tygodni w RP). Awans wymaga zaliczenia wszystkich pięciu arkuszy instruktorskich, zdania egzaminu teoretycznego (min. 80%), braku poważnych naruszeń BHP/RP oraz pozytywnej opinii instruktora i oficera prowadzącego.",
+    a: "Czas trwania zależy od aktywności na służbie i tempa opanowania materiału. Awans na pełnego Firefighter wymaga zaliczenia wszystkich pięciu arkuszy instruktorskich, zdania egzaminu teoretycznego (min. 80%), braku poważnych naruszeń dyscypliny i BHP oraz pozytywnej opinii instruktora i oficera prowadzącego.",
   },
   {
     q: "Dlaczego w strefie WUI tak często mówi się o LCES?",

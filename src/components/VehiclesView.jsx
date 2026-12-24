@@ -20,7 +20,7 @@ export default function VehiclesView({ vehicles = [], isDark, onOpenLightbox }) 
           <h2 className={`text-xl sm:text-2xl font-black tracking-tight ${isDark ? "text-white" : "text-slate-900"}`}>
             Pojazdy Pożarnicze i Ratownicze ({vehicles.length})
           </h2>
-          <p className="text-xs sm:text-sm opacity-75 mt-1">Konkretny opis roli i typowej obsady każdego pojazdu ze zdjęciami z naszego serwera i floty SAFD.</p>
+          <p className="text-xs sm:text-sm opacity-75 mt-1">Konkretny opis roli i typowej obsady każdego pojazdu floty SAFD.</p>
         </div>
         <div className="relative w-full md:w-72">
           <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 opacity-55" />

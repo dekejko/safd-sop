@@ -72,10 +72,10 @@ export const PROBIE_HANDBOOK = [
     ],
   },
   {
-    title: "Oczekiwania RP i droga do pełnego strażaka",
-    desc: "Twoim celem w Akademii nie jest zapamiętanie suchych definicji, lecz umiejętność realistycznego, bezpiecznego i zespołowego odgrywania służby.",
+    title: "Oczekiwania służbowe i droga do pełnego strażaka",
+    desc: "Twoim celem w Akademii nie jest zapamiętanie suchych definicji, lecz umiejętność bezpiecznej, zdyscyplinowanej i zespołowej pracy na służbie.",
     points: [
-      "Stawiaj na jakość opisów (/me, /do), konsekwencję w odgrywaniu zmęczenia, masy sprzętu oraz ograniczeń widoczności w dymie.",
+      "Stawiaj na dokładność, komunikację z rotą oraz poszanowanie procedur bezpieczeństwa w warunkach ograniczonej widoczności i zmęczenia.",
       "Unikaj „one-man army” - jeden strażak nie przeniesie sam ciężkiej linii, nie rozetnie auta i nie przeprowadzi pełnego przeszukania.",
       "Regularnie powtarzaj fiszki oraz podejdź do egzaminu końcowego (wymagane minimum 80% poprawnych odpowiedzi).",
       "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter (dalsze uprawnienia: Szkolenie z użycia drabiny, Search & Rescue, HAZMAT lub EMS).",
@@ -393,7 +393,7 @@ export const INSTRUCTOR_CHECKLISTS = [
       "Rozróżnienie głównych typów pojazdów Station 18 (Engine, Truck, Rescue, Brush, Tender) i ich podstawowych skrytek.",
       "Bezpieczne wykonanie podstawowego rozwinięcia linii gaśniczej (crosslay/preconnect) oraz obsługa prądownicy (prąd zwarty/rozproszony).",
       "Znajomość priorytetów taktycznych RECEO-VS oraz podstawowej zasady ryzyko-korzyść.",
-      "Prawidłowa kultura komunikacji RP (/me, /do) oraz współpraca w zespole bez zachowań solowych.",
+      "Prawidłowa kultura komunikacji operacyjnej oraz współpraca w zespole bez zachowań solowych.",
     ],
   },
   {
@@ -440,7 +440,7 @@ export const INSTRUCTOR_CHECKLISTS = [
       "Zaliczone arkusze praktyczne: Basic Recruit, SCBA/PPE, Radio & ICS oraz Extrication/MVC.",
       "Poprawne rozpoznanie zagrożeń HazMat (NFPA 704, strefy Hot/Warm/Cold, ERG) i podstaw WUI/LCES.",
       "Samodzielne i bezpieczne działanie jako członek roty podczas pełnego scenariusza pożaru budynku lub dużego MVC.",
-      "Brak poważnych naruszeń dyscypliny, regulaminu BHP oraz standardów RP w trakcie okresu próbnego.",
+      "Brak poważnych naruszeń dyscypliny i regulaminu BHP w trakcie okresu próbnego.",
       "Finalny podpis Instruktora Prowadzącego oraz Oficera Dowodzącego (Captain / Lieutenant) Station 18 lub Stacja 69 (awans na Firefighter).",
     ],
   },
