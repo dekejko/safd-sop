@@ -102,14 +102,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_hose": {
     "id": "fire_hose",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Aircraft_Rescue_Firefighting_training.jpg/1280px-Aircraft_Rescue_Firefighting_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Rescue_Firefighting_training.jpg",
-    "alt": "Węże pożarnicze na miejscu akcji",
-    "caption": "Węże pożarnicze na miejscu akcji",
+    "url": "/guides/fire-hose-75.jpg",
+    "sourceUrl": "",
+    "alt": "Węże pożarnicze (1\", 1.75\", 2.5\", 5\" LDH) - wyposażenie SAFD",
+    "caption": "Węże pożarnicze (1\", 1.75\", 2.5\", 5\" LDH) - wyposażenie SAFD",
     "author": "",
     "license": "",
-    "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-24"
   },
   "fire_nozzle": {
     "id": "fire_nozzle",
