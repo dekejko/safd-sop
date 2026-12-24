@@ -151,10 +151,10 @@ export default function ChapterView({
 
   const fontClass =
     fontScale === "sm"
-      ? "text-[13.5px] leading-[1.68]"
+      ? "text-[14.5px] leading-[1.7]"
       : fontScale === "lg"
-      ? "text-[16.5px] leading-[1.8]"
-      : "text-[14.5px] leading-[1.72]";
+      ? "text-[17.5px] leading-[1.82]"
+      : "text-[15.5px] leading-[1.75]";
 
   const handleCopyLink = () => {
     const url = `${window.location.origin}${window.location.pathname}#${chapter.id}`;

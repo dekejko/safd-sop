@@ -47,8 +47,8 @@ function SvgFrame({ title, subtitle, children }) {
       <rect x="0" y="0" width="820" height="420" fill="#110a0c" />
       <rect x="0" y="0" width="820" height="50" fill="#1f0d11" />
       <line x1="0" y1="50" x2="820" y2="50" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
-      <text x="24" y="25" fill="#e5c158" fontSize="14" fontWeight="800" fontFamily="Inter, sans-serif">{title}</text>
-      <text x="24" y="42" fill="#d1d5db" fontSize="11" fontFamily="Inter, sans-serif">{subtitle}</text>
+      <text x="24" y="25" fill="#e5c158" fontSize="14" fontWeight="800" fontFamily="'IBM Plex Sans', 'Segoe UI', sans-serif">{title}</text>
+      <text x="24" y="42" fill="#d1d5db" fontSize="11" fontFamily="'IBM Plex Sans', 'Segoe UI', sans-serif">{subtitle}</text>
       <text x="796" y="31" textAnchor="end" fill="#fca5a5" fontSize="10" fontWeight="700" fontFamily="JetBrains Mono, monospace">SAFD • ST. 18</text>
       {children}
     </svg>
