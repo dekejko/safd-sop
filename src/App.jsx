@@ -376,9 +376,9 @@ export default function App() {
           <h4 className="text-xs sm:text-sm font-black uppercase tracking-wider text-[#e5c158]">
             {SAFD_METADATA.name} • {SAFD_METADATA.station} • {SAFD_METADATA.documentType}
           </h4>
-          <p className="text-[11px] opacity-70 max-w-2xl mx-auto leading-relaxed">{SAFD_METADATA.rpDisclaimer}</p>
-          <div className="text-[10px] font-mono opacity-55">
-            {SAFD_METADATA.version} • Aktualizacja: {SAFD_METADATA.lastUpdated}
+          <p className="text-[11px] opacity-75 max-w-2xl mx-auto leading-relaxed">{SAFD_METADATA.rpDisclaimer}</p>
+          <div className="text-[10.5px] font-mono opacity-65">
+            Site by <span className="text-[#e5c158] font-bold">Dekejko</span> • {SAFD_METADATA.version} • {SAFD_METADATA.lastUpdated}
           </div>
         </div>
       </footer>

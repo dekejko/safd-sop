@@ -71,7 +71,7 @@ export const SAFD_METADATA = {
   documentType: "Standard Operating Procedures (SOP)",
   classification: "DOKUMENTACJA SZKOLENIOWA I OPERACYJNA",
   rpDisclaimer:
-    "Oficjalna dokumentacja operacyjna San Andreas Fire Department (SAFD - Station 18), opracowana na podstawie amerykańskich standardów FEMA, NFPA, OSHA, USFA, CAL FIRE, AHA, NHTSA oraz DOT.",
+    "© 2026 San Andreas Fire Department - Station 18. Wszelkie prawa zastrzeżone. Wewnętrzna dokumentacja operacyjna jednostki.",
   version: "Wydanie 1.0 • Station 18",
   lastUpdated: "Grudzień 2026",
   jurisdiction: "Stan San Andreas (Los Santos, Blaine County, Paleto Bay, Mount Chiliad, autostrady i tereny leśne)",
