@@ -1,5 +1,5 @@
-// Rejestr zweryfikowanych fotografii rzeczywistych (Wikimedia Commons Category API)
-// Data weryfikacji: 2026-12-23
+// Rejestr fotografii i zrzutów GTA 5 dla portalu SAFD Station 18
+// Data aktualizacji: 2026-12-24
 export const PHOTOS_REGISTRY = {
   "hero_firefighters": {
     "id": "hero_firefighters",
@@ -14,14 +14,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_station": {
     "id": "fire_station",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fire_Station_21.jpg/1280px-Fire_Station_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire_Station_21.jpg",
-    "alt": "Stacja straży pożarnej w Kalifornii",
-    "caption": "Stacja straży pożarnej w Kalifornii - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Cbl62",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/station-elburro.webp",
+    "sourceUrl": "",
+    "alt": "Remiza strażacka w Los Santos (GTA 5)",
+    "caption": "Remiza strażacka w Los Santos (GTA 5)",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "fire_crew_briefing": {
     "id": "fire_crew_briefing",
@@ -91,14 +91,14 @@ export const PHOTOS_REGISTRY = {
   },
   "fire_hydrant": {
     "id": "fire_hydrant",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Intersection_of_W._20th_Avenue_%26_Stratford_Way%2C_San_Mateo.JPG/1280px-Intersection_of_W._20th_Avenue_%26_Stratford_Way%2C_San_Mateo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intersection_of_W._20th_Avenue_%26_Stratford_Way,_San_Mateo.JPG",
-    "alt": "Amerykański hydrant pożarowy",
-    "caption": "Amerykański hydrant pożarowy - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "BrokenSphere",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/hydrant-gtav.webp",
+    "sourceUrl": "",
+    "alt": "Żółty hydrant pożarowy SAFD w GTA 5",
+    "caption": "Żółty hydrant pożarowy SAFD w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "fire_hose": {
     "id": "fire_hose",
@@ -399,36 +399,36 @@ export const PHOTOS_REGISTRY = {
   },
   "residential_house_fire": {
     "id": "residential_house_fire",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Impervious_Package_Company_Fire%2C_Keene_New_Hampshire_%284405843589%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Impervious_Package_Company_Fire,_Keene_New_Hampshire_(4405843589).jpg",
-    "alt": "Pożar budynku mieszkalnego w USA",
-    "caption": "Pożar budynku mieszkalnego w USA - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Keene Public Library and the Historical Society of Cheshire County from USA",
-    "license": "No restrictions",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/house-procopio.webp",
+    "sourceUrl": "",
+    "alt": "Dom jednorodzinny z garażem w GTA 5",
+    "caption": "Dom jednorodzinny z garażem w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "highrise_fire": {
     "id": "highrise_fire",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NASA_Demolition_of_the_Plum_Brook_Ordnance_Works_%28grc-2003-00829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Demolition_of_the_Plum_Brook_Ordnance_Works_(grc-2003-00829).jpg",
-    "alt": "Pożar w budynku wielokondygnacyjnym",
-    "caption": "Pożar w budynku wielokondygnacyjnym - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "NASA",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/highrise-eclipse.webp",
+    "sourceUrl": "",
+    "alt": "Wieżowiec mieszkalny Eclipse Towers w GTA 5",
+    "caption": "Wieżowiec mieszkalny Eclipse Towers w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "warehouse_fire": {
     "id": "warehouse_fire",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Butler_Island_Fire.jpg/1280px-Butler_Island_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butler_Island_Fire.jpg",
-    "alt": "Pożar magazynu lub obiektu przemysłowego",
-    "caption": "Pożar magazynu lub obiektu przemysłowego - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Hust01",
-    "license": "CC BY-SA 4.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/warehouse-darnell.webp",
+    "sourceUrl": "",
+    "alt": "Magazyn i hala przemysłowa Darnell Bros w GTA 5",
+    "caption": "Magazyn i hala przemysłowa Darnell Bros w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "fire_ventilation_roof": {
     "id": "fire_ventilation_roof",
@@ -476,14 +476,14 @@ export const PHOTOS_REGISTRY = {
   },
   "highway_crash_blocking": {
     "id": "highway_crash_blocking",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Desincarceration_chantier.jpeg/1280px-Desincarceration_chantier.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desincarceration_chantier.jpeg",
-    "alt": "Zabezpieczenie miejsca wypadku drogowego",
-    "caption": "Zabezpieczenie miejsca wypadku drogowego - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Wikimedia Commons Contributor",
-    "license": "CC BY-SA 3.0",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/senora-freeway.webp",
+    "sourceUrl": "",
+    "alt": "Autostrada Senora Freeway w GTA 5",
+    "caption": "Autostrada Senora Freeway w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "vehicle_stabilization": {
     "id": "vehicle_stabilization",
@@ -564,14 +564,14 @@ export const PHOTOS_REGISTRY = {
   },
   "wui_structure_protection": {
     "id": "wui_structure_protection",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/20130805-FS-UNK-0004_%289465370245%29.jpg/1280px-20130805-FS-UNK-0004_%289465370245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130805-FS-UNK-0004_(9465370245).jpg",
-    "alt": "Ochrona zabudowań na styku las-miasto (WUI)",
-    "caption": "Ochrona zabudowań na styku las-miasto (WUI) - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "U.S. Department of Agriculture",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/house-vinewood.webp",
+    "sourceUrl": "",
+    "alt": "Dom w strefie wzgórz Vinewood Hills (GTA 5)",
+    "caption": "Dom w strefie wzgórz Vinewood Hills (GTA 5)",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "hazmat_suits": {
     "id": "hazmat_suits",
@@ -817,14 +817,14 @@ export const PHOTOS_REGISTRY = {
   },
   "mountain_sar_helicopter": {
     "id": "mountain_sar_helicopter",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/FEMA_-_9153_-_Photograph_by_Jason_Pack_taken_on_11-20-2003_in_California.jpg/1280px-FEMA_-_9153_-_Photograph_by_Jason_Pack_taken_on_11-20-2003_in_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_9153_-_Photograph_by_Jason_Pack_taken_on_11-20-2003_in_California.jpg",
-    "alt": "Ratownictwo górskie i śmigłowiec SAR",
-    "caption": "Ratownictwo górskie i śmigłowiec SAR - fotografia rzeczywista (Wikimedia Commons)",
-    "author": "Jason Pack",
-    "license": "Public domain",
-    "provider": "Wikimedia Commons",
-    "verifiedDate": "2026-12-23"
+    "url": "/gta5/mount-chiliad.webp",
+    "sourceUrl": "",
+    "alt": "Szczyt Mount Chiliad w GTA 5 (teren SAR)",
+    "caption": "Szczyt Mount Chiliad w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   },
   "multi_agency_scene": {
     "id": "multi_agency_scene",
@@ -847,6 +847,39 @@ export const PHOTOS_REGISTRY = {
     "license": "GFDL",
     "provider": "Wikimedia Commons",
     "verifiedDate": "2026-12-23"
+  },
+  "gtav_gas_station": {
+    "id": "gtav_gas_station",
+    "url": "/gta5/ltd-gasoline.webp",
+    "sourceUrl": "",
+    "alt": "Stacja paliw LTD Gasoline w GTA 5",
+    "caption": "Stacja paliw LTD Gasoline w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
+  },
+  "gtav_station_paleto": {
+    "id": "gtav_station_paleto",
+    "url": "/gta5/station-paleto.webp",
+    "sourceUrl": "",
+    "alt": "Remiza strażacka w Paleto Bay (GTA 5)",
+    "caption": "Remiza strażacka w Paleto Bay (GTA 5)",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
+  },
+  "gtav_firetruck": {
+    "id": "gtav_firetruck",
+    "url": "/gta5/firetruck-gtav.webp",
+    "sourceUrl": "",
+    "alt": "Wóz gaśniczy w remizie w GTA 5",
+    "caption": "Wóz gaśniczy w remizie w GTA 5",
+    "author": "",
+    "license": "",
+    "provider": "GTA 5",
+    "verifiedDate": "2026-12-24"
   }
 };
 

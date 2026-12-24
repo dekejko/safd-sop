@@ -48,7 +48,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18 na miejscu. Auto osobowe w ogniu, brak osób w środku. Podajemy jedną linię, droga zwężona."
           },
           {
-            id: "call-gas-st", category: "Krytyczny", priority: "Krytyczny", photoId: "hazmat_tanker_placard",
+            id: "call-gas-st", category: "Krytyczny", priority: "Krytyczny", photoId: "gtav_gas_station",
             title: "Pożar stacji benzynowej",
             dispatch: "Płomień przy dystrybutorze na stacji przy Route 68, ludzie uciekają.",
             units: ["E18", "T18", "B18", "HM18", "LSSD"],

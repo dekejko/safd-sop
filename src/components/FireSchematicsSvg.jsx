@@ -731,20 +731,20 @@ export function FireSchematicSvg({ id }) {
 
     case "hydrant_pass_guide":
       return (
-        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Prawdziwy żółty hydrant oraz realna gaśnica ABC z naniesioną zasadą użycia P.A.S.S.">
+        <SvgFrame title="HYDRANTY (GTA 5 / SA) I GAŚNICA P.A.S.S." subtitle="Prawdziwy żółty hydrant SAFD z GTA 5 oraz realna gaśnica ABC z zasadą P.A.S.S.">
           <defs>
             <clipPath id="clipHydrant"><rect x="44" y="106" width="128" height="232" rx="10" /></clipPath>
             <clipPath id="clipExt"><rect x="436" y="106" width="132" height="232" rx="10" /></clipPath>
           </defs>
-          {/* Left panel: GTA 5 Yellow Hydrant */}
+          {/* Left panel: Real GTA 5 yellow SAFD Fire Hydrant (1280x720) */}
           <rect x="28" y="68" width="376" height="328" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
           <text x="48" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">HYDRANT W GTA 5 / SAN ANDREAS</text>
           <g clipPath="url(#clipHydrant)">
-            <svg x="44" y="106" width="128" height="232" viewBox="700 660 470 760" preserveAspectRatio="xMidYMid slice">
-              <image href="/guides/hydrant-yellow.jpg" x="0" y="0" width="1280" height="1920" />
-              {/* Subtle callout circles on cap (valve nut) & front nozzle */}
-              <circle cx="955" cy="708" r="24" fill="none" stroke="#38bdf8" strokeWidth="12" />
-              <circle cx="885" cy="1012" r="46" fill="none" stroke="#eab308" strokeWidth="12" />
+            <svg x="44" y="106" width="128" height="232" viewBox="468 48 344 624">
+              <image href="/gta5/hydrant-gtav.webp" x="0" y="0" width="1280" height="720" />
+              {/* Callout circles on real GTA 5 hydrant top valve nut & front outlet cap */}
+              <circle cx="634" cy="96" r="24" fill="none" stroke="#38bdf8" strokeWidth="11" />
+              <circle cx="738" cy="296" r="44" fill="none" stroke="#eab308" strokeWidth="11" />
             </svg>
           </g>
           <rect x="44" y="106" width="128" height="232" rx="10" fill="none" stroke="#eab308" strokeWidth="1.5" />
@@ -804,30 +804,30 @@ export function FireSchematicSvg({ id }) {
 
     case "building_sides_abcd":
       return (
-        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Prawdziwe zdjęcie z lotu ptaka - A zawsze od ulicy, dalej zgodnie ze wskazówkami zegara">
+        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Widok z góry z GTA 5 - A zawsze od drogi, dalej zgodnie ze wskazówkami zegara">
           <defs>
             <clipPath id="clipHouseAerial"><rect x="172" y="76" width="476" height="246" rx="14" /></clipPath>
           </defs>
-          {/* Real aerial drone photo cropped 1:1 around the ENTIRE red-roof estate complex next to the road */}
+          {/* Real GTA 5 aerial view (1280x720) cropped 1:1 with central standalone building and road along bottom */}
           <g clipPath="url(#clipHouseAerial)">
-            <svg x="172" y="76" width="476" height="246" viewBox="300 220 572 296">
-              <image href="/guides/house-aerial.jpg" x="0" y="0" width="1280" height="853" />
-              <rect x="0" y="0" width="1280" height="853" fill="rgba(11,7,8,0.12)" />
-              {/* Single clean red dashed collapse zone framing ALL 3 connected buildings */}
+            <svg x="172" y="76" width="476" height="246" viewBox="80 88 1120 578">
+              <image href="/gta5/house-aerial-gtav.webp" x="0" y="0" width="1280" height="720" />
+              <rect x="0" y="0" width="1280" height="720" fill="rgba(11,7,8,0.10)" />
+              {/* Single clean red dashed collapse zone framing the real standalone GTA 5 building */}
               <rect
-                x="392"
-                y="246"
-                width="380"
-                height="242"
-                rx="16"
-                fill="rgba(239,68,68,0.12)"
+                x="442"
+                y="162"
+                width="290"
+                height="282"
+                rx="18"
+                fill="rgba(239,68,68,0.14)"
                 stroke="#ef4444"
-                strokeWidth="5"
-                strokeDasharray="14 9"
+                strokeWidth="7"
+                strokeDasharray="18 11"
               />
               {/* Label attached directly to top-right corner of the collapse zone box */}
-              <rect x="598" y="232" width="174" height="26" rx="7" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
-              <text x="685" y="249" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">STREFA ZAWALENIA 1,5x</text>
+              <rect x="748" y="162" width="272" height="44" rx="10" fill="#991b1b" stroke="#fecaca" strokeWidth="3" />
+              <text x="884" y="191" textAnchor="middle" fill="#fff" fontSize="20" fontWeight="900">STREFA ZAWALENIA 1,5x</text>
             </svg>
           </g>
           <rect x="172" y="76" width="476" height="246" rx="14" fill="none" stroke="#e5c158" strokeWidth="2" />

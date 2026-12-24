@@ -84,6 +84,17 @@ export const SEC3_CHAPTERS = [
     sourceIds: ["osha_fire", "nfpa_1710", "usfa", "niosh_fire"],
     sections: [
       {
+        id: "ch-302-s0",
+        title: "Typowe budynki w GTA 5 / San Andreas",
+        type: "photo_grid",
+        cols: 3,
+        items: [
+          { photoId: "residential_house_fire", label: "Dom jednorodzinny (Paleto / Mirror Park)" },
+          { photoId: "highrise_fire", label: "Blok / Wieżowiec (Eclipse Towers / Alta)" },
+          { photoId: "warehouse_fire", label: "Magazyn / Hala przemysłowa (La Mesa / Cypress)" },
+        ]
+      },
+      {
         id: "ch-302-s1",
         title: "Różnice między typami budynków",
         type: "table",
