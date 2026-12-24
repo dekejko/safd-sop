@@ -332,7 +332,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Czy można opuścić miejsce zdarzenia bez wykonania dokumentacji (PCR / raportu akcji)?",
-    a: "Każdy incydent zakończony pomocą medyczną musi posiadać wpis PCR (dane pacjenta, MIST/SAMPLE, wykonane procedury, przekazanie), a każdy poważniejszy pożar lub akcja techniczna wymaga raportu końcowego w systemie CAD / dokumentacji stacji. Umożliwia to ciągłość opieki i analizę poakcyjną (AAR).",
+    a: "Z każdej akcji pożarniczej musi zostać sporządzony raport wraz ze zdjęciami przez nasz system raportów w SOP (zakładka Raporty). Każdy incydent zakończony pomocą medyczną powinien posiadać również kartę MIST / PCR. Umożliwia to ciągłość dokumentacji oraz analizę poakcyjną (AAR).",
   },
   {
     q: "Jak wygląda współpraca SAFD z LSPD/BCSO na miejscu wypadku drogowego (MVC)?",

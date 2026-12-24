@@ -38,7 +38,7 @@ export const SEC1_CHAPTERS = [
           { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz się w CAD/radiu, zakładasz mundur stacyjny i sprawdzasz na jaki wóz trafiasz.", photoId: "fire_station" },
           { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA, alarm PASS, radio, latarkę, wodę i sprzęt w skrytkach wozu.", photoId: "equipment_inspection" },
           { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch ubierasz właściwe ubranie (bojówka do ognia/wypadku, stacyjny na EMS) i wyjeżdżasz w pasach.", photoId: "alarm_turnout" },
-          { title: "Powrót, sprzątanie i raport", desc: "Tankujesz wóz, uzupełniasz sprzęt/butle, wpisujesz krótki raport ze zdarzenia i omawiasz akcję z załogą.", photoId: "fire_crew_briefing" },
+          { title: "Powrót, sprzątanie i raport", desc: "Tankujesz wóz, uzupełniasz sprzęt/butle, a po każdej akcji pożarniczej sporządzasz raport wraz ze zdjęciami w naszym systemie raportów (zakładka Raporty w SOP).", photoId: "fire_crew_briefing" },
         ]
       },
       {
@@ -109,7 +109,8 @@ export const SEC1_CHAPTERS = [
           { label: "Start służby", text: "Sprawdź status w CAD/radiu, dobierz właściwy mundur, wykonaj szybki przegląd wozu i SCBA." },
           { label: "Bezpieczeństwo przed szybkością", text: "Nie wyjeżdżaj bez pasów i bez potwierdzonego celu wezwania. Zero samowolnego self-dispatching na duże akcje bez zgody." },
           { label: "Dyscyplina i kultura", text: "Profesjonalne podejście do obywateli i innych służb. W sytuacjach konfliktowych załatwiaj sprawę przez przełożonego." },
-          { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, wpisz raport i zamelduj zejście ze służby na radiu." },
+          { label: "Obowiązkowe raportowanie", text: "Z każdej akcji pożarniczej musi zostać sporządzony raport wraz ze zdjęciami przez nasz system raportów w zakładce Raporty w SOP." },
+          { label: "Koniec służby", text: "Zatankuj i odstaw pojazd do garażu, uzupełnij zużyty sprzęt, dopilnuj wpisania raportów ze zdjęciami w zakładce Raporty i zamelduj zejście ze służby na radiu." },
           { label: "System ostrzeżeń (Strike System)", text: "Kary dyscyplinarne SAFD: upomnienie słowne -> wpis dyscyplinarny (strike) -> zawieszenie -> degradacja lub wydalenie ze służby." },
         ]
       },
