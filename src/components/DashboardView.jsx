@@ -225,6 +225,22 @@ export default function DashboardView({
             Otwórz spis SOP →
           </button>
         </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-2.5">
+          <button type="button" onClick={() => setActiveTab("reports")} className="safd-glass-bento p-3.5 rounded-2xl text-left cursor-pointer group flex items-center justify-between gap-2 border-[#e5c158]/30">
+            <div className="min-w-0">
+              <div className={`text-xs sm:text-[13px] font-black truncate ${isDark ? "text-[#e5c158]" : "text-red-800"}`}>Raporty ze zdarzeń i MIST</div>
+              <div className="text-[11px] opacity-70 truncate mt-0.5">Archiwum na stronie + automatyczna kompresja zdjęć</div>
+            </div>
+            <ChevronRight className="w-4 h-4 text-[#e5c158] shrink-0" />
+          </button>
+          <button type="button" onClick={() => setActiveTab("scenarios")} className="safd-glass-bento p-3.5 rounded-2xl text-left cursor-pointer group flex items-center justify-between gap-2">
+            <div className="min-w-0">
+              <div className={`text-xs sm:text-[13px] font-bold truncate ${isDark ? "text-white group-hover:text-[#e5c158]" : "text-slate-900"}`}>16 kart wezwań alarmowych</div>
+              <div className="text-[11px] opacity-65 truncate mt-0.5">Szybkie kroki działania i meldunki radiowe</div>
+            </div>
+            <ChevronRight className="w-4 h-4 opacity-50 group-hover:opacity-100 shrink-0" />
+          </button>
+        </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5">
           {quickLinks.map((ql) => (
             <button key={ql.id} type="button" onClick={() => onSelectChapter(ql.id)} className="safd-glass-bento p-3.5 rounded-2xl text-left cursor-pointer group flex items-center justify-between gap-2">

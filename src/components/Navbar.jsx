@@ -22,6 +22,7 @@ import {
 const PRIMARY_TABS = [
   { id: "dashboard", label: "Panel", fullLabel: "Panel Główny", icon: Home, accent: "#f87171", accentRgb: "248, 113, 113" },
   { id: "sop", label: "SOP", fullLabel: "Procedury SOP", icon: BookOpen, accent: "#e5c158", accentRgb: "229, 193, 88" },
+  { id: "reports", label: "Raporty", fullLabel: "Raporty SAFD", icon: FileText, accent: "#e5c158", accentRgb: "229, 193, 88" },
   { id: "vehicles", label: "Pojazdy", fullLabel: "Baza Pojazdów SAFD", icon: Truck, accent: "#fb923c", accentRgb: "251, 146, 60" },
   { id: "academy", label: "Szkolenia", fullLabel: "Akademia & Szkolenia", icon: GraduationCap, accent: "#34d399", accentRgb: "52, 211, 153" },
 ];

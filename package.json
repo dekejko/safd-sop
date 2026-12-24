@@ -9,9 +9,11 @@
     "build": "vite build",
     "preview": "vite preview",
     "fetch:photos": "node scripts/fetch-wikimedia-photos.mjs",
+    "optimize:images": "node scripts/optimize-images.mjs",
     "verify": "node scripts/verify-sop.mjs"
   },
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
     "lucide-react": "^1.41.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"

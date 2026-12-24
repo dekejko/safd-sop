@@ -17,7 +17,10 @@ import {
   Sparkles,
   Clock,
   ExternalLink,
+  CheckCircle2,
 } from "lucide-react";
+import { compressImageFile, formatBytes } from "../utils/imageOptimizer";
+import { publishReport } from "../utils/reportsStore";
 
 const MAX_PHOTOS = 10;
 const MAX_FILE_BYTES = 10 * 1024 * 1024; // 10 MB
@@ -347,9 +350,10 @@ function AttachmentsSection({
   );
 }
 
-export default function QuickToolsModal({ isOpen, onClose, initialTab = "report", isDark, onShowToast }) {
+export default function QuickToolsModal({ isOpen, onClose, initialTab = "report", isDark, onShowToast, onReportPublished }) {
   const [tab, setTab] = useState(initialTab);
   const [copied, setCopied] = useState(false);
+  const [publishing, setPublishing] = useState(false);
   const [previewPhoto, setPreviewPhoto] = useState(null);
 
   const [report, setReport] = useState(INITIAL_REPORT);
@@ -409,21 +413,19 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
         continue;
       }
       try {
-        const dataUrl = await readFileAsDataUrl(file);
-        accepted.push({
-          id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-          name: file.name || "zrzut-ekranu.png",
-          dataUrl,
-          caption: "",
-        });
+        const compressed = await compressImageFile(file, { maxWidth: 1400, maxHeight: 1400, quality: 0.80 });
+        accepted.push(compressed);
       } catch {
-        onShowToast?.(`Nie udało się wczytać pliku: ${file.name}`);
+        onShowToast?.(`Nie udało się skompresować pliku: ${file.name}`);
       }
     }
 
     if (accepted.length) {
       setter((prev) => [...prev, ...accepted].slice(0, MAX_PHOTOS));
-      onShowToast?.(`Dodano ${accepted.length} ${accepted.length === 1 ? "zdjęcie" : accepted.length < 5 ? "zdjęcia" : "zdjęć"}.`);
+      const orig = accepted.reduce((s, p) => s + (p.originalSize || 0), 0);
+      const comp = accepted.reduce((s, p) => s + (p.compressedSize || 0), 0);
+      const pct = orig > 0 ? Math.max(0, Math.round((1 - comp / orig) * 100)) : 0;
+      onShowToast?.(`Zoptymalizowano ${accepted.length} zdj. (${formatBytes(orig)} -> ${formatBytes(comp)}, -${pct}%).`);
     }
     if (skippedSize > 0) {
       onShowToast?.(`Pominięto ${skippedSize} plik(ów) przekraczających 10 MB.`);
@@ -689,6 +691,38 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
     setTimeout(() => setCopied(false), 1800);
   };
 
+  const handlePublishToSite = async (mode) => {
+    const isRep = mode === "report";
+    const payload = isRep
+      ? { type: "incident", ...report, links: reportLinks }
+      : { type: "mist", incidentNumber: makeIncidentNumber(), dateTime: formatNow(), ...mist, links: mistLinks };
+    const localPhotos = isRep ? reportPhotos : mistPhotos;
+    setPublishing(true);
+    try {
+      const { report: saved, storage } = await publishReport(payload, localPhotos);
+      if (isRep) {
+        setReport(INITIAL_REPORT);
+        setReportPhotos([]);
+        setReportLinks([]);
+      } else {
+        setMist(INITIAL_MIST);
+        setMistPhotos([]);
+        setMistLinks([]);
+      }
+      onShowToast?.(
+        storage === "cloud"
+          ? "Raport opublikowany w zakładce Raporty!"
+          : "Raport zapisany lokalnie w zakładce Raporty."
+      );
+      onReportPublished?.(saved);
+    } catch (err) {
+      console.error("[QuickToolsModal] publish error:", err);
+      onShowToast?.("Nie udało się opublikować raportu.");
+    } finally {
+      setPublishing(false);
+    }
+  };
+
   const handleClearCurrent = () => {
     if (tab === "report") {
       setReport(INITIAL_REPORT);
@@ -926,24 +960,18 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
               <div className="flex flex-wrap gap-2 pt-2">
                 <button
                   type="button"
+                  disabled={publishing}
+                  onClick={() => handlePublishToSite("report")}
+                  className="px-4 py-2 rounded-full bg-gradient-to-r from-red-700 to-red-600 hover:from-red-600 hover:to-red-500 text-white font-black border border-[#e5c158]/50 flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+                >
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#fde68a]" /> {publishing ? "Publikowanie..." : "Opublikuj w zakładce Raporty"}
+                </button>
+                <button
+                  type="button"
                   onClick={() => handleCopy(buildReportMd())}
-                  className="px-4 py-2 rounded-full bg-red-700 hover:bg-red-600 text-white font-bold flex items-center gap-1.5 cursor-pointer"
-                >
-                  {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />} Kopiuj raport
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handlePrint("report")}
                   className="safd-glass-icon-btn px-4 py-2 rounded-full font-bold flex items-center gap-1.5 cursor-pointer"
                 >
-                  <Printer className="w-3.5 h-3.5 text-[#e5c158]" /> Drukuj / Zapisz PDF
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleDownloadHtml("report")}
-                  className="safd-glass-icon-btn px-4 py-2 rounded-full font-bold flex items-center gap-1.5 cursor-pointer"
-                >
-                  <Download className="w-3.5 h-3.5 text-[#e5c158]" /> Pobierz raport (.html)
+                  {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-[#e5c158]" />} Kopiuj tekst
                 </button>
               </div>
             </>
@@ -990,24 +1018,18 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
               <div className="flex flex-wrap gap-2 pt-2">
                 <button
                   type="button"
+                  disabled={publishing}
+                  onClick={() => handlePublishToSite("mist")}
+                  className="px-4 py-2 rounded-full bg-gradient-to-r from-rose-700 to-rose-600 hover:from-rose-600 hover:to-rose-500 text-white font-black border border-[#e5c158]/50 flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+                >
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#fde68a]" /> {publishing ? "Publikowanie..." : "Opublikuj MIST w zakładce Raporty"}
+                </button>
+                <button
+                  type="button"
                   onClick={() => handleCopy(buildMistMd())}
-                  className="px-4 py-2 rounded-full bg-red-700 hover:bg-red-600 text-white font-bold flex items-center gap-1.5 cursor-pointer"
-                >
-                  {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />} Kopiuj MIST
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handlePrint("mist")}
                   className="safd-glass-icon-btn px-4 py-2 rounded-full font-bold flex items-center gap-1.5 cursor-pointer"
                 >
-                  <Printer className="w-3.5 h-3.5 text-[#e5c158]" /> Drukuj / Zapisz PDF
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleDownloadHtml("mist")}
-                  className="safd-glass-icon-btn px-4 py-2 rounded-full font-bold flex items-center gap-1.5 cursor-pointer"
-                >
-                  <Download className="w-3.5 h-3.5 text-[#e5c158]" /> Pobierz MIST (.html)
+                  {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-[#e5c158]" />} Kopiuj MIST
                 </button>
               </div>
             </>

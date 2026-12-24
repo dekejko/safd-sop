@@ -6,6 +6,7 @@ import TacticalHeroSection from "./components/TacticalHeroSection";
 import ChapterView from "./components/ChapterView";
 import DashboardView from "./components/DashboardView";
 import VehiclesView from "./components/VehiclesView";
+import ReportsView from "./components/ReportsView";
 import ScenariosView from "./components/ScenariosView";
 import DiagramsView from "./components/DiagramsView";
 import GlossaryView from "./components/GlossaryView";
@@ -22,6 +23,7 @@ import { ArrowUp, BookOpen, ChevronLeft, ChevronRight, FileText } from "lucide-r
 export default function App() {
   const [activeTab, setActiveTab] = useState("dashboard");
   const [activeChapterId, setActiveChapterId] = useState(() => ALL_CHAPTERS[0]?.id || "ch-101");
+  const [activeReportId, setActiveReportId] = useState("");
   const [highlightQuery, setHighlightQuery] = useState("");
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -70,14 +72,22 @@ export default function App() {
   }, [fontScale]);
 
   useEffect(() => {
-    const hash = window.location.hash.replace(/^#/, "");
-    if (!hash) return;
-    if (ALL_CHAPTERS.some((c) => c.id === hash)) {
-      setActiveChapterId(hash);
-      setActiveTab("sop");
-    } else if (["dashboard", "sop", "vehicles", "scenarios", "diagrams", "glossary", "checklists", "academy", "probie"].includes(hash)) {
-      setActiveTab(hash);
-    }
+    const applyHash = () => {
+      const hash = window.location.hash.replace(/^#/, "");
+      if (!hash) return;
+      if (hash === "reports" || hash.startsWith("reports/")) {
+        setActiveTab("reports");
+        setActiveReportId(hash.startsWith("reports/") ? hash.slice("reports/".length) : "");
+      } else if (ALL_CHAPTERS.some((c) => c.id === hash)) {
+        setActiveChapterId(hash);
+        setActiveTab("sop");
+      } else if (["dashboard", "sop", "vehicles", "scenarios", "diagrams", "glossary", "checklists", "academy", "probie"].includes(hash)) {
+        setActiveTab(hash);
+      }
+    };
+    applyHash();
+    window.addEventListener("hashchange", applyHash);
+    return () => window.removeEventListener("hashchange", applyHash);
   }, []);
 
   useEffect(() => {
@@ -144,8 +154,14 @@ export default function App() {
   const handleTabChange = (tabId) => {
     setActiveTab(tabId);
     setHighlightQuery("");
+    if (tabId !== "reports") setActiveReportId("");
     try { window.history.replaceState(null, "", tabId === "dashboard" ? window.location.pathname : `#${tabId}`); } catch {}
     window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const handleSelectReportId = (id) => {
+    setActiveReportId(id || "");
+    try { window.history.replaceState(null, "", id ? `#reports/${id}` : "#reports"); } catch {}
   };
 
   const handleOpenQuickTools = (tab = "report") => {
@@ -284,6 +300,16 @@ export default function App() {
               <VehiclesView vehicles={VEHICLES_CATALOG} isDark={isDark} onOpenLightbox={setLightboxItem} />
             )}
 
+            {activeTab === "reports" && (
+              <ReportsView
+                isDark={isDark}
+                initialReportId={activeReportId}
+                onSelectReportId={handleSelectReportId}
+                onOpenLightbox={setLightboxItem}
+                onShowToast={showToast}
+              />
+            )}
+
             {activeTab === "scenarios" && (
               <ScenariosView scenarios={CALLOUT_SCENARIOS} isDark={isDark} onOpenLightbox={setLightboxItem} onShowToast={showToast} />
             )}
@@ -374,7 +400,20 @@ export default function App() {
         isDark={isDark}
       />
       {quickToolsOpen && (
-        <QuickToolsModal isOpen={quickToolsOpen} onClose={() => setQuickToolsOpen(false)} initialTab={quickToolsTab} isDark={isDark} onShowToast={showToast} />
+        <QuickToolsModal
+          isOpen={quickToolsOpen}
+          onClose={() => setQuickToolsOpen(false)}
+          initialTab={quickToolsTab}
+          isDark={isDark}
+          onShowToast={showToast}
+          onReportPublished={(rep) => {
+            setQuickToolsOpen(false);
+            setActiveTab("reports");
+            setActiveReportId(rep.id);
+            try { window.history.replaceState(null, "", `#reports/${rep.id}`); } catch {}
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+        />
       )}
     </div>
   );

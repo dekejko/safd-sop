@@ -3,7 +3,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!assets/|guides/|gta5/|bg-fire\\.jpg|logo\\.png|favicon\\.png|manifest\\.webmanifest).*)",
+      "source": "/((?!api/|assets/|guides/|gta5/|bg-fire\\.jpg|logo\\.png|favicon\\.png|manifest\\.webmanifest).*)",
       "destination": "/index.html"
     }
   ],
