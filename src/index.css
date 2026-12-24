@@ -253,6 +253,13 @@ html.theme-contrast .safd-glass-nav-wrap {
   color: rgba(229, 231, 235, 0.72);
   border: 1px solid transparent;
   background: transparent;
+  transition: color 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.safd-glass-pill:active,
+.safd-glass-icon-btn:active,
+.safd-glass-bento:active,
+.safd-glass-tile:active {
+  transform: scale(0.98);
 }
 .safd-glass-pill:hover {
   color: #ffffff;
@@ -275,6 +282,7 @@ html.theme-contrast .safd-glass-nav-wrap {
   color: rgba(229, 231, 235, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.09);
   background: rgba(255, 255, 255, 0.04);
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .safd-glass-icon-btn:hover {
   color: #ffffff;
@@ -338,7 +346,7 @@ html.theme-contrast .safd-glass-nav-wrap {
   -webkit-backdrop-filter: blur(16px) saturate(160%);
   border: 1px solid rgba(255, 255, 255, 0.10);
   box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.10);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease;
 }
 .safd-glass-bento:hover {
   transform: translateY(-2px);
@@ -543,11 +551,57 @@ html.theme-contrast .safd-glass-tile-active * {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(8px) scale(0.994); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 .animate-fadeIn {
-  animation: fadeIn 0.2s ease-out both;
+  animation: fadeIn 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes drawerIn {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.animate-drawerIn {
+  animation: drawerIn 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.safd-accordion {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease;
+}
+.safd-accordion[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.safd-accordion-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+.safd-chevron {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.safd-chevron[data-open="true"] {
+  transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fadeIn,
+  .animate-drawerIn {
+    animation: none !important;
+  }
+  .safd-accordion,
+  .safd-chevron,
+  .safd-glass-bento,
+  .safd-glass-pill,
+  .safd-glass-icon-btn,
+  .safd-glass-tile {
+    transition: none !important;
+  }
 }
 
 .article-card {

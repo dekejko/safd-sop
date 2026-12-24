@@ -69,7 +69,7 @@ export default function MobileDrawer({
   return (
     <div className="fixed inset-0 z-50 flex justify-end lg:hidden no-print" role="dialog" aria-modal="true" aria-label="Menu mobilne SAFD">
       <div className="fixed inset-0 safd-glass-backdrop" onClick={onClose} />
-      <div className="relative m-2 w-[calc(100vw-1rem)] max-w-[390px] h-[calc(100dvh-1rem)] rounded-[26px] safd-glass-sidebar flex flex-col z-10 overflow-hidden animate-fadeIn">
+      <div className="relative m-2 w-[calc(100vw-1rem)] max-w-[390px] h-[calc(100dvh-1rem)] rounded-[26px] safd-glass-sidebar flex flex-col z-10 overflow-hidden animate-drawerIn">
         <div className={`px-4 pt-4 pb-3 border-b flex items-center justify-between gap-2 ${isDark ? "border-white/10" : "border-slate-900/10"}`}>
           <div className="flex items-center gap-2.5 min-w-0">
             <BadgeLogo className="w-9 h-9" />
@@ -140,18 +140,20 @@ export default function MobileDrawer({
                   <div key={g.id} className="space-y-1">
                     <button type="button" onClick={() => setExpandedGrp(open && !q ? null : g.id)} className="w-full px-3 py-2 rounded-xl safd-glass-tile flex items-center justify-between text-left cursor-pointer">
                       <span className="text-xs font-bold truncate"><span className="font-mono text-[#e5c158] mr-1.5">{g.code}</span>{g.title}</span>
-                      {open ? <ChevronDown className="w-3.5 h-3.5 shrink-0" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0" />}
+                      <ChevronRight className="w-3.5 h-3.5 shrink-0 safd-chevron" data-open={open ? "true" : "false"} />
                     </button>
-                    {open && (
-                      <div className="pl-2 space-y-0.5">
-                        {g.items.map((ch) => (
-                          <button key={ch.id} type="button" onClick={() => { onSelectChapter(ch.id); onClose?.(); }} className={`w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center gap-2 cursor-pointer ${activeChapterId === ch.id ? "safd-glass-tile-active font-bold" : "hover:bg-white/[0.06]"}`}>
-                            <span className="font-mono text-[10px] opacity-65 shrink-0">{ch.code}</span>
-                            <span className="truncate">{ch.shortTitle || ch.title}</span>
-                          </button>
-                        ))}
+                    <div className="safd-accordion" data-open={open ? "true" : "false"}>
+                      <div className="safd-accordion-inner">
+                        <div className="pl-2 space-y-0.5 pt-0.5">
+                          {g.items.map((ch) => (
+                            <button key={ch.id} type="button" onClick={() => { onSelectChapter(ch.id); onClose?.(); }} className={`w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center gap-2 cursor-pointer transition-colors ${activeChapterId === ch.id ? "safd-glass-tile-active font-bold" : "hover:bg-white/[0.06]"}`}>
+                              <span className="font-mono text-[10px] opacity-65 shrink-0">{ch.code}</span>
+                              <span className="truncate">{ch.shortTitle || ch.title}</span>
+                            </button>
+                          ))}
+                        </div>
                       </div>
-                    )}
+                    </div>
                   </div>
                 );
               })}

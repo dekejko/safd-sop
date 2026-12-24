@@ -123,56 +123,62 @@ export default function Sidebar({
                     <div className="text-[12px] font-bold truncate mt-0.5">{grp.shortTitle || grp.title}</div>
                   </div>
                 </div>
-                {isGrpOpen ? <ChevronDown className="w-3.5 h-3.5 shrink-0" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0" />}
+                {isGrpOpen ? <ChevronRight className="w-3.5 h-3.5 shrink-0 safd-chevron" data-open="true" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0 safd-chevron" data-open="false" />}
               </button>
 
-              {isGrpOpen && (
-                <div className="pl-1.5 space-y-1">
-                  {grpChapters.map((ch) => {
-                    const isActive = activeTab === "sop" && activeChapterId === ch.id;
-                    const isChOpen = openChapterId === ch.id;
-                    const hasSecs = (ch.sections || []).length > 1;
-                    return (
-                      <div key={ch.id} ref={isActive ? activeBtnRef : null} className={`rounded-xl overflow-hidden ${isActive ? "safd-glass-tile-active" : "safd-glass-tile"}`}>
-                        <div className="flex items-center gap-1 pr-1.5">
-                          <button
-                            type="button"
-                            onClick={() => onSelectChapter(ch.id)}
-                            className="flex-1 min-w-0 text-left px-2.5 py-2 text-[12px] flex items-center gap-2 cursor-pointer"
-                          >
-                            <span className={`font-mono text-[10px] font-bold shrink-0 ${isActive ? "text-[#e5c158]" : "opacity-65"}`}>{ch.code}</span>
-                            <span className={`truncate leading-snug ${isActive ? "font-bold" : "font-medium"}`}>{ch.shortTitle || ch.title}</span>
-                          </button>
-                          {hasSecs && (
+              <div className="safd-accordion" data-open={isGrpOpen ? "true" : "false"}>
+                <div className="safd-accordion-inner">
+                  <div className="pl-1.5 space-y-1 pt-0.5 pb-1">
+                    {grpChapters.map((ch) => {
+                      const isActive = activeTab === "sop" && activeChapterId === ch.id;
+                      const isChOpen = openChapterId === ch.id;
+                      const hasSecs = (ch.sections || []).length > 1;
+                      return (
+                        <div key={ch.id} ref={isActive ? activeBtnRef : null} className={`rounded-xl overflow-hidden transition-colors duration-200 ${isActive ? "safd-glass-tile-active" : "safd-glass-tile"}`}>
+                          <div className="flex items-center gap-1 pr-1.5">
                             <button
                               type="button"
-                              onClick={() => setOpenChapterId((prev) => (prev === ch.id ? null : ch.id))}
-                              aria-label="Rozwiń sekcje"
-                              className="p-1 opacity-65 hover:opacity-100 cursor-pointer"
+                              onClick={() => onSelectChapter(ch.id)}
+                              className="flex-1 min-w-0 text-left px-2.5 py-2 text-[12px] flex items-center gap-2 cursor-pointer"
                             >
-                              {isChOpen ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
+                              <span className={`font-mono text-[10px] font-bold shrink-0 ${isActive ? "text-[#e5c158]" : "opacity-65"}`}>{ch.code}</span>
+                              <span className={`truncate leading-snug ${isActive ? "font-bold" : "font-medium"}`}>{ch.shortTitle || ch.title}</span>
                             </button>
+                            {hasSecs && (
+                              <button
+                                type="button"
+                                onClick={() => setOpenChapterId((prev) => (prev === ch.id ? null : ch.id))}
+                                aria-label="Rozwiń sekcje"
+                                className="p-1 opacity-65 hover:opacity-100 cursor-pointer"
+                              >
+                                <ChevronRight className="w-3.5 h-3.5 safd-chevron" data-open={isChOpen ? "true" : "false"} />
+                              </button>
+                            )}
+                          </div>
+                          {hasSecs && (
+                            <div className="safd-accordion" data-open={isChOpen ? "true" : "false"}>
+                              <div className="safd-accordion-inner">
+                                <div className={`pl-6 pr-2 pb-1.5 pt-1 space-y-0.5 border-t ${isDark ? "border-white/10 bg-black/20" : "border-slate-200 bg-white/50"}`}>
+                                  {ch.sections.map((sec, si) => (
+                                    <button
+                                      key={sec.id || si}
+                                      type="button"
+                                      onClick={() => onSelectChapter(ch.id, "", sec.id)}
+                                      className="w-full text-left py-1 px-1.5 rounded-lg text-[11px] opacity-80 hover:opacity-100 hover:text-[#e5c158] truncate block cursor-pointer transition-colors"
+                                    >
+                                      {si + 1}. {sec.title}
+                                    </button>
+                                  ))}
+                                </div>
+                              </div>
+                            </div>
                           )}
                         </div>
-                        {isChOpen && hasSecs && (
-                          <div className={`pl-6 pr-2 pb-1.5 pt-1 space-y-0.5 border-t ${isDark ? "border-white/10 bg-black/20" : "border-slate-200 bg-white/50"}`}>
-                            {ch.sections.map((sec, si) => (
-                              <button
-                                key={sec.id || si}
-                                type="button"
-                                onClick={() => onSelectChapter(ch.id, "", sec.id)}
-                                className="w-full text-left py-1 px-1.5 rounded-lg text-[11px] opacity-80 hover:opacity-100 hover:text-[#e5c158] truncate block cursor-pointer"
-                              >
-                                {si + 1}. {sec.title}
-                              </button>
-                            ))}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
+                      );
+                    })}
+                  </div>
                 </div>
-              )}
+              </div>
             </div>
           );
         })}

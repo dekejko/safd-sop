@@ -267,17 +267,19 @@ export default function App() {
                   </button>
                 </div>
 
-                <ChapterView
-                  chapter={currentChapter}
-                  group={currentGroup}
-                  isDark={isDark}
-                  fontScale={fontScale}
-                  isPinned={pinnedIds.includes(currentChapter.id)}
-                  onTogglePin={() => togglePin(currentChapter.id)}
-                  onOpenLightbox={setLightboxItem}
-                  onShowToast={showToast}
-                  highlightQuery={highlightQuery}
-                />
+                <div key={currentChapter.id} className="animate-fadeIn">
+                  <ChapterView
+                    chapter={currentChapter}
+                    group={currentGroup}
+                    isDark={isDark}
+                    fontScale={fontScale}
+                    isPinned={pinnedIds.includes(currentChapter.id)}
+                    onTogglePin={() => togglePin(currentChapter.id)}
+                    onOpenLightbox={setLightboxItem}
+                    onShowToast={showToast}
+                    highlightQuery={highlightQuery}
+                  />
+                </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 no-print">
                   {prevChapter ? (
