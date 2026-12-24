@@ -316,16 +316,6 @@ export default function ReportsView({ isDark, initialReportId = "", onSelectRepo
             <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-red-600/20 border border-red-400/30 text-[#e5c158] inline-flex items-center gap-1.5">
               <FileText className="w-3 h-3" /> SAFD • Archiwum Raportów
             </span>
-            <span
-              className={`text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full inline-flex items-center gap-1.5 border ${
-                storageMode === "cloud"
-                  ? "bg-emerald-500/15 border-emerald-400/35 text-emerald-300"
-                  : "bg-amber-500/15 border-amber-400/35 text-amber-300"
-              }`}
-            >
-              {storageMode === "cloud" ? <Cloud className="w-3 h-3" /> : <HardDrive className="w-3 h-3" />}
-              {storageMode === "cloud" ? "Chmura SAFD" : "Pamięć lokalna"}
-            </span>
           </div>
           <h2 className={`text-xl sm:text-2xl font-black tracking-tight ${isDark ? "text-white" : "text-slate-900"}`}>
             {mode === "create"
@@ -731,11 +721,6 @@ export default function ReportsView({ isDark, initialReportId = "", onSelectRepo
                           <span className="absolute top-2 right-2 p-1.5 rounded-full bg-black/70 text-white opacity-80 group-hover:opacity-100">
                             <Maximize2 className="w-3.5 h-3.5" />
                           </span>
-                          {ph.compressedSize > 0 && (
-                            <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full text-[9.5px] font-mono font-bold bg-black/75 text-emerald-300 border border-white/15">
-                              {ph.format || "WebP"} • {formatBytes(ph.compressedSize)}{ph.savedPercent > 0 ? ` • -${ph.savedPercent}%` : ""}
-                            </span>
-                          )}
                         </div>
                         {ph.caption && (
                           <div className="p-2.5 text-xs font-semibold leading-snug">{ph.caption}</div>
@@ -989,9 +974,6 @@ export default function ReportsView({ isDark, initialReportId = "", onSelectRepo
                       >
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
-                      <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full text-[9.5px] font-mono font-bold bg-black/80 text-emerald-300 border border-white/15">
-                        {formatBytes(ph.originalSize)} → {formatBytes(ph.compressedSize)} (-{ph.savedPercent}%)
-                      </span>
                     </div>
                     <div className="p-2">
                       <input
