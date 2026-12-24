@@ -60,7 +60,7 @@ for (const f of [
   "public/logo.png",
   "public/favicon.png",
   "public/bg-fire.jpg",
-  "public/guides/car-side-alt.jpg",
+  "public/guides/car-profile-90.jpg",
   "public/guides/car-battery-bay.jpg",
   "public/guides/ev-battery.jpg",
   "public/guides/fire-hose-75.jpg",
@@ -68,7 +68,10 @@ for (const f of [
   "public/guides/hydrant-yellow.jpg",
   "public/guides/aed-real.jpg",
   "public/guides/tourniquet-real.jpg",
-  "public/guides/house-real.jpg",
+  "public/guides/house-aerial.jpg",
+  "public/guides/ppe-firefighter.jpg",
+  "public/guides/ppe-boots.jpg",
+  "public/guides/scba-real.jpg",
 ]) {
   if (!fs.existsSync(path.resolve(f))) err(`Missing asset: ${f}`);
 }

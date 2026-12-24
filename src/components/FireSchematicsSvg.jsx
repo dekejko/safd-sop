@@ -147,77 +147,133 @@ export function FireSchematicSvg({ id }) {
 
     case "scba_diagram":
       return (
-        <SvgFrame title="BUDOWA APARATU SCBA I SYSTEMU PASS" subtitle="Self-Contained Breathing Apparatus - nadciśnieniowy aparat powietrzny">
-          <rect x="305" y="105" width="90" height="190" rx="42" fill="#eab308" stroke="#fef08a" strokeWidth="3" />
-          <rect x="328" y="88" width="44" height="24" rx="6" fill="#9ca3af" stroke="#e5e7eb" strokeWidth="2" />
-          <rect x="292" y="160" width="116" height="18" rx="5" fill="#1f2937" stroke="#6b7280" strokeWidth="2" />
-          <rect x="292" y="220" width="116" height="18" rx="5" fill="#1f2937" stroke="#6b7280" strokeWidth="2" />
-          <circle cx="350" cy="200" r="14" fill="#ef4444" stroke="#fca5a5" strokeWidth="2" />
-          <text x="350" y="204" textAnchor="middle" fill="#fff" fontSize="7" fontWeight="900">PASS</text>
-          <path d="M350,90 C445,80 465,120 465,155" fill="none" stroke="#9ca3af" strokeWidth="8" />
-          <rect x="440" y="155" width="52" height="58" rx="22" fill="#1e293b" stroke="#bae6fd" strokeWidth="2.5" />
-          <text x="466" y="188" textAnchor="middle" fill="#bae6fd" fontSize="9" fontWeight="800">MASKA</text>
-          <line x1="295" y1="130" x2="215" y2="120" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="208" y="116" textAnchor="end" fill="#fff" fontSize="12" fontWeight="700">1. Butla powietrza</text>
-          <text x="208" y="131" textAnchor="end" fill="#d1d5db" fontSize="10">Powietrze sprężone (nie czysty tlen)</text>
-          <line x1="330" y1="95" x2="215" y2="180" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="208" y="178" textAnchor="end" fill="#fff" fontSize="12" fontWeight="700">2. Zawór główny i reduktor</text>
-          <text x="208" y="193" textAnchor="end" fill="#d1d5db" fontSize="10">Obniża ciśnienie do oddychania</text>
-          <line x1="338" y1="200" x2="215" y2="245" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="208" y="242" textAnchor="end" fill="#fca5a5" fontSize="12" fontWeight="700">3. System PASS</text>
-          <text x="208" y="257" textAnchor="end" fill="#d1d5db" fontSize="10">Alarm bezruchu ~30 sek. (głośny dźwięk)</text>
-          <line x1="292" y1="229" x2="215" y2="305" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="208" y="302" textAnchor="end" fill="#fff" fontSize="12" fontWeight="700">4. Noszak i pasy</text>
-          <text x="208" y="317" textAnchor="end" fill="#d1d5db" fontSize="10">Odporne na ciepło i obciążenie</text>
-          <line x1="492" y1="184" x2="575" y2="130" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="583" y="128" fill="#fff" fontSize="12" fontWeight="700">5. Maska pełnotwarzowa</text>
-          <text x="583" y="143" fill="#d1d5db" fontSize="10">Szczelność (Fit Test) + nadciśnienie</text>
-          <line x1="472" y1="213" x2="575" y2="200" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="583" y="198" fill="#fff" fontSize="12" fontWeight="700">6. Automat oddechowy (MMR)</text>
-          <text x="583" y="213" fill="#d1d5db" fontSize="10">Podaje powietrze przy wdechu</text>
-          <rect x="575" y="248" width="215" height="90" rx="10" fill="#2b1114" stroke="#ef4444" strokeWidth="1.5" />
-          <text x="590" y="272" fill="#fca5a5" fontSize="11" fontWeight="800">ZASADA BEZPIECZEŃSTWA</text>
-          <text x="590" y="290" fill="#f3f4f6" fontSize="10.5">• Sprawdź manometr przed wejściem</text>
-          <text x="590" y="306" fill="#f3f4f6" fontSize="10.5">• Alarm niskiego powietrza (vibra/gwizd)</text>
-          <text x="590" y="322" fill="#f3f4f6" fontSize="10.5">• Nigdy nie zdejmuj maski w dymie</text>
+        <SvgFrame title="BUDOWA APARATU SCBA I SYSTEMU PASS" subtitle="Prawdziwy aparat Scott Air-Pak NxG2 4.5 - sprężone powietrze (nie czysty tlen)">
+          <defs>
+            <clipPath id="clipScbaReal"><rect x="220" y="68" width="380" height="285" rx="12" /></clipPath>
+          </defs>
+          {/* Exact 4:3 frame matching scba-real.jpg (1280x960) -> ZERO distortion, 1:1 coords! */}
+          <g clipPath="url(#clipScbaReal)">
+            <svg x="220" y="68" width="380" height="285" viewBox="0 0 1280 960">
+              <image href="/guides/scba-real.jpg" x="0" y="0" width="1280" height="960" />
+              {/* Target dots directly on real Scott Air-Pak components */}
+              <circle cx="350" cy="240" r="22" fill="#e5c158" stroke="#0b0708" strokeWidth="6" />
+              <circle cx="485" cy="465" r="22" fill="#ef4444" stroke="#fff" strokeWidth="6" />
+              <circle cx="220" cy="765" r="22" fill="#38bdf8" stroke="#fff" strokeWidth="6" />
+              <circle cx="1025" cy="185" r="22" fill="#22c55e" stroke="#fff" strokeWidth="6" />
+              <circle cx="670" cy="460" r="22" fill="#eab308" stroke="#0b0708" strokeWidth="6" />
+              <circle cx="755" cy="805" r="22" fill="#f97316" stroke="#fff" strokeWidth="6" />
+              <circle cx="1020" cy="720" r="22" fill="#a855f7" stroke="#fff" strokeWidth="6" />
+            </svg>
+          </g>
+          <rect x="220" y="68" width="380" height="285" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
+
+          {/* Left callouts (dot mapped 1:1: sx = 220 + x*380/1280, sy = 68 + y*285/960) */}
+          <line x1="324" y1="139" x2="210" y2="112" stroke="#e5c158" strokeWidth="1.5" />
+          <text x="202" y="109" textAnchor="end" fill="#fff" fontSize="11.2" fontWeight="800">1. Noszak i szelki</text>
+          <text x="202" y="123" textAnchor="end" fill="#d1d5db" fontSize="9.2">Odporne na ciepło i ciężar</text>
+
+          <line x1="364" y1="206" x2="210" y2="206" stroke="#ef4444" strokeWidth="1.5" />
+          <text x="202" y="203" textAnchor="end" fill="#fca5a5" fontSize="11.2" fontWeight="800">2. System PASS</text>
+          <text x="202" y="217" textAnchor="end" fill="#d1d5db" fontSize="9.2">Alarm bezruchu ~30 s</text>
+
+          <line x1="285" y1="295" x2="210" y2="305" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="202" y="302" textAnchor="end" fill="#bae6fd" fontSize="11.2" fontWeight="800">3. Automat (MMR)</text>
+          <text x="202" y="316" textAnchor="end" fill="#d1d5db" fontSize="9.2">Czerwony przycisk purge</text>
+
+          {/* Right callouts */}
+          <line x1="524" y1="123" x2="612" y2="108" stroke="#22c55e" strokeWidth="1.5" />
+          <text x="618" y="105" fill="#86efac" fontSize="11.2" fontWeight="800">4. Manometr / konsola</text>
+          <text x="618" y="119" fill="#d1d5db" fontSize="9.2">Sprawdź przed wejściem</text>
+
+          <line x1="419" y1="205" x2="612" y2="205" stroke="#eab308" strokeWidth="1.5" />
+          <text x="618" y="202" fill="#fde047" fontSize="11.2" fontWeight="800">5. Butla powietrza</text>
+          <text x="618" y="216" fill="#d1d5db" fontSize="9.2">Sprężone (4500 PSI), nie tlen</text>
+
+          <line x1="523" y1="282" x2="612" y2="278" stroke="#a855f7" strokeWidth="1.5" />
+          <text x="618" y="275" fill="#e9d5ff" fontSize="11.2" fontWeight="800">6. Pas biodrowy</text>
+          <text x="618" y="289" fill="#d1d5db" fontSize="9.2">Przenosi ciężar z ramion</text>
+
+          <line x1="444" y1="307" x2="612" y2="338" stroke="#f97316" strokeWidth="1.5" />
+          <text x="618" y="335" fill="#fdba74" fontSize="11.2" fontWeight="800">7. Zawór główny</text>
+          <text x="618" y="349" fill="#d1d5db" fontSize="9.2">Zawsze otwarty do końca</text>
+
+          {/* Bottom safety bar */}
+          <rect x="28" y="366" width="764" height="38" rx="10" fill="#2b1114" stroke="#ef4444" strokeWidth="1.5" />
+          <text x="410" y="389" textAnchor="middle" fill="#fecaca" fontSize="10.2" fontWeight="800">
+            ZASADA: w każdym dymie i na dogaszaniu (overhaul) zakładasz maskę • alarm niskiego powietrza = natychmiastowe wyjście!
+          </text>
         </SvgFrame>
       );
 
     case "ppe_diagram":
       return (
-        <SvgFrame title="WYPOSAŻENIE OSOBISTE STRAŻAKA (PPE / TURNOUT GEAR)" subtitle="Pełna ochrona termiczna, mechaniczna i oddechowa do działań wewnętrznych">
-          {/* Silhouette */}
-          <circle cx="410" cy="112" r="24" fill="#d4a373" stroke="#111" strokeWidth="2" />
-          <path d="M376,105 C376,75 444,75 444,105 L458,112 L362,112 Z" fill="#dc2626" stroke="#fde68a" strokeWidth="2" />
-          <rect x="392" y="135" width="36" height="18" rx="6" fill="#f3f4f6" stroke="#9ca3af" />
-          <rect x="355" y="153" width="110" height="118" rx="16" fill="#7c5c3e" stroke="#e5c158" strokeWidth="2" />
-          <rect x="355" y="210" width="110" height="12" fill="#facc15" />
-          <rect x="355" y="236" width="110" height="12" fill="#facc15" />
-          <rect x="322" y="158" width="32" height="92" rx="12" fill="#7c5c3e" stroke="#e5c158" strokeWidth="1.5" />
-          <rect x="466" y="158" width="32" height="92" rx="12" fill="#7c5c3e" stroke="#e5c158" strokeWidth="1.5" />
-          <rect x="318" y="246" width="36" height="24" rx="8" fill="#1f2937" stroke="#f59e0b" strokeWidth="1.5" />
-          <rect x="466" y="246" width="36" height="24" rx="8" fill="#1f2937" stroke="#f59e0b" strokeWidth="1.5" />
-          <rect x="360" y="272" width="46" height="86" rx="8" fill="#6b4f35" stroke="#e5c158" strokeWidth="1.5" />
-          <rect x="414" y="272" width="46" height="86" rx="8" fill="#6b4f35" stroke="#e5c158" strokeWidth="1.5" />
-          <rect x="356" y="354" width="52" height="24" rx="6" fill="#111827" stroke="#d1d5db" strokeWidth="1.5" />
-          <rect x="412" y="354" width="52" height="24" rx="6" fill="#111827" stroke="#d1d5db" strokeWidth="1.5" />
-          {/* Callouts */}
-          {[
-            { x1: 378, y1: 94, x2: 265, y2: 96, t: "Hełm strażacki + gogle", s: "Ochrona głowy przed uderzeniem i żarem", align: "end" },
-            { x1: 392, y1: 144, x2: 265, y2: 158, t: "Kominiarka (Nomex / PBI)", s: "Osłona szyi, uszu i linii włosów", align: "end" },
-            { x1: 355, y1: 215, x2: 265, y2: 222, t: "Kurtka ochronna (Turnout Coat)", s: "3 warstwy: zewnętrzna, membrana, podszewka", align: "end" },
-            { x1: 318, y1: 258, x2: 265, y2: 288, t: "Rękawice strukturalne", s: "Chwyt narzędzi i bariera termiczna", align: "end" },
-            { x1: 444, y1: 100, x2: 555, y2: 96, t: "Latarka i znacznik", s: "Widoczność w gęstym dymie", align: "start" },
-            { x1: 465, y1: 190, x2: 555, y2: 162, t: "Radiostacja w etui / mikrofon", s: "Łączność pod kurtką lub na pasku", align: "start" },
-            { x1: 460, y1: 310, x2: 555, y2: 270, t: "Spodnie bojowe (Bunker Pants)", s: "Ochrona nóg, nakolanniki, taśmy", align: "start" },
-            { x1: 464, y1: 365, x2: 555, y2: 342, t: "Buty strażackie", s: "Podnosek, wkładka antyprzebiciowa", align: "start" },
-          ].map((c, i) => (
-            <g key={i}>
-              <line x1={c.x1} y1={c.y1} x2={c.x2} y2={c.y2} stroke="#e5c158" strokeWidth="1.5" />
-              <text x={c.align === "end" ? c.x2 - 8 : c.x2 + 8} y={c.y2 - 2} textAnchor={c.align} fill="#fff" fontSize="12" fontWeight="700">{c.t}</text>
-              <text x={c.align === "end" ? c.x2 - 8 : c.x2 + 8} y={c.y2 + 13} textAnchor={c.align} fill="#d1d5db" fontSize="10">{c.s}</text>
-            </g>
-          ))}
+        <SvgFrame title="WYPOSAŻENIE OSOBISTE STRAŻAKA (PPE / TURNOUT GEAR)" subtitle="Prawdziwe zdjęcia amerykańskiego strażaka w pełnym ubraniu bojowym (hełm -> buty)">
+          <defs>
+            <clipPath id="clipPpeMain"><rect x="280" y="64" width="222" height="332" rx="12" /></clipPath>
+            <clipPath id="clipPpeBoots"><rect x="618" y="246" width="140" height="150" rx="12" /></clipPath>
+          </defs>
+          {/* Exact portrait ratio matching ppe-firefighter.jpg (1280x1917 -> 222x332) */}
+          <g clipPath="url(#clipPpeMain)">
+            <svg x="280" y="64" width="222" height="332" viewBox="0 0 1280 1917">
+              <image href="/guides/ppe-firefighter.jpg" x="0" y="0" width="1280" height="1917" />
+              <circle cx="570" cy="240" r="26" fill="#ef4444" stroke="#fff" strokeWidth="8" />
+              <circle cx="245" cy="340" r="26" fill="#eab308" stroke="#0b0708" strokeWidth="8" />
+              <circle cx="515" cy="590" r="26" fill="#38bdf8" stroke="#fff" strokeWidth="8" />
+              <circle cx="235" cy="995" r="26" fill="#a855f7" stroke="#fff" strokeWidth="8" />
+              <circle cx="395" cy="1310" r="26" fill="#f97316" stroke="#fff" strokeWidth="8" />
+              <circle cx="665" cy="490" r="24" fill="#22c55e" stroke="#fff" strokeWidth="8" />
+              <circle cx="860" cy="710" r="26" fill="#38bdf8" stroke="#fff" strokeWidth="8" />
+              <circle cx="970" cy="1190" r="26" fill="#e5c158" stroke="#0b0708" strokeWidth="8" />
+            </svg>
+          </g>
+          <rect x="280" y="64" width="222" height="332" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
+
+          {/* Left callouts (sx = 280 + x*222/1280, sy = 64 + y*332/1917) */}
+          <line x1="379" y1="106" x2="268" y2="92" stroke="#ef4444" strokeWidth="1.5" />
+          <text x="260" y="89" textAnchor="end" fill="#fca5a5" fontSize="11.2" fontWeight="800">1. Hełm strażacki</text>
+          <text x="260" y="103" textAnchor="end" fill="#d1d5db" fontSize="9.1">Ochrona przed uderzeniem i żarem</text>
+
+          <line x1="322" y1="123" x2="268" y2="142" stroke="#eab308" strokeWidth="1.5" />
+          <text x="260" y="139" textAnchor="end" fill="#fde047" fontSize="11.2" fontWeight="800">2. Latarka na hełmie</text>
+          <text x="260" y="153" textAnchor="end" fill="#d1d5db" fontSize="9.1">Światło w zerowej widoczności</text>
+
+          <line x1="369" y1="166" x2="268" y2="195" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="260" y="192" textAnchor="end" fill="#bae6fd" fontSize="11.2" fontWeight="800">3. Maska SCBA</text>
+          <text x="260" y="206" textAnchor="end" fill="#d1d5db" fontSize="9.1">Szczelność + nadciśnienie</text>
+
+          <line x1="321" y1="236" x2="268" y2="249" stroke="#a855f7" strokeWidth="1.5" />
+          <text x="260" y="246" textAnchor="end" fill="#e9d5ff" fontSize="11.2" fontWeight="800">4. Radio / manometr</text>
+          <text x="260" y="260" textAnchor="end" fill="#d1d5db" fontSize="9.1">Łączność i odczyt powietrza</text>
+
+          <line x1="349" y1="291" x2="268" y2="306" stroke="#f97316" strokeWidth="1.5" />
+          <text x="260" y="303" textAnchor="end" fill="#fdba74" fontSize="11.2" fontWeight="800">5. Rękawice ognioodporne</text>
+          <text x="260" y="317" textAnchor="end" fill="#d1d5db" fontSize="9.1">Chwyt i bariera termiczna</text>
+
+          {/* Right callouts */}
+          <line x1="395" y1="149" x2="514" y2="96" stroke="#22c55e" strokeWidth="1.5" />
+          <text x="522" y="93" fill="#86efac" fontSize="11.2" fontWeight="800">6. Kominiarka (Nomex)</text>
+          <text x="522" y="107" fill="#d1d5db" fontSize="9.1">Chroni szyję, uszy i głowę</text>
+
+          <line x1="429" y1="187" x2="514" y2="152" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="522" y="149" fill="#bae6fd" fontSize="11.2" fontWeight="800">7. Uprząż aparatu SCBA</text>
+          <text x="522" y="163" fill="#d1d5db" fontSize="9.1">Trzyma butlę na plecach</text>
+
+          <line x1="448" y1="270" x2="514" y2="208" stroke="#e5c158" strokeWidth="1.5" />
+          <text x="522" y="205" fill="#fde68a" fontSize="11.2" fontWeight="800">8. Kurtka bojowa (3 warstwy)</text>
+          <text x="522" y="219" fill="#d1d5db" fontSize="9.1">Ogniem, parą i wodą + pasy</text>
+
+          {/* Real turnout pants & boots inset (Chicago firefighter) */}
+          <g clipPath="url(#clipPpeBoots)">
+            <svg x="618" y="246" width="140" height="150" viewBox="160 1290 430 460">
+              <image href="/guides/ppe-boots.jpg" x="0" y="0" width="1280" height="1925" />
+            </svg>
+          </g>
+          <rect x="618" y="246" width="140" height="150" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
+          <text x="610" y="280" textAnchor="end" fill="#fff" fontSize="10.2" fontWeight="800">9. Spodnie</text>
+          <text x="610" y="293" textAnchor="end" fill="#d1d5db" fontSize="8.8">bojowe</text>
+          <text x="610" y="346" textAnchor="end" fill="#fde047" fontSize="10.2" fontWeight="800">10. Buty</text>
+          <text x="610" y="359" textAnchor="end" fill="#d1d5db" fontSize="8.8">podnosek</text>
+          <text x="610" y="370" textAnchor="end" fill="#d1d5db" fontSize="8.8">+ wkładka</text>
         </SvgFrame>
       );
 
@@ -464,44 +520,51 @@ export function FireSchematicSvg({ id }) {
 
     case "car_anatomy_extrication":
       return (
-        <SvgFrame title="SŁUPKI SAMOCHODU (A-B-C-D), PODUSZKI I STREFY CIĘCIA" subtitle="Prawdziwe zdjęcie SUV-a z naniesionymi słupkami, strefami kurtyn SRS i bezpiecznym cięciem">
+        <SvgFrame title="SŁUPKI SAMOCHODU (A-B-C-D), PODUSZKI I STREFY CIĘCIA" subtitle="Czysty profil boczny 90° SUV-a - dokładne oznaczenie każdego słupka bez zniekształceń">
           <defs>
-            <clipPath id="clipCarSide"><rect x="28" y="68" width="516" height="238" rx="12" /></clipPath>
+            <clipPath id="clipCarProf90"><rect x="28" y="70" width="516" height="233" rx="12" /></clipPath>
           </defs>
-          {/* Real Ford Explorer photo cropped neatly with exact SVG overlay coordinate space */}
-          <g clipPath="url(#clipCarSide)">
-            <svg x="28" y="68" width="516" height="238" viewBox="120 110 1120 520" preserveAspectRatio="xMidYMid slice">
-              <image href="/guides/car-side-alt.jpg" x="0" y="0" width="1280" height="960" />
-              <rect x="0" y="0" width="1280" height="960" fill="rgba(11,7,8,0.16)" />
-              {/* Roof SRS red danger bar */}
-              <line x1="690" y1="210" x2="1095" y2="230" stroke="#ef4444" strokeWidth="14" strokeLinecap="round" strokeOpacity="0.9" />
-              {/* Pillar highlight lines matching actual SUV pillars */}
-              <line x1="600" y1="365" x2="682" y2="215" stroke="#22c55e" strokeWidth="16" strokeLinecap="round" strokeOpacity="0.92" />
-              <line x1="900" y1="368" x2="895" y2="216" stroke="#f59e0b" strokeWidth="18" strokeLinecap="round" strokeOpacity="0.92" />
-              <line x1="1055" y1="348" x2="1038" y2="225" stroke="#22c55e" strokeWidth="15" strokeLinecap="round" strokeOpacity="0.92" />
-              <line x1="1152" y1="336" x2="1110" y2="232" stroke="#ef4444" strokeWidth="16" strokeLinecap="round" strokeOpacity="0.92" />
-              {/* Safe cut circles */}
-              <circle cx="641" cy="290" r="19" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
-              <circle cx="897" cy="276" r="19" fill="none" stroke="#fde047" strokeWidth="6" strokeDasharray="8 6" />
-              <circle cx="1046" cy="285" r="19" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
-              {/* Badges directly above pillars */}
-              <rect x="618" y="138" width="90" height="44" rx="12" fill="#16a34a" stroke="#fff" strokeWidth="3" />
-              <text x="663" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">A</text>
-              <rect x="835" y="138" width="130" height="44" rx="12" fill="#d97706" stroke="#fff" strokeWidth="3" />
-              <text x="900" y="168" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">B (PAS)</text>
-              <rect x="985" y="138" width="84" height="44" rx="12" fill="#16a34a" stroke="#fff" strokeWidth="3" />
-              <text x="1027" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">C</text>
-              <rect x="1084" y="138" width="84" height="44" rx="12" fill="#dc2626" stroke="#fff" strokeWidth="3" />
-              <text x="1126" y="168" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">D</text>
+          {/* Exact 1:1 ratio: viewBox 1280 x 579 -> 516 x 233 (2.214 vs 2.211) ZERO slice distortion! */}
+          <rect x="28" y="70" width="516" height="233" rx="12" fill="#0d080a" />
+          <g clipPath="url(#clipCarProf90)">
+            <svg x="28" y="70" width="516" height="233" viewBox="0 -64 1280 579">
+              <image href="/guides/car-profile-90.jpg" x="0" y="0" width="1280" height="515" />
+              {/* Roof SRS danger bar along exact Audi Q5 roof rail */}
+              <line x1="646" y1="30" x2="1032" y2="44" stroke="#ef4444" strokeWidth="14" strokeLinecap="round" />
+              {/* Exact pillar overlays on real Audi Q5 side view */}
+              <line x1="422" y1="176" x2="646" y2="38" stroke="#22c55e" strokeWidth="18" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="744" y1="170" x2="740" y2="38" stroke="#f59e0b" strokeWidth="20" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="946" y1="170" x2="912" y2="42" stroke="#22c55e" strokeWidth="18" strokeLinecap="round" strokeOpacity="0.92" />
+              <line x1="1085" y1="168" x2="1020" y2="54" stroke="#ef4444" strokeWidth="18" strokeLinecap="round" strokeOpacity="0.92" />
+              {/* Safe cut marker circles */}
+              <circle cx="534" cy="107" r="20" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
+              <circle cx="742" cy="104" r="20" fill="none" stroke="#fde047" strokeWidth="6" strokeDasharray="8 6" />
+              <circle cx="929" cy="106" r="20" fill="none" stroke="#86efac" strokeWidth="6" strokeDasharray="8 6" />
+              {/* Badges directly above roof with vertical leader lines */}
+              <line x1="600" y1="10" x2="600" y2="-16" stroke="#22c55e" strokeWidth="5" />
+              <rect x="550" y="-56" width="100" height="42" rx="10" fill="#16a34a" stroke="#fff" strokeWidth="3" />
+              <text x="600" y="-28" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">A</text>
+
+              <line x1="740" y1="30" x2="740" y2="-16" stroke="#f59e0b" strokeWidth="5" />
+              <rect x="670" y="-56" width="140" height="42" rx="10" fill="#d97706" stroke="#fff" strokeWidth="3" />
+              <text x="740" y="-28" textAnchor="middle" fill="#fff" fontSize="22" fontWeight="900">B (PAS)</text>
+
+              <line x1="912" y1="36" x2="912" y2="-16" stroke="#22c55e" strokeWidth="5" />
+              <rect x="862" y="-56" width="100" height="42" rx="10" fill="#16a34a" stroke="#fff" strokeWidth="3" />
+              <text x="912" y="-28" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">C</text>
+
+              <line x1="1028" y1="44" x2="1028" y2="-16" stroke="#ef4444" strokeWidth="5" />
+              <rect x="978" y="-56" width="100" height="42" rx="10" fill="#dc2626" stroke="#fff" strokeWidth="3" />
+              <text x="1028" y="-28" textAnchor="middle" fill="#fff" fontSize="24" fontWeight="900">D</text>
             </svg>
           </g>
-          <rect x="28" y="68" width="516" height="238" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.45" strokeWidth="1.5" />
-          <rect x="38" y="274" width="210" height="22" rx="6" fill="rgba(0,0,0,0.78)" />
-          <text x="48" y="289" fill="#fca5a5" fontSize="9.5" fontWeight="800">CZERWONA LINIA = KURTYNY SRS</text>
+          <rect x="28" y="70" width="516" height="233" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.55" strokeWidth="1.5" />
+          <rect x="38" y="272" width="214" height="22" rx="6" fill="rgba(0,0,0,0.82)" />
+          <text x="46" y="287" fill="#fca5a5" fontSize="9.3" fontWeight="800">CZERWONA LINIA = KURTYNY SRS</text>
 
           {/* Legend panel on right */}
-          <rect x="560" y="68" width="235" height="238" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
-          <text x="578" y="94" fill="#e5c158" fontSize="11.5" fontWeight="900">ZNAKI I STREFY</text>
+          <rect x="560" y="70" width="235" height="233" rx="14" fill="#1b1114" stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" />
+          <text x="578" y="96" fill="#e5c158" fontSize="11.5" fontWeight="900">ZNAKI I STREFY</text>
           <rect x="578" y="110" width="18" height="10" rx="3" fill="#22c55e" />
           <text x="604" y="119" fill="#f3f4f6" fontSize="10.2" fontWeight="700">Słupki A / C - bezpieczne</text>
           <text x="604" y="132" fill="#9ca3af" fontSize="9">Tnij po zdjęciu plastiku</text>
@@ -741,40 +804,52 @@ export function FireSchematicSvg({ id }) {
 
     case "building_sides_abcd":
       return (
-        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Prawdziwy dom z Los Angeles - dzięki tym nazwom każdy w radiu od razu wie, gdzie pracujesz">
+        <SvgFrame title="STRONY BUDYNKU (A-B-C-D) I STREFA ZAWALENIA" subtitle="Prawdziwe zdjęcie z lotu ptaka - A zawsze od ulicy, dalej zgodnie ze wskazówkami zegara">
           <defs>
-            <clipPath id="clipHouse"><rect x="148" y="88" width="524" height="222" rx="14" /></clipPath>
+            <clipPath id="clipHouseAerial"><rect x="172" y="76" width="476" height="246" rx="14" /></clipPath>
           </defs>
-          {/* Outer red dashed collapse zone */}
-          <rect x="122" y="72" width="576" height="248" rx="18" fill="rgba(239,68,68,0.08)" stroke="#ef4444" strokeWidth="2.5" strokeDasharray="8 5" />
-          <text x="410" y="66" textAnchor="middle" fill="#fca5a5" fontSize="9.8" fontWeight="900">STREFA ZAWALENIA = 1,5x WYSOKOŚĆ ŚCIANY</text>
-          {/* Real LA house photo */}
-          <g clipPath="url(#clipHouse)">
-            <svg x="148" y="88" width="524" height="222" viewBox="60 30 1160 720" preserveAspectRatio="xMidYMid slice">
-              <image href="/guides/house-real.jpg" x="0" y="0" width="1280" height="853" />
-              <rect x="0" y="0" width="1280" height="853" fill="rgba(11,7,8,0.22)" />
+          {/* Real aerial drone photo cropped 1:1 around the ENTIRE red-roof estate complex next to the road */}
+          <g clipPath="url(#clipHouseAerial)">
+            <svg x="172" y="76" width="476" height="246" viewBox="300 220 572 296">
+              <image href="/guides/house-aerial.jpg" x="0" y="0" width="1280" height="853" />
+              <rect x="0" y="0" width="1280" height="853" fill="rgba(11,7,8,0.12)" />
+              {/* Single clean red dashed collapse zone framing ALL 3 connected buildings */}
+              <rect
+                x="392"
+                y="246"
+                width="380"
+                height="242"
+                rx="16"
+                fill="rgba(239,68,68,0.12)"
+                stroke="#ef4444"
+                strokeWidth="5"
+                strokeDasharray="14 9"
+              />
+              {/* Label attached directly to top-right corner of the collapse zone box */}
+              <rect x="598" y="232" width="174" height="26" rx="7" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
+              <text x="685" y="249" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="900">STREFA ZAWALENIA 1,5x</text>
             </svg>
           </g>
-          <rect x="148" y="88" width="524" height="222" rx="14" fill="none" stroke="#e5c158" strokeWidth="2" />
-          {/* A/B/C/D badges */}
-          <rect x="316" y="294" width="188" height="26" rx="8" fill="#ef4444" stroke="#fff" strokeWidth="1.5" />
-          <text x="410" y="311" textAnchor="middle" fill="#fff" fontSize="10.8" fontWeight="900">A - ALPHA (FRONT / ULICA)</text>
-          <rect x="28" y="184" width="136" height="28" rx="8" fill="#3b82f6" stroke="#fff" strokeWidth="1.5" />
-          <text x="96" y="202" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">B - BRAVO (LEWA)</text>
-          <rect x="328" y="76" width="164" height="24" rx="8" fill="#f97316" stroke="#fff" strokeWidth="1.5" />
-          <text x="410" y="92" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">C - CHARLIE (TYŁ)</text>
-          <rect x="656" y="184" width="136" height="28" rx="8" fill="#22c55e" stroke="#fff" strokeWidth="1.5" />
-          <text x="724" y="202" textAnchor="middle" fill="#0b0708" fontSize="10.2" fontWeight="900">D - DELTA (PRAWA)</text>
+          <rect x="172" y="76" width="476" height="246" rx="14" fill="none" stroke="#e5c158" strokeWidth="2" />
+          {/* A/B/C/D badges around the house sides */}
+          <rect x="316" y="302" width="188" height="24" rx="8" fill="#ef4444" stroke="#fff" strokeWidth="1.5" />
+          <text x="410" y="318" textAnchor="middle" fill="#fff" fontSize="10.4" fontWeight="900">A - ALPHA (FRONT / ULICA)</text>
+          <rect x="28" y="182" width="136" height="28" rx="8" fill="#3b82f6" stroke="#fff" strokeWidth="1.5" />
+          <text x="96" y="200" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">B - BRAVO (LEWA)</text>
+          <rect x="328" y="64" width="164" height="24" rx="8" fill="#f97316" stroke="#fff" strokeWidth="1.5" />
+          <text x="410" y="80" textAnchor="middle" fill="#fff" fontSize="10.2" fontWeight="900">C - CHARLIE (TYŁ)</text>
+          <rect x="656" y="182" width="136" height="28" rx="8" fill="#22c55e" stroke="#fff" strokeWidth="1.5" />
+          <text x="724" y="200" textAnchor="middle" fill="#0b0708" fontSize="10.2" fontWeight="900">D - DELTA (PRAWA)</text>
           {/* Street & apparatus bar */}
-          <rect x="28" y="332" width="764" height="58" rx="10" fill="#1f2937" stroke="#6b7280" strokeWidth="1.5" />
-          <line x1="28" y1="361" x2="792" y2="361" stroke="#facc15" strokeWidth="2" strokeDasharray="16 12" />
-          <circle cx="92" cy="350" r="11" fill="#facc15" stroke="#fff" strokeWidth="2" />
-          <text x="92" y="378" textAnchor="middle" fill="#fde047" fontSize="8.8" fontWeight="800">HYDRANT</text>
-          <rect x="172" y="340" width="165" height="40" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
-          <text x="254" y="364" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (W-75 -&gt; W-52)</text>
-          <rect x="492" y="340" width="175" height="40" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
-          <text x="579" y="364" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA / WEJŚCIE)</text>
-          <text x="410" y="407" textAnchor="middle" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>
+          <rect x="28" y="336" width="764" height="54" rx="10" fill="#1f2937" stroke="#6b7280" strokeWidth="1.5" />
+          <line x1="28" y1="363" x2="792" y2="363" stroke="#facc15" strokeWidth="2" strokeDasharray="16 12" />
+          <circle cx="92" cy="353" r="11" fill="#facc15" stroke="#fff" strokeWidth="2" />
+          <text x="92" y="381" textAnchor="middle" fill="#fde047" fontSize="8.8" fontWeight="800">HYDRANT</text>
+          <rect x="172" y="344" width="165" height="38" rx="8" fill="#991b1b" stroke="#fecaca" strokeWidth="2" />
+          <text x="254" y="367" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">ENGINE (W-75 -&gt; W-52)</text>
+          <rect x="492" y="344" width="175" height="38" rx="8" fill="#1e3a8a" stroke="#bfdbfe" strokeWidth="2" />
+          <text x="579" y="367" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900">TRUCK (DRABINA / WEJŚCIE)</text>
+          <text x="410" y="408" textAnchor="middle" fill="#d1d5db" fontSize="9.5">Strony liczymy ZAWSZE zgodnie z ruchem wskazówek zegara: A (front) -&gt; B (lewa) -&gt; C (tył) -&gt; D (prawa).</text>
         </SvgFrame>
       );
 
