@@ -121,7 +121,7 @@ export const SEC1_CHAPTERS = [
         items: [
           { photoId: "honor_guard_ceremony", label: "Mundur stacyjny / galowy (Class A / B / C)" },
           { photoId: "ppe_turnout_gear", label: "Ubranie bojowe (z SCBA lub bez)" },
-          { photoId: "eq_rotary_saw", label: "Strój roboczy na stacji / wyjazd techniczny (Station 18)" },
+          { photoId: "station18_workwear", label: "Strój roboczy na stacji / wyjazd techniczny (Station 18)" },
         ]
       },
       {

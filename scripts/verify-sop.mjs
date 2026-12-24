@@ -84,6 +84,7 @@ for (const f of [
   "public/gta5/firetruck-gtav.webp",
   "public/gta5/station18-exterior.jpg",
   "public/gta5/station18-sign.jpg",
+  "public/gta5/station18-workwear.jpg",
   "public/gta5/eq-saw.jpg",
   "public/gta5/eq-stabilizer.jpg",
   "public/gta5/eq-ppv-fan.jpg",
