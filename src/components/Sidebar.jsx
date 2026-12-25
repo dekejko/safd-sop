@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useRef } from "react";
 import {
-  Shield, Flame, Radio, HeartPulse, Biohazard, Siren,
+  Shield, Flame, Radio, HeartPulse, Biohazard, Siren, Award,
   Search, X, ChevronDown, ChevronRight, Brain, FileCheck, Star, Wrench,
 } from "lucide-react";
 
-const ICON_MAP = { Shield, Flame, Radio, HeartPulse, Biohazard, Siren };
+const ICON_MAP = { Shield, Flame, Radio, HeartPulse, Biohazard, Siren, Award };
 
 export default function Sidebar({
   groups = [],

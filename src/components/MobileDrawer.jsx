@@ -6,14 +6,14 @@ import {
 } from "lucide-react";
 
 const NAV_MODULES = [
-  { id: "dashboard", title: "Panel Główny", desc: "6 sekcji i szybkie skróty", icon: Home, accent: "#f87171" },
+  { id: "dashboard", title: "Panel Główny", desc: "7 sekcji i szybkie skróty", icon: Home, accent: "#f87171" },
   { id: "reports", title: "Raporty SAFD", desc: "Archiwum zdarzeń i kart MIST", icon: FileText, accent: "#e5c158" },
   { id: "vehicles", title: "Pojazdy SAFD", desc: "Flota 9 wozów + EMS", icon: Truck, accent: "#fb923c" },
   { id: "scenarios", title: "Wezwania Alarmowe", desc: "16 szybkich kart wezwań", icon: Siren, accent: "#fbbf24" },
   { id: "diagrams", title: "Schematy SVG", desc: "14 grafik edukacyjnych", icon: Compass, accent: "#fb923c" },
   { id: "checklists", title: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8" },
   { id: "glossary", title: "Słownik & FAQ", desc: "Pojęcia, skróty USA, pytania", icon: BookMarked, accent: "#a78bfa" },
-  { id: "academy", title: "Szkolenia i Akademia", desc: "Fiszki, egzamin, instruktorzy", icon: GraduationCap, accent: "#34d399" },
+  { id: "academy", title: "Szkolenia i Akademia", desc: "8 dywizji, kursy, fiszki, egzamin", icon: GraduationCap, accent: "#34d399" },
   { id: "probie", title: "Dla nowych (Probie)", desc: "Wdrożenie nowego strażaka", icon: Brain, accent: "#facc15" },
 ];
 

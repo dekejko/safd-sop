@@ -5,6 +5,7 @@ import { SEC3_CHAPTERS } from "./chapters/sec3_fire.js";
 import { SEC4_CHAPTERS } from "./chapters/sec4_ems.js";
 import { SEC5_CHAPTERS } from "./chapters/sec5_rescue.js";
 import { SEC6_CHAPTERS } from "./chapters/sec6_ops.js";
+import { SEC7_CHAPTERS } from "./chapters/sec7_divisions.js";
 
 export const SOP_GROUPS = [
   { id: "admin", code: "100", title: "Administracja i Organizacja", shortTitle: "Organizacja", icon: "Shield", accent: "#ef4444", description: "Stopnie, zasady służby, mundury, wyposażenie PPE/SCBA i flota pojazdów." },
@@ -13,6 +14,7 @@ export const SOP_GROUPS = [
   { id: "ems", code: "400", title: "Ratownictwo Medyczne (EMS)", shortTitle: "EMS", icon: "HeartPulse", accent: "#fb7185", description: "Schemat 3S + c-ABCDE, RKO/AED (AHA), EMT vs Paramedic, START i MIST." },
   { id: "rescue", code: "500", title: "Ratownictwo i HazMat", shortTitle: "Ratownictwo", icon: "Biohazard", accent: "#a855f7", description: "Wypadki drogowe, sprzęt hydrauliczny, NFPA 704, ERG i ratownictwo specjalne." },
   { id: "ops", code: "600", title: "Wezwania i Szkolenia", shortTitle: "Wezwania", icon: "Siren", accent: "#e5c158", description: "16 praktycznych kart wezwań alarmowych i program Akademii Probie." },
+  { id: "divisions", code: "700", title: "Dywizje i Wydziały", shortTitle: "Dywizje", icon: "Award", accent: "#10b981", description: "Wydziały operacyjne SAFD: SAR, HAZMAT, EMS Bureau, Air Ops, Marine Unit i Fire Marshals Office." },
 ];
 
 export const ALL_CHAPTERS = [
@@ -22,6 +24,7 @@ export const ALL_CHAPTERS = [
   ...SEC4_CHAPTERS,
   ...SEC5_CHAPTERS,
   ...SEC6_CHAPTERS,
+  ...SEC7_CHAPTERS,
 ];
 
 // Flat list of vehicles extracted directly from Chapter 104 for VehiclesView

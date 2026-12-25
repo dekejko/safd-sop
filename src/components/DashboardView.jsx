@@ -1,17 +1,17 @@
 import React from "react";
 import BadgeLogo from "./BadgeLogo";
 import {
-  Shield, Flame, Radio, HeartPulse, Biohazard, Siren,
+  Shield, Flame, Radio, HeartPulse, Biohazard, Siren, Award,
   Search, FileText, Truck, GraduationCap, ChevronRight,
 } from "lucide-react";
 
-const ICON_MAP = { Shield, Flame, Radio, HeartPulse, Biohazard, Siren };
+const ICON_MAP = { Shield, Flame, Radio, HeartPulse, Biohazard, Siren, Award };
 
 const MAIN_SHORTCUTS = [
   { id: "reports", title: "Raporty", desc: "Archiwum i nowy", icon: FileText, color: "#e5c158" },
   { id: "vehicles", title: "Pojazdy", desc: "Flota SAFD", icon: Truck, color: "#fb923c" },
   { id: "scenarios", title: "Wezwania", desc: "16 kart akcji", icon: Siren, color: "#f472b6" },
-  { id: "academy", title: "Akademia", desc: "Fiszki i test", icon: GraduationCap, color: "#34d399" },
+  { id: "academy", title: "Szkolenia", desc: "8 dywizji, kursy i test", icon: GraduationCap, color: "#34d399" },
 ];
 
 export default function DashboardView({

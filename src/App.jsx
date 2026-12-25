@@ -329,7 +329,12 @@ export default function App() {
             )}
 
             {(activeTab === "academy" || activeTab === "probie") && (
-              <AcademyView isDark={isDark} initialTab={activeTab === "probie" ? "probie" : "flashcards"} />
+              <AcademyView
+                isDark={isDark}
+                initialTab={activeTab === "probie" ? "probie" : "divisions"}
+                onOpenLightbox={setLightboxItem}
+                onSelectChapter={handleSelectChapter}
+              />
             )}
           </main>
 

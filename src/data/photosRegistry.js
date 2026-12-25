@@ -1034,6 +1034,116 @@ export const PHOTOS_REGISTRY = {
     "license": "",
     "provider": "SAFD",
     "verifiedDate": "2026-12-24"
+  },
+  "div_aerial_ladder_ops": {
+    "id": "div_aerial_ladder_ops",
+    "url": "/guides/div-aerial-ladder-ops.jpg",
+    "sourceUrl": "",
+    "alt": "Wóz drabiniasty z rozstawionymi podporami podczas pracy na dachu",
+    "caption": "Stabilizacja podpór i praca drabiną mechaniczną przy dachu budynku",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_sar_rubble_search": {
+    "id": "div_sar_rubble_search",
+    "url": "/guides/div-sar-rubble-search.jpg",
+    "sourceUrl": "",
+    "alt": "Zespół Search and Rescue z trójnogiem i sprzętem akustycznym na gruzowisku",
+    "caption": "Poszukiwania i nasłuch na gruzowisku - zespół SAR / US&R",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_hazmat_levels_decon": {
+    "id": "div_hazmat_levels_decon",
+    "url": "/guides/div-hazmat-levels-decon.jpg",
+    "sourceUrl": "",
+    "alt": "Technicy HazMat w gazoszczelnych kombinezonach Level A",
+    "caption": "Działania zespołu HazMat w kombinezonach ochrony najwyższego stopnia Level A",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_ems_als_monitor": {
+    "id": "div_ems_als_monitor",
+    "url": "/guides/div-ems-als-monitor.jpg",
+    "sourceUrl": "",
+    "alt": "Ambulans paramedyczny EMS w gotowości operacyjnej",
+    "caption": "Ambulans Paramedic / ALS gotowy do transportu i interwencji medycznych",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_air_ops_lz": {
+    "id": "div_air_ops_lz",
+    "url": "/guides/div-air-ops-lz.jpg",
+    "sourceUrl": "",
+    "alt": "Śmigłowiec ratowniczo-gaśniczy Air Operations w locie",
+    "caption": "Śmigłowiec gaśniczo-ratowniczy dywizji Air Operations",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_marine_swiftwater": {
+    "id": "div_marine_swiftwater",
+    "url": "/guides/div-marine-swiftwater.jpg",
+    "sourceUrl": "",
+    "alt": "Ratownik wodny Swiftwater w kasku, skafandrze i kamizelce asekuracyjnej",
+    "caption": "Ratownik wodny w skafandrze, kasku i kamizelce PFD w silnym nurcie",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_marine_port_boat": {
+    "id": "div_marine_port_boat",
+    "url": "/guides/div-marine-port-boat.jpg",
+    "sourceUrl": "",
+    "alt": "Statek pożarniczy podający wodę z działek w porcie",
+    "caption": "Działania gaśnicze na wodzie z wykorzystaniem działek wodnych statku pożarniczego",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_fmo_arson_vpattern": {
+    "id": "div_fmo_arson_vpattern",
+    "url": "/guides/div-fmo-arson-vpattern.jpg",
+    "sourceUrl": "",
+    "alt": "Pogorzelisko ze zwęglonymi elementami drewnianymi podczas oględzin",
+    "caption": "Oględziny pogorzeliska - analiza zwęgleń i kierunku rozwoju ognia",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_fmo_inspection": {
+    "id": "div_fmo_inspection",
+    "url": "/guides/div-fmo-inspection.jpg",
+    "sourceUrl": "",
+    "alt": "Inspektor ochrony przeciwpożarowej podczas instruktażu użycia gaśnicy",
+    "caption": "Prewencja i instruktaż bezpieczeństwa pożarowego - Fire Marshals Office",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
+  },
+  "div_instructors_academy": {
+    "id": "div_instructors_academy",
+    "url": "/guides/div-instructors-academy.jpg",
+    "sourceUrl": "",
+    "alt": "Instruktorzy i kadeci podczas ćwiczeń ogniowych na poligonie Akademii",
+    "caption": "Ćwiczenia ogniowe i nauka pracy z linią gaśniczą w Akademii SAFD",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-25"
   }
 };
 
