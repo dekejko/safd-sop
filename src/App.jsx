@@ -334,6 +334,7 @@ export default function App() {
                 initialTab={activeTab === "probie" ? "probie" : "divisions"}
                 onOpenLightbox={setLightboxItem}
                 onSelectChapter={handleSelectChapter}
+                onShowToast={showToast}
               />
             )}
           </main>

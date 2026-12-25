@@ -1144,6 +1144,105 @@ export const PHOTOS_REGISTRY = {
     "license": "",
     "provider": "SAFD",
     "verifiedDate": "2026-12-25"
+  },
+  "div_aerial_water_stream": {
+    "id": "div_aerial_water_stream",
+    "url": "/guides/div-aerial-water-stream.jpg",
+    "sourceUrl": "",
+    "alt": "Wóz drabiniasty typu Tower Ladder z działkami wodnymi w koszu",
+    "caption": "Drabina mechaniczna z koszem i działkami wodnymi (Elevated Master Stream)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_sar_rope_gear": {
+    "id": "div_sar_rope_gear",
+    "url": "/guides/div-sar-rope-gear.jpg",
+    "sourceUrl": "",
+    "alt": "Ćwiczenia ratownictwa wysokościowego i zjazdów linowych na wieży strażackiej",
+    "caption": "Trening ratownictwa linowego i ewakuacji z wysokości (SAR)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_hazmat_decon_corridor": {
+    "id": "div_hazmat_decon_corridor",
+    "url": "/guides/div-hazmat-decon-corridor.jpg",
+    "sourceUrl": "",
+    "alt": "Namiot dekontaminacyjny HazMat podczas zdejmowania kombinezonu ochronnego",
+    "caption": "Korytarz dekontaminacji technicznej (Warm Zone) - rozbieranie skażonego kombinezonu",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_ems_trauma_care": {
+    "id": "div_ems_trauma_care",
+    "url": "/guides/div-ems-trauma-care.jpg",
+    "sourceUrl": "",
+    "alt": "Ograniczenie ruchomości kręgosłupa u pacjenta urazowego przez zespół EMS",
+    "caption": "Stabilizacja kręgosłupa (SMR), kołnierz ortopedyczny i klocki boczne",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_ems_oxygen": {
+    "id": "div_ems_oxygen",
+    "url": "/guides/div-ems-oxygen.jpg",
+    "sourceUrl": "",
+    "alt": "Butla z tlenem medycznym, reduktor przepływu i maska z rezerwuarem",
+    "caption": "Zestaw do tlenoterapii EMS: butla tlenowa, reduktor i maska z rezerwuarem",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_air_ops_hoist": {
+    "id": "div_air_ops_hoist",
+    "url": "/guides/div-air-ops-hoist.jpg",
+    "sourceUrl": "",
+    "alt": "Śmigłowiec ratowniczy podejmujący ratownika na wciągarce nad wodą",
+    "caption": "Operacje wciągarki ratowniczej (Hoist) z zawisu nad wodą",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_marine_rescue_boat": {
+    "id": "div_marine_rescue_boat",
+    "url": "/guides/div-marine-rescue-boat.jpg",
+    "sourceUrl": "",
+    "alt": "Łódź ratowniczo-gaśnicza straży pożarnej w porcie",
+    "caption": "Jednostka pływająca ratownictwa portowego (docelowy kierunek rozbudowy floty)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_fmo_safety_exit": {
+    "id": "div_fmo_safety_exit",
+    "url": "/guides/div-fmo-safety-exit.jpg",
+    "sourceUrl": "",
+    "alt": "Czytelne oznakowanie drogi i wyjścia ewakuacyjnego w budynku",
+    "caption": "Kontrola oznakowania i drożności wyjść ewakuacyjnych (Inspekcja FMO)",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
+  },
+  "div_instructors_drill": {
+    "id": "div_instructors_drill",
+    "url": "/guides/div-instructors-drill.jpg",
+    "sourceUrl": "",
+    "alt": "Ćwiczenie siłowe strażaka na torze Keiser Sled pod okiem instruktora",
+    "caption": "Egzamin sprawnościowo-praktyczny (Keiser Sled) pod nadzorem instruktora",
+    "author": "",
+    "license": "",
+    "provider": "SAFD",
+    "verifiedDate": "2026-12-26"
   }
 };
 

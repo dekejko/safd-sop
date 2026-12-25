@@ -23,6 +23,11 @@ import {
   Sparkles,
   ExternalLink,
   Ban,
+  Lightbulb,
+  Radio,
+  Copy,
+  Check,
+  BookMarked,
 } from "lucide-react";
 import {
   PROBIE_HANDBOOK,
@@ -52,11 +57,13 @@ export default function AcademyView({
   initialTab = "divisions",
   onOpenLightbox,
   onSelectChapter,
+  onShowToast,
 }) {
   const [tab, setTab] = useState(initialTab);
   const [divFilter, setDivFilter] = useState("all");
   const [selectedDivId, setSelectedDivId] = useState(null);
   const [divSubTab, setDivSubTab] = useState("lessons");
+  const [copiedRadioIdx, setCopiedRadioIdx] = useState(null);
 
   // Division quiz & checklist state
   const [divQuizResults, setDivQuizResults] = useState(() => safeReadJson(DIV_QUIZ_KEY, {}));
@@ -334,7 +341,7 @@ export default function AcademyView({
 
                     <div className={`pt-2.5 border-t flex flex-wrap items-center justify-between gap-2 text-xs font-bold ${isDark ? "border-white/10" : "border-slate-200"}`}>
                       <span className="text-[11px] font-mono opacity-65 min-w-0">
-                        {d.lessons.length} lekcje • Quiz {d.quiz.length} pytań • {doneChecks}/{d.practicalChecklist.length}
+                        {d.lessons.length} {d.lessons.length === 4 ? "lekcje" : "lekcji"} • Quiz {d.quiz.length} pytań • {doneChecks}/{d.practicalChecklist.length}
                       </span>
                       <span className="text-[#e5c158] inline-flex items-center gap-1 shrink-0 group-hover:translate-x-0.5 transition-transform">
                         Otwórz <ArrowRight className="w-3.5 h-3.5" />
@@ -572,6 +579,15 @@ export default function AcademyView({
                               ))}
                             </ul>
                           </div>
+
+                          {les.tip && (
+                            <div className={`p-3 rounded-xl border text-xs flex items-start gap-2 ${
+                              isDark ? "bg-amber-950/30 border-[#e5c158]/35 text-amber-100" : "bg-amber-50 border-amber-300 text-amber-950"
+                            }`}>
+                              <Lightbulb className="w-4 h-4 text-[#e5c158] shrink-0 mt-0.5" />
+                              <span className="leading-snug"><strong className="text-[#e5c158]">Zapamiętaj:</strong> {les.tip}</span>
+                            </div>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -623,6 +639,60 @@ export default function AcademyView({
                     <div>
                       <strong className="block text-[11px] uppercase tracking-wider mb-0.5">Kluczowe ostrzeżenie</strong>
                       <span>{selectedDiv.cheatSheet.warning}</span>
+                    </div>
+                  </div>
+                )}
+
+                {selectedDiv.cheatSheet.glossary?.length > 0 && (
+                  <div className="space-y-2.5 pt-2">
+                    <h4 className="text-xs font-mono font-black uppercase tracking-wider text-[#e5c158] flex items-center gap-1.5">
+                      <BookMarked className="w-3.5 h-3.5" /> Słowniczek dywizji
+                    </h4>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                      {selectedDiv.cheatSheet.glossary.map((g, gi) => (
+                        <div key={gi} className="safd-glass-tile rounded-xl p-3 space-y-1">
+                          <div className="text-xs font-mono font-black text-[#e5c158]">{g.term}</div>
+                          <p className="text-xs opacity-85 leading-snug">{g.desc}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {selectedDiv.cheatSheet.radioSamples?.length > 0 && (
+                  <div className="space-y-2.5 pt-2">
+                    <h4 className="text-xs font-mono font-black uppercase tracking-wider text-sky-400 flex items-center gap-1.5">
+                      <Radio className="w-3.5 h-3.5" /> Przykładowe meldunki radiowe (Clear Speech)
+                    </h4>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      {selectedDiv.cheatSheet.radioSamples.map((rs, ri) => (
+                        <div
+                          key={ri}
+                          className={`rounded-2xl border p-3.5 space-y-2 ${
+                            isDark ? "bg-black/35 border-sky-500/25" : "bg-sky-50/70 border-sky-200"
+                          }`}
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-xs font-bold text-sky-400">{rs.label}</span>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                navigator.clipboard?.writeText(rs.text).catch(() => {});
+                                setCopiedRadioIdx(`${selectedDiv.id}-${ri}`);
+                                onShowToast?.(`Skopiowano meldunek: ${rs.label}`);
+                                setTimeout(() => setCopiedRadioIdx(null), 1800);
+                              }}
+                              className="safd-glass-icon-btn px-2.5 py-1 rounded-full text-[10.5px] font-semibold inline-flex items-center gap-1 cursor-pointer shrink-0"
+                            >
+                              {copiedRadioIdx === `${selectedDiv.id}-${ri}`
+                                ? <Check className="w-3 h-3 text-emerald-400" />
+                                : <Copy className="w-3 h-3" />}
+                              {copiedRadioIdx === `${selectedDiv.id}-${ri}` ? "Skopiowano" : "Kopiuj"}
+                            </button>
+                          </div>
+                          <p className="font-mono text-xs leading-relaxed opacity-95">{rs.text}</p>
+                        </div>
+                      ))}
                     </div>
                   </div>
                 )}
