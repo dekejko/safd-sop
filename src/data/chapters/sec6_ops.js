@@ -162,32 +162,69 @@ export const SEC6_CHAPTERS = [
     shortTitle: "Akademia i Egzaminy",
     badge: "Szkolenie",
     summary: "Ścieżka szkolenia od Probationary Firefighter do samodzielnego strażaka oraz zakres egzaminu teoretycznego i praktycznego.",
-    heroPhotoId: "fire_academy_training",
+    heroPhotoId: "div_instructors_academy",
     tags: ["akademia", "szkolenie", "probie", "egzamin", "teoria", "praktyka", "instruktor", "ftd"],
     sourceIds: ["nfpa_1001", "safd_rp"],
     sections: [
       {
+        id: "ch-602-s0",
+        title: "Ścieżka od Probationary do pełnego strażaka (4 kroki)",
+        type: "steps",
+        steps: [
+          { title: "1. Poznanie stacji, wozów i mundurów", desc: "Zaczynasz od zapoznania się z Station 18 lub Stacja 69, łańcuchem dowodzenia oraz podstawowym przeglądem sprzętu (SCBA, PASS, radio, skrytki wozu)." },
+          { title: "2. Trening praktyczny z instruktorem", desc: "Ćwiczysz podstawy gaszenia, rozwijania linii 1.75\"/5\", łączności Clear Speech (Kody 1, 2, 3, 4, 6, 7), stabilizacji aut i pierwszej pomocy BLS pod okiem instruktora." },
+          { title: "3. Egzamin teoretyczny i 5 arkuszy FTD", desc: "Zdajesz test ogólny w zakładce Szkolenia (30 pytań, min. 80%) oraz zaliczasz praktycznie 5 arkuszy FTD (Pass / Retest)." },
+          { title: "4. Awans na Firefighter i wybór dywizji", desc: "Po pozytywnym odbiorze otrzymujesz stopień Firefighter i możesz robić dalsze certyfikaty specjalistyczne (01-08: drabina, SAR, HAZMAT, EMS, Air Ops, Marine, FMO)." },
+        ]
+      },
+      {
         id: "ch-602-s1",
-        title: "Czego musi nauczyć się Probie (Station 18 / Stacja 69)",
+        title: "Czego dokładnie musi nauczyć się Probie (Station 18 / Stacja 69)",
         type: "table",
         headers: ["Blok szkolenia", "Co sprawdzamy w praktyce", "Zaliczenie"],
         rows: [
-          ["Podstawy i mundury", "Chain of Command, stopnie, dobór munduru i kontrola wozu", "Rozmowa + checklista"],
-          ["PPE i SCBA", "Szybkie ubranie bojówki, sprawdzenie butli, maski i PASS", "Demonstracja na stacji"],
-          ["Łączność i ICS", "Clear Speech + Kody 1, 2, 3, 4, 6, 7, Size-Up, CAN i MAYDAY LUNAR", "Ćwiczenie na radiu"],
-          ["Gaśnictwo", "Klasy pożarów, hydrant, linia gaśnicza, 2-In/2-Out", "Symulacja pożaru domu"],
-          ["Wypadki drogowe", "Blocking, stabilizacja pojazdu, zasady bezpieczeństwa EV", "Symulacja MVC"],
-          ["Podstawy medyczne BLS", "3S + c-ABCDE, RKO 100-120/min, AED, przekazanie MIST", "Scenariusz medyczny"],
-          ["Szkolenie z użycia drabiny", "Rozstawienie, asekuracja i praca z drabiny mechanicznej (osobny certyfikat po awansie na Firefighter)", "Egzamin praktyczny"],
+          ["Podstawy i mundury", "Chain of Command, stopnie, dobór munduru (Class A/B/C vs bojówka) i kontrola wozu", "Rozmowa + checklista"],
+          ["PPE i SCBA", "Szybkie ubranie bojówki, sprawdzenie butli (>=90%), maski, alarmu rezerwy i PASS", "Demonstracja na stacji"],
+          ["Łączność i ICS", "Clear Speech + Kody 1, 2, 3, 4, 6, 7, Size-Up 360, CAN, PAR i MAYDAY LUNAR", "Ćwiczenie na radiu"],
+          ["Gaśnictwo", "Klasy pożarów, hydrant 5\", linia 1.75\", ciśnienie 6-8 bar, zasada 2-In/2-Out", "Symulacja pożaru domu"],
+          ["Wypadki drogowe", "Blocking 20-30°, stabilizacja pojazdu, odpinanie minusa (-) i zasady EV", "Symulacja MVC"],
+          ["Podstawy medyczne BLS", "3S + c-ABCDE, staza, RKO 100-120/min, AED, SAMPLE i przekazanie MIST", "Scenariusz medyczny"],
+          ["Dalsze specjalizacje (po awansie)", "Osobne certyfikaty: Drabina, SAR / US&R, HAZMAT, EMS, Air Ops, Marine, FMO", "Egzamin dywizyjny"],
+        ]
+      },
+      {
+        id: "ch-602-s1b",
+        title: "Jak działają egzaminy i poprawka (Retest)",
+        type: "list",
+        items: [
+          { label: "Egzamin teoretyczny (30 pytań)", text: "Wymagane minimum 80% poprawnych odpowiedzi (24 / 30). Pod każdym pytaniem po zakończeniu masz krótkie wyjaśnienie błędów." },
+          { label: "Arkusze praktyczne FTD (5 modułów)", text: "Instruktor sprawdza na żywo: Basic Recruit, SCBA/PPE, Radio & ICS, Extrication/MVC oraz Final Probie Sign-Off." },
+          { label: "Co jeśli dostaniesz Retest?", text: "To nie jest porażka - instruktor jasno tłumaczy błąd (szczególnie BHP), ćwiczysz dany element jeszcze raz i podchodzisz ponownie bez presji." },
+        ]
+      },
+      {
+        id: "ch-602-s1c",
+        title: "Dalszy rozwój: 8 ścieżek dywizyjnych i certyfikatów",
+        type: "table",
+        headers: ["Nr", "Ścieżka", "Od czego to jest (krótko)"],
+        rows: [
+          ["01", "Apparatus & Aerial Operations", "Obsługa autopompy w barach, dowóz wody Tanker 88 i drabina Ladder 7 (certyfikat)"],
+          ["02", "Search & Rescue (SAR / US&R)", "Liny 2-linowe, gruzowisko ALL QUIET, przestrzenie zamknięte i ciężkie MVC"],
+          ["03", "HAZMAT Division", "Wycieki chemii, NFPA 704, ERG, strefy Hot/Warm/Cold, Level A/B/C i Decon"],
+          ["04", "EMS Bureau", "BLS vs ALS, stany nagłe, segregacja START, tlenoterapia i raporty PCR"],
+          ["05", "Air Operations", "Śmigłowiec Guardian, lądowiska LZ, wciągarka Hoist i zrzuty Bambi Bucket"],
+          ["06", "Marine / Swiftwater Unit", "Ratownictwo wodne i portowe, zakaz bojówki w wodzie, rzutka Throw Bag"],
+          ["07", "Fire Marshals Office (FMO)", "Dochodzenia popożarowe (V-pattern, Arson) oraz inspekcje ppoż. lokali"],
+          ["08", "Training & Instructors Bureau", "Prowadzenie Akademii, metoda NFPA 1041, bezpieczeństwo poligonu i AAR"],
         ]
       },
       {
         id: "ch-602-s2",
-        title: "Jak zdać i przejść dalej",
+        title: "Jak uczyć się najszybciej w zakładce Szkolenia",
         type: "alert",
         level: "info",
-        alertTitle: "Skorzystaj z interaktywnej zakładki Akademia",
-        content: "W górnym menu kliknij 'Szkolenia' (Akademia), aby przerobić 45 fiszek, rozwiązać próbny egzamin (30 pytań, próg 80%) oraz pobrać checklisty instruktorskie."
+        alertTitle: "Skorzystaj z interaktywnej zakładki Szkolenia",
+        content: "W górnym menu kliknij 'Szkolenia'. Najpierw przerób 8 obrazkowych ścieżek dywizyjnych (48 lekcji, ściągawki, słowniczki, meldunki radiowe i mini-quizy), a następnie utrwal wiedzę z 45 fiszek i próbnego egzaminu (30 pytań, próg 80%)."
       }
     ]
   }

@@ -35,10 +35,10 @@ export const SEC1_CHAPTERS = [
         title: "Jak wygląda zwykły dyżur (dla początkujących)",
         type: "steps",
         steps: [
-          { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz się w CAD/radiu, zakładasz mundur stacyjny i sprawdzasz na jaki wóz trafiasz.", photoId: "fire_station" },
-          { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA, alarm PASS, radio, latarkę, wodę i sprzęt w skrytkach wozu.", photoId: "equipment_inspection" },
-          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch ubierasz właściwe ubranie (bojówka do ognia/wypadku, stacyjny na EMS) i wyjeżdżasz w pasach.", photoId: "alarm_turnout" },
-          { title: "Powrót, sprzątanie i raport", desc: "Tankujesz wóz, uzupełniasz sprzęt/butle, a po każdej akcji pożarniczej sporządzasz raport wraz ze zdjęciami w naszym systemie raportów (zakładka Raporty w SOP).", photoId: "fire_crew_briefing" },
+          { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz gotowość na radiu i w systemie CAD, zakładasz mundur stacyjny (Class B/C lub roboczy) i sprawdzasz, do jakiego wozu zostałeś przydzielony (np. Engine 46, Ladder 7, Rescue 1).", photoId: "fire_station" },
+          { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA (min. 90%), czy alarm bezruchu PASS działa, czy radio i latarka są naładowane oraz czy na wozie jest woda, węże i apteczka. Sprzęt sprawdzasz zawsze przed wyjazdem, nigdy dopiero na miejscu pożaru.", photoId: "equipment_inspection" },
+          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch spokojnie i szybko dobierasz ubranie do rodzaju zdarzenia (pełna bojówka z SCBA do ognia/dymu, bojówka bez SCBA do wypadku drogowego, mundur stacyjny na EMS), wsiadasz i zapinasz pasy bezpieczeństwa.", photoId: "alarm_turnout" },
+          { title: "Powrót, sprzątanie i raport", desc: "Po powrocie tankujesz wóz, uzupełniasz wodę, wymieniasz puste butle SCBA, suszysz węże i spłukujesz sadzę ze stroju. Po każdej akcji pożarniczej sporządzasz raport wraz ze zdjęciami w naszym systemie raportów (zakładka Raporty w SOP).", photoId: "fire_crew_briefing" },
         ]
       },
       {
@@ -46,8 +46,8 @@ export const SEC1_CHAPTERS = [
         title: "Łańcuch dowodzenia (Chain of Command)",
         type: "alert",
         level: "warning",
-        alertTitle: "Zasada bezwzględna",
-        content: "Sprawy służbowe zgłaszasz zawsze do swojego bezpośredniego przełożonego. Pomijanie szczebli (np. pisanie od razu do Fire Chief z pominięciem Captaina) jest dopuszczalne wyłącznie w sprawach nadużyć przełożonego lub w sytuacji zagrożenia życia (MAYDAY)."
+        alertTitle: "Zasada bezwzględna - do kogo najpierw iść",
+        content: "Każdy ma jednego bezpośredniego przełożonego: Probationary i Firefighter zgłaszają sprawy do Lieutenant lub Captain, a Captain do Battalion Chief i wyżej (Command). Pomijanie szczebli (np. pisanie od razu do Fire Chief) jest dopuszczalne wyłącznie, gdy sprawa dotyczy nadużycia przełożonego albo w nagłym zagrożeniu życia (MAYDAY)."
       },
       {
         id: "ch-101-s3",
@@ -129,13 +129,13 @@ export const SEC1_CHAPTERS = [
         id: "ch-102-s2",
         title: "Warianty strojów - kiedy wybrać co",
         type: "table",
-        intro: "Wiele strojów w naszej szafce posiada warianty Class A / B / C oraz wersję bojową Z aparatem SCBA lub BEZ aparatu SCBA. Zawsze dobieraj zestaw adekwatny do wezwania.",
-        headers: ["Wariant", "Kiedy używasz", "Uwagi"],
+        intro: "Nie musisz zgadywać w szatni: większość strojów ma wariant służbowy (Class A/B/C) oraz bojowy (z aparatem SCBA lub bez). Jeśli zgłoszenie mówi o dymie, ogniu lub nieznanym zapachu - zawsze bierzesz wersję z SCBA.",
+        headers: ["Wariant", "Kiedy używasz", "Uwagi i przykład"],
         rows: [
-          ["Class A", "Uroczystości, awanse, wizyty oficjalne", "Mundur galowy"],
-          ["Class B / C", "Dyżur na stacji, wyjazdy EMS, czynności służbowe bez zagrożenia ogniem", "Mundur stacyjny / koszula / polo"],
-          ["Bojówka BEZ SCBA", "Wypadki drogowe, zabezpieczenie terenu, cięcie blachy bez dymu", "Pełna ochrona przed urazami, swoboda ruchu"],
-          ["Bojówka Z SCBA", "Pożary budynków, pożary pojazdów, gęsty dym, gazy", "Obowiązkowo aparat oddechowy przed wejściem w dym"],
+          ["Class A", "Uroczystości, awanse, wizyty oficjalne", "Pełny mundur galowy - nie wyjeżdżasz w nim na pożar"],
+          ["Class B / C", "Dyżur w remizie, wyjazdy EMS, przeglądy i patrole", "Wygodna koszula / polo stacyjne; brak ochrony przed ogniem i szkłem"],
+          ["Bojówka BEZ SCBA", "Wypadki drogowe, zabezpieczenie drogi, cięcie blachy bez dymu", "Chroni przed szkłem, ostrym metalem i chłodem, nie krępuje ruchów"],
+          ["Bojówka Z SCBA", "Pożary budynków, aut, garaży, gęsty dym, wycieki gazu", "Maska + butla obowiązkowe przed wejściem w każdy dym i atmosferę IDLH"],
         ]
       },
       {
@@ -188,6 +188,17 @@ export const SEC1_CHAPTERS = [
         type: "schematic",
         schematicId: "scba_diagram",
         caption: "SCBA (Self-Contained Breathing Apparatus) - powietrze sprężone, nie czysty tlen"
+      },
+      {
+        id: "ch-103-s2a",
+        title: "Jak działa butla SCBA w praktyce (po ludzku)",
+        type: "list",
+        items: [
+          { label: "Ile naprawdę masz powietrza?", text: "Na etykiecie butli może być napisane 45 minut, ale w ciężkim wysiłku (bieganie, dym, stres) realny czas pracy to ok. 20-30 minut. Dlatego zawsze planujesz wyjście z zapasem." },
+          { label: "Kiedy włącza się alarm rezerwy?", text: "Gdy ciśnienie spadnie do ok. 33% (jedna trzecia butli), aparat zaczyna głośno piszczeć lub wibrować. To sygnał do NATYCHMIASTOWEGO wyjścia z budynku, a nie kończenia pokoju." },
+          { label: "Co to jest system PASS?", text: "Mały czujnik na uprzęży SCBA. Jeśli strażak nie rusza się przez ok. 30 sekund, PASS uruchamia bardzo głośną syrenę i błyski, dzięki którym koledzy znajdą go w gęstym dymie." },
+          { label: "Dlaczego robimy Gross Decon i Clean Cab?", text: "Sadza na bojówce zawiera toksyczne i rakotwórcze związki. Spłukanie ubrania wodą po wyjściu z ognia (Gross Decon) i niepakowanie brudnego stroju do kabiny wozu (Clean Cab) chronią zdrowie całej załogi." },
+        ]
       },
       {
         id: "ch-103-s2b",

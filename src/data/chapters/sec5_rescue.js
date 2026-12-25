@@ -46,13 +46,25 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-501-s1e",
-        title: "Odpinanie akumulatora - 4 proste kroki",
+        title: "Odpinanie akumulatora i stabilizacja - dlaczego w takiej kolejności?",
         type: "list",
         items: [
-          { label: "1. Wyłącz zapłon (i otwórz szyby/bagażnik)", text: "Najpierw opuść szyby jeśli jeszcze działa prąd. W aucie EV odsuń kluczyk ponad 5 metrów od pojazdu." },
+          { label: "Dlaczego NAJPIERW stabilizujemy auto?", text: "Samochód na kołach lub na boku kołysze się przy każdym ruchu ratownika. Kliny i podpory (struts) unieruchamiają wrak, dzięki czemu nie przesunie się podczas cięcia i nie pogłębi urazu kręgosłupa pacjenta." },
+          { label: "1. Wyłącz zapłon (i otwórz szyby/bagażnik)", text: "Najpierw opuść szyby jeśli jeszcze działa prąd. W aucie EV odsuń kluczyk ponad 5 metrów od pojazdu, aby auto nie ruszyło niespodziewanie." },
           { label: "2. Znajdź akumulator 12V", text: "Najczęściej pod maską. Jeśli go tam nie ma, sprawdź: bagażnik, pod fotelem/kanapą albo przednie nadkole." },
-          { label: "3. NAJPIERW CZARNY MINUS (-)", text: "Odkręcasz lub odcinasz najpierw czarny przewód masy (-) - dzięki temu klucz nie zrobi zwarcia z karoserią auta!" },
+          { label: "3. NAJPIERW CZARNY MINUS (-) - dlaczego?", text: "Cała metalowa karoseria jest połączona z minusem. Gdy odkręcasz najpierw czarny minus (-), przypadkowe dotknięcie kluczem do blachy nie zrobi zwarcia ani iskry przy oparach paliwa!" },
           { label: "4. Zabezpiecz i dopiero PLUS (+)", text: "Zawiń zdjętą klemę taśmą lub odsuń na bok, żeby nie wróciła na styk. Potem dopiero czerwony plus (+) lub pętla Cut Loop." },
+        ]
+      },
+      {
+        id: "ch-501-s1f",
+        title: "3 najczęstsze techniki uwalniania (po ludzku)",
+        type: "table",
+        headers: ["Technika", "Kiedy stosujesz", "Jak wygląda w skrócie"],
+        rows: [
+          ["Otwarcie / zdjęcie drzwi", "Klamka nie działa (najczęstszy przypadek)", "Rozpieracz przy zamku lub zawiasach; wcześniej sprawdź, czy nie ma otwartych drzwi obok"],
+          ["Zdjęcie dachu (Roof Removal)", "Pacjent ma podejrzenie urazu kręgosłupa lub auto na dachu", "Po zdjęciu plastików (Peel & Peek) tniesz słupki A/B/C i bezpiecznie zdejmujesz cały dach"],
+          ["Odgięcie deski (Dash Roll)", "Nogi kierowcy zakleszczone pod deską / pedałami", "Nacięcie u dołu słupka A + rozpieracz cylindrowy (ram) odpycha deskę do przodu"],
         ]
       },
       {
@@ -129,23 +141,41 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-502-s3",
-        title: "Przewodnik ERG 2024 - 4 kolory stron",
+        title: "Przewodnik ERG 2024 - jak go używać w 3 krokach",
         type: "table",
+        intro: "Przykład: widzisz z daleka ciężarówkę z tablicą UN 1203. Otwierasz żółte strony pod 1203 (benzyna) -> sprawdzasz numer poradnika (128) -> otwierasz pomarańczowe strony (128) i od razu wiesz, jak daleko odsunąć ludzi i czym gasić.",
         headers: ["Kolor stron", "Do czego służy"],
         rows: [
           ["Żółte", "Wyszukiwanie po 4-cyfrowym numerze UN/NA z tablicy ciężarówki lub wagonu"],
           ["Niebieskie", "Wyszukiwanie po nazwie substancji chemicznej (alfabetycznie)"],
           ["Pomarańczowe", "Gotowe zalecenia ratownicze: dystans izolacji, pożar, wyciek, pierwsza pomoc"],
-          ["Zielone", "Dystanse ochronne dla gazów toksycznych przy wdychaniu (dzień / noc)"],
+          ["Zielone", "Dystanse ochronne dla gazów toksycznych przy wdychaniu (inne w dzień, inne w nocy!)"],
         ]
       },
       {
         id: "ch-502-s4",
-        title: "9 klas DOT (skrót)",
+        title: "9 klas DOT - codzienne przykłady",
+        type: "table",
+        headers: ["Klasa", "Co to jest", "Przykłady z drogi"],
+        rows: [
+          ["1", "Materiały wybuchowe", "Fajerwerki, amunicja, ładunki przemysłowe"],
+          ["2", "Gazy sprężone i skroplone", "Butle LPG/propan, chlor, tlen, acetylen"],
+          ["3", "Ciecze łatwopalne", "Benzyna, olej napędowy, rozpuszczalniki, farby"],
+          ["4", "Ciała stałe łatwopalne", "Zapałki, siarka, substancje reagujące z wodą"],
+          ["5", "Utleniacze i nadtlenki", "Nawóz saletrzany, chemia basenowa (podsycają ogień!)"],
+          ["6", "Trucizny i zakaźne", "Pestycydy, odpady medyczne, cyjanki"],
+          ["7", "Promieniotwórcze", "Źródła medyczne lub przemysłowe (zachowaj duży dystans)"],
+          ["8", "Żrące", "Kwas akumulatorowy, ług sodowy (żrące dla skóry i metali)"],
+          ["9", "Inne niebezpieczne", "Baterie litowo-jonowe, suchy lód, gorący asfalt"],
+        ]
+      },
+      {
+        id: "ch-502-s4b",
+        title: "Zwykły wóz (Engine 46) vs zespół HazMat (Squad 8)",
         type: "list",
         items: [
-          "1: Wybuchowe | 2: Gazy | 3: Ciecze łatwopalne | 4: Ciała stałe łatwopalne / reaktywne z wodą",
-          "5: Utleniacze i nadtlenki | 6: Toksyczne i zakaźne | 7: Promieniotwórcze | 8: Żrące (kwasy/zasady) | 9: Inne niebezpieczne"
+          { label: "Engine 46 (poziom Awareness)", text: "Zatrzymuje się pod wiatr i z góry, odczytuje tablicę lornetką, nie wchodzi w chmurę ani kałużę, zamyka drogę z policją i wzywa Squad 8." },
+          { label: "Squad 8 (poziom Technician)", text: "Rozstawia korytarz dekontaminacji (Warm Zone), wchodzi parą w kombinezonach Level A/B z detektorami, zatrzymuje wyciek i zabezpiecza środowisko." },
         ]
       },
       {
@@ -183,11 +213,36 @@ export const SEC5_CHAPTERS = [
         type: "cards",
         cols: 3,
         items: [
-          { title: "Wysokościowe / Linowe", photoId: "rope_rescue", badge: "Rope", desc: "Praca na linach z podwójnym systemem (lina robocza + asekuracyjna), ochrona krawędzi i szybka ewakuacja przed urazem wiszenia." },
-          { title: "Wodne i powodziowe", photoId: "water_swiftwater_rescue", badge: "Swiftwater", desc: "Nigdy nie wchodź w wartki nurt w ciężkiej bojówce. Użyj kamizelek, rzutek, łodzi i asekuracji z brzegu." },
-          { title: "Górskie SAR", photoId: "mountain_sar_helicopter", badge: "Air / SAR", desc: "Poszukiwania w trudnym terenie (Mount Chiliad, kaniony). Współpraca ze śmigłowcem, LSSD i SASPR." },
-          { title: "Przestrzenie zamknięte", photoId: "confined_space_rescue", badge: "Confined", desc: "Studzienki, silosy, zbiorniki. Najpierw pomiar gazów, wentylacja, izolacja mediów i asekuracja przed wejściem." },
-          { title: "Gruzowiskowe (US&R)", photoId: "usar_rubble_rescue", badge: "Collapse", desc: "Po zawaleniu budynku wyznacz strefę zawalenia, zachowaj ciszę do nasłuchu (ALL QUIET) i nie podnosić gruzu bez stemplowania." },
+          { title: "Wysokościowe / Linowe", photoId: "rope_rescue", badge: "Rope", desc: "Praca na linach zawsze z podwójnym systemem (lina robocza + niezależna lina asekuracyjna). Każda ostra krawędź ma osłonę, a poszkodowanego opuszczasz szybko, by uniknąć groźnego urazu wiszenia (Suspension Trauma)." },
+          { title: "Wodne i powodziowe", photoId: "div_marine_swiftwater", badge: "Swiftwater", desc: "Nigdy nie wchodź w wartki nurt w ciężkiej bojówce - mokre ubranie ściąga na dno! Działasz od brzegu (Reach -> Throw -> Row -> Go) w kamizelce PFD i kasku wodnym." },
+          { title: "Górskie SAR", photoId: "mountain_sar_helicopter", badge: "Air / SAR", desc: "Poszukiwania zaginionych i ewakuacje z kanionów oraz szczytów (np. Mount Chiliad). Podziel mapę na sektory i współpracuj ze śmigłowcem Guardian, LSSD i SASPR." },
+          { title: "Przestrzenie zamknięte", photoId: "confined_space_rescue", badge: "Confined", desc: "Studzienki, silosy, zbiorniki i ciasne piwnice. Najpierw pomiar gazów na 3 poziomach (góra, środek, dół), potem wentylacja i rota asekuracyjna przy trójnogu." },
+          { title: "Gruzowiskowe (US&R)", photoId: "usar_rubble_rescue", badge: "Collapse", desc: "Po zawaleniu budynku wyznacz strefę bezpieczeństwa, wyłącz silniki na komendę ALL QUIET do nasłuchu zasypanych i nigdy nie ruszaj belek nośnych bez stabilizacji." },
+        ]
+      },
+      {
+        id: "ch-503-s3",
+        title: "Co robi pierwszy zwykły wóz (Engine 46) zanim dojadą specjaliści?",
+        type: "table",
+        headers: ["Dziedzina", "Bezpieczne działania Engine 46", "Na kogo czekasz"],
+        rows: [
+          ["Wysokość / liny", "Zabezpiecz teren pod krawędzią, rozmawiaj z osobą, usuń gapie", "Rescue 1 (SAR) / Ladder 7"],
+          ["Woda / rzeka", "Ustaw obserwatora w dół prądu, rzuć rzutkę z brzegu w kamizelce PFD", "Zespół Swiftwater / wsparcie wodne"],
+          ["Góry / las", "Ustal ostatnie znane miejsce (LKP), przygotuj lądowisko LZ", "Guardian (Air Ops) + SAR / SASPR"],
+          ["Studzienka / zbiornik", "Nie wchodź do środka! Zabezpiecz właz, uruchom pomiar z góry", "Rescue 1 (SCBA + trójnóg)"],
+          ["Zawalony budynek", "Ewakuuj ludzi z zewnątrz, wyznacz strefę zawalenia, cisza ALL QUIET", "Rescue 1 (US&R) + Battalion 15"],
+        ]
+      },
+      {
+        id: "ch-503-s4",
+        title: "5 najczęstszych błędów, które kończą się tragedią",
+        type: "list",
+        items: [
+          "Wejście do wody w zwykłej bojówce (Turnout Gear) i ciężkich butach zamiast w kamizelce PFD.",
+          "Zejście do studzienki lub zbiornika bez pomiaru gazów i bez aparatu SCBA, żeby „tylko wyciągnąć kolegę”.",
+          "Zjazd na jednej linie bez niezależnej asekuracji i bez sprawdzenia węzłów przez partnera (Buddy Check).",
+          "Hałasowanie silnikami lub radiem na głośniku po ogłoszeniu komendy ALL QUIET na gruzowisku.",
+          "Podnoszenie ciężkich płyt lub gruzu bez wcześniejszego podparcia (ryzyko wtórnego zawalenia na uwięzionego).",
         ]
       }
     ]

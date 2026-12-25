@@ -267,8 +267,8 @@ export const SEC7_CHAPTERS = [
         type: "list",
         items: [
           { label: "Diking / Damming / Diverting (poziom Operations)", text: "Budowa wałów z piasku lub rękawów sorpcyjnych wokół wycieku, tamowanie rowów oraz przekierowanie cieczy z dala od kratek kanalizacyjnych." },
-          { label: "Emergency / Gross Decon", text: "Natychmiastowe spłukanie dużej ilości wody w terenie dla osób mocno skażonych lub po nagłej awarii kombinezonu." },
-          { label: "Technical Decon (Warm Zone)", text: "Dokładne wieloetapowe mycie szczotkami, rozpuszczalnym detergentem i bezpieczne zdejmowanie sprzętu techników Squad 8." },
+          { label: "Emergency / Gross Decon", text: "Natychmiastowe spłukanie dużą ilością wody prosto z węża jeszcze w terenie dla osób mocno skażonych lub po nagłej awarii kombinezonu. Szybko usuwa większość toksyn zanim przenikną przez skórę." },
+          { label: "Technical Decon (Warm Zone)", text: "Dokładne wieloetapowe mycie szczotkami, rozpuszczalnym detergentem i bezpieczne zdejmowanie kombinezonu techników Squad 8 tak, aby brudna strona nie dotknęła skóry ani odzieży spodniej." },
           { label: "Rehab po wyjściu z Level A", text: "Woda, pomiar tętna i temperatury ciała oraz minimum 15-20 min odpoczynku w cieniu w Cold Zone - praca w kombinezonie szybko przegrzewa organizm." },
         ],
       },
@@ -495,12 +495,12 @@ export const SEC7_CHAPTERS = [
         type: "steps",
         steps: [
           {
-            title: "Wybierz płaski plac i usuń luźne rzeczy",
-            desc: "Zbierz kaski, lekkie koce, kartony i taśmy - silny podmuch wirnika (rotor wash) zmienia je w niebezpieczne pociski.",
+            title: "Wstępna analiza i ocena zagrożeń (wyłącz silniki)",
+            desc: "Zbierz kaski, lekkie koce, kartony i taśmy - silny podmuch wirnika (rotor wash) zmienia je w pociski, które mogą zranić ludzi lub uszkodzić łopaty śmigłowca podczas lądowania.",
           },
           {
             title: "Sprawdź niebo 360° (przewody i drzewa)",
-            desc: "Obejdź cały plac i wynotuj słupy energetyczne, lampy uliczne i gałęzie na ścieżce podejścia.",
+            desc: "Obejdź cały plac i wynotuj słupy energetyczne, lampy uliczne, anteny i gałęzie na ścieżce podejścia. Kable elektryczne są niemal niewidoczne dla pilota w słońcu i w nocy!",
           },
           {
             title: "Zabezpiecz perymetr i przekaż LZ Brief",
@@ -596,7 +596,7 @@ export const SEC7_CHAPTERS = [
           },
           {
             title: "3. Row (Podpłyń łodzią)",
-            desc: "Użyj łodzi lub skutera wodnego obsługiwanych przez przeszkoloną obsadę w kamizelkach PFD.",
+            desc: "Użyj łodzi lub skutera wodnego obsługiwanych przez przeszkoloną obsadę w kamizelkach PFD. Pozwala dotrzeć do osób poza zasięgiem rzutu z brzegu.",
           },
           {
             title: "4. Go (Wejdź - ostateczność)",
@@ -718,12 +718,12 @@ export const SEC7_CHAPTERS = [
         title: "Pełna checklista inspekcji ppoż. lokalu / firmy",
         type: "list",
         items: [
-          { label: "Wyjścia ewakuacyjne", text: "Odblokowane, niezasłonięte kartonami, otwierane bez klucza od środka, czytelne znaki EXIT." },
-          { label: "Gaśnice podręczne (ABC / K)", text: "Widoczne, z ważnym przeglądem i manometrem w zielonym polu; w kuchniach restauracji obowiązkowo gaśnica klasy K." },
-          { label: "Rozdzielnice elektryczne", text: "Wolna przestrzeń min. ok. 1 m przed panelem, brak prowizorycznych przedłużaczy i uszkodzonych gniazd." },
-          { label: "Okapy kuchenne i przewody", text: "Czyste filtry bez grubego osadu tłuszczu (główna przyczyna pożarów restauracji)." },
-          { label: "Hydranty i droga pożarowa", text: "Swobodny dojazd dla Engine 46 i niezastawiony hydrant zewnętrzny." },
-          { label: "Centrala alarmowa i tryskacze", text: "Brak aktywnych błędów awarii, niezaklejone czujki dymu, czyste głowice tryskaczy." },
+          { label: "Wyjścia ewakuacyjne", text: "Odblokowane, niezasłonięte kartonami, otwierane bez klucza od środka, czytelne i podświetlone znaki EXIT. W dymie goście uciekają intuicyjnie właśnie do tych drzwi." },
+          { label: "Gaśnice podręczne (ABC / K)", text: "Widoczne, zawieszone w zasięgu ręki, z ważnym przeglądem i manometrem w zielonym polu. W kuchniach restauracji obowiązkowo gaśnica klasy K do olejów i tłuszczów." },
+          { label: "Rozdzielnice elektryczne", text: "Wolna przestrzeń min. ok. 1 m przed panelem, brak prowizorycznych przedłużaczy i uszkodzonych gniazd. Ratownik musi móc błyskawicznie odciąć prąd." },
+          { label: "Okapy kuchenne i przewody", text: "Czyste filtry i kanały wyciągowe bez grubego osadu tłuszczu - zapalenie tłuszczu w okapie błyskawicznie przenosi ogień na dach całej restauracji." },
+          { label: "Hydranty i droga pożarowa", text: "Swobodny dojazd dla Engine 46 i niezastawiony hydrant zewnętrzny (zaparkowane auto zabiera cenne minuty na początku akcji)." },
+          { label: "Centrala alarmowa i tryskacze", text: "Brak aktywnych błędów awarii, niezaklejone czujki dymu, czyste głowice tryskaczy i brak towaru składowanego bezpośrednio pod nimi." },
         ],
       },
       {

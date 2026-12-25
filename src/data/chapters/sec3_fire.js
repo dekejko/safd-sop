@@ -81,6 +81,16 @@ export const SEC3_CHAPTERS = [
         caption: "Zawsze przepłucz hydrant i sprawdź ciśnienie przed podłączeniem linii 5\" LDH / 2.5\""
       },
       {
+        id: "ch-301-s4e",
+        title: "Strumień zwarty vs mgłowy oraz podłączenie hydrantu",
+        type: "list",
+        items: [
+          { label: "Kiedy strumień zwarty (Straight Stream)?", text: "Ma daleki zasięg i dużą moc - używasz go, by trafić prosto w źródło ognia, zbić płomienie w głębi pokoju albo schłodzić gorący sufit z bezpiecznej odległości." },
+          { label: "Kiedy strumień mgłowy (Fog)?", text: "Rozpyla wodę w szeroką mgłę - używasz go do szybkiego schłodzenia gorących gazów lub ochrony przed promieniowaniem cieplnym na otwartej przestrzeni. Nie pchaj szerokiej mgły długo w głąb pokoju z ogniem, bo wypchniesz gorącą parę prosto na kolegów!" },
+          { label: "Podłączenie hydrantu w 4 krokach", text: "1. Odkręć zaślepkę i na sekundę przepłucz hydrant (wyrzucisz rdzę i kamyki). 2. Przykręć wąż 5\" LDH do dużego wyjścia. 3. Wolno otwórz hydrant do końca (bez skoku ciśnienia). 4. Na panelu Engine 46 płynnie przełącz zasilanie ze zbiornika na hydrant." },
+        ]
+      },
+      {
         id: "ch-301-s4",
         title: "Sprzęt wodny i zjawiska pożarowe na zdjęciach",
         type: "cards",
@@ -157,8 +167,8 @@ export const SEC3_CHAPTERS = [
         type: "cards",
         cols: 2,
         items: [
-          { title: "Engine Company (Główna siła gaśnicza)", badge: "E18", photoId: "veh_fire_engine", desc: "Zabezpiecza wodę z hydrantu, rozwija linie gaśnicze, wchodzi gasić pożar i chroni zagrożone pomieszczenia." },
-          { title: "Truck Company (Wsparcie i ratownictwo)", badge: "T18", photoId: "fire_ventilation_roof", desc: "Wyważa drzwi (forcible entry), przeszukuje pomieszczenia, prowadzi wentylację (okna/dach), stawia drabiny i kontroluje media." },
+          { title: "Engine Company (Główna siła gaśnicza)", badge: "Engine 46", photoId: "veh_fire_engine", desc: "Zabezpiecza wodę z hydrantu, rozwija linie gaśnicze, wchodzi gasić pożar i chroni zagrożone pomieszczenia." },
+          { title: "Truck Company (Wsparcie i ratownictwo)", badge: "Ladder 7", photoId: "fire_ventilation_roof", desc: "Wyważa drzwi (forcible entry), przeszukuje pomieszczenia, prowadzi wentylację (okna/dach), stawia drabiny i kontroluje media." },
         ]
       },
       {
@@ -167,6 +177,17 @@ export const SEC3_CHAPTERS = [
         type: "schematic",
         schematicId: "size_up_receo",
         caption: "Ratowanie życia zawsze przed ochroną mienia"
+      },
+      {
+        id: "ch-302-s3b",
+        title: "Co oznaczają RECEO-VS, wentylacja, 3x Air Horn i RIT?",
+        type: "list",
+        items: [
+          { label: "RECEO-VS (kolejność działań)", text: "R - Rescue (ratuj ludzi), E - Exposures (chroń sąsiednie domy), C - Confinement (zatrzymaj ogień, by nie szedł dalej), E - Extinguishment (ugaś źródło), O - Overhaul (dogaszaj ukryte zarzewia z kamerą TIC). Równolegle: V - Ventilation (wypuść dym) i S - Salvage (zabezpiecz mienie przed wodą)." },
+          { label: "Dlaczego nie wybijasz okna bez wody?", text: "Świeże powietrze z zewnątrz działa jak miech w kominku. Najpierw rota w środku musi mieć pełne ciśnienie w wężu, a dopiero na znak dowódcy otwierasz okno lub uruchamiasz wentylator PPV." },
+          { label: "Sygnał 3x Air Horn (natychmiastowa ewakuacja)", text: "Trzy długie trąbnięcia klaksonem wozu oznaczają: NATYCHMIAST przerwij pracę i wyjdź najkrótszą drogą z budynku (np. grozi zawalenie dachu). Na zewnątrz od razu meldunek PAR!" },
+          { label: "Ekipa RIT / RIC (ratownicy dla strażaków)", text: "Wydzielona para/trójka czekająca na zewnątrz z własną liną, Halliganem i zapasową butlą SCBA. Nie gasi ognia - istnieje wyłącznie po to, żeby błyskawicznie wyciągnąć kolegę po usłyszeniu MAYDAY." },
+        ]
       },
       {
         id: "ch-302-s4",
@@ -254,14 +275,15 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-303-s3",
-        title: "Zagrożenia akumulatorowe w EV - pamiętaj",
+        title: "Zagrożenia akumulatorowe i pojęcia EV / cysterny (po ludzku)",
         type: "alert",
         level: "danger",
-        alertTitle: "Thermal Runaway i ponowny zapłon",
+        alertTitle: "Dlaczego podejście 45°, Thermal Runaway i BLEVE są tak groźne",
         items: [
-          "Zawsze pracuj w pełnym PPE i SCBA (gazy z baterii Li-Ion są silnie toksyczne).",
-          "Ugaszony płomień nie oznacza końca - uszkodzona bateria potrafi zapalić się ponownie po wielu minutach lub godzinach.",
-          "Nie dotykaj pomarańczowych przewodów wysokiego napięcia i nie podnoś/nie podpieraj pojazdu bezpośrednio pod pakietem baterii."
+          "Dlaczego podchodzisz do auta pod kątem 45°? Rozgrzane siłowniki maski, klapy bagażnika i zderzaków potrafią wystrzelić jak pociski prosto do przodu lub do tyłu - z rogu (45°) jesteś bezpieczny.",
+          "Thermal Runaway (auto EV / hybryda): uszkodzona bateria litowo-jonowa sama się nagrzewa i zapala kolejne ogniwa, wydzielając silnie toksyczne gazy. Nawet po zgaszeniu płomienia może zapalić się ponownie po godzinie - dlatego lejemy dużo wody pod podwozie i kontrolujemy temperaturę kamerą TIC.",
+          "BLEVE (cysterna / butla LPG): gdy zbiornik z gazem lub paliwem długo stoi w ogniu, ciśnienie w środku rozrywa go potężnym wybuchem. Przy płonącym zaworze PRD w autobusie CNG/LPG nie zdmuchuj płomienia przed odcięciem gazu, bo powstanie wybuchowa chmura!",
+          "Zawsze pracuj w pełnym PPE i SCBA, nie dotykaj pomarańczowych kabli wysokiego napięcia i nie podpieraj auta pod baterią."
         ]
       }
     ]
@@ -286,6 +308,18 @@ export const SEC3_CHAPTERS = [
         caption: "Lookouts, Communications, Escape Routes, Safety Zones (NWCG / CAL FIRE)"
       },
       {
+        id: "ch-304-s1b",
+        title: "LCES i podstawowe pojęcia leśne (po ludzku)",
+        type: "list",
+        items: [
+          { label: "L - Lookouts (Obserwatorzy)", text: "Strażak stojący wyżej z dobrym widokiem, który ostrzega załogę, gdy ogień zmienia kierunek lub przeskakuje wiatrem za plecy." },
+          { label: "C - Communications (Łączność)", text: "Sprawdzone radio i wspólny kanał między załogą, obserwatorem, dowódcą i śmigłowcem Guardian." },
+          { label: "E - Escape Routes (Drogi ewakuacji)", text: "Zawsze min. dwie znane, oczyszczone ścieżki ucieczki w dół stoku lub na spalony już teren." },
+          { label: "S - Safety Zones (Strefy bezpieczeństwa)", text: "Duża, niepalna przestrzeń (np. szeroki asfalt, wypalony plac bez trawy), gdzie przeżyjesz bez sprzętu, jeśli ogień Cię otoczy." },
+          { label: "Anchor Point (punkt zakotwiczenia)", text: "Bezpieczne miejsce (np. droga, potok, spalona ziemia), od którego ZACZYNASZ kopać pas mineralny - dzięki temu ogień nie obejdzie Cię od pleców." },
+        ]
+      },
+      {
         id: "ch-304-s2",
         title: "Co napędza pożar w San Andreas",
         type: "list",
@@ -302,16 +336,19 @@ export const SEC3_CHAPTERS = [
         type: "cards",
         cols: 3,
         items: [
-          { title: "Atak z ziemi i woda", photoId: "wildland_crew_line", badge: "Linia", desc: "Budowa pasa mineralnego (Pulaski, McLeod), lekkie wozy Brush 4x4, dowóz wody przez Water Tender." },
-          { title: "Wsparcie z powietrza", photoId: "wildland_air_drop", badge: "CAL FIRE / Air", desc: "Śmigłowce i samoloty zrzucają wodę lub retardant przed frontem ognia - oczyść strefę zrzutu z ludzi." },
-          { title: "Ochrona domów (WUI)", photoId: "wui_structure_protection", badge: "WUI", desc: "Odsunięcie paliw spod okien, sprawdzenie dróg ucieczki dla wozu, decyzja czy obiekt jest bezpieczny do obrony." },
+          { title: "Atak z ziemi i pas mineralny", photoId: "wildland_crew_line", badge: "Linia", desc: "Narzędziami (Pulaski, McLeod) zdzierasz trawę i ściółkę aż do gołej ziemi, aby ogień nie miał paliwa. W trudnym terenie pracują lekkie wozy Brush 4x4 z dowozem wody przez Tanker 88." },
+          { title: "Wsparcie z powietrza", photoId: "wildland_air_drop", badge: "CAL FIRE / Air", desc: "Śmigłowce i samoloty zrzucają wodę lub retardant przed frontem ognia - oczyść strefę zrzutu z ludzi, bo uderzenie wody łamie konary." },
+          { title: "Ochrona domów (WUI)", photoId: "wui_structure_protection", badge: "WUI", desc: "Najpierw sprawdź, czy masz drogę ucieczki dla wozu. Odsuń suche drewno i śmieci spod okien, zamknij drzwi/garaż - jeśli ogień jest silniejszy niż obrona, wycofaj się do Safety Zone." },
         ]
       },
       {
         id: "ch-304-s4",
-        title: "Dogaszanie (Mop-Up)",
+        title: "Dogaszanie (Mop-Up) vs Cold Trailing",
         type: "text",
-        content: "Po zatrzymaniu frontu dokładnie przelej tlące się pnie i korzenie przy granicy pogorzeliska oraz sprawdź strefę dotykiem lub kamerą termowizyjną (Cold Trailing), żeby wiatr nie rozdmuchał ognia ponownie."
+        content: [
+          "Mop-Up to aktywne przekopywanie i obfite przelewanie wodą tlących się pni, korzeni i popiołu przy granicy pogorzeliska, żeby wiatr za godzinę nie rozdmuchał pożaru na nowo.",
+          "Cold Trailing to ostrożne sprawdzenie granicy ognia gołą dłonią (zawsze bez pośpiechu nad ziemią) lub kamerą termowizyjną TIC, aby wykryć ukryte ciepłe miejsca pod popiołem."
+        ]
       }
     ]
   }

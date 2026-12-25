@@ -23,12 +23,28 @@ export const SEC4_CHAPTERS = [
         title: "Schemat oceny pacjenta: 3S + c-ABCDE",
         type: "steps",
         steps: [
-          { title: "3S: Situation, Safety, Sitrep", desc: "Oceń bezpieczeństwo własne, miejsce zdarzenia i załóż rękawiczki/PPE. Wezwij wsparcie, jeśli jest potrzebne.", photoId: "emt_paramedic_care" },
-          { title: "c - Catastrophic Bleeding", desc: "Sprawdź i natychmiast zatamuj masywny krwotok (ucisk bezpośredni, opatrunek, staza taktyczna 5-7 cm nad raną)." },
-          { title: "A - Airway (Drogi oddechowe)", desc: "Oceń przytomność. Udrożnij drogi oddechowe (w urazie: stabilizacja głowy i wysunięcie żuchwy)." },
-          { title: "B - Breathing (Oddech)", desc: "Oceń obecność, częstość i jakość oddechu. Chrapliwy lub brak oddechu u nieprzytomnego = natychmiastowe RKO i AED.", photoId: "cpr_aed_training" },
-          { title: "C - Circulation (Krążenie)", desc: "Sprawdź tętno, nawrót kapilarny, skórę (blada/zimna = możliwy wstrząs)." },
-          { title: "D - Disability & E - Exposure", desc: "Stan świadomości (AVPU), źrenice, test udaru FAST. Obejrzyj urazy od głowy do stóp i okryj przed wychłodzeniem." },
+          { title: "3S: Situation, Safety, Sitrep", desc: "Najpierw patrzysz dookoła: czy nie ma ruchu ulicznego, gazu, prądu lub agresji? Zakładasz rękawiczki jednorazowe i meldujesz krótko na radiu, co widzisz i czy potrzebujesz wsparcia.", photoId: "emt_paramedic_care" },
+          { title: "c - Catastrophic Bleeding (masywny krwotok)", desc: "Jeśli krew sika lub szybko tworzy się duża kałuża - nie czekasz ani sekundy. Najpierw mocny ucisk na ranę, a na kończynie staza taktyczna 5-7 cm nad raną (dociągasz aż przestanie krwawić i zapisujesz godzinę!)." },
+          { title: "A - Airway (drogi oddechowe)", desc: "Zawołaj pacjenta i potrząśnij lekko za ramię. Gdy nie reaguje, udrożnij drogi oddechowe (w urazie: nie odchylaj mocno głowy - wysuń żuchwę przy stabilizacji szyi)." },
+          { title: "B - Breathing (oddech)", desc: "Sprawdzaj oddech przez maks. 10 sekund. Jeśli pacjent w ogóle nie oddycha albo tylko pojedynczo charczy (oddech agonalny), traktujesz to jak zatrzymanie krążenia: od razu RKO i AED!", photoId: "cpr_aed_training" },
+          { title: "C - Circulation (krążenie)", desc: "Sprawdź tętno, kolor i ciepłotę skóry (blada, zimna i spocona skóra to silny znak wstrząsu lub ukrytego krwawienia wewnętrznego). Przy zatrzymanym oddechu i tlenoterapii używaj worka BVM lub maski NRB (10-15 l/min)." },
+          { title: "D - Disability & E - Exposure", desc: "Sprawdź przytomność w skali AVPU (Alert - przytomny, Voice - reaguje na głos, Pain - na ból, Unresponsive - brak reakcji), źrenice i test udaru FAST. Obejrzyj ciało pod kątem ukrytych ran i szybko okryj kocem przed wychłodzeniem." },
+        ]
+      },
+      {
+        id: "ch-401-s1b",
+        title: "O co zapytać pacjenta: SAMPLE i OPQRST (po ludzku)",
+        type: "table",
+        intro: "Gdy pacjent jest przytomny (lub są świadkowie), te proste pytania dają lekarzowi i Paramedicowi komplet informacji.",
+        headers: ["Litera", "Pytanie do pacjenta / świadka"],
+        rows: [
+          ["S - Signs / Symptoms", "Co dokładnie Cię boli lub co się dzieje teraz?"],
+          ["A - Allergies", "Czy jesteś uczulony na jakieś leki, jedzenie lub jad owadów?"],
+          ["M - Medications", "Jakie leki bierzesz na co dzień (szczególnie na serce lub rozrzedzenie krwi)?"],
+          ["P - Past History", "Czy chorujesz na serce, cukrzycę, astmę lub miałeś niedawno operację?"],
+          ["L - Last Oral Intake", "Kiedy i co ostatnio jadłeś lub piłeś?"],
+          ["E - Events", "Co robiłeś tuż przed tym, jak to się zaczęło?"],
+          ["OPQRST (przy bólu)", "Kiedy się zaczęło? Co nasila ból? Jaki jest (piekący, gniotący)? Gdzie promieniuje? Jak silny w skali 0-10?"],
         ]
       },
       {
@@ -101,26 +117,41 @@ export const SEC4_CHAPTERS = [
       },
       {
         id: "ch-402-s2",
-        title: "Segregacja medyczna START (zdarzenia masowe MCI)",
+        title: "Segregacja medyczna START (krok po kroku, maks. 30 s na osobę)",
         type: "table",
-        intro: "Szybka ocena wielu poszkodowanych na podstawie chodzenia, oddechu, nawrotu kapilarnego/tętna i wykonywania poleceń (RPM).",
-        headers: ["Kolor", "Priorytet", "Krótki opis"],
+        intro: "Gdy rannych jest wielu (np. wypadek autobusu), nie leczysz pierwszej osoby przez 10 minut! Najpierw głośno krzyczysz: „Kto może chodzić, niech podejdzie tutaj!” (to są Zieloni). Pozostałych oceniasz po kolei w 30 sekund regułą 30 - 2 - Can Do.",
+        headers: ["Kolor", "Priorytet", "Krótki opis i szybki test"],
         rows: [
-          ["Zielony", "Minimalny (Chodzi)", "Lekkie urazy, chodzi o własnych siłach -> strefa bezpieczna"],
-          ["Żółty", "Opóźniony (Delayed)", "Nie chodzi, ale stabilny oddech (<30/min), tętno OK i spełnia polecenia"],
-          ["Czerwony", "Natychmiastowy (Immediate)", "Zagrożenie życia: brak lub >30 oddechów/min, zła perfuzja lub brak reakcji na polecenia"],
-          ["Czarny", "Oczekujący / Zgon (Deceased)", "Brak oddechu mimo udrożnienia dróg oddechowych (zasób kierujesz do żywych)"],
+          ["Zielony", "Minimalny (Chodzi)", "Szedł sam po wezwaniu. Zbierz w jednym bezpiecznym miejscu z dala od drogi i wraków."],
+          ["Żółty", "Opóźniony (Delayed)", "Nie chodzi, ale oddycha spokojnie (<30/min), nawrót krwi w paznokciu <=2 s i wykonuje proste polecenia."],
+          ["Czerwony", "Natychmiastowy (Immediate)", "Zagrożenie życia: oddech >30/min, nawrót >2 s / brak tętna na nadgarstku albo nie spełnia poleceń. Jedzie PIERWSZY."],
+          ["Czarny", "Oczekujący / Zgon (Deceased)", "Nie oddycha mimo ręcznego udrożnienia dróg oddechowych. Nie zatrzymujesz się przy nim - ratujesz żywych."],
         ]
       },
       {
         id: "ch-402-s3",
-        title: "Przekazanie pacjenta (MIST) i dokumentacja (PCR)",
+        title: "Przekazanie pacjenta (MIST) i raport (PCR)",
         type: "list",
         items: [
-          { label: "M - Mechanizm", text: "Co się stało (np. zderzenie boczne, upadek z wysokości, pożar w zamkniętym pokoju)." },
-          { label: "I - Urazy", text: "Jakie obrażenia i objawy zauważyłeś." },
-          { label: "S - Stan / parametry", text: "Przytomność, oddech, tętno, zmiany w czasie." },
-          { label: "T - Terapia i czas", text: "Co zostało zrobione (tlen, staza, AED, leki) i o której godzinie. Uzupełnij raport PCR/ePCR lub w Narzędziach (MIST)." },
+          { label: "M - Mechanizm", text: "Co się stało (np. zderzenie boczne 60 km/h, upadek z 4 metrów, pożar w zamkniętym garażu)." },
+          { label: "I - Urazy", text: "Jakie obrażenia i objawy zauważyłeś (np. złamanie uda, ból klatki, oparzenie twarzy)." },
+          { label: "S - Stan / parametry", text: "Przytomność (AVPU), częstość oddechu, tętno, saturacja SpO2 oraz czy stan się poprawia czy pogarsza." },
+          { label: "T - Terapia i raport PCR", text: "Co zrobiłeś i o której (tlen 15 l/min, staza 14:20, AED 1 wyładowanie, kołnierz). Wszystkie te dane razem z danymi pacjenta wpisujesz do raportu PCR w systemie raportów SOP." },
+        ]
+      },
+      {
+        id: "ch-402-s4",
+        title: "2 gotowe przykłady przekazania MIST (kopiuj)",
+        type: "radio",
+        items: [
+          {
+            label: "Przekazanie po wypadku (MVC)",
+            text: "Pacjent po zderzeniu bocznym, kierowca w pasach. Podejrzenie urazu szyi i barku, przytomny, SpO2 97%, tętno 102. Założono kołnierz SMR i tlen 10 l/min o 18:40."
+          },
+          {
+            label: "Przekazanie po zatrzymaniu krążenia",
+            text: "Mężczyzna znaleziony bez oddechu przy sklepie, brak reakcji. Rozpoczęto RKO 100-120/min o 20:12, podłączono AED - 1 wyładowanie, trwa dalsza resuscytacja."
+          },
         ]
       }
     ]

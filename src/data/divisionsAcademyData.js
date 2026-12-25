@@ -68,7 +68,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Działko z drabiny (Elevated Master Stream)",
         photoId: "div_aerial_water_stream",
-        summary: "Gdy pożar jest zbyt duży na wejście do środka (tryb defensywny), Ladder 7 podaje potężny strumień wody z góry z działka na szczycie drabiny lub kosza.",
+        summary: "Gdy pożar jest zbyt duży lub dach grozi zawaleniem (tryb defensywny), nikt nie wchodzi do środka. Ladder 7 podaje wtedy potężny strumień wody z góry z działka na szczycie drabiny lub kosza, ograniczając rozprzestrzenianie ognia na sąsiednie budynki.",
         doList: [
           "Zasilaj Ladder 7 grubą linią 5\" LDH z wozu Engine 46.",
           "Upewnij się, że nikt nie stoi wewnątrz budynku na linii strumienia.",
@@ -175,7 +175,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Rola Rescue 1 i struktura wydziału SAR",
         photoId: "veh_heavy_rescue",
-        summary: "Rescue 1 to mobilny warsztat ratowniczy: hydraulika, trójnóg, liny, podpory i detektory gazów. Gotowość, sprzęt i szkolenia nadzoruje Lieutenant Of SAR.",
+        summary: "Rescue 1 to mobilny warsztat ratowniczy na kołach: przewozi nożyce i rozpieraki hydrauliczne, trójnóg, liny, podpory i detektory gazów. Gotowość, sprzęt i szkolenia nadzoruje Lieutenant Of SAR, wspierając Engine 46 na najtrudniejszych zdarzeniach.",
         doList: [
           "Działaj zawsze w minimum dwuosobowej parze.",
           "Dobieraj kask techniczny i rękawice do zadania.",
@@ -205,7 +205,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Gruzowisko i komenda ALL QUIET",
         photoId: "div_sar_rubble_search",
-        summary: "Pod zawalonym betonem poszkodowani mogą tylko cicho stukać lub szeptać. Na komendę ALL QUIET wyłączasz wszystkie silniki i agregaty, aby nasłuchiwać dźwięków.",
+        summary: "Pod zawalonym betonem poszkodowani często nie mają siły krzyczeć i mogą tylko cicho stukać lub szeptać. Na komendę ALL QUIET wszyscy na scenie wyłączają silniki, agregaty i radia na głośniku, aby przez 60 sekund uważnie nasłuchiwać dźwięków spod gruzu.",
         doList: [
           "Zatrzymaj silniki, radia na głośniku i ruch wokół gruzowiska.",
           "Oznacz podejrzany punkt i wejdź dopiero po stabilizacji luźnych płyt.",
@@ -508,7 +508,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "RKO i AED (standard AHA)",
         photoId: "cpr_aed_training",
-        summary: "Brak reakcji i brak prawidłowego oddechu oznaczają nagłe zatrzymanie krążenia. Natychmiast rozpoczynasz uciski klatki piersiowej i jak najszybciej podłączasz AED.",
+        summary: "Brak reakcji i brak prawidłowego oddechu (również pojedyncze charczenie, czyli oddech agonalny) oznaczają nagłe zatrzymanie krążenia. Natychmiast rozpoczynasz mocne uciski klatki piersiowej i jak najszybciej podłączasz AED, które samo oceni rytm serca.",
         doList: [
           "Uciskaj mocno i szybko: 100-120/min, głębokość 5-6 cm.",
           "Pozwól klatce piersiowej wrócić po każdym uciśnięciu.",
@@ -630,7 +630,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Śmigłowiec Guardian i 4 misje Air Ops",
         photoId: "veh_air_guardian",
-        summary: "Guardian pełni rolę oczu z powietrza dla IC, realizuje zrzuty wody w górach, wspiera poszukiwania SAR oraz zapewnia szybki transport MEDEVAC.",
+        summary: "Guardian pełni rolę oczu z powietrza dla dowódcy IC: pomaga ocenić kierunek ognia w trudnym terenie, realizuje zrzuty wody w górach, wspiera poszukiwania zaginionych SAR oraz zapewnia szybki transport MEDEVAC prosto do szpitala.",
         doList: [
           "Utrzymuj czystą, krótką łączność z załogą przed przylotem.",
           "Dobieraj strój Air Ops do misji lotniczych.",
@@ -645,7 +645,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Wyznaczanie lądowiska (LZ)",
         photoId: "div_air_ops_lz",
-        summary: "Bezpieczne lądowisko to płaskie, twarde podłoże (nachylenie do ok. 8°) o wymiarach min. 30 x 30 m w dzień i 45 x 45 m w nocy, wolne od luźnych przedmiotów.",
+        summary: "Bezpieczne lądowisko musi być płaskie i twarde (nachylenie do ok. 8°), żeby śmigłowiec nie przechylił się po dotknięciu ziemi. Wymaga minimum 30 x 30 m w dzień i 45 x 45 m w nocy, z czystą strefą podejścia bez kabli i luźnych śmieci.",
         doList: [
           "Oznacz 4 rogi placu (pachołki w dzień, światła w ziemię w nocy).",
           "Usuń lekkie kaski, koce, taśmy i kartony (rotor wash!).",
@@ -675,7 +675,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Strefa wirnika (10-2) i pułapka zbocza",
         photoId: "mountain_sar_helicopter",
-        summary: "Wirnik ogonowy jest praktycznie niewidoczny i śmiertelny. Na pochyłym terenie dodatkowo grozi zbliżenie głównych łopat od wyższej strony zbocza (Uphill).",
+        summary: "Wirnik ogonowy kręci się tak szybko, że jest praktycznie niewidoczny i śmiertelnie niebezpieczny. Na pochyłym terenie dodatkowo grozi opadnięcie łopat głównego wirnika od wyższej strony zbocza (Uphill) prosto na wysokość głowy ratownika.",
         doList: [
           "Podchodź wyłącznie z przodu (sektor godz. 10-2) na znak pilota.",
           "Na zboczu zawsze podchodź od NIŻSZEJ strony terenu.",
@@ -705,7 +705,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Zrzuty wody i retardantu (Bambi Bucket)",
         photoId: "wildland_air_drop",
-        summary: "Zrzuty z powietrza skutecznie schładzają linię ognia w strefie WUI, ale masa wody uderzająca z dużej wysokości łamie gałęzie i potrafi przewrócić strażaka.",
+        summary: "Zrzuty z powietrza skutecznie schładzają linię ognia w strefie WUI, gdzie wozy nie mogą dojechać. Jednak setki litrów wody spadające z wysokości mają ogromną siłę - łamią suche gałęzie i potrafią przewrócić strażaka, dlatego przed zrzutem opróżniasz strefę.",
         doList: [
           "Wycofaj załogi z wyznaczonej strefy zrzutu przed przelotem.",
           "Potwierdź przez radio: „strefa zrzutu czysta”.",
@@ -1146,7 +1146,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Odprawa po akcji (After-Action Review - AAR)",
         photoId: "fire_crew_briefing",
-        summary: "Krótkie spotkanie zespołu po trudnym ćwiczeniu lub akcji. Bez szukania kozła ofiarnego - odpowiadacie razem na 4 proste pytania.",
+        summary: "Krótkie spotkanie zespołu po trudnym ćwiczeniu lub akcji, zanim emocje opadną. Zamiast szukać winnego, razem odpowiadacie na 4 proste pytania: co planowaliśmy, co się faktycznie stało, co poszło dobrze i co poprawimy następnym razem.",
         doList: [
           "Zapytaj: co planowaliśmy, co się stało, co poszło dobrze, co poprawimy?",
           "Wyciągaj wnioski z sytuacji prawie-wypadkowych (Near Miss).",

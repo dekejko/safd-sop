@@ -24,8 +24,8 @@ export const SEC2_CHAPTERS = [
         title: "Złota zasada radia dla każdego (3 kroki)",
         type: "steps",
         steps: [
-          { title: "Kogo wołasz", desc: "Najpierw powiedz nazwę odbiorcy (np. \"Dispatch\" albo \"Engine 18\")." },
-          { title: "Kto mówi", desc: "Potem podaj swój znak (np. \"tu Rescue 18\")." },
+          { title: "Kogo wołasz", desc: "Najpierw powiedz nazwę odbiorcy (np. \"Dispatch\" albo \"Engine 46\")." },
+          { title: "Kto mówi", desc: "Potem podaj swój znak (np. \"tu Rescue 1\")." },
           { title: "Krótka, jasna treść", desc: "Jedno lub dwa zdania bez zbędnych ozdobników. Zawsze poczekaj na krótkie potwierdzenie (np. \"Przyjąłem\")." },
         ]
       },
@@ -66,25 +66,35 @@ export const SEC2_CHAPTERS = [
         caption: "Krótko, wyraźnie, z potwierdzeniem odbioru (read-back)"
       },
       {
+        id: "ch-201-s4b",
+        title: "3 ważne schematy radiowe wytłumaczone prosto",
+        type: "list",
+        items: [
+          { label: "Size-Up 360 (pierwszy meldunek po przyjeździe)", text: "Obejdź budynek lub miejsce zdarzenia ze wszystkich 4 stron (A-B-C-D) i podaj krótko: co się pali / jaki to wypadek, jak wygląda dym, czy są zagrożeni ludzie, kto obejmuje dowodzenie (IC) i czy potrzebujesz dodatkowych wozów." },
+          { label: "Meldunek CAN (krótki raport z odcinka)", text: "C - Conditions (warunki: jak wygląda ogień i dym), A - Actions (działania: co teraz robicie, np. jedna linia w kuchni), N - Needs (potrzeby: czego potrzebujecie od dowódcy, np. wentylacji lub drugiej roty)." },
+          { label: "MAYDAY i LUNAR (gdy strażak jest w zagrożeniu)", text: "Mówisz 3x MAYDAY, potem LUNAR: L - lokalizacja (piętro, strona), U - jednostka (np. Engine 46), N - nazwisko, A - zadanie i zapas powietrza w PSI, R - jakie wsparcie potrzebujesz. Pozostali na kanale NATYCHMIAST milkną, wchodzi ekipa RIT i dowódca robi PAR!" },
+        ]
+      },
+      {
         id: "ch-201-s5",
         title: "Gotowe wzory meldunków (1 klik = kopiuj)",
         type: "radio",
         items: [
           {
             label: "Potwierdzenie i wyjazd",
-            text: "Dispatch, tu Engine 18. Przyjęliśmy zgłoszenie, wyjeżdżamy Kod 3 na [ulica / obiekt]."
+            text: "Dispatch, tu Engine 46. Przyjęliśmy zgłoszenie, wyjeżdżamy Kod 3 na [ulica / obiekt]."
           },
           {
             label: "Meldunek przyjazdu (Size-Up)",
-            text: "Engine 18 na miejscu (Kod 6). Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
+            text: "Engine 46 na miejscu (Kod 6). Budynek [opis], widoczny [dym/ogień]. Wykonuję 360. Obejmuję dowodzenie jako [Nazwa] IC."
           },
           {
             label: "Meldunek CAN",
-            text: "IC, tu Engine 18. Warunki: pożar w kuchni pod kontrolą. Działania: jedna linia w środku, brak poszkodowanych. Potrzeby: wentylacja od Truck 18."
+            text: "IC, tu Engine 46. Warunki: pożar w kuchni pod kontrolą. Działania: jedna linia w środku, brak poszkodowanych. Potrzeby: wentylacja od Ladder 7."
           },
           {
             label: "Alarm MAYDAY (LUNAR)",
-            text: "MAYDAY, MAYDAY, MAYDAY! Engine 18, [Nazwisko], parter tylna ściana, przygnieciony elementem dachu, powietrze 1500 PSI, potrzebuję ekipy RIT.",
+            text: "MAYDAY, MAYDAY, MAYDAY! Engine 46, [Nazwisko], parter tylna ściana, przygnieciony elementem dachu, powietrze 1500 PSI, potrzebuję ekipy RIT.",
             note: "Natychmiastowa cisza radiowa wszystkich innych jednostek."
           },
         ]
@@ -120,14 +130,14 @@ export const SEC2_CHAPTERS = [
       },
       {
         id: "ch-202-s2",
-        title: "Najważniejsze role i pojęcia",
+        title: "Najważniejsze role i pojęcia (po ludzku)",
         type: "list",
         items: [
-          { label: "Incident Commander (IC)", text: "Dowódca całego zdarzenia. Pierwszy oficer lub dowódca pierwszego wozu obejmuje IC do momentu przejęcia przez wyższego stopniem." },
-          { label: "Safety Officer", text: "Pilnuje bezpieczeństwa ratowników i ma prawo natychmiast wstrzymać niebezpieczne działania." },
-          { label: "Staging Area", text: "Wyznaczona strefa wyczekiwania w bezpiecznej odległości, gdzie dodatkowe wozy czekają na przydział zadań (brak zatoru pod obiektem)." },
-          { label: "Accountability / PAR", text: "Ewidencja wszystkich ratowników w strefie zagrożenia. Na hasło PAR każda rota melduje stan osobowy." },
-          { label: "Span of Control", text: "Jeden dowódca powinien kierować maksymalnie 3-7 jednostkami (optymalnie 5)." },
+          { label: "Incident Commander (IC)", text: "Główny dowódca całego zdarzenia. Pierwszy wóz na miejscu (np. Engine 46) ogłasza na radiu „obejmuję dowodzenie” i prowadzi akcję do czasu, aż wyższy stopniem (np. Captain lub Battalion 15) oficjalnie przejmie IC." },
+          { label: "Safety Officer", text: "Strażak lub oficer patrzący wyłącznie na bezpieczeństwo ludzi (strop, prąd, dym, zmęczenie). Ma pełne prawo zatrzymać niebezpieczny manewr niezależnie od stopnia innych." },
+          { label: "Staging Area", text: "Wyznaczone bezpieczne miejsce postoju (np. ulica obok lub parking), gdzie kolejne jadące wozy czekają na zadanie. Dzięki temu pod palącym się budynkiem nie tworzy się korek i zawsze jest miejsce dla ambulansu." },
+          { label: "Accountability i meldunek PAR", text: "Dowódca zapisuje na tablicy, ile osób weszło do budynku i z jakiego wozu. Na hasło PAR (np. po wybuchu, zawaleniu lub MAYDAY) każda rota melduje krótko: ilu Was jest, czy wszyscy są cali i gdzie stoicie." },
+          { label: "Span of Control (3 do 7)", text: "Jeden dowódca nie może ogarniać naraz 15 osób. Bezpieczny limit to 3-7 jednostek (najlepiej 5); gdy akcji przybywa, dowódca dzieli ją na sektory (np. strona A, dach, EMS)." },
         ]
       },
       {
@@ -136,6 +146,23 @@ export const SEC2_CHAPTERS = [
         type: "schematic",
         schematicId: "transfer_command",
         caption: "Dotychczasowy IC zostaje dowódcą aż do wyraźnego potwierdzenia przejęcia na radiu"
+      },
+      {
+        id: "ch-202-s3b",
+        title: "Przykład radiowy przekazania dowodzenia",
+        type: "radio",
+        items: [
+          {
+            label: "Przekazanie IC (Engine 46 -> Battalion 15)",
+            text: "Battalion 15 od Engine 46 IC: mamy pożar parteru domu, jedna linia w natarciu na stronie Alpha, trwa przeszukanie, 2 osoby w środku, hydrant podpięty. Brak poszkodowanych na zewnątrz. Przekazuję dowodzenie.",
+            note: "Nowy dowódca musi wyraźnie potwierdzić na radiu: „Battalion 15 przejmuje dowodzenie”."
+          },
+          {
+            label: "Meldunek PAR (ewidencja roty)",
+            text: "IC od Engine 46: PAR - 2 osoby na parterze, linia z wodą, wszyscy bezpieczni, zapas powietrza 3000 PSI.",
+            note: "Krótko i konkretnie, żeby nie blokować kanału."
+          },
+        ]
       },
       {
         id: "ch-202-s4b",
