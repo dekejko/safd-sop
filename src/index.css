@@ -419,6 +419,146 @@ html.theme-contrast .safd-glass-nav-wrap {
   border: 1px solid rgba(255, 255, 255, 0.09);
 }
 
+/* Dark Blood-Red Theme (Krwisty ciemny) */
+html.dark.theme-blood {
+  --bg-primary: #120305;
+  --bg-secondary: #1e0408;
+  --bg-card: #190407;
+  --accent-gold: #fca5a5;
+  --accent-gold-hover: #fecaca;
+  --accent-red: #ef4444;
+  --accent-red-soft: #f87171;
+  --accent-maroon: #991b1b;
+  --accent-maroon-dark: #450a0a;
+  --border-subtle: rgba(239, 68, 68, 0.24);
+  --border-highlight: rgba(248, 113, 113, 0.50);
+  --glow-red: rgba(220, 38, 38, 0.36);
+  --glow-gold: rgba(239, 68, 68, 0.22);
+  --shadow-card: 0 14px 36px -10px rgba(0, 0, 0, 0.85), 0 0 26px -10px rgba(220, 38, 38, 0.28);
+}
+html.dark.theme-blood body {
+  background-color: #120305 !important;
+  color: #fff1f2 !important;
+  background-image:
+    linear-gradient(rgba(239, 68, 68, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(239, 68, 68, 0.05) 1px, transparent 1px) !important;
+  background-size: 40px 40px !important;
+}
+html.dark.theme-blood body::after {
+  background-image:
+    radial-gradient(ellipse 52% 40% at 12% 10%, rgba(220, 38, 38, 0.30) 0%, transparent 70%),
+    radial-gradient(ellipse 46% 36% at 88% 16%, rgba(185, 28, 28, 0.24) 0%, transparent 72%),
+    radial-gradient(ellipse 58% 42% at 50% 94%, rgba(153, 27, 27, 0.28) 0%, transparent 74%) !important;
+}
+html.dark.theme-blood .safd-bg-photo::before {
+  opacity: 0.90 !important;
+  filter: blur(14px) saturate(1.45) brightness(0.28) hue-rotate(-6deg) !important;
+}
+html.dark.theme-blood .safd-bg-photo::after {
+  background:
+    radial-gradient(ellipse 56% 42% at 16% 12%, rgba(220, 38, 38, 0.28) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(18, 3, 5, 0.56) 0%, rgba(18, 3, 5, 0.78) 60%, rgba(14, 2, 4, 0.92) 100%) !important;
+}
+html.dark.theme-blood ::-webkit-scrollbar-track {
+  background: #1b0407;
+}
+html.dark.theme-blood ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #dc2626 0%, #7f1d1d 100%);
+}
+html.dark.theme-blood .safd-glass-nav-wrap {
+  background: linear-gradient(180deg, rgba(18, 3, 5, 0.97) 0%, rgba(18, 3, 5, 0.84) 70%, rgba(18, 3, 5, 0) 100%) !important;
+}
+html.dark.theme-blood .safd-glass-nav {
+  background: linear-gradient(180deg, rgba(58, 9, 14, 0.92) 0%, rgba(24, 4, 7, 0.96) 100%) !important;
+  border: 1px solid rgba(239, 68, 68, 0.42) !important;
+  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.82), 0 0 28px -10px rgba(220, 38, 38, 0.38), inset 0 1px 0 rgba(255, 220, 220, 0.14) !important;
+}
+html.dark.theme-blood .safd-glass-divider {
+  background: rgba(248, 113, 113, 0.25) !important;
+}
+html.dark.theme-blood .safd-glass-pill {
+  color: rgba(254, 226, 226, 0.78) !important;
+}
+html.dark.theme-blood .safd-glass-pill:hover {
+  color: #ffffff !important;
+  background: rgba(220, 38, 38, 0.22) !important;
+  border-color: rgba(248, 113, 113, 0.32) !important;
+}
+html.dark.theme-blood .safd-glass-pill-active,
+html.dark.theme-blood .safd-glass-tile-active {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%) !important;
+  border: 1px solid rgba(252, 165, 165, 0.55) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 6px 20px -4px rgba(220, 38, 38, 0.55) !important;
+}
+html.dark.theme-blood .safd-glass-pill-active *,
+html.dark.theme-blood .safd-glass-tile-active * {
+  color: #ffffff !important;
+}
+html.dark.theme-blood .safd-glass-icon-btn {
+  color: #fecaca !important;
+  border: 1px solid rgba(239, 68, 68, 0.28) !important;
+  background: rgba(127, 29, 29, 0.28) !important;
+}
+html.dark.theme-blood .safd-glass-icon-btn:hover {
+  color: #ffffff !important;
+  background: rgba(220, 38, 38, 0.35) !important;
+  border-color: rgba(248, 113, 113, 0.52) !important;
+}
+html.dark.theme-blood .safd-glass-sidebar,
+html.dark.theme-blood .safd-glass-panel,
+html.dark.theme-blood .safd-glass-card,
+html.dark.theme-blood .safd-glass-modal,
+html.dark.theme-blood .safd-glass-popover,
+html.dark.theme-blood .safd-glass-sticky {
+  background: linear-gradient(165deg, rgba(52, 8, 13, 0.84) 0%, rgba(20, 3, 6, 0.92) 100%) !important;
+  border: 1px solid rgba(239, 68, 68, 0.32) !important;
+  box-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.82), 0 0 24px -12px rgba(220, 38, 38, 0.24), inset 0 1px 0 rgba(255, 220, 220, 0.12) !important;
+  color: #fff1f2 !important;
+}
+html.dark.theme-blood .safd-glass-hero {
+  background: linear-gradient(145deg, rgba(112, 13, 21, 0.82) 0%, rgba(40, 5, 9, 0.90) 58%, rgba(20, 3, 6, 0.95) 100%) !important;
+  border: 1px solid rgba(248, 113, 113, 0.45) !important;
+  box-shadow: 0 22px 52px -14px rgba(0, 0, 0, 0.85), 0 0 32px -10px rgba(220, 38, 38, 0.32), inset 0 1px 0 rgba(255, 220, 220, 0.16) !important;
+}
+html.dark.theme-blood .safd-glass-bento {
+  background: linear-gradient(155deg, rgba(58, 9, 15, 0.78) 0%, rgba(22, 4, 7, 0.89) 100%) !important;
+  border: 1px solid rgba(239, 68, 68, 0.28) !important;
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.75) !important;
+}
+html.dark.theme-blood .safd-glass-bento:hover {
+  border-color: rgba(248, 113, 113, 0.68) !important;
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.82), 0 0 26px -6px rgba(220, 38, 38, 0.40) !important;
+}
+html.dark.theme-blood .safd-glass-tile {
+  background: rgba(127, 29, 29, 0.20) !important;
+  border: 1px solid rgba(239, 68, 68, 0.22) !important;
+}
+html.dark.theme-blood .safd-glass-tile:hover {
+  background: rgba(185, 28, 28, 0.30) !important;
+  border-color: rgba(248, 113, 113, 0.45) !important;
+}
+html.dark.theme-blood .safd-glass-input {
+  background: rgba(14, 2, 4, 0.72) !important;
+  border: 1px solid rgba(239, 68, 68, 0.34) !important;
+  color: #fff1f2 !important;
+}
+html.dark.theme-blood .safd-glass-input::placeholder {
+  color: rgba(254, 202, 202, 0.55) !important;
+}
+html.dark.theme-blood .safd-glass-input:focus {
+  border-color: rgba(248, 113, 113, 0.78) !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.26) !important;
+}
+html.dark.theme-blood .safd-glass-segment {
+  background: rgba(30, 5, 8, 0.72) !important;
+  border: 1px solid rgba(239, 68, 68, 0.26) !important;
+}
+html.dark.theme-blood .safd-glass-callout {
+  background: rgba(127, 29, 29, 0.22) !important;
+  border: 1px solid rgba(239, 68, 68, 0.25) !important;
+}
+
 /* Monochrome Theme Overrides */
 html.theme-mono .safd-glass-nav,
 html.theme-mono .safd-glass-sidebar,

@@ -5,18 +5,14 @@ import {
   BookOpen,
   Truck,
   GraduationCap,
-  Layers,
-  ChevronDown,
   Search,
   FileText,
   Palette,
   Menu,
   X,
-  Compass,
   Brain,
   BookMarked,
   CheckSquare,
-  HelpCircle,
   Headphones,
 } from "lucide-react";
 
@@ -29,16 +25,17 @@ const PRIMARY_TABS = [
 ];
 
 const SECONDARY_TABS = [
-  { id: "audiobooks", label: "Audiobooki", desc: "23 nagrania głosowe SOP i dywizji", icon: Headphones, accent: "#e5c158", accentRgb: "229, 193, 88" },
-  { id: "checklists", label: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
-  { id: "glossary", label: "Słownik & FAQ", desc: "Pojęcia, skróty USA i pytania", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
-  { id: "probie", label: "Dla nowych", desc: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
+  { id: "audiobooks", label: "Audiobooki", fullLabel: "Audiobooki SAFD (23 nagrania)", icon: Headphones, accent: "#e5c158", accentRgb: "229, 193, 88" },
+  { id: "checklists", label: "Checklisty", fullLabel: "Checklisty Służbowe", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
+  { id: "glossary", label: "Słownik", fullLabel: "Słownik & FAQ", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
+  { id: "probie", label: "Dla nowych", fullLabel: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
 ];
 
 const ALL_TABS = [...PRIMARY_TABS, ...SECONDARY_TABS];
 
 const THEME_OPTIONS = [
   { id: "dark", label: "Station 18", desc: "Czerwień, bordo i złoto", swatch: "#dc2626" },
+  { id: "blood", label: "Krwisty ciemny", desc: "Ciemny krwisto-czerwony", swatch: "#991b1b" },
   { id: "crimson", label: "Krwisty jasny", desc: "Jasny krwisto-czerwony", swatch: "#ef4444" },
   { id: "mono", label: "Czerń", desc: "Monochromatyczny", swatch: "#a1a1aa" },
   { id: "light", label: "Jasny", desc: "Dzienny biały", swatch: "#0ea5e9" },
@@ -92,21 +89,16 @@ export default function Navbar({
   setActiveTab,
   mobileMenuOpen,
   setMobileMenuOpen,
-  totalArticles = 0,
 }) {
-  const [moreMenuOpen, setMoreMenuOpen] = useState(false);
   const [themeMenuOpen, setThemeMenuOpen] = useState(false);
-  const moreRef = useRef(null);
   const themeRef = useRef(null);
 
   useEffect(() => {
     const onOutside = (e) => {
-      if (moreRef.current && !moreRef.current.contains(e.target)) setMoreMenuOpen(false);
       if (themeRef.current && !themeRef.current.contains(e.target)) setThemeMenuOpen(false);
     };
     const onEsc = (e) => {
       if (e.key === "Escape") {
-        setMoreMenuOpen(false);
         setThemeMenuOpen(false);
       }
     };
@@ -119,12 +111,10 @@ export default function Navbar({
   }, []);
 
   const activeMeta = ALL_TABS.find((t) => t.id === activeTab) || PRIMARY_TABS[0];
-  const activeSecondary = SECONDARY_TABS.find((t) => t.id === activeTab);
   const isMono = theme === "mono";
 
   const handleSelect = (tabId) => {
     setActiveTab(tabId);
-    setMoreMenuOpen(false);
   };
 
   return (
@@ -178,98 +168,17 @@ export default function Navbar({
           <div className="hidden sm:block h-5 w-px safd-glass-divider shrink-0" />
         </div>
 
-        {/* CENTER: Desktop pills */}
-        <div className="hidden lg:flex items-center gap-1">
-          {PRIMARY_TABS.map((item) => (
+        {/* CENTER: Desktop pills - all 9 icons inline without "Więcej" */}
+        <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
+          {ALL_TABS.map((item) => (
             <GlassNavPill
               key={item.id}
               item={item}
               isActive={activeTab === item.id}
               onClick={() => handleSelect(item.id)}
+              compact
             />
           ))}
-
-          <div className="relative" ref={moreRef}>
-            <button
-              type="button"
-              onClick={() => {
-                setMoreMenuOpen((v) => !v);
-                setThemeMenuOpen(false);
-              }}
-              aria-expanded={moreMenuOpen}
-              aria-haspopup="menu"
-              style={
-                activeSecondary
-                  ? { "--item-accent": activeSecondary.accent, "--item-accent-rgb": activeSecondary.accentRgb }
-                  : undefined
-              }
-              className={`flex items-center gap-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer select-none whitespace-nowrap ${
-                activeSecondary ? "safd-glass-pill-active px-3.5 py-2" : "safd-glass-pill px-3 py-2"
-              }`}
-            >
-              {activeSecondary ? (
-                <>
-                  <activeSecondary.icon className="w-4 h-4 shrink-0" />
-                  <span>{activeSecondary.label}</span>
-                </>
-              ) : (
-                <>
-                  <Layers className="w-4 h-4 shrink-0" />
-                  <span>Więcej</span>
-                </>
-              )}
-              <ChevronDown className={`w-3 h-3 shrink-0 transition-transform ${moreMenuOpen ? "rotate-180" : ""}`} />
-            </button>
-
-            {moreMenuOpen && (
-              <div
-                role="menu"
-                className="safd-glass-popover absolute left-1/2 -translate-x-1/2 mt-3 w-64 p-1.5 rounded-2xl z-50 animate-fadeIn"
-              >
-                <div className={`px-2.5 py-1.5 flex items-center justify-between border-b mb-1 ${isDark ? "border-white/10" : "border-slate-900/10"}`}>
-                  <span className="text-[10px] font-mono uppercase tracking-wider font-bold opacity-65">
-                    Moduły SAFD
-                  </span>
-                  <span className="text-[10px] font-mono opacity-55">{totalArticles} rozdz. SOP</span>
-                </div>
-                <div className="space-y-0.5">
-                  {SECONDARY_TABS.map((item) => {
-                    const Icon = item.icon;
-                    const isItemActive = activeTab === item.id;
-                    return (
-                      <button
-                        key={item.id}
-                        type="button"
-                        role="menuitem"
-                        onClick={() => handleSelect(item.id)}
-                        style={isItemActive ? { "--item-accent": item.accent, "--item-accent-rgb": item.accentRgb } : undefined}
-                        className={`w-full px-2.5 py-2 rounded-xl text-xs transition-all flex items-center justify-between gap-2 text-left cursor-pointer ${
-                          isItemActive
-                            ? "safd-glass-pill-active font-bold"
-                            : isDark
-                            ? "hover:bg-white/[0.07] text-gray-200"
-                            : "hover:bg-slate-900/5 text-slate-800"
-                        }`}
-                      >
-                        <div className="flex items-center gap-2.5 min-w-0">
-                          <span
-                            className="w-7 h-7 rounded-lg flex items-center justify-center shrink-0"
-                            style={{ backgroundColor: `rgba(${item.accentRgb}, 0.16)`, color: item.accent }}
-                          >
-                            <Icon className="w-3.5 h-3.5" />
-                          </span>
-                          <div className="min-w-0">
-                            <div className="font-semibold leading-tight truncate">{item.label}</div>
-                            <div className="text-[10px] opacity-65 truncate mt-0.5">{item.desc}</div>
-                          </div>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
-          </div>
         </div>
 
         {/* CENTER: Mobile compact dock */}
@@ -312,7 +221,6 @@ export default function Navbar({
               type="button"
               onClick={() => {
                 setThemeMenuOpen((v) => !v);
-                setMoreMenuOpen(false);
               }}
               aria-label="Zmień motyw kolorystyczny"
               title="Motyw kolorystyczny"

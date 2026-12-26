@@ -50,9 +50,9 @@ export default function App() {
   const [theme, setTheme] = useState(() => {
     try {
       const urlTheme = new URLSearchParams(window.location.search).get("theme");
-      if (["dark", "mono", "light", "contrast", "crimson"].includes(urlTheme)) return urlTheme;
+      if (["dark", "blood", "crimson", "mono", "light", "contrast"].includes(urlTheme)) return urlTheme;
       const s = localStorage.getItem("safd_theme");
-      return ["dark", "mono", "light", "contrast", "crimson"].includes(s) ? s : "dark";
+      return ["dark", "blood", "crimson", "mono", "light", "contrast"].includes(s) ? s : "dark";
     } catch { return "dark"; }
   });
 
@@ -61,9 +61,10 @@ export default function App() {
   useEffect(() => {
     try {
       const root = document.documentElement;
-      root.classList.remove("dark", "light", "theme-mono", "theme-contrast", "theme-crimson");
+      root.classList.remove("dark", "light", "theme-mono", "theme-contrast", "theme-crimson", "theme-blood");
       if (theme === "light") root.classList.add("light");
       else if (theme === "crimson") root.classList.add("light", "theme-crimson");
+      else if (theme === "blood") root.classList.add("dark", "theme-blood");
       else if (theme === "mono") root.classList.add("dark", "theme-mono");
       else if (theme === "contrast") root.classList.add("dark", "theme-contrast");
       else root.classList.add("dark");
