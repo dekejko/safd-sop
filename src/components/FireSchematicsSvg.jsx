@@ -207,73 +207,77 @@ export function FireSchematicSvg({ id }) {
 
     case "ppe_diagram":
       return (
-        <SvgFrame title="WYPOSAŻENIE OSOBISTE STRAŻAKA (PPE / TURNOUT GEAR)" subtitle="Prawdziwe zdjęcia amerykańskiego strażaka w pełnym ubraniu bojowym (hełm -> buty)">
+        <SvgFrame title="WYPOSAŻENIE OSOBISTE STRAŻAKA (PPE / TURNOUT GEAR)" subtitle="Prawdziwe zdjęcia amerykańskiego strażaka w pełnym ubraniu bojowym i SCBA (hełm -> buty)">
           <defs>
-            <clipPath id="clipPpeMain"><rect x="280" y="64" width="222" height="332" rx="12" /></clipPath>
-            <clipPath id="clipPpeBoots"><rect x="618" y="246" width="140" height="150" rx="12" /></clipPath>
+            <clipPath id="clipPpeMain"><rect x="270" y="64" width="244" height="332" rx="12" /></clipPath>
+            <clipPath id="clipPpeBoots"><rect x="634" y="252" width="132" height="142" rx="12" /></clipPath>
           </defs>
-          {/* Exact portrait ratio matching ppe-firefighter.jpg (1280x1917 -> 222x332) */}
+          {/* Exact portrait ratio matching ppe-firefighter.jpg (1280x1739 -> 244x332) */}
           <g clipPath="url(#clipPpeMain)">
-            <svg x="280" y="64" width="222" height="332" viewBox="0 0 1280 1917">
-              <image href="/guides/ppe-firefighter.jpg" x="0" y="0" width="1280" height="1917" />
-              <circle cx="570" cy="240" r="26" fill="#ef4444" stroke="#fff" strokeWidth="8" />
-              <circle cx="245" cy="340" r="26" fill="#eab308" stroke="#0b0708" strokeWidth="8" />
-              <circle cx="515" cy="590" r="26" fill="#38bdf8" stroke="#fff" strokeWidth="8" />
-              <circle cx="235" cy="995" r="26" fill="#a855f7" stroke="#fff" strokeWidth="8" />
-              <circle cx="395" cy="1310" r="26" fill="#f97316" stroke="#fff" strokeWidth="8" />
-              <circle cx="665" cy="490" r="24" fill="#22c55e" stroke="#fff" strokeWidth="8" />
-              <circle cx="860" cy="710" r="26" fill="#38bdf8" stroke="#fff" strokeWidth="8" />
-              <circle cx="970" cy="1190" r="26" fill="#e5c158" stroke="#0b0708" strokeWidth="8" />
+            <svg x="270" y="64" width="244" height="332" viewBox="0 0 1280 1739">
+              <image href="/guides/ppe-firefighter.jpg" x="0" y="0" width="1280" height="1739" />
+              <circle cx="480" cy="265" r="24" fill="#ef4444" stroke="#fff" strokeWidth="7" />
+              <circle cx="490" cy="555" r="24" fill="#38bdf8" stroke="#fff" strokeWidth="7" />
+              <circle cx="385" cy="1020" r="24" fill="#a855f7" stroke="#fff" strokeWidth="7" />
+              <circle cx="630" cy="1360" r="24" fill="#e5c158" stroke="#0b0708" strokeWidth="7" />
+              <circle cx="705" cy="485" r="24" fill="#22c55e" stroke="#fff" strokeWidth="7" />
+              <circle cx="795" cy="775" r="24" fill="#38bdf8" stroke="#fff" strokeWidth="7" />
+              <circle cx="855" cy="1025" r="24" fill="#eab308" stroke="#0b0708" strokeWidth="7" />
+              <circle cx="1020" cy="1140" r="24" fill="#e5c158" stroke="#0b0708" strokeWidth="7" />
+              <circle cx="1215" cy="1550" r="24" fill="#f97316" stroke="#fff" strokeWidth="7" />
             </svg>
           </g>
-          <rect x="280" y="64" width="222" height="332" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
+          <rect x="270" y="64" width="244" height="332" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
 
-          {/* Left callouts (sx = 280 + x*222/1280, sy = 64 + y*332/1917) */}
-          <line x1="379" y1="106" x2="268" y2="92" stroke="#ef4444" strokeWidth="1.5" />
-          <text x="260" y="89" textAnchor="end" fill="#fca5a5" fontSize="11.2" fontWeight="800">1. Hełm strażacki</text>
-          <text x="260" y="103" textAnchor="end" fill="#d1d5db" fontSize="9.1">Ochrona przed uderzeniem i żarem</text>
+          {/* Left callouts (sx = 270 + x*244/1280, sy = 64 + y*332/1739) */}
+          <line x1="361" y1="115" x2="258" y2="96" stroke="#ef4444" strokeWidth="1.5" />
+          <text x="250" y="93" textAnchor="end" fill="#fca5a5" fontSize="11.2" fontWeight="800">1. Hełm strażacki (USA)</text>
+          <text x="250" y="107" textAnchor="end" fill="#d1d5db" fontSize="9.1">Tarcza, rondo i osłona przed żarem</text>
 
-          <line x1="322" y1="123" x2="268" y2="142" stroke="#eab308" strokeWidth="1.5" />
-          <text x="260" y="139" textAnchor="end" fill="#fde047" fontSize="11.2" fontWeight="800">2. Latarka na hełmie</text>
-          <text x="260" y="153" textAnchor="end" fill="#d1d5db" fontSize="9.1">Światło w zerowej widoczności</text>
+          <line x1="363" y1="170" x2="258" y2="170" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="250" y="167" textAnchor="end" fill="#bae6fd" fontSize="11.2" fontWeight="800">2. Maska SCBA</text>
+          <text x="250" y="181" textAnchor="end" fill="#d1d5db" fontSize="9.1">Szczelność + nadciśnienie</text>
 
-          <line x1="369" y1="166" x2="268" y2="195" stroke="#38bdf8" strokeWidth="1.5" />
-          <text x="260" y="192" textAnchor="end" fill="#bae6fd" fontSize="11.2" fontWeight="800">3. Maska SCBA</text>
-          <text x="260" y="206" textAnchor="end" fill="#d1d5db" fontSize="9.1">Szczelność + nadciśnienie</text>
+          <line x1="343" y1="259" x2="258" y2="250" stroke="#a855f7" strokeWidth="1.5" />
+          <text x="250" y="247" textAnchor="end" fill="#e9d5ff" fontSize="11.2" fontWeight="800">3. Manometr / PASS</text>
+          <text x="250" y="261" textAnchor="end" fill="#d1d5db" fontSize="9.1">Odczyt butli i alarm bezruchu</text>
 
-          <line x1="321" y1="236" x2="268" y2="249" stroke="#a855f7" strokeWidth="1.5" />
-          <text x="260" y="246" textAnchor="end" fill="#e9d5ff" fontSize="11.2" fontWeight="800">4. Radio / manometr</text>
-          <text x="260" y="260" textAnchor="end" fill="#d1d5db" fontSize="9.1">Łączność i odczyt powietrza</text>
+          <line x1="390" y1="324" x2="258" y2="332" stroke="#e5c158" strokeWidth="1.5" />
+          <text x="250" y="329" textAnchor="end" fill="#fde68a" fontSize="11.2" fontWeight="800">4. Pas biodrowy i automat</text>
+          <text x="250" y="343" textAnchor="end" fill="#d1d5db" fontSize="9.1">Ciężar butli i przyłącze</text>
 
-          <line x1="349" y1="291" x2="268" y2="306" stroke="#f97316" strokeWidth="1.5" />
-          <text x="260" y="303" textAnchor="end" fill="#fdba74" fontSize="11.2" fontWeight="800">5. Rękawice ognioodporne</text>
-          <text x="260" y="317" textAnchor="end" fill="#d1d5db" fontSize="9.1">Chwyt i bariera termiczna</text>
+          {/* Right upper callouts */}
+          <line x1="404" y1="157" x2="526" y2="88" stroke="#22c55e" strokeWidth="1.5" />
+          <text x="534" y="85" fill="#86efac" fontSize="11.2" fontWeight="800">5. Kominiarka (Nomex)</text>
+          <text x="534" y="99" fill="#d1d5db" fontSize="9.1">Chroni szyję, uszy i głowę</text>
 
-          {/* Right callouts */}
-          <line x1="395" y1="149" x2="514" y2="96" stroke="#22c55e" strokeWidth="1.5" />
-          <text x="522" y="93" fill="#86efac" fontSize="11.2" fontWeight="800">6. Kominiarka (Nomex)</text>
-          <text x="522" y="107" fill="#d1d5db" fontSize="9.1">Chroni szyję, uszy i głowę</text>
+          <line x1="422" y1="212" x2="526" y2="132" stroke="#38bdf8" strokeWidth="1.5" />
+          <text x="534" y="129" fill="#bae6fd" fontSize="11.2" fontWeight="800">6. Uprząż SCBA i radio</text>
+          <text x="534" y="143" fill="#d1d5db" fontSize="9.1">Trzyma butlę i łączność</text>
 
-          <line x1="429" y1="187" x2="514" y2="152" stroke="#38bdf8" strokeWidth="1.5" />
-          <text x="522" y="149" fill="#bae6fd" fontSize="11.2" fontWeight="800">7. Uprząż aparatu SCBA</text>
-          <text x="522" y="163" fill="#d1d5db" fontSize="9.1">Trzyma butlę na plecach</text>
+          <line x1="433" y1="260" x2="526" y2="176" stroke="#eab308" strokeWidth="1.5" />
+          <text x="534" y="173" fill="#fde047" fontSize="11.2" fontWeight="800">7. Latarka kątowa</text>
+          <text x="534" y="187" fill="#d1d5db" fontSize="9.1">Światło w zerowej widoczności</text>
 
-          <line x1="448" y1="270" x2="514" y2="208" stroke="#e5c158" strokeWidth="1.5" />
-          <text x="522" y="205" fill="#fde68a" fontSize="11.2" fontWeight="800">8. Kurtka bojowa (3 warstwy)</text>
-          <text x="522" y="219" fill="#d1d5db" fontSize="9.1">Ogniem, parą i wodą + pasy</text>
+          <line x1="464" y1="282" x2="526" y2="220" stroke="#e5c158" strokeWidth="1.5" />
+          <text x="534" y="217" fill="#fde68a" fontSize="11.2" fontWeight="800">8. Kurtka bojowa (3 warstwy)</text>
+          <text x="534" y="231" fill="#d1d5db" fontSize="9.1">Ogniem, parą i wodą + pasy</text>
 
-          {/* Real turnout pants & boots inset (Chicago firefighter) */}
+          {/* Bottom-right: glove callout + real turnout pants & boots inset (Chicago firefighter) */}
+          <line x1="502" y1="360" x2="526" y2="368" stroke="#f97316" strokeWidth="1.5" />
+          <text x="530" y="365" fill="#fdba74" fontSize="10.2" fontWeight="800">9. Rękawice</text>
+          <text x="530" y="378" fill="#d1d5db" fontSize="8.8">Chwyt i żar</text>
+
           <g clipPath="url(#clipPpeBoots)">
-            <svg x="618" y="246" width="140" height="150" viewBox="160 1290 430 460">
+            <svg x="634" y="252" width="132" height="142" viewBox="160 1290 430 460">
               <image href="/guides/ppe-boots.jpg" x="0" y="0" width="1280" height="1925" />
             </svg>
           </g>
-          <rect x="618" y="246" width="140" height="150" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
-          <text x="610" y="280" textAnchor="end" fill="#fff" fontSize="10.2" fontWeight="800">9. Spodnie</text>
-          <text x="610" y="293" textAnchor="end" fill="#d1d5db" fontSize="8.8">bojowe</text>
-          <text x="610" y="346" textAnchor="end" fill="#fde047" fontSize="10.2" fontWeight="800">10. Buty</text>
-          <text x="610" y="359" textAnchor="end" fill="#d1d5db" fontSize="8.8">podnosek</text>
-          <text x="610" y="370" textAnchor="end" fill="#d1d5db" fontSize="8.8">+ wkładka</text>
+          <rect x="634" y="252" width="132" height="142" rx="12" fill="none" stroke="#e5c158" strokeOpacity="0.65" strokeWidth="1.5" />
+          <text x="624" y="274" textAnchor="end" fill="#fff" fontSize="10.2" fontWeight="800">10. Spodnie</text>
+          <text x="624" y="287" textAnchor="end" fill="#d1d5db" fontSize="8.8">i buty</text>
+          <text x="624" y="302" textAnchor="end" fill="#fde047" fontSize="8.8">podnosek +</text>
+          <text x="624" y="314" textAnchor="end" fill="#d1d5db" fontSize="8.8">wkładka</text>
         </SvgFrame>
       );
 
