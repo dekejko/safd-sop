@@ -29,7 +29,7 @@ const PRIMARY_TABS = [
 ];
 
 const SECONDARY_TABS = [
-  { id: "audiobooks", label: "Audiobooki", desc: "14 nagrań głosowych SOP i dywizji", icon: Headphones, accent: "#e5c158", accentRgb: "229, 193, 88" },
+  { id: "audiobooks", label: "Audiobooki", desc: "23 nagrania głosowe SOP i dywizji", icon: Headphones, accent: "#e5c158", accentRgb: "229, 193, 88" },
   { id: "checklists", label: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
   { id: "glossary", label: "Słownik & FAQ", desc: "Pojęcia, skróty USA i pytania", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
   { id: "probie", label: "Dla nowych", desc: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
@@ -39,6 +39,7 @@ const ALL_TABS = [...PRIMARY_TABS, ...SECONDARY_TABS];
 
 const THEME_OPTIONS = [
   { id: "dark", label: "Station 18", desc: "Czerwień, bordo i złoto", swatch: "#dc2626" },
+  { id: "crimson", label: "Krwisty jasny", desc: "Jasny krwisto-czerwony", swatch: "#ef4444" },
   { id: "mono", label: "Czerń", desc: "Monochromatyczny", swatch: "#a1a1aa" },
   { id: "light", label: "Jasny", desc: "Dzienny biały", swatch: "#0ea5e9" },
   { id: "contrast", label: "Kontrast", desc: "Wysoki kontrast AAA", swatch: "#facc15" },

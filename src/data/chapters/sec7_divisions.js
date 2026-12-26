@@ -142,6 +142,18 @@ export const SEC7_CHAPTERS = [
         ],
       },
       {
+        id: "s701-crew-roles",
+        title: "Podział ról w załodze SAR (Rescue 1)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie na akcji", "Wyposażenie ze skrytek"],
+        rows: [
+          ["Lider zespołu (SAR Lead)", "Ocena zagrożeń, kontakt z IC, decyzja o wejściu i sygnale ALL QUIET", "Radiostacja, lornetka, tablica PAR, detektor wielogazowy"],
+          ["Ratownik główny (Entry)", "Zjazd na linie, wejście do studzienki lub praca w wykopie", "Uprząż, kask techniczny, lina robocza, aparat SCBA, kamera TIC"],
+          ["Asekurant (Backup / RIT)", "Obsługa drugiej niezależnej liny, stały kontakt z ratownikiem, gotowość do ratunku", "Lina asekuracyjna, przyrząd zjazdowy, zapasowa butla SCBA"],
+          ["Sprzęt / Stabilizacja", "Budowa trójnogu, klinowanie, podawanie nożyc/rozpieraka i ochrona krawędzi", "Trójnóg, podpory stabilizacyjne, kliny, nożyce hydrauliczne, piła tarczowa"],
+        ],
+      },
+      {
         id: "s701-dangers",
         title: "3 śmiertelne pułapki w akcjach SAR",
         type: "alert",
@@ -262,6 +274,18 @@ export const SEC7_CHAPTERS = [
         ],
       },
       {
+        id: "s702-crew-roles",
+        title: "Podział ról w załodze HAZMAT (Squad 8)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie na akcji", "Wyposażenie ze skrytek"],
+        rows: [
+          ["HazMat Lead / Safety", "Koordynacja z IC, odczyt ERG, kontrola czasu pracy butli i kierunku wiatru", "Poradnik ERG, lornetka, radiostacja, taśma strefowa"],
+          ["Entry Team (2 techników)", "Wejście do Hot Zone, identyfikacja wycieku, pomiary i uszczelnienie", "Kombinezony Level A/B, SCBA, detektor wielogazowy, kamera TIC"],
+          ["Backup Team (2 techników)", "Gotowość w Warm Zone do natychmiastowego ratunku pary z Hot Zone", "Kombinezony Level A/B, SCBA, lina/nosze do ewakuacji"],
+          ["Decon Officer", "Uruchomienie 3 stanowisk mycia (wstępne spłukanie -> szczotki -> zrzut odzieży)", "Zestaw dekontaminacyjny, prysznic wstępny, worki na skażony sprzęt"],
+        ],
+      },
+      {
         id: "s702-decon",
         title: "Techniki ograniczania wycieku i rodzaje dekontaminacji",
         type: "list",
@@ -365,7 +389,7 @@ export const SEC7_CHAPTERS = [
       },
       {
         id: "s703-emergencies",
-        title: "Ściągawka stanów nagłych (w pigułce)",
+        title: "Ściągawka stanów nagłych",
         type: "table",
         headers: ["Stan nagły", "Jak rozpoznać", "Co robisz najpierw"],
         rows: [
@@ -387,6 +411,18 @@ export const SEC7_CHAPTERS = [
           ["Żółty", "Delayed (Opóźniony)", "Oddech <=30/min, nawrót <=2 s, spełnia polecenia", "2 - opóźniony"],
           ["Czerwony", "Immediate (Krytyczny)", "Oddech >30/min, nawrót >2 s lub nie spełnia poleceń", "1 - natychmiastowy"],
           ["Czarny", "Deceased", "Brak oddechu mimo ręcznego udrożnienia dróg oddechowych", "Brak transportu"],
+        ],
+      },
+      {
+        id: "s703-crew-roles",
+        title: "Podział ról w zespole EMS (Ambulance / Engine)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie przy pacjencie", "Wyposażenie ze skrytek"],
+        rows: [
+          ["Lider medyczny (Pic / ALS)", "Ocena pacjenta, wywiad SAMPLE/OPQRST, decyzje kliniczne, MIST", "Monitor/defibrylator ALS (tylko Paramedic), staza, torba leków"],
+          ["Drogi oddechowe (Airway)", "Udrożnienie, oddech, worek AMBU (BVM), tlenoterapia NRB, SMR", "Tlen medyczny, maska NRB, worek BVM, kołnierz szyjny"],
+          ["Uciski / AED (Chest)", "Płynne RKO 100-120/min, obsługa elektrod AED, zmiana co 2 min", "Defibrylator AED, rękawiczki jednorazowe"],
+          ["Dokumentacja (Scriber)", "Zapisywanie godzin (staza, wyładowanie, leki), parametrów i raport PCR", "Radiostacja, nosze ratownicze, koce termiczne"],
         ],
       },
       {
@@ -487,6 +523,18 @@ export const SEC7_CHAPTERS = [
           "ABSOLUTNY ZAKAZ podchodzenia od tyłu (wirnik ogonowy jest praktycznie niewidoczny).",
           "ZAKAZ podchodzenia od wyższego zbocza (Uphill) - łopaty mogą znaleźć się na wysokości głowy! Podchodź zawsze z niższej strony i wyłącznie w sektorze godz. 10-2 na znak pilota.",
           "Nie noś długich narzędzi (łopaty, anteny, nosze) pionowo nad głową pod wirnikiem.",
+        ],
+      },
+      {
+        id: "s704-crew-roles",
+        title: "Podział ról w operacjach lotniczych (Guardian / LZ)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie", "Zasada bezpieczeństwa"],
+        rows: [
+          ["Pilot (Guardian)", "Bezpieczne podejście, zrzut Bambi Bucket, decyzja o lądowaniu lub odejściu", "Pilot zawsze podejmuje ostateczną decyzję o bezpieczeństwie lotu"],
+          ["Air Officer / Spotter", "Zwiad z góry, kamera TIC, kierunek ognia i kontakt z IC na ziemi", "Na bieżąco podaje wiatr i zagrożone budynki na kanale ziemia-powietrze"],
+          ["LZ Commander (ziemia)", "Wyznaczenie placu 30x30 m (noc 45x45 m), usunięcie luźnych rzeczy i LZ Brief", "Nigdy nie kieruje reflektora ani latarki w kabinę pilota"],
+          ["Obsługa podejścia (10-2)", "Podejście z przodu w polu widzenia pilota wyłącznie na jego wyraźny znak", "Bezwzględny zakaz podchodzenia od ogona i z wyższego zbocza (Uphill)"],
         ],
       },
       {
@@ -605,6 +653,18 @@ export const SEC7_CHAPTERS = [
         ],
       },
       {
+        id: "s705-crew-roles",
+        title: "Podział ról w zespole wodnym (Marine / Swiftwater)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie na brzegu / w nurcie", "Wyposażenie obowiązkowe"],
+        rows: [
+          ["Dowódca odcinka wodnego", "Ocena nurtu, przeszkód (Strainers / odwoje) i wybór metody Reach-Throw-Row-Go", "Radiostacja, kamizelka PFD, kask wodny"],
+          ["Ratownik rzutki (Throw Bag)", "Celny rzut za poszkodowanego z okrzykiem LINA! i ściągnięcie wahadłem", "Rzutka ratownicza, kamizelka PFD, gwizdek"],
+          ["Obserwator (Downstream Spotter)", "Stoi w dół nurtu z rzutką gotową na wypadek, gdyby ktoś się ześlizgnął", "Kamizelka PFD, rzutka, radiostacja"],
+          ["Zabezpieczenie EMS (brzeg)", "Przejęcie wyziębionego poszkodowanego i profilaktyka hipotermii", "Torba R1, koce termiczne, tlen, nosze"],
+        ],
+      },
+      {
         id: "s705-hazards",
         title: "Ściągawka zagrożeń w nurcie i technik pływania",
         type: "table",
@@ -698,6 +758,17 @@ export const SEC7_CHAPTERS = [
             title: "Zabezpiecz dowody i sporządź raport",
             desc: "Każdy podejrzany przedmiot (kanister, zapalnik) fotografuj na miejscu, pakuj i wpisuj w łańcuch dowodowy (Chain of Custody) dla LSPD / LSSD.",
           },
+        ],
+      },
+      {
+        id: "s706-crew-roles",
+        title: "Podział ról w zespole FMO (Dochodzenia i Inspekcje)",
+        type: "table",
+        headers: ["Rola", "Główne zadanie", "Wyposażenie / dokumenty"],
+        rows: [
+          ["Lead Investigator (FMO)", "Ocena punktu wyjścia ognia (Origin) i przyczyny (Cause), wykluczenie wypadku", "Aparat fotograficzny, kamera TIC, latarka, raport"],
+          ["Evidence Tech (Dowody)", "Fotografowanie, pakowanie śladów i prowadzenie łańcucha dowodowego", "Worki dowodowe, taśma strefowa, etykiety godzinowe"],
+          ["Współpraca z LSPD / LSSD", "Ochrona zewnętrznego kordonu, przesłuchiwanie świadków, wątek karny", "Wspólne przekazanie sprawy przy podejrzeniu podpalenia"],
         ],
       },
       {

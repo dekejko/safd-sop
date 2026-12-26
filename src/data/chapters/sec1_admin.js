@@ -32,7 +32,7 @@ export const SEC1_CHAPTERS = [
       },
       {
         id: "ch-101-s1b",
-        title: "Jak wygląda zwykły dyżur (dla początkujących)",
+        title: "Jak wygląda zwykły dyżur",
         type: "steps",
         steps: [
           { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz gotowość na radiu i w systemie CAD, zakładasz mundur stacyjny (Class B/C lub roboczy) i sprawdzasz, do jakiego wozu zostałeś przydzielony (np. Engine 46, Ladder 7, Rescue 1).", photoId: "fire_station" },
@@ -126,6 +126,18 @@ export const SEC1_CHAPTERS = [
         ]
       },
       {
+        id: "ch-102-s1c",
+        title: "Zasada Stage Away - agresja, broń palna i niebezpieczne osoby",
+        type: "alert",
+        level: "danger",
+        alertTitle: "Nie wjeżdżaj na niezabezpieczone miejsce przemocy",
+        items: [
+          "Gdy zgłoszenie dotyczy strzałów, broni białej, bójki, pobicia lub agresywnego tłumu, załoga SAFD zatrzymuje wóz 1-2 przecznice przed adresem (poza linią wzroku zagrożenia).",
+          "Przez radio meldujesz do Dispatch: \"Stage Away\" i podajesz dokładną ulicę postoju. Światła i syrenę możesz wyciszyć na dojeździe, aby nie eskalować sytuacji.",
+          "Załoga wchodzi na miejsce WYŁĄCZNIE po wyraźnym potwierdzeniu \"Kod 4 - miejsce zabezpieczone\" od LSPD lub LSSD. Bezpieczeństwo ratowników zawsze poprzedza wejście do pacjenta."
+        ]
+      },
+      {
         id: "ch-102-s2",
         title: "Warianty strojów - kiedy wybrać co",
         type: "table",
@@ -191,7 +203,7 @@ export const SEC1_CHAPTERS = [
       },
       {
         id: "ch-103-s2a",
-        title: "Jak działa butla SCBA w praktyce (po ludzku)",
+        title: "Jak działa butla SCBA w praktyce",
         type: "list",
         items: [
           { label: "Ile naprawdę masz powietrza?", text: "Na etykiecie butli może być napisane 45 minut, ale w ciężkim wysiłku (bieganie, dym, stres) realny czas pracy to ok. 20-30 minut. Dlatego zawsze planujesz wyjście z zapasem." },
@@ -299,16 +311,225 @@ export const SEC1_CHAPTERS = [
         type: "cards",
         cols: 3,
         items: [
-          { id: "veh-fire-engine", title: "Fire Engine (Engine 46)", badge: "ENGINE 46", meta: "Obsada: 3-4 osoby", photoId: "veh_fire_engine", desc: "Podstawowy wóz gaśniczy. Zabiera wodę, pompę, węże, prądownice i podstawowy sprzęt BLS." },
-          { id: "veh-ladder-truck", title: "Ladder Truck (Ladder 7 - st.18)", badge: "LADDER 7 / st.18", meta: "Obsada: 4 osoby", photoId: "veh_ladder_truck", desc: "Wóz z drabiną mechaniczną do pracy na wysokości, wentylacji dachowej, wyważania drzwi i SAR." },
-          { id: "veh-tanker", title: "Tanker (Tanker 88)", badge: "TANKER 88", meta: "Obsada: 1-2 osoby", photoId: "veh_water_tender", desc: "Cysterna wodna do wahadłowego dowozu dużych ilości wody tam, gdzie brakuje hydrantów (poza miastem, lasy)." },
-          { id: "veh-rescue1", title: "Heavy Rescue (Rescue 1)", badge: "RESCUE 1", meta: "Obsada: 2-4 osoby", photoId: "veh_heavy_rescue", desc: "Ciężki wóz ratownictwa technicznego: sprzęt hydrauliczny, podpory stabilizacyjne, piły, oświetlenie i akcje US&R." },
-          { id: "veh-squad8", title: "HazMat / Rescue Squad (Squad 8)", badge: "SQUAD 8", meta: "Obsada: 2-4 osoby", photoId: "veh_hazmat_unit", desc: "Wóz specjalistyczny do zdarzeń chemicznych (HazMat), wycieków, detekcji gazów oraz wsparcia ratownictwa technicznego." },
-          { id: "veh-command-post", title: "Command Post (Command Post ST18)", badge: "COMMAND ST18", meta: "Obsada: 2+ osoby", photoId: "veh_command_vehicle", desc: "Mobilne centrum dowodzenia ICS na duże, długotrwałe i wieloagencyjne akcje (łączność, planowanie, sztab)." },
-          { id: "veh-ofc", title: "Office of the Fire Chief (OFC ST18)", badge: "OFC ST18", meta: "Obsada: 1-2 osoby", photoId: "veh_ofc_chief", desc: "Pojazd dowódczy Office of the Fire Chief (najwyższe dowództwo Command) do nadzoru i koordynacji akcji." },
-          { id: "veh-battalion", title: "Battalion Chief (Battalion 15)", badge: "BATTALION 15", meta: "Obsada: 1-2 osoby", photoId: "veh_battalion_chief", desc: "Pickup dowódcy batalionu do szybkiego dojazdu, rozpoznania i przejęcia roli Incident Commander (IC)." },
-          { id: "veh-guardian", title: "Air Ops Helicopter (Guardian)", badge: "GUARDIAN / AIR OPS", meta: "Obsada: 2-3 osoby", photoId: "veh_air_guardian", desc: "Śmigłowiec ratowniczy SAFD Air Ops do poszukiwań górskich (SAR), rozpoznania pożarów lasów i wsparcia z powietrza." },
-          { id: "veh-ambulance", title: "Ambulance / Karetka EMS (wkrótce)", badge: "EMS (wkrótce)", meta: "Obsada: 2 ratowników", photoId: "veh_ambulance", desc: "Karetki pogotowia (BLS / ALS) do zabezpieczenia i transportu poszkodowanych - w planach wdrożenia do floty SAFD." },
+          {
+            id: "veh-fire-engine",
+            title: "Fire Engine (Engine 46)",
+            badge: "ENGINE 46",
+            meta: "Obsada: 3-4 osoby",
+            photoId: "veh_fire_engine",
+            desc: "Podstawowy wóz gaśniczy. Zabiera wodę, pompę, węże, prądownice i podstawowy sprzęt BLS.",
+            equipment: [
+              'Węże 1.75" (Attack Line), 2.5" oraz 5" LDH + prądownice i rozdzielacz Wye',
+              "Klucz hydrantowy oraz gaśnica przenośna",
+              "Aparaty SCBA z maskami, zapasowe butle oraz system PASS",
+              "Halligan + topór (Irons), kamera termowizyjna (TIC) i detektor wielogazowy",
+              "Torba medyczna R1 / EMS, staza taktyczna, worek AMBU (BVM), tlen i AED",
+              "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
+            ],
+            mustCheck: [
+              "Poziom wody w zbiorniku głównym oraz poprawna praca zaworów i manometrów pompy",
+              "Ciśnienie w każdej butli SCBA (min. 90%), test alarmu bezruchu PASS i czystość masek",
+              "Naładowana bateria w kamerze TIC, detektorze wielogazowym, radiach i latarkach",
+              "Komplet węży poprawnie zwiniętych bez przetarć oraz gotowość torby R1 i AED"
+            ]
+          },
+          {
+            id: "veh-ladder-truck",
+            title: "Ladder Truck (Ladder 7 - st.18)",
+            badge: "LADDER 7 / st.18",
+            meta: "Obsada: 4 osoby",
+            photoId: "veh_ladder_truck",
+            desc: "Wóz z drabiną mechaniczną do pracy na wysokości, wentylacji dachowej, wyważania drzwi i SAR.",
+            equipment: [
+              "Drabina mechaniczna z podporami stabilizacyjnymi oraz podkładami",
+              "Halligan + topór (Irons), piła ratownicza (tarczowa) i wentylator oddymiający (PPV)",
+              "Aparaty SCBA z zapasowymi butlami, system PASS i kamera termowizyjna (TIC)",
+              "Liny robocze i asekuracyjne oraz uprzęże do podstawowej asekuracji",
+              "Torba medyczna R1 / EMS, staza taktyczna, AED i gaśnica przenośna",
+              "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
+            ],
+            mustCheck: [
+              "Sprawność podpór hydraulicznych drabiny, stan podkładów i panelu sterowania",
+              "Poziom paliwa oraz sprawność rozruchu piły tarczowej i wentylatora PPV",
+              "Ciśnienie w butlach SCBA (min. 90%), test PASS i pełna bateria kamery TIC",
+              "Obecność zestawu Irons (Halligan + topór) oraz nieuszkodzonych lin w skrytce"
+            ]
+          },
+          {
+            id: "veh-tanker",
+            title: "Tanker (Tanker 88)",
+            badge: "TANKER 88",
+            meta: "Obsada: 1-2 osoby",
+            photoId: "veh_water_tender",
+            desc: "Cysterna wodna do wahadłowego dowozu dużych ilości wody tam, gdzie brakuje hydrantów (poza miastem, lasy).",
+            equipment: [
+              'Węże zasilające 5" LDH, 2.5" oraz lekkie linie leśne 1" / 1.5"',
+              "Sprzęt dowozu wody, zbiornik przenośny i klucz hydrantowy",
+              "Motopompa przenośna do poboru wody ze zbiorników otwartych",
+              "Narzędzia leśne (Pulaski, McLeod) i gaśnica przenośna",
+              "Aparat SCBA, pachołki drogowe, kamizelki ANSI, radiostacja i latarka",
+              "Podstawowa torba medyczna R1 / EMS"
+            ],
+            mustCheck: [
+              "Pełne napełnienie zbiornika wody oraz szczelność zaworu zrzutowego",
+              "Obecność i stan zbiornika przenośnego oraz węży 5\" LDH w skrytkach",
+              "Sprawność motopompy przenośnej (paliwo i stan węży ssawnych)",
+              "Zapas narzędzi leśnych (Pulaski, McLeod) i naładowana radiostacja"
+            ]
+          },
+          {
+            id: "veh-rescue1",
+            title: "Heavy Rescue (Rescue 1)",
+            badge: "RESCUE 1",
+            meta: "Obsada: 2-4 osoby",
+            photoId: "veh_heavy_rescue",
+            desc: "Ciężki wóz ratownictwa technicznego: sprzęt hydrauliczny, podpory stabilizacyjne, piły, oświetlenie i akcje US&R.",
+            equipment: [
+              "Rozpierak i nożyce hydrauliczne (Jaws of Life) oraz cylindry rozpierające",
+              "Stabilizatory pojazdu (podpory) i komplet klinów pod koła",
+              "Piła ratownicza (tarczowa), Halligan + topór (Irons) i wentylator PPV",
+              "Liny robocze i asekuracyjne, uprzęże, trójnóg ratowniczy i ochrona krawędzi",
+              "Aparaty SCBA, zapasowe butle, kamera TIC i detektor wielogazowy",
+              "Torba medyczna R1 / EMS, kołnierz, deska, nosze, staza, tlen i AED",
+              "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
+            ],
+            mustCheck: [
+              "Sprawność hydrauliki (rozpierak, nożyce, przewody lub akumulatory) bez wycieków",
+              "Pełny komplet podpór stabilizacyjnych i klinów w skrytkach bocznych",
+              "Stan lin, uprzęży, karabinków i trójnogu - zero przetarć i zabrudzeń chemicznych",
+              "Kalibracja i bateria detektora wielogazowego, kamery TIC oraz ciśnienie w butlach SCBA"
+            ]
+          },
+          {
+            id: "veh-squad8",
+            title: "HazMat / Rescue Squad (Squad 8)",
+            badge: "SQUAD 8",
+            meta: "Obsada: 2-4 osoby",
+            photoId: "veh_hazmat_unit",
+            desc: "Wóz specjalistyczny do zdarzeń chemicznych (HazMat), wycieków, detekcji gazów oraz wsparcia ratownictwa technicznego.",
+            equipment: [
+              "Kombinezony HazMat Level A / Level B i szczelne rękawice chemiczne",
+              "Detektory wielogazowe (CO, O2, H2S, LEL) i kamera termowizyjna (TIC)",
+              "Poradnik ERG, lornetka do odczytu tablic DOT / NFPA 704 i taśma strefowa",
+              "Zestaw dekontaminacyjny (baseny, prysznic wstępny, worki na skażony sprzęt)",
+              "Aparaty SCBA z zapasowymi butlami, system PASS oraz Halligan + topór (Irons)",
+              "Torba medyczna R1 / EMS, tlen medyczny, pachołki drogowe i kamizelki ANSI"
+            ],
+            mustCheck: [
+              "Szczelność i kompletność kombinezonów Level A / B (brak rozdarć, sprawne zamki)",
+              "Włączone testy i pełna bateria detektorów wielogazowych oraz obecność poradnika ERG",
+              "Zapas taśmy strefowej (Hot/Warm/Cold), zestawu dekontaminacyjnego i worków na odpady",
+              "Ciśnienie w butlach SCBA (min. 90%) oraz gotowość lornetki w kabinie"
+            ]
+          },
+          {
+            id: "veh-command-post",
+            title: "Command Post (Command Post ST18)",
+            badge: "COMMAND ST18",
+            meta: "Obsada: 2+ osoby",
+            photoId: "veh_command_vehicle",
+            desc: "Mobilne centrum dowodzenia ICS na duże, długotrwałe i wieloagencyjne akcje (łączność, planowanie, sztab).",
+            equipment: [
+              "Tablica dowodzenia ICS / ewidencji ratowników (Accountability / PAR)",
+              "Kamizelki funkcyjne IC i Safety Officer",
+              "Radiostacje taktyczne (zapasowe baterie) i lornetka",
+              "Poradnik ERG oraz mapy sektorów i dokumentacja raportowa",
+              "Gaśnica przenośna, torba medyczna R1 / EMS i AED",
+              "Pachołki drogowe, kamizelki ANSI i latarki"
+            ],
+            mustCheck: [
+              "Zapasowe baterie i sprawna łączność na wszystkich radiostacjach sztabowych",
+              "Czysta tablica dowodzenia ICS, markery oraz komplet kamizelek IC / Safety",
+              "Obecność aktualnego poradnika ERG, lornetki i zestawu do prowadzenia PAR",
+              "Gotowość torby R1, AED i gaśnicy w bagażniku pojazdu"
+            ]
+          },
+          {
+            id: "veh-ofc",
+            title: "Office of the Fire Chief (OFC ST18)",
+            badge: "OFC ST18",
+            meta: "Obsada: 1-2 osoby",
+            photoId: "veh_ofc_chief",
+            desc: "Pojazd dowódczy Office of the Fire Chief (najwyższe dowództwo Command) do nadzoru i koordynacji akcji.",
+            equipment: [
+              "Kamizelka dowódcy IC oraz przenośna tablica dowodzenia ICS",
+              "Radiostacje taktyczne i lornetka do zdalnego rozpoznania",
+              "Poradnik ERG i dokumentacja operacyjna",
+              "Aparat SCBA, bojówka dowódcza z białym hełmem",
+              "Torba medyczna R1 / EMS, staza taktyczna, AED i gaśnica przenośna",
+              "Kamizelki odblaskowe ANSI, pachołki drogowe i latarka"
+            ],
+            mustCheck: [
+              "Naładowane radiostacje, latarka oraz gotowy zestaw dokumentów i poradnik ERG",
+              "Ciśnienie w butli SCBA i kompletność ubrania bojowego w bagażniku",
+              "Obecność kamizelki IC, lornetki, gaśnicy oraz sprawdzonej torby R1 z AED"
+            ]
+          },
+          {
+            id: "veh-battalion",
+            title: "Battalion Chief (Battalion 15)",
+            badge: "BATTALION 15",
+            meta: "Obsada: 1-2 osoby",
+            photoId: "veh_battalion_chief",
+            desc: "Pickup dowódcy batalionu do szybkiego dojazdu, rozpoznania i przejęcia roli Incident Commander (IC).",
+            equipment: [
+              "Tablica dowodzenia ICS / PAR i kamizelki IC oraz Safety Officer",
+              "Kamera termowizyjna (TIC), detektor wielogazowy i lornetka",
+              "Poradnik ERG oraz radiostacje taktyczne",
+              "Pełna bojówka, biały hełm, aparat SCBA z zapasową butlą i PASS",
+              "Torba medyczna R1 / EMS, staza taktyczna, tlen, AED i gaśnica przenośna",
+              "Pachołki drogowe, taśma strefowa, kamizelki ANSI i latarka"
+            ],
+            mustCheck: [
+              "Czysta tablica dowodzenia ICS z markerami i komplet kamizelek funkcyjnych w bagażniku",
+              "Bateria w kamerze TIC, detektorze wielogazowym, radiostacjach i latarce",
+              "Ciśnienie w butli SCBA (min. 90%) oraz sprawny alarm bezruchu PASS",
+              "Zapas pachołków, taśmy strefowej, poradnik ERG oraz stan torby R1 i AED"
+            ]
+          },
+          {
+            id: "veh-guardian",
+            title: "Air Ops Helicopter (Guardian)",
+            badge: "GUARDIAN / AIR OPS",
+            meta: "Obsada: 2-3 osoby",
+            photoId: "veh_air_guardian",
+            desc: "Śmigłowiec ratowniczy SAFD Air Ops do poszukiwań górskich (SAR), rozpoznania pożarów lasów i wsparcia z powietrza.",
+            equipment: [
+              "Radiostacje lotnicze / taktyczne oraz lornetka do rozpoznania",
+              "Kamera termowizyjna (TIC) do poszukiwań osób i wykrywania zarzewi",
+              "Liny ratownicze, uprzęże oraz podstawowy zestaw do ewakuacji SAR",
+              "Torba medyczna R1 / EMS, staza taktyczna, tlen medyczny i AED",
+              "Kamizelki PFD (przy lotach nad wodą) i gaśnica przenośna",
+              "Latarki i elementy oznaczenia punktu lądowiska LZ"
+            ],
+            mustCheck: [
+              "Łączność radiowa na kanale ziemia-powietrze oraz naładowane baterie w TIC",
+              "Kompletność i stan lin ratowniczych, uprzęży oraz kamizelek PFD",
+              "Zabezpieczona torba R1, zapas tlenu medycznego, staza i sprawny AED",
+              "Wolny przedział ładunkowy bez luźnych przedmiotów grożących zaczepieniem"
+            ]
+          },
+          {
+            id: "veh-ambulance",
+            title: "Ambulance / Karetka EMS (wkrótce)",
+            badge: "EMS (wkrótce)",
+            meta: "Obsada: 2 ratowników",
+            photoId: "veh_ambulance",
+            desc: "Karetki pogotowia (BLS / ALS) do zabezpieczenia i transportu poszkodowanych - w planach wdrożenia do floty SAFD.",
+            equipment: [
+              "Nosze ratownicze (EMS), deska ortopedyczna i kołnierze szyjne",
+              "Torba medyczna R1 / EMS, staza taktyczna, opatrunki i worek AMBU (BVM)",
+              "Tlen medyczny (butle główna i przenośna) oraz defibrylator AED",
+              "Monitor / defibrylator ALS i torba leków (WYŁĄCZNIE dla Paramedic)",
+              "Radiostacje, latarki, kamizelki ANSI i gaśnica przenośna"
+            ],
+            mustCheck: [
+              "Ciśnienie w butlach tlenu medycznego (główna i przenośna) oraz drożność reduktora",
+              "Sprawność i bateria monitora ALS / AED, zapas elektrod i staz taktycznych",
+              "Uzupełnione opatrunki, rękawiczki oraz czystość i blokada noszy ratowniczych",
+              "Plomba i termin ważności zestawu leków (kontrola przez Certyfikowanego Paramedic)"
+            ]
+          },
         ]
       }
     ]

@@ -27,7 +27,7 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-501-s1c",
-        title: "Co to są słupki A, B, C, D? (po ludzku)",
+        title: "Słupki samochodu A, B, C i D",
         type: "list",
         items: [
           { label: "Słupek A (przedni)", text: "Trzyma przednią szybę przy kierownicy. Zazwyczaj tutaj najłatwiej zacząć cięcie dachu." },
@@ -58,13 +58,27 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-501-s1f",
-        title: "3 najczęstsze techniki uwalniania (po ludzku)",
+        title: "3 najczęstsze techniki uwalniania",
         type: "table",
         headers: ["Technika", "Kiedy stosujesz", "Jak wygląda w skrócie"],
         rows: [
           ["Otwarcie / zdjęcie drzwi", "Klamka nie działa (najczęstszy przypadek)", "Rozpieracz przy zamku lub zawiasach; wcześniej sprawdź, czy nie ma otwartych drzwi obok"],
           ["Zdjęcie dachu (Roof Removal)", "Pacjent ma podejrzenie urazu kręgosłupa lub auto na dachu", "Po zdjęciu plastików (Peel & Peek) tniesz słupki A/B/C i bezpiecznie zdejmujesz cały dach"],
           ["Odgięcie deski (Dash Roll)", "Nogi kierowcy zakleszczone pod deską / pedałami", "Nacięcie u dołu słupka A + rozpieracz cylindrowy (ram) odpycha deskę do przodu"],
+        ]
+      },
+      {
+        id: "ch-501-s1g",
+        title: "Szyby samochodowe oraz zasada 5-10-20 dla poduszek SRS",
+        type: "table",
+        intro: "Błąd przy szybie albo nieodpalonej poduszce może zranić pacjenta lub ratownika podczas uwalniania:",
+        headers: ["Element", "Zachowanie / dystans bezpieczeństwa", "Zasada pracy"],
+        rows: [
+          ["Szyby boczne i tylna (hartowane)", "Rozpadają się na tysiąc drobnych tępych kulek", "Osłoń pacjenta kocem, zaklej szkło taśmą (opcjonalnie) i uderz punktakiem w dolny narożnik najdalej od osoby."],
+          ["Szyba przednia (laminowana)", "Nie rozpada się - ma folię w środku (trzyma dach)", "Nie uderzaj młotkiem w środek! Natnij ją ostrożnie piłą do szyb / narzędziem tnącym w trakcie zdejmowania dachu."],
+          ["Poduszka boczna / kurtyna (5 cali)", "Zachowaj min. 5 cali (ok. 13 cm) od nieodpalonej poduszki", "Zawsze zdejmij plastik (Peel & Peek), żeby nie przeciąć naboju gazowego poduszki."],
+          ["Poduszka kierowcy (10 cali)", "Zachowaj min. 10 cali (ok. 25 cm) od środka kierownicy", "Nie wkładaj głowy ani rąk przed kierownicę, dopóki nie odepniesz czarnego minusa (-) i nie odczekasz chwili."],
+          ["Poduszka pasażera (20 cali)", "Zachowaj min. 20 cali (ok. 50 cm) od deski rozdzielczej", "Największy worek w aucie - przy odginaniu deski zawsze chroń pacjenta i utrzymuj bezpieczny dystans."],
         ]
       },
       {

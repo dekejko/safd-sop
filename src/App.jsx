@@ -49,18 +49,21 @@ export default function App() {
 
   const [theme, setTheme] = useState(() => {
     try {
+      const urlTheme = new URLSearchParams(window.location.search).get("theme");
+      if (["dark", "mono", "light", "contrast", "crimson"].includes(urlTheme)) return urlTheme;
       const s = localStorage.getItem("safd_theme");
-      return ["dark", "mono", "light", "contrast"].includes(s) ? s : "dark";
+      return ["dark", "mono", "light", "contrast", "crimson"].includes(s) ? s : "dark";
     } catch { return "dark"; }
   });
 
-  const isDark = theme !== "light";
+  const isDark = theme !== "light" && theme !== "crimson";
 
   useEffect(() => {
     try {
       const root = document.documentElement;
-      root.classList.remove("dark", "light", "theme-mono", "theme-contrast");
+      root.classList.remove("dark", "light", "theme-mono", "theme-contrast", "theme-crimson");
       if (theme === "light") root.classList.add("light");
+      else if (theme === "crimson") root.classList.add("light", "theme-crimson");
       else if (theme === "mono") root.classList.add("dark", "theme-mono");
       else if (theme === "contrast") root.classList.add("dark", "theme-contrast");
       else root.classList.add("dark");
@@ -278,6 +281,7 @@ export default function App() {
                     onTogglePin={() => togglePin(currentChapter.id)}
                     onOpenLightbox={setLightboxItem}
                     onShowToast={showToast}
+                    onOpenAudiobooks={() => handleTabChange("audiobooks")}
                     highlightQuery={highlightQuery}
                   />
                 </div>
@@ -300,7 +304,12 @@ export default function App() {
             )}
 
             {activeTab === "vehicles" && (
-              <VehiclesView vehicles={VEHICLES_CATALOG} isDark={isDark} onOpenLightbox={setLightboxItem} />
+              <VehiclesView
+                vehicles={VEHICLES_CATALOG}
+                isDark={isDark}
+                onOpenLightbox={setLightboxItem}
+                onOpenAudiobooks={() => handleTabChange("audiobooks")}
+              />
             )}
 
             {activeTab === "reports" && (

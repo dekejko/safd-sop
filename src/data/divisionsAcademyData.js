@@ -145,6 +145,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co robisz jako kierowca podczas cofania, gdy stracisz Spottera z lusterka?", options: ["Jedziesz dalej powoli", "Natychmiast się zatrzymujesz", "Trąbisz i przyspieszasz", "Wychodzisz i zostawiasz silnik na biegu"], correct: 1, explanation: "Zanik kontaktu wzrokowego ze Spotterem = natychmiastowy stop." },
       { q: "Jaka średnica węża służy głównie do zasilania autopompy z hydrantu?", options: ["1\"", "1.75\"", "5\" LDH", "0.5\""], correct: 2, explanation: "5\" LDH (Large Diameter Hose) dostarcza największy przepływ wody z minimalnymi stratami." },
     ],
+    crewRoles: [
+      { role: "Operator pompy (Engineer)", task: "Utrzymuje stałe 6-8 bar na linii 1.75\", pilnuje manometrów i obiegu chłodzenia Pump Cooler.", gear: "Panel pompy, klucz hydrantowy, radiostacja" },
+      { role: "Operator drabiny (Ladder 7)", task: "Rozstawia podpory na podkładach, sprawdza przewody WN i prowadzi drabinę pod kątem 70-75°.", gear: "Panel podpór, podkłady, kamizelka ANSI" },
+      { role: "Pomocnik wodny (Hydrant Man)", task: "Płucze hydrant, rozwija 5\" LDH lub 2.5\" oraz nadzoruje pas zawracania dla Tanker 88.", gear: "Węże 5\" LDH, rozdzielacz Wye, klucz hydrantowy" },
+      { role: "Spotter cofania", task: "Stoi z tyłu wozu w lusterku kierowcy i wydaje jasne komendy przy manewrowaniu.", gear: "Kamizelka ANSI, latarka, radiostacja" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Wyjazd i dobór ustawienia", action: "Dojazd Kod 3 do pożaru magazynu. Zatrzymujesz Engine 46 przy hydrancie poza strefą zawalenia (1,5x wysokość ściany).", radio: "Engine 46 na miejscu Kod 6 przy hydrancie. Przygotowuję zasilanie 5\" LDH." },
+      { step: 2, title: "Płukanie hydrantu i linia zasilająca", action: "Odkręcasz zaślepkę, krótko płuczesz hydrant, podłączasz 5\" LDH i płynnie przełączasz pompę ze zbiornika na sieć.", radio: "IC od Engine 46: hydrant podpięty, zasilanie stabilne, przechodzimy na sieć." },
+      { step: 3, title: "Stałe ciśnienie na liniach ataku", action: "Ustawiasz 6-8 bar dla linii 1.75\", otwierasz zawór powoli bez uderzenia wodnego i kontrolujesz zapas dla Tanker 88.", radio: "Atak od Engine 46: linia 1.75\" ma stałe 7 bar, woda gotowa." },
+      { step: 4, title: "Stabilizacja i praca Ladder 7", action: "Rozstawiasz podpory na podkładach, sprawdzasz brak przewodów WN i włączasz działko Master Stream dopiero po wycofaniu ludzi ze środka.", radio: "IC od Ladder 7: potwierdzam pusty budynek, uruchamiam Master Stream z góry." },
+      { step: 5, title: "Płynne zamknięcie i kontrola skrytek", action: "Zamykasz zawory powoli, opróżniasz i sprawdzasz węże, uzupełniasz zbiornik wody i wpisujesz raport ze zdjęciami.", radio: "Engine 46 melduje Kod 4, węże zwinięte, wracamy do Station 18 na uzupełnienie." },
+    ],
     practicalChecklist: [
       "Kontrola wozu Engine 46 / Ladder 7 przed wyjazdem (woda, paliwo, światła, skrytki).",
       "Podłączenie linii 5\" LDH do hydrantu i płynne przejście Tank -> Hydrant.",
@@ -295,6 +308,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Dlaczego trzeba szybko ewakuować osobę wiszącą nieruchomo w uprzęży?", options: ["Żeby nie zmokła", "Z powodu ryzyka urazu wiszenia (Suspension Trauma)", "Dla szybszych zdjęć", "Nie ma pośpiechu"], correct: 1, explanation: "Zastój krwi w nogach w uprzęży może zagrozić życiu po ok. 15-20 minutach." },
       { q: "Co oznacza zasada Peel & Peek przy cięciu pojazdu?", options: ["Malowanie karoserii", "Zdjęcie plastików i sprawdzenie ładunków poduszek SRS", "Wybijanie lamp", "Odkręcanie zderzaka"], correct: 1, explanation: "Chroni ratownika i pacjenta przed wybuchem generatora gazu poduszki." },
       { q: "Przy jakim progu % LEL włącza się alarm zagrożenia wybuchem?", options: ["10% LEL", "50% LEL", "90% LEL", "100% LEL"], correct: 0, explanation: "Alarm przy 10% LEL to sygnał do przerwania pracy, wycofania się i wentylacji." },
+    ],
+    crewRoles: [
+      { role: "Lider SAR (Lieutenant Of SAR)", task: "Ocena stabilności, kontakt z IC, zarządzenie ciszy ALL QUIET i ewidencja osób.", gear: "Radiostacja, lornetka, detektor wielogazowy" },
+      { role: "Ratownik główny (Entry)", task: "Wejście do studzienki, gruzowiska lub zjazd na linie roboczej po Buddy Check.", gear: "Uprząż, SCBA, kamera TIC, lina robocza" },
+      { role: "Asekurant (Backup / RIT)", task: "Obsługuje niezależną linę asekuracyjną i czeka w gotowości z zapasową butlą SCBA.", gear: "Lina asekuracyjna, przyrząd zjazdowy, butla SCBA" },
+      { role: "Sprzęt / Stabilizacja", task: "Stawia trójnóg, klinuje wrak lub płyty, podaje hydraulikę i chroni krawędzie.", gear: "Trójnóg, podpory, kliny, rozpierak i nożyce" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Zabezpieczenie i ocena ryzyka", action: "Ustawiasz Rescue 1 pod kątem, wyłączasz media (prąd/gaz) i wyznaczasz strefę zagrożenia przed podejściem do gruzu lub włazu.", radio: "Rescue 1 na miejscu Kod 6. Zabezpieczamy teren i sprawdzamy stabilność konstrukcji." },
+      { step: 2, title: "Pomiar gazów lub ALL QUIET", action: "W studzience mierzysz O2, LEL, CO i H2S na 3 poziomach; na gruzowisku zarządzasz minutę ciszy do nasłuchu.", radio: "Wszystkie jednostki, tu Rescue 1: zarządzam ALL QUIET na 60 sekund, wyłączyć silniki." },
+      { step: 3, title: "Stabilizacja i system dwulinowy", action: "Rozstawiasz trójnóg lub podpory, budujesz dwie niezależne liny (roboczą i asekuracyjną), osłaniasz krawędzie i robisz Buddy Check.", radio: "IC od Rescue 1: system dwulinowy i asekuracja gotowe, ratownik wchodzi." },
+      { step: 4, title: "Wydobycie i ochrona poszkodowanego", action: "Uwalniasz osobę bez pośpiechu (Peel & Peek przy aucie, szybkie opuszczenie z uprzęży przy Suspension Trauma) i przekazujesz ją EMS.", radio: "IC od Rescue 1: poszkodowany wydobyty, przytomny, przekazany zespołowi EMS." },
+      { step: 5, title: "Znak FEMA X i przegląd lin", action: "Oznaczasz przeszukany budynek znakiem X, sprawdzasz liny po użyciu i spisujesz raport ze zdjęciami w zakładce Raporty.", radio: "Rescue 1: sektor przeszukany, znak X postawiony, brak innych poszkodowanych." },
     ],
     practicalChecklist: [
       "Wykonanie węzła ósemka i wzajemnego Buddy Check przed krawędzią.",
@@ -448,6 +474,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co oznacza przekreślona litera W w białym polu NFPA 704?", options: ["Woda zalecana", "ZAKAZ używania wody", "Zagrożenie biologiczne", "Wysokie ciśnienie"], correct: 1, explanation: "Woda reaguje gwałtownie z tą substancją." },
       { q: "Do czego służy technika Diking / Damming?", options: ["Do otwierania drzwi", "Do zatrzymania cieczy i ochrony kanalizacji", "Do gaszenia lasów", "Do pomiaru tętna"], correct: 1, explanation: "Zapobiega spłynięciu toksycznej chemii do rzek i sieci burzowej." },
     ],
+    crewRoles: [
+      { role: "HazMat Lead / Safety", task: "Nadzoruje strefy Hot/Warm/Cold, kierunek wiatru, poradnik ERG i czas pracy butli.", gear: "Poradnik ERG, lornetka, radiostacja, taśma" },
+      { role: "Entry Team (2 techników)", task: "Wchodzi do Hot Zone, mierzy stężenia i zatrzymuje źródło wycieku.", gear: "Kombinezony Level A/B, SCBA, detektor gazów" },
+      { role: "Backup Team (2 techników)", task: "Czeka w gotowości w Warm Zone na natychmiastową ewakuację pary Entry.", gear: "Kombinezony Level A/B, SCBA, nosze" },
+      { role: "Decon Officer", task: "Prowadzi korytarz dekontaminacji i pilnuje bezpiecznego zdejmowania kombinezonów.", gear: "Zestaw decon, prysznic wstępny, worki na odpady" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Podejście pod wiatr i z góry", action: "Zatrzymujesz wóz daleko od wycieku (Upwind / Uphill), używasz zasady kciuka i zabraniasz wjazdu w chmurę lub kałużę.", radio: "Engine 46 na miejscu Kod 6. Podchodzimy pod wiatr, prosimy o Squad 8 i Battalion 15." },
+      { step: 2, title: "Odczyt DOT/NFPA 704 i ERG", action: "Lornetką czytasz numer UN z tablicy i otwierasz żółte -> pomarańczowe strony poradnika ERG, ustalając dystans izolacji.", radio: "Squad 8: odczytano tablicę UN z dystansu, wdrażamy strefę izolacji według ERG." },
+      { step: 3, title: "Strefy Hot / Warm / Cold i Decon", action: "Rozciągasz taśmę trzech stref i uruchamiasz korytarz dekontaminacji w Warm Zone zanim ktokolwiek podejdzie do beczek.", radio: "IC od Squad 8: strefy Hot/Warm/Cold gotowe, korytarz dekontaminacji uruchomiony." },
+      { step: 4, title: "Wejście pary Entry i tamowanie wycieku", action: "Dwójka w Level A/B wchodzi na maks. 20-30 min, tamuje wyciek przed kratką ściekową i kontroluje LEL oraz O2.", radio: "IC od Squad 8: wyciek ograniczony przed kanalizacją, brak wzrostu LEL w Cold Zone." },
+      { step: 5, title: "Technical Decon i Rehab", action: "Dokładnie myjesz skażony zespół, pakujesz odpady do worków, kierujesz ratowników na odpoczynek z wodą i tworzysz raport.", radio: "Squad 8: zakończono dekontaminację załogi, zdarzenie stabilne, Kod 4." },
+    ],
     practicalChecklist: [
       "Bezpieczne zatrzymanie pod wiatr i z góry od wycieku.",
       "Odczyt tablic DOT / NFPA 704 lornetką i sprawdzenie stref w ERG.",
@@ -599,6 +638,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Jaki przepływ tlenu ustawiasz na masce z rezerwuarem (NRB)?", options: ["1-2 l/min", "4 l/min", "10-15 l/min", "40 l/min"], correct: 2, explanation: "Wysoki przepływ gwarantuje wypełniony worek rezerwuarowy." },
       { q: "Co oznacza litera M w wywiadzie SAMPLE?", options: ["Miejsce", "Medications (przyjmowane leki)", "Masa ciała", "Mowa"], correct: 1, explanation: "Znajomość leków (np. przeciwzakrzepowych) jest kluczowa dla ratowników i szpitala." },
       { q: "Co robisz najpierw przy masywnym krwotoku tętniczym z uda?", options: ["Mierzysz ciśnienie", "Zakładasz stazę wysoko i ciasno + notujesz godzinę", "Pytasz o posiłek", "Dajesz tabletkę"], correct: 1, explanation: "Opanowanie masywnego krwotoku (X) ma absolutny priorytet." },
+    ],
+    crewRoles: [
+      { role: "Lider medyczny (PIC / ALS)", task: "Ocena XABCDE, wywiad SAMPLE/OPQRST, EKG i decyzje kliniczne (wyłącznie Paramedic).", gear: "Monitor ALS, torba leków, staza taktyczna" },
+      { role: "Drogi oddechowe (Airway)", task: "Udrożnienie, tlenoterapia NRB, wentylacja workiem BVM i stabilizacja szyi SMR.", gear: "Tlen medyczny, maska NRB, worek BVM, kołnierz" },
+      { role: "Uciski i AED (Chest)", task: "Prowadzi RKO 100-120/min (5-6 cm), podłącza AED i zmienia się co 2 minuty.", gear: "Defibrylator AED, rękawiczki jednorazowe" },
+      { role: "Scriber / Transport", task: "Zapisuje godziny stazy i zabiegów, przygotowuje nosze i wpisuje raport PCR.", gear: "Nosze, koce termiczne, radiostacja" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "3S i bezpieczeństwo miejsca", action: "Oceniasz zagrożenia (ruch, agresja, Stage Away przy broni), zakładasz rękawiczki i oceniasz liczbę poszkodowanych.", radio: "Ambulance na miejscu Kod 6. Teren bezpieczny, 1 pacjent nieprzytomny, oceniamy stan." },
+      { step: 2, title: "c-ABCDE i tamowanie krwotoku", action: "Najpierw opanowujesz masywny krwotok stazą (zapisujesz godzinę), udrażniasz drogi oddechowe i oceniasz oddech 10 sekund.", radio: "Dispatch od Ambulance: brak oddechu, rozpoczynamy RKO i podłączamy AED." },
+      { step: 3, title: "RKO 100-120/min i AED lub tlen", action: "Przy NZK wykonujesz RKO i zmieniasz się co 2 minuty; przy przytomnym robisz SAMPLE/OPQRST, tlen lub pozycję boczną.", radio: "ALS na miejscu: pierwsze wyładowanie AED wykonane, kontynuujemy uciski." },
+      { step: 4, title: "Stabilizacja i załadunek na nosze", action: "Przy urazach stabilizujesz kręgosłup (SMR), okrywasz kocem przed hipotermią i bezpiecznie przypinasz pacjenta pasami.", radio: "IC od EMS: pacjent zabezpieczony na noszach, ruszamy Kod 3 do szpitala." },
+      { step: 5, title: "Przekazanie MIST i raport PCR", action: "Przekazujesz pacjenta w szpitalu krótkim raportem MIST, uzupełniasz tlen/opatrunki i wprowadzasz raport w systemie SOP.", radio: "Szpital od Ambulance: MIST przekazany, wracamy na gotowość po uzupełnieniu sprzętu." },
     ],
     practicalChecklist: [
       "Ocena 3S i pełne rękawiczki przed podejściem do pacjenta.",
@@ -752,6 +804,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co robisz przed zrzutem wody Bambi Bucket?", options: ["Stajesz pod śmigłowcem", "Wycofujesz ludzi poza strefę zrzutu", "Otwierasz drzwi wozu", "Podnosisz drabinę"], correct: 1, explanation: "Masa wody i podmuch łamią konary i mogą zranić strażaków." },
       { q: "Ile metrów od LZ odsuwamy osoby postronne?", options: ["5 m", "10 m", "Min. 50 m", "1 m"], correct: 2, explanation: "Chroni przed hałasem, kamieniami i podmuchem wirnika." },
     ],
+    crewRoles: [
+      { role: "Pilot (Guardian)", task: "Podejście pod wiatr, zawis, zrzut Bambi Bucket oraz końcowa decyzja o bezpieczeństwie lotu.", gear: "Śmigłowiec Guardian, łączność lotnicza" },
+      { role: "Air Officer / Spotter", task: "Prowadzi zwiad z kamery TIC, naprowadza na zaginionych i przekazuje IC ruch ognia.", gear: "Kamera TIC, lornetka, radiostacja" },
+      { role: "LZ Commander (ziemia)", task: "Wybiera równy plac 30x30 m (noc 45x45 m), usuwa luźne przedmioty i nadaje LZ Brief.", gear: "Pachołki, kamizelka ANSI, radiostacja" },
+      { role: "Zespół podejścia (10-2)", task: "Wchodzi pod wirnik wyłącznie z przodu na znak pilota i przekazuje pacjenta.", gear: "Ochrona oczu, nosze, torba R1" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Wybór i sprawdzenie lądowiska LZ", action: "Na ziemi sprawdzasz plac 30x30 m (45x45 m w nocy), nachylenie max 8° oraz linie energetyczne i drzewa wokół (360°).", radio: "Guardian od Engine 46: szukamy lądowiska, teren otwarty bez przewodów nad placem." },
+      { step: 2, title: "Oczyszczenie strefy z luźnych rzeczy", action: "Zbierasz kaski, koce, taśmy i odsuwasz gapiów min. 50 m od krawędzi placu (współpraca z LSPD/SASPR).", radio: "LSPD zabezpiecza kordon 50 m wokół placu, brak luźnych przedmiotów." },
+      { step: 3, title: "Pełny LZ Brief dla pilota", action: "Przekazujesz rozmiar, nawierzchnię, kierunek wiatru i wszystkie przeszkody pionowe; nie świecisz latarką w kabinę.", radio: "Guardian od Engine 46: LZ 40x40 m trawa, wiatr wschodni, słupy od południa, strefa czysta." },
+      { step: 4, title: "Lądowanie lub zrzut Bambi Bucket", action: "Przy zrzucie wody najpierw wycofujesz wszystkich ludzi ze strefy; przy lądowaniu czekasz na wyraźny znak pilota.", radio: "Guardian: strefa zrzutu pusta, schodzę na podejście pod wiatr." },
+      { step: 5, title: "Załadunek z sektora 10-2 i odlot", action: "Podchodzisz pochylony wyłącznie z przodu (nigdy od ogona ani Uphill!), przekazujesz pacjenta i zabezpieczasz start.", radio: "Guardian w powietrzu, LZ zwolnione, wracamy na kanał operacyjny." },
+    ],
     practicalChecklist: [
       "Wybór równego placu LZ (30x30 dzień / 45x45 noc, nachylenie max 8°).",
       "Oczyszczenie strefy z luźnych przedmiotów (rotor wash).",
@@ -903,6 +968,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co robisz w silnym nurcie, by uniknąć uwięzienia stopy?", options: ["Stajesz prosto", "Płyniesz w pozycji obronnej: na plecach, stopy uniesione z nurtem", "Nurkujesz po dnie", "Zdejmujesz PFD"], correct: 1, explanation: "Chronisz głowę i nogi przed zakleszczeniem w kamieniach." },
       { q: "Pod jakim kątem przepływamy nurt w pozycji aktywnej do brzegu?", options: ["90° prosto pod prąd", "Ok. 45° z nurtem w stronę brzegu", "Stojąc pionowo", "Zawsze w tył"], correct: 1, explanation: "Kąt 45° wykorzystuje prąd wody do szybkiego dopłynięcia do brzegu." },
       { q: "Jaki jest aktualny status dedykowanych łodzi w SAFD Station 18?", options: ["Są w rozbudowie floty; działamy z brzegu i z zewnętrznym wsparciem", "Mamy 12 okrętów", "Nie stosujemy PFD", "Gasimy łodzie bez kontroli wiatru"], correct: 0, explanation: "Obecnie działania prowadzimy z brzegu i nabrzeża." },
+    ],
+    crewRoles: [
+      { role: "Dowódca odcinka wodnego", task: "Ocenia prędkość nurtu, zatory Strainers i wybiera kolejność Reach-Throw-Row-Go.", gear: "Kamizelka PFD, kask wodny, radiostacja" },
+      { role: "Ratownik rzutki (Throw Bag)", task: "Rzuca worek za osobę z okrzykiem LINA! i ściąga wahadłem na spokojny brzeg.", gear: "Rzutka ratownicza, PFD, gwizdek" },
+      { role: "Downstream Spotter", task: "Stoi w dół rzeki jako asekuracja gotowa przechwycić osobę, którą porwie nurt.", gear: "PFD, rzutka zapasowa, radiostacja" },
+      { role: "Zabezpieczenie EMS na brzegu", task: "Ogrzewa poszkodowanego, zdejmuje mokrą odzież i monitoruje hipotermię.", gear: "Torba R1, koce termiczne, tlen, nosze" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Zrzucenie bojówki i założenie PFD", action: "Nikt nie zbliża się do brzegu w ciężkiej bojówce Turnout Gear. Zakładasz wyłącznie kamizelkę PFD i kask wodny.", radio: "Rescue 1 na miejscu Kod 6 nad kanałem. Zakładamy PFD, brak wejść w bojówce." },
+      { step: 2, title: "Ocena nurtu i ustawienie Spottera", action: "Wysyłasz obserwatora (Spotter) w dół prądu z rzutką i oceniasz przeszkody (zatory gałęzi, progi wodne).", radio: "IC od Rescue 1: Spotter ustawiony 100 m w dół nurtu, monitorujemy poszkodowanego." },
+      { step: 3, title: "Reach i Throw z brzegu", action: "Najpierw próbujesz podać kij lub pas; jeśli za daleko, krzyczysz LINA! i rzucasz rzutkę nieco za poszkodowanego.", radio: "Ratownik z brzegu: rzutka trafiona, osoba trzyma linę, ściągamy wahadłem." },
+      { step: 4, title: "Ewakuacja na bezpieczny brzeg", action: "Wyciągasz osobę z wody ostrożnie, sprawdzasz przytomność i oddech oraz unikasz gwałtownego ruchu przy wyziębieniu.", radio: "IC od Rescue 1: osoba na północnym brzegu, przytomna i mocno wychłodzona." },
+      { step: 5, title: "Profilaktyka hipotermii i raport", action: "Zdejmujesz mokre ubranie, okrywasz kocem termicznym, przekazujesz EMS i spisujesz raport ze zdjęciami.", radio: "Rescue 1 melduje Kod 4, poszkodowany przekazany EMS, suszymy sprzęt." },
     ],
     practicalChecklist: [
       "Rezygnacja z bojówki przy wodzie - poprawne założenie PFD i kasku wodnego.",
@@ -1056,6 +1134,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co jest silną czerwoną flagą podpalenia?", options: ["Jedno spalone gniazdko", "Kilka niezależnych ognisk bez wspólnego połączenia", "Pies na podwórku", "Dym pod sufitem"], correct: 1, explanation: "Osobne ogniska wymagają natychmiastowego zabezpieczenia sceny i wezwania LSPD." },
       { q: "Co robisz przy zablokowanym na kłódkę wyjściu ewakuacyjnym?", options: ["Ignorujesz to", "Wpisujesz poważną usterkę i nakazujesz natychmiastowe odblokowanie", "Zostawiasz kartkę bez podpisu", "Dajesz pozytywną ocenę"], correct: 1, explanation: "Zablokowane wyjście ewakuacyjne to bezpośrednie zagrożenie życia." },
     ],
+    crewRoles: [
+      { role: "Lead Investigator (FMO)", task: "Analizuje punkt wyjścia ognia (Origin) i przyczynę (Cause), dokumentuje ślady V-pattern.", gear: "Aparat foto, kamera TIC, latarka" },
+      { role: "Evidence Tech (Dowody)", task: "Zabezpiecza próbki, opisuje zdjęcia i prowadzi łańcuch dowodowy (Chain of Custody).", gear: "Taśma strefowa, worki dowodowe, notatnik" },
+      { role: "Inspektor ppoż.", task: "Kontroluje gaśnice ABC/K, wyjścia EXIT, rozdzielnice i drożność drogi pożarowej.", gear: "Checklista inspekcji, latarka, radiostacja" },
+      { role: "Liaison z LSPD / LSSD", task: "Pilnuje kordonu zewnętrznego i koordynuje przekazanie sprawy przy podejrzeniu podpalenia.", gear: "Radiostacja, dokumentacja wspólna" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Wstrzymanie Overhaul i kordon", action: "Po wykryciu podejrzanych śladów (np. dwa ogniska, zapach paliwa) zatrzymujesz rozbieranie ścian i stawiasz taśmę z LSPD.", radio: "IC od Engine 46: podejrzane dwa ogniska w sektorze C, wstrzymujemy Overhaul, proszę o FMO." },
+      { step: 2, title: "Zdjęcia z zewnątrz (A-B-C-D)", action: "Dokumentujesz wszystkie strony budynku i drogi wejścia zanim ruszysz jakikolwiek element w środku.", radio: "FMO na miejscu Kod 6. Rozpoczynamy dokumentację zewnętrzną stron A-B-C-D." },
+      { step: 3, title: "Oględziny od najmniej spalonego", action: "Przechodzisz od czystych pokoi do największych zniszczeń, czytając V-pattern, zwęglenia i ślady na przewodach.", radio: "FMO: źródło ognia wstępnie zlokalizowane przy tylnej ścianie magazynu." },
+      { step: 4, title: "Wykluczenie wypadku i zabezpieczenie dowodu", action: "Sprawdzasz instalację elektryczną i urządzenia; podejrzany przedmiot fotografujesz na miejscu i wpisujesz w Chain of Custody.", radio: "FMO: wykluczono awarię rozdzielnicy, zabezpieczono kanister do przekazania LSPD." },
+      { step: 5, title: "Przekazanie sprawy i raport FMO", action: "Przekazujesz dowody detektywom LSPD za pokwitowaniem i wpisujesz pełną dokumentację zdjęciową do zakładki Raporty.", radio: "FMO kończy oględziny, scena przekazana LSPD, wracamy do Station 18." },
+    ],
     practicalChecklist: [
       "Dokumentacja fotograficzna elewacji (strony A-B-C-D) przed wejściem.",
       "Prawidłowa analiza śladu V-pattern i głębokości zwęglenia.",
@@ -1207,6 +1298,19 @@ export const DIVISIONS_ACADEMY = [
       { q: "Jaki wynik wpisujesz, jeśli kandydat w dymie nie otworzył butli SCBA?", options: ["Pass", "Retest / przerwanie próby i omówienie błędu BHP", "Ignorujesz to", "Zwalniasz go z egzaminu"], correct: 1, explanation: "Krytyczne błędy BHP zawsze wymagają poprawki." },
       { q: "Jaki jest minimalny próg zaliczenia egzaminu ogólnego Akademii Probie?", options: ["50%", "60%", "80%", "100%"], correct: 2, explanation: "Egzamin końcowy Akademii wymaga minimum 80% poprawnych odpowiedzi." },
       { q: "Co powinno być pod ręką instruktora podczas ciężkich ćwiczeń (np. Keiser Sled)?", options: ["Tylko telefon", "Woda do picia, przerwy i zestaw medyczny / apteczka", "Tylko długopis", "Nic"], correct: 1, explanation: "Zapobiega odwodnieniu i przyspiesza pomoc w razie urazu." },
+    ],
+    crewRoles: [
+      { role: "Lead Instructor", task: "Prowadzi odprawę bezpieczeństwa, tłumaczy cel ćwiczenia i ocenia gotowość kandydata.", gear: "Tablica, gwizdek, arkusze ocen" },
+      { role: "Safety Officer ćwiczeń", task: "Pilnuje PPE, nawodnienia, przerw i ma prawo natychmiast zatrzymać ćwiczenie.", gear: "Torba R1, woda, radiostacja" },
+      { role: "Asystent sprzętu", task: "Przygotowuje węże, SCBA, drzwi ćwiczebne i sprawdza sprzęt po każdej rundzie.", gear: "Komplet SCBA, Halligan, pachołki" },
+      { role: "Egzaminator praktyczny", task: "Ocenia 5 arkuszy krok po kroku i daje konkretny, konstruktywny feedback.", gear: "Checklista praktyczna, stoper" },
+    ],
+    scenarioSteps: [
+      { step: 1, title: "Przygotowanie placu i bezpieczeństwa", action: "Sprawdzasz teren ćwiczeń, wodę do picia, apteczkę R1 oraz poprawność założenia PPE u każdego kadeta.", radio: "Instruktorzy: plac szkoleniowy gotowy, Safety wyznaczony, rozpoczynamy odprawę." },
+      { step: 2, title: "Krótki pokaz instruktorski (Demo)", action: "Pokazujesz prawidłowe wykonanie zadania (np. rozwinięcie 1.75\" lub założenie SCBA) wolno i z wyjaśnieniem dlaczego.", radio: "Probie w gotowości, prowadzimy pokaz praktyczny z rozwinięcia linii 1.75\"." },
+      { step: 3, title: "Ćwiczenie pod nadzorem", action: "Kadet wykonuje manewr w bezpiecznym tempie; korygujesz ułożenie rąk, komunikację radiową i ochronę krawędzi na bieżąco.", radio: "Ćwiczenie trwa, brak zagrożeń, kolejna para wchodzi na tor." },
+      { step: 4, title: "Egzamin praktyczny (Pass / Retest)", action: "Oceniasz obiektywnie według 5 punktów checklisty. Przy błędzie bezpieczeństwa robisz stop i spokojnie umawiasz poprawkę.", radio: "Egzamin praktyczny zakończony, przechodzimy do omówienia wyników." },
+      { step: 5, title: "Debrief i wpis w dokumentacji", action: "Najpierw chwalisz dobre elementy, potem wskazujesz 1-2 rzeczy do poprawy i zapisujesz wynik szkolenia w aktach jednostki.", radio: "Szkolenie zakończone Kod 4, sprzęt umyty i odstawiony do remizy." },
     ],
     practicalChecklist: [
       "Sprawdzenie terenu ćwiczeń, apteczki, wody i pełnego PPE kadetów.",

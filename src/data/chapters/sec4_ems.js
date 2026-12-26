@@ -33,7 +33,7 @@ export const SEC4_CHAPTERS = [
       },
       {
         id: "ch-401-s1b",
-        title: "O co zapytać pacjenta: SAMPLE i OPQRST (po ludzku)",
+        title: "Wywiad z pacjentem: SAMPLE i OPQRST",
         type: "table",
         intro: "Gdy pacjent jest przytomny (lub są świadkowie), te proste pytania dają lekarzowi i Paramedicowi komplet informacji.",
         headers: ["Litera", "Pytanie do pacjenta / świadka"],
@@ -62,7 +62,7 @@ export const SEC4_CHAPTERS = [
       },
       {
         id: "ch-401-s3",
-        title: "Szybkie protokoły BLS (skrót)",
+        title: "Szybkie protokoły BLS",
         type: "table",
         headers: ["Stan nagły", "Co robi Firefighter / EMT (BLS)"],
         rows: [
@@ -74,6 +74,19 @@ export const SEC4_CHAPTERS = [
           ["Uraz kręgosłupa", "Stabilizacja osiowa (MILS), kołnierz zgodnie z protokołem, delikatne przeniesienie"],
           ["Zatrucie / przedawkowanie", "Sprawdź bezpieczeństwo i oddech; wsparcie wentylacji BVM, nalokson donosowo tylko jeśli dopuszcza protokół EMT"],
           ["Wstrząs", "Zatamuj krwawienie, ułóż wygodnie, okryj kocem termicznym, szybkie przekazanie ALS / transport"],
+        ]
+      },
+      {
+        id: "ch-401-s3b",
+        title: "Stany nagłe w terenie: pozycja boczna, zadławienie, hipotermia i udar cieplny",
+        type: "table",
+        intro: "Praktyczne czynności ratujące życie przed dojazdem ambulansu lub wsparcia ALS:",
+        headers: ["Sytuacja", "Kiedy stosujesz", "Dokładne postępowanie BLS"],
+        rows: [
+          ["Pozycja boczna bezpieczna", "Pacjent nieprzytomny, ale prawidłowo oddycha i nie ma podejrzenia urazu kręgosłupa.", "Ułóż na boku z głową lekko odchyloną do tyłu (drogi oddechowe otwarte, wymioty nie zaleją płuc) i sprawdzaj oddech co minutę."],
+          ["Zadławienie (przytomny dorosły)", "Chwyta się za szyję, nie może mówić, kaszleć ani nabrać powietrza.", "Zrób 5 energicznych uderzeń między łopatki, a jeśli nie pomaga - 5 uciśnięć nadbrzusza (rękoczyn Heimlicha). Powtarzaj do skutku; przy utracie przytomności zacznij RKO."],
+          ["Hipotermia (wychłodzenie)", "Długi pobyt w zimnej wodzie/górach, drżenie lub splątanie, zimna skóra.", "Przenieś bardzo delikatnie (ryzyko arytmii), zdejmij mokre ubranie, okryj suchym kocem i kocem termicznym, ogrzewaj powoli (bez gorącej wody na skórę)."],
+          ["Udar cieplny (przegrzanie)", "Praca w upale/pożarze lasu, gorąca zaczerwieniona skóra, zawroty głowy lub utrata przytomności.", "Natychmiast przenieś w cień, rozluźnij strój/bojówkę, chłodź kark, pachy i pachwiny zimnymi okładami, monitoruj przytomność AVPU i wezwij ALS."],
         ]
       },
       {

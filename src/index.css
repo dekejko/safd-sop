@@ -522,6 +522,187 @@ html.light .safd-glass-backdrop {
   background: rgba(15, 23, 42, 0.35) !important;
 }
 
+/* Bright Blood-Red Theme (Krwisty jasny) */
+html.light.theme-crimson {
+  --bg-primary: #fff1f2;
+  --bg-secondary: #ffe4e6;
+  --bg-card: #fff7f8;
+  --border-subtle: rgba(185, 28, 28, 0.22);
+  --border-highlight: rgba(220, 38, 38, 0.45);
+  --accent-gold: #991b1b;
+  --accent-gold-hover: #7f1d1d;
+  --accent-red: #dc2626;
+  --accent-red-soft: #ef4444;
+  --accent-maroon: #7f1d1d;
+  --accent-maroon-dark: #450a0a;
+  --glow-red: rgba(220, 38, 38, 0.22);
+  --glow-gold: rgba(185, 28, 28, 0.14);
+  --shadow-card: 0 12px 30px -10px rgba(153, 27, 27, 0.16), 0 0 0 1px rgba(220, 38, 38, 0.16);
+}
+html.light.theme-crimson body {
+  background-color: #fff1f2 !important;
+  color: #24070a !important;
+  background-image:
+    linear-gradient(rgba(220, 38, 38, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(220, 38, 38, 0.045) 1px, transparent 1px) !important;
+  background-size: 40px 40px !important;
+}
+html.light.theme-crimson body::after {
+  display: block !important;
+  background-image:
+    radial-gradient(ellipse 52% 40% at 10% 10%, rgba(220, 38, 38, 0.24) 0%, transparent 70%),
+    radial-gradient(ellipse 46% 36% at 90% 14%, rgba(239, 68, 68, 0.18) 0%, transparent 72%),
+    radial-gradient(ellipse 58% 42% at 50% 95%, rgba(185, 28, 28, 0.16) 0%, transparent 74%) !important;
+}
+html.light.theme-crimson .safd-bg-photo::before {
+  opacity: 0.22 !important;
+  filter: blur(16px) saturate(1.25) brightness(0.96) !important;
+}
+html.light.theme-crimson .safd-bg-photo::after {
+  background:
+    radial-gradient(ellipse 56% 42% at 16% 12%, rgba(220, 38, 38, 0.22) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(255, 241, 242, 0.72) 0%, rgba(255, 228, 230, 0.84) 100%) !important;
+}
+html.light.theme-crimson ::-webkit-scrollbar-track {
+  background: #ffe4e6;
+}
+html.light.theme-crimson ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #dc2626 0%, #991b1b 100%);
+}
+html.light.theme-crimson .safd-glass-nav-wrap {
+  background: linear-gradient(180deg, rgba(255, 241, 242, 0.96) 0%, rgba(255, 228, 230, 0.84) 70%, rgba(255, 241, 242, 0) 100%) !important;
+}
+html.light.theme-crimson .safd-glass-nav {
+  background: linear-gradient(180deg, rgba(255, 245, 246, 0.94) 0%, rgba(254, 226, 226, 0.92) 100%) !important;
+  border: 1px solid rgba(220, 38, 38, 0.34) !important;
+  box-shadow: 0 12px 30px -10px rgba(153, 27, 27, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.78) !important;
+}
+html.light.theme-crimson .safd-glass-divider {
+  background: rgba(185, 28, 28, 0.24) !important;
+}
+html.light.theme-crimson .safd-glass-pill {
+  color: #7f1d1d !important;
+}
+html.light.theme-crimson .safd-glass-pill:hover {
+  color: #450a0a !important;
+  background: rgba(220, 38, 38, 0.12) !important;
+  border-color: rgba(220, 38, 38, 0.22) !important;
+}
+html.light.theme-crimson .safd-glass-pill-active {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%) !important;
+  border: 1px solid #991b1b !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px -4px rgba(185, 28, 28, 0.45) !important;
+}
+html.light.theme-crimson .safd-glass-pill-active * {
+  color: #ffffff !important;
+}
+html.light.theme-crimson .safd-glass-icon-btn {
+  color: #7f1d1d !important;
+  border: 1px solid rgba(185, 28, 28, 0.24) !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+}
+html.light.theme-crimson .safd-glass-icon-btn:hover {
+  color: #450a0a !important;
+  background: rgba(254, 202, 202, 0.65) !important;
+  border-color: rgba(220, 38, 38, 0.45) !important;
+}
+html.light.theme-crimson .safd-glass-sidebar,
+html.light.theme-crimson .safd-glass-panel,
+html.light.theme-crimson .safd-glass-card,
+html.light.theme-crimson .safd-glass-modal,
+html.light.theme-crimson .safd-glass-popover,
+html.light.theme-crimson .safd-glass-sticky {
+  background: linear-gradient(180deg, rgba(255, 246, 247, 0.94) 0%, rgba(255, 232, 235, 0.90) 100%) !important;
+  border: 1px solid rgba(220, 38, 38, 0.28) !important;
+  box-shadow: 0 12px 30px -12px rgba(153, 27, 27, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-hero {
+  background: linear-gradient(145deg, rgba(254, 205, 211, 0.92) 0%, rgba(255, 241, 242, 0.96) 100%) !important;
+  border: 1px solid rgba(220, 38, 38, 0.44) !important;
+  box-shadow: 0 16px 36px -14px rgba(185, 28, 28, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-bento {
+  background: linear-gradient(160deg, rgba(255, 248, 248, 0.95) 0%, rgba(255, 232, 235, 0.90) 100%) !important;
+  border: 1px solid rgba(220, 38, 38, 0.26) !important;
+  box-shadow: 0 10px 24px -10px rgba(153, 27, 27, 0.18) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-bento:hover {
+  border-color: rgba(220, 38, 38, 0.62) !important;
+  box-shadow: 0 14px 30px -10px rgba(185, 28, 28, 0.28) !important;
+}
+html.light.theme-crimson .safd-glass-tile {
+  background: rgba(255, 255, 255, 0.76) !important;
+  border: 1px solid rgba(185, 28, 28, 0.18) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-tile:hover {
+  background: rgba(254, 226, 226, 0.85) !important;
+  border-color: rgba(220, 38, 38, 0.36) !important;
+}
+html.light.theme-crimson .safd-glass-tile-active {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%) !important;
+  border: 1px solid #991b1b !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px -6px rgba(185, 28, 28, 0.42) !important;
+}
+html.light.theme-crimson .safd-glass-tile-active * {
+  color: #ffffff !important;
+}
+html.light.theme-crimson .safd-glass-input {
+  background: #ffffff !important;
+  border: 1px solid rgba(185, 28, 28, 0.32) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-input::placeholder {
+  color: #9f1239 !important;
+  opacity: 0.6;
+}
+html.light.theme-crimson .safd-glass-input:focus {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.20) !important;
+}
+html.light.theme-crimson .safd-glass-segment {
+  background: rgba(220, 38, 38, 0.10) !important;
+  border: 1px solid rgba(220, 38, 38, 0.22) !important;
+}
+html.light.theme-crimson .safd-glass-callout {
+  background: rgba(255, 241, 242, 0.86) !important;
+  border: 1px solid rgba(220, 38, 38, 0.24) !important;
+  color: #24070a !important;
+}
+html.light.theme-crimson .safd-glass-backdrop {
+  background: rgba(127, 29, 29, 0.36) !important;
+}
+/* Ensure high-contrast readable crimson accents instead of faint gold on bright blood-red backgrounds */
+html.light.theme-crimson .text-\[\#e5c158\],
+html.light.theme-crimson .text-\[\#fde68a\],
+html.light.theme-crimson .text-amber-300,
+html.light.theme-crimson .text-emerald-400,
+html.light.theme-crimson .text-sky-400 {
+  color: #991b1b !important;
+}
+html.light.theme-crimson .bg-red-700,
+html.light.theme-crimson .bg-red-600 {
+  color: #ffffff !important;
+}
+html.light.theme-crimson .safd-glass-pill-active .text-\[\#e5c158\],
+html.light.theme-crimson .safd-glass-tile-active .text-\[\#e5c158\],
+html.light.theme-crimson .bg-black\/75.text-\[\#e5c158\],
+html.light.theme-crimson .bg-black\/70.text-\[\#e5c158\] {
+  color: #fde68a !important;
+}
+html.light.theme-crimson .bg-red-900\/80 {
+  background-color: #991b1b !important;
+  color: #ffffff !important;
+}
+html.light.theme-crimson .bg-red-900\/80.text-\[\#e5c158\] {
+  color: #fef08a !important;
+}
+
 /* High-Contrast AAA Theme */
 html.theme-contrast .safd-glass-nav,
 html.theme-contrast .safd-glass-sidebar,

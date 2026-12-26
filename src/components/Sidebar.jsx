@@ -164,9 +164,9 @@ export default function Sidebar({
             <span className="truncate">Raport</span>
           </button>
         </div>
-        <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-4 gap-0.5">
-          {[{ id: "dark", label: "SAFD" }, { id: "mono", label: "Czerń" }, { id: "light", label: "Jasny" }, { id: "contrast", label: "AAA" }].map((t) => (
-            <button key={t.id} type="button" onClick={() => setTheme?.(t.id)} className={`py-1 rounded-full text-[10px] font-mono font-bold cursor-pointer ${theme === t.id ? "bg-red-700 text-white" : "opacity-75"}`}>
+        <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-5 gap-0.5">
+          {[{ id: "dark", label: "SAFD" }, { id: "crimson", label: "Krew" }, { id: "mono", label: "Czerń" }, { id: "light", label: "Jasny" }, { id: "contrast", label: "AAA" }].map((t) => (
+            <button key={t.id} type="button" onClick={() => setTheme?.(t.id)} className={`py-1 rounded-full text-[9.5px] font-mono font-bold cursor-pointer ${theme === t.id ? "bg-red-700 text-white" : "opacity-75"}`}>
               {t.label}
             </button>
           ))}

@@ -9,7 +9,7 @@ const NAV_MODULES = [
   { id: "dashboard", title: "Panel Główny", desc: "7 sekcji i szybkie skróty", icon: Home, accent: "#f87171" },
   { id: "reports", title: "Raporty SAFD", desc: "Archiwum zdarzeń i kart MIST", icon: FileText, accent: "#e5c158" },
   { id: "vehicles", title: "Pojazdy SAFD", desc: "Flota 9 wozów + EMS", icon: Truck, accent: "#fb923c" },
-  { id: "audiobooks", title: "Audiobooki SAFD", desc: "14 nagrań głosowych po polsku", icon: Headphones, accent: "#e5c158" },
+  { id: "audiobooks", title: "Audiobooki SAFD", desc: "23 nagrania głosowe po polsku", icon: Headphones, accent: "#e5c158" },
   { id: "scenarios", title: "Wezwania Alarmowe", desc: "16 szybkich kart wezwań", icon: Siren, accent: "#fbbf24" },
   { id: "diagrams", title: "Schematy SVG", desc: "14 grafik edukacyjnych", icon: Compass, accent: "#fb923c" },
   { id: "checklists", title: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8" },
@@ -163,9 +163,9 @@ export default function MobileDrawer({
         </div>
 
         <div className={`p-3 border-t ${isDark ? "border-white/10" : "border-slate-900/10"}`}>
-          <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-4 gap-0.5">
-            {[{ id: "dark", label: "SAFD" }, { id: "mono", label: "Czerń" }, { id: "light", label: "Jasny" }, { id: "contrast", label: "AAA" }].map((t) => (
-              <button key={t.id} type="button" onClick={() => setTheme?.(t.id)} className={`py-1.5 rounded-full text-[10.5px] font-mono font-bold cursor-pointer ${theme === t.id ? "bg-red-700 text-white" : "opacity-75"}`}>
+          <div className="safd-glass-segment p-0.5 rounded-full grid grid-cols-5 gap-0.5">
+            {[{ id: "dark", label: "SAFD" }, { id: "crimson", label: "Krew" }, { id: "mono", label: "Czerń" }, { id: "light", label: "Jasny" }, { id: "contrast", label: "AAA" }].map((t) => (
+              <button key={t.id} type="button" onClick={() => setTheme?.(t.id)} className={`py-1.5 rounded-full text-[9.5px] font-mono font-bold cursor-pointer ${theme === t.id ? "bg-red-700 text-white" : "opacity-75"}`}>
                 {t.label}
               </button>
             ))}

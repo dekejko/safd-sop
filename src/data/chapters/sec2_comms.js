@@ -130,7 +130,7 @@ export const SEC2_CHAPTERS = [
       },
       {
         id: "ch-202-s2",
-        title: "Najważniejsze role i pojęcia (po ludzku)",
+        title: "Najważniejsze role i pojęcia ICS",
         type: "list",
         items: [
           { label: "Incident Commander (IC)", text: "Główny dowódca całego zdarzenia. Pierwszy wóz na miejscu (np. Engine 46) ogłasza na radiu „obejmuję dowodzenie” i prowadzi akcję do czasu, aż wyższy stopniem (np. Captain lub Battalion 15) oficjalnie przejmie IC." },
@@ -174,15 +174,52 @@ export const SEC2_CHAPTERS = [
         id: "ch-202-s4",
         title: "Podział ról między służbami (Unified Command)",
         type: "table",
-        intro: "Zakres współpracy dostosowuje się do aktualnie dostępnych na miejscu jednostek i agencji stanu San Andreas.",
+        intro: "Na dużym zdarzeniu każda służba ma własny zakres pracy. Dowódca SAFD (Battalion 15 / Command Post ST18) stoi ramię w ramię z dowódcą policji, aby decyzje nie kolidowały ze sobą.",
         headers: ["Służba", "Główna odpowiedzialność na wspólnym zdarzeniu"],
         rows: [
-          ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, ocena zagrożeń i dowodzenie ogniowe"],
-          ["EMS (jeśli osobno)", "Opieka medyczna nad pacjentami, triage START, transport do szpitala"],
-          ["LSPD / LSSD", "Blokada dróg w mieście/hrabstwie, kontrola tłumu, ewakuacja, dochodzenie"],
-          ["SAHP", "Zamknięcie i kierowanie ruchem na autostradach oraz eskorty"],
+          ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, HazMat, ocena zagrożeń i dowodzenie ogniowe"],
+          ["SAFD EMS / Ambulance", "Opieka medyczna nad pacjentami, segregacja START, punkt CCP i transport do szpitala"],
+          ["LSPD / LSSD", "Blokada dróg w mieście/hrabstwie, kontrola tłumu, ewakuacja, ochrona ratowników i dochodzenie"],
+          ["SAHP", "Zamknięcie i kierowanie ruchem na autostradach, pasy awaryjne oraz eskorty karetek"],
           ["SASPR", "Wsparcie na terenach parków stanowych, rezerwatów, szlaków górskich i przy pożarach lasu"],
-          ["Dispatch", "Przyjmowanie 911, dysponowanie zasobów, logowanie czasów i alarmów"],
+          ["Dispatch", "Przyjmowanie 911, dysponowanie zasobów, logowanie czasów, statusów (Kod 1-7) i alarmów"],
+        ]
+      },
+      {
+        id: "ch-202-s5",
+        title: "3 strefy odpowiedzialności na jednym miejscu zdarzenia",
+        type: "table",
+        intro: "Aby służby nie wchodziły sobie w drogę, teren dzielimy na trzy logiczne kręgi:",
+        headers: ["Strefa", "Kto zarządza", "Co się w niej dzieje"],
+        rows: [
+          ["Strefa wewnętrzna (zagrożenia)", "SAFD (IC / Operations)", "Gaszenie pożaru, cięcie pojazdu, stabilizacja, pomiary gazowe, Hot/Warm Zone HazMat. Policja wchodzi tylko w wyjątkowym razie na zgodę IC."],
+          ["Korytarz medyczny i CCP", "SAFD EMS / Paramedic In Charge", "Punkt Zbiórki Poszkodowanych (Casualty Collection Point), triage START, zabezpieczenie do transportu. Zawsze drożny pas wyjazdu dla karetki!"],
+          ["Strefa zewnętrzna i kordon", "LSPD / LSSD / SAHP / SASPR", "Zamknięcie pasów ruchu, objazdy, odsunięcie gapiów, zabezpieczenie miejsca dla mediów i ochrony dowodów oraz doprowadzenie posiłków."],
+        ]
+      },
+      {
+        id: "ch-202-s6",
+        title: "5 konkretnych wspólnych scenariuszy (Unified Command)",
+        type: "table",
+        headers: ["Zdarzenie", "Rola SAFD", "Rola Policji / Rangers / EMS", "Kluczowy punkt styku"],
+        rows: [
+          ["Pożar budynku w mieście", "Size-Up 360, linie gaśnicze, przeszukanie, wentylacja i Overhaul (Engine 46, Ladder 7).", "LSPD blokuje ulicę dla węży 5\" LDH i odsuwa gapie; Ambulance zabezpiecza lokatorów.", "Ochrona linii zasilającej przed przejechaniem aut i drożny wjazd dla kolejnych wozów."],
+          ["Karambol na autostradzie", "Wóz blokujący pod kątem, stabilizacja wraków, odłączanie akumulatora i cięcie (Rescue 1).", "SAHP zamyka pasy przed miejscem zdarzenia i kieruje ruchem; EMS przejmuje rannych (MIST).", "Przekazanie bezpiecznego pasa ruchu po zakończeniu akcji i uprzątnięciu jezdni."],
+          ["Poszukiwania / wypadek w górach", "Koordynacja SAR z ziemi (Rescue 1) oraz zwiad / ewakuacja z powietrza (Guardian).", "SASPR zna szlaki i blokuje wejścia turystów; LSSD wspiera patrole lądowe i kontakt z rodziną.", "Wspólne ustalenie LKP (ostatniego znanego miejsca) i lądowiska LZ 30x30 m."],
+          ["Podejrzenie podpalenia / ofiara śmiertelna", "Gaszenie bez zacierania śladów (ostrożny Overhaul) i wezwanie FMO na oględziny.", "LSPD/LSSD zabezpiecza cały budynek taśmą, spisuje świadków i przejmuje dochodzenie karne.", "FMO + detektywi razem ustalają punkt wyjścia ognia i łańcuch dowodowy."],
+          ["Zdarzenie masowe (MCI) / HazMat", "Squad 8 stawia strefy Hot/Warm/Cold i decon; Battalion 15 obejmuje IC.", "LSPD/LSSD tworzy duży kordon pod wiatr; Ambulance prowadzi segregację START i wywóz Czerwonych.", "Jedna osoba wyznaczona do kontaktu z Dispatch i wspólny punkt CCP poza chmurą."],
+        ]
+      },
+      {
+        id: "ch-202-s7",
+        title: "Łączność między służbami, Stage Away i przekazanie miejsca",
+        type: "alert",
+        level: "warning",
+        alertTitle: "Zasady wspólnego kanału i bezpieczeństwa",
+        items: [
+          "Stanowisko dowodzenia (Battalion 15 lub Command Post ST18) ustawia się przy dowódcy policji - twarzą w twarz szybciej rozwiązujesz konflikty stref niż przez trzy pośrednie meldunki.",
+          "Przez radio używamy Clear Speech (bez skrótów niezrozumiałych dla innej służby). Gdy sytuacja dotyczy przemocy lub broni, SAFD zatrzymuje się na Stage Away i czeka na wyraźny \"Kod 4\" od LSPD/LSSD.",
+          "Po zakończeniu gaszenia (Kod 4) dowódca SAFD przekazuje odpowiedzialność za pogorzelisko właścicielowi obiektu, FMO albo policji - zawsze odnotuj nazwisko przejmującego w raporcie w zakładce Raporty."
         ]
       }
     ]

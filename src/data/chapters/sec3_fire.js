@@ -32,7 +32,7 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-301-s3",
-        title: "Flashover vs Backdraft - po ludzku",
+        title: "Flashover vs Backdraft - porównanie zjawisk",
         type: "table",
         headers: ["Cecha", "Flashover (nagły zapłon pokoju)", "Backdraft (wybuch po otwarciu drzwi)"],
         rows: [
@@ -190,6 +190,17 @@ export const SEC3_CHAPTERS = [
         ]
       },
       {
+        id: "ch-302-s3c",
+        title: "Przeszukanie pomieszczeń (Primary & Secondary Search) i kontrola mediów",
+        type: "steps",
+        steps: [
+          { title: "Przeszukanie wstępne (Primary Search)", desc: "Szybkie sprawdzenie pokoi przez rotę w SCBA (zawsze w parze i z kamerą TIC). Trzymaj jedną rękę (prawą lub lewą) przy ścianie, sprawdzaj podłogę, pod łóżkami, w szafach i łazienkach - tam najczęściej kryją się poszkodowani." },
+          { title: "Oznaczanie sprawdzonych pomieszczeń", desc: "Po wyjściu z pokoju zamknij drzwi i wyraźnie zamelduj przez radio dowódcy IC, które pomieszczenie jest sprawdzone (np. \"Parter, pokój po lewej czysty\"). Zapobiega to powtórnemu traceniu czasu przez drugą rotę." },
+          { title: "Przeszukanie dokładne (Secondary Search)", desc: "Odbywa się po opanowaniu pożaru i oddymieniu pomieszczeń przez inną rotę niż ta od Primary Search (dla świeżego oka). Dokładnie sprawdza się gruz, kanapy i trudno dostępne kąty." },
+          { title: "Kontrola mediów (prąd, gaz, woda)", desc: "Przed intensywnym laniem wody i dogaszaniem (Overhaul) wyłącz główny wyłącznik prądu w rozdzielni, zakręć główny zawór gazu przy liczniku i - przy pękniętych rurach - zawór wody. Chroni to załogę przed porażeniem i wtórnym wybuchem." },
+        ]
+      },
+      {
         id: "ch-302-s4",
         title: "Schemat decyzji: natarcie wewnętrzne czy obrona zewnętrzna",
         type: "flowchart",
@@ -267,6 +278,17 @@ export const SEC3_CHAPTERS = [
         }
       },
       {
+        id: "ch-303-s2b",
+        title: "Etapy gaszenia samochodu i otwieranie zablokowanej maski",
+        type: "steps",
+        steps: [
+          { title: "Natarcie pod kątem 45 stopni i schłodzenie opon", desc: "Podejdź z rogu pojazdu (45°), podaj wodę w kierunku komory silnika oraz podwozia. Schłodź opony i przestrzeń pod autem, uważając na pękające felgi/amortyzatory i spływające paliwo." },
+          { title: "Otwieranie zablokowanej maski (Halligan + szczelina)", desc: "Gdy linka maski stopi się w ogniu, nie szarp jej gołymi rękami. Podważ róg maski lub atrapę chłodnicy Halliganem i w szczelinę podawaj krótkie strzały wody z linii 1.75\", aby zbić płomień zanim w pełni uniesiesz maskę." },
+          { title: "Zbicie ognia w kabinie i bagażniku", desc: "Otwieraj drzwi powoli, osłaniając twarz za krawędzią dachu. Ugaś tapicerkę i sprawdź bagażnik (często jest tam butla LPG lub kanister paliwa)." },
+          { title: "Kontrola zbiornika paliwa i TIC", desc: "Zbadaj spód auta oraz okolice korka wlewu kamerą termowizyjną TIC, zabezpiecz rozlany olej/paliwo przed spływem do kanalizacji i odłącz czarny minus (-) na akumulatorze 12V." },
+        ]
+      },
+      {
         id: "ch-303-s3b",
         title: "Gdzie jest bateria EV i akumulator 12V?",
         type: "schematic",
@@ -275,7 +297,7 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-303-s3",
-        title: "Zagrożenia akumulatorowe i pojęcia EV / cysterny (po ludzku)",
+        title: "Zagrożenia akumulatorowe, EV i cysterny",
         type: "alert",
         level: "danger",
         alertTitle: "Dlaczego podejście 45°, Thermal Runaway i BLEVE są tak groźne",
@@ -309,7 +331,7 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-304-s1b",
-        title: "LCES i podstawowe pojęcia leśne (po ludzku)",
+        title: "LCES i podstawowe pojęcia leśne",
         type: "list",
         items: [
           { label: "L - Lookouts (Obserwatorzy)", text: "Strażak stojący wyżej z dobrym widokiem, który ostrzega załogę, gdy ogień zmienia kierunek lub przeskakuje wiatrem za plecy." },

@@ -166,7 +166,7 @@ export default function AudiobooksView({
             Słuchaj procedur zamiast czytać
           </h1>
           <p className="text-xs sm:text-sm opacity-80 leading-relaxed">
-            14 nagrań głosowych po polsku: 6 odcinków ogólnego SOP oraz 8 odcinków dla każdej dywizji. Idealne do słuchania w trakcie jazdy albo przed egzaminem.
+            {AUDIOBOOKS_DATA.length} nagrań głosowych po polsku: {AUDIOBOOKS_DATA.filter((a) => a.category === "sop").length} odcinków ogólnego SOP oraz {AUDIOBOOKS_DATA.filter((a) => a.category === "division").length} odcinków dla każdej dywizji. Idealne do słuchania w trakcie jazdy albo przed egzaminem.
           </p>
         </div>
 
@@ -381,8 +381,8 @@ export default function AudiobooksView({
       <div className="safd-glass-segment p-1 rounded-2xl sm:rounded-full flex sm:inline-flex flex-wrap gap-1 max-w-full">
         {[
           { id: "all", label: `Wszystkie (${AUDIOBOOKS_DATA.length})` },
-          { id: "sop", label: "Ogólny SOP (6)" },
-          { id: "division", label: "Dywizje (8)" },
+          { id: "sop", label: `Ogólny SOP (${AUDIOBOOKS_DATA.filter((a) => a.category === "sop").length})` },
+          { id: "division", label: `Dywizje (${AUDIOBOOKS_DATA.filter((a) => a.category === "division").length})` },
         ].map((f) => (
           <button
             key={f.id}

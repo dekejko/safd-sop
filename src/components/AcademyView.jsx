@@ -39,7 +39,8 @@ import {
   INSTRUCTOR_CHECKLISTS,
 } from "../data/academyData";
 import { DIVISIONS_ACADEMY } from "../data/divisionsAcademyData";
-import { AUDIOBOOKS_BY_DIVISION } from "../data/audiobooksData";
+import { AUDIOBOOKS_DATA, AUDIOBOOKS_BY_DIVISION, getAudiobookById } from "../data/audiobooksData";
+import InlineAudioBar from "./InlineAudioBar";
 import { resolvePhoto } from "../data/photosRegistry";
 
 function DivisionInlineAudio({ episode, isDark }) {
@@ -336,7 +337,7 @@ export default function AcademyView({
               className="px-3.5 py-2 rounded-xl sm:rounded-full text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all text-[#e5c158] hover:bg-white/[0.06]"
             >
               <Headphones className="w-3.5 h-3.5 shrink-0" />
-              <span>Audiobooki (14)</span>
+              <span>Audiobooki ({AUDIOBOOKS_DATA.length})</span>
             </button>
           )}
         </div>
@@ -602,9 +603,10 @@ export default function AcademyView({
             <div className="safd-glass-segment p-1 rounded-2xl sm:rounded-full inline-flex flex-wrap gap-1">
               {[
                 { id: "lessons", label: `1. Obrazkowy przewodnik (${selectedDiv.lessons.length})`, icon: Sparkles },
-                { id: "cheat", label: "2. Ściągawka", icon: Shield },
-                { id: "quiz", label: `3. Mini-Quiz (${selectedDiv.quiz.length})`, icon: ClipboardCheck },
-                { id: "checklist", label: `4. Checklista (${doneList.length}/${selectedDiv.practicalChecklist.length})`, icon: CheckSquare },
+                { id: "cheat", label: "2. Ściągawka i role", icon: Shield },
+                { id: "scenario", label: `3. Przebieg akcji (${(selectedDiv.scenarioSteps || []).length})`, icon: Radio },
+                { id: "quiz", label: `4. Mini-Quiz (${selectedDiv.quiz.length})`, icon: ClipboardCheck },
+                { id: "checklist", label: `5. Checklista (${doneList.length}/${selectedDiv.practicalChecklist.length})`, icon: CheckSquare },
               ].map((st) => {
                 const Icon = st.icon;
                 return (
@@ -754,6 +756,25 @@ export default function AcademyView({
                   </div>
                 )}
 
+                {selectedDiv.crewRoles?.length > 0 && (
+                  <div className="space-y-2.5 pt-2">
+                    <h4 className="text-xs font-mono font-black uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+                      <Users className="w-3.5 h-3.5" /> Podział ról w załodze
+                    </h4>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      {selectedDiv.crewRoles.map((cr, cri) => (
+                        <div key={cri} className="safd-glass-tile rounded-2xl p-3.5 space-y-1.5">
+                          <div className={`text-xs font-black ${isDark ? "text-[#e5c158]" : "text-red-800"}`}>{cr.role}</div>
+                          <p className="text-xs opacity-90 leading-snug">{cr.task}</p>
+                          <div className="text-[11px] font-mono opacity-70 pt-1">
+                            <strong>Sprzęt:</strong> {cr.gear}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {selectedDiv.cheatSheet.glossary?.length > 0 && (
                   <div className="space-y-2.5 pt-2">
                     <h4 className="text-xs font-mono font-black uppercase tracking-wider text-[#e5c158] flex items-center gap-1.5">
@@ -810,7 +831,64 @@ export default function AcademyView({
               </div>
             )}
 
-            {/* SUB-TAB 3: DIVISION MINI-QUIZ */}
+            {/* SUB-TAB 3: FULL SCENARIO RUN-THROUGH */}
+            {divSubTab === "scenario" && (
+              <div className="safd-glass-card rounded-[24px] p-5 space-y-4">
+                <div>
+                  <h3 className={`text-base font-black ${isDark ? "text-white" : "text-slate-900"}`}>
+                    Wzorcowy przebieg akcji - {selectedDiv.title}
+                  </h3>
+                  <p className="text-xs opacity-75 mt-0.5">
+                    5 kroków od dojazdu na miejsce zdarzenia do zakończenia interwencji i raportu w systemie SOP.
+                  </p>
+                </div>
+                <div className="space-y-3">
+                  {(selectedDiv.scenarioSteps || []).map((st, si) => (
+                    <div
+                      key={si}
+                      className={`rounded-2xl border p-4 space-y-2 ${
+                        isDark ? "bg-black/30 border-white/10" : "bg-white/80 border-red-200/80"
+                      }`}
+                    >
+                      <div className="flex items-start gap-3">
+                        <span className="w-7 h-7 rounded-full bg-red-700 text-white font-mono text-xs font-black flex items-center justify-center shrink-0 mt-0.5">
+                          {st.step}
+                        </span>
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <h4 className={`text-sm font-black ${isDark ? "text-white" : "text-slate-900"}`}>{st.title}</h4>
+                          <p className="text-xs sm:text-[13px] opacity-85 leading-relaxed">{st.action}</p>
+                        </div>
+                      </div>
+                      {st.radio && (
+                        <div className={`ml-10 p-2.5 rounded-xl border flex items-start justify-between gap-2 text-xs ${
+                          isDark ? "bg-sky-950/30 border-sky-500/25 text-sky-100" : "bg-sky-50 border-sky-200 text-sky-950"
+                        }`}>
+                          <p className="font-mono text-[11px] leading-snug flex-1">
+                            <strong className="uppercase tracking-wider mr-1.5 opacity-80">Radio:</strong>
+                            {st.radio}
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              navigator.clipboard?.writeText(st.radio).catch(() => {});
+                              setCopiedRadioIdx(`sc-${selectedDiv.id}-${si}`);
+                              onShowToast?.(`Skopiowano meldunek: Krok ${st.step}`);
+                              setTimeout(() => setCopiedRadioIdx(null), 1800);
+                            }}
+                            className="safd-glass-icon-btn px-2 py-1 rounded-full text-[10px] font-semibold inline-flex items-center gap-1 cursor-pointer shrink-0"
+                          >
+                            {copiedRadioIdx === `sc-${selectedDiv.id}-${si}` ? <Check className="w-3 h-3 text-emerald-400" /> : <Copy className="w-3 h-3" />}
+                            {copiedRadioIdx === `sc-${selectedDiv.id}-${si}` ? "OK" : "Kopiuj"}
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* SUB-TAB 4: DIVISION MINI-QUIZ */}
             {divSubTab === "quiz" && (
               <div className="space-y-4">
                 {divQuizSubmitted && (
@@ -962,7 +1040,16 @@ export default function AcademyView({
           TAB 2: PROBIE HANDBOOK
           ================================================================= */}
       {tab === "probie" && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="space-y-4">
+          {getAudiobookById("sop-600") && (
+            <InlineAudioBar
+              episode={getAudiobookById("sop-600")}
+              isDark={isDark}
+              label="Posłuchaj: Akademia SAFD i droga do pełnego strażaka (SOP 600)"
+              onOpenLibrary={onOpenAudiobooks}
+            />
+          )}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {PROBIE_HANDBOOK.map((sec, i) => (
             <div key={i} className="safd-glass-card rounded-[24px] p-5 space-y-2.5">
               <span className="text-[10px] font-mono font-bold text-[#e5c158] uppercase">Moduł {i + 1}</span>
@@ -978,6 +1065,7 @@ export default function AcademyView({
               </ul>
             </div>
           ))}
+          </div>
         </div>
       )}
 

@@ -14,6 +14,8 @@ import {
 } from "lucide-react";
 import { HighlightText } from "../utils/textHighlighter";
 import { resolvePhoto } from "../data/photosRegistry";
+import { getAudiobookForChapter } from "../data/audiobooksData";
+import InlineAudioBar from "./InlineAudioBar";
 import FlowchartRenderer from "./FlowchartRenderer";
 import { FireSchematicSvg } from "./FireSchematicsSvg";
 
@@ -143,11 +145,13 @@ export default function ChapterView({
   onTogglePin,
   onOpenLightbox,
   onShowToast,
+  onOpenAudiobooks,
   highlightQuery = "",
 }) {
   if (!chapter) return null;
 
   const heroPhoto = chapter.heroPhotoId ? resolvePhoto(chapter.heroPhotoId) : null;
+  const chapterAudio = getAudiobookForChapter(chapter.id);
 
   const fontClass =
     fontScale === "sm"
@@ -221,6 +225,18 @@ export default function ChapterView({
           </div>
         </div>
       </div>
+
+      {/* Inline Chapter Audiobook */}
+      {chapterAudio && (
+        <div className="px-4 pt-4 sm:px-6">
+          <InlineAudioBar
+            episode={chapterAudio}
+            isDark={isDark}
+            label={`Posłuchaj streszczenia • ${chapterAudio.badge}: ${chapterAudio.title}`}
+            onOpenLibrary={onOpenAudiobooks}
+          />
+        </div>
+      )}
 
       {/* Optional Hero Photo */}
       {heroPhoto && (
@@ -378,6 +394,38 @@ export default function ChapterView({
                               </li>
                             ))}
                           </ul>
+                        )}
+                        {card.equipment?.length > 0 && (
+                          <div className={`mt-2 pt-2 border-t space-y-1 text-[11px] ${isDark ? "border-white/10" : "border-slate-200"}`}>
+                            <div className={`font-mono font-bold uppercase tracking-wider text-[10px] ${isDark ? "text-[#e5c158]" : "text-red-800"}`}>
+                              Wyposażenie:
+                            </div>
+                            <ul className="space-y-0.5 opacity-90">
+                              {card.equipment.map((eq, ei) => (
+                                <li key={ei} className="flex items-start gap-1.5">
+                                  <span className={`w-1 h-1 rounded-full mt-1.5 shrink-0 ${isDark ? "bg-[#e5c158]" : "bg-red-700"}`} />
+                                  <span>{eq}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+                        {card.mustCheck?.length > 0 && (
+                          <div className={`mt-2 rounded-xl border p-2 space-y-1 text-[11px] ${
+                            isDark ? "bg-emerald-950/30 border-emerald-500/30" : "bg-emerald-50 border-emerald-300"
+                          }`}>
+                            <div className={`font-mono font-bold uppercase tracking-wider text-[10px] ${isDark ? "text-emerald-300" : "text-emerald-800"}`}>
+                              Kontrola skrytek:
+                            </div>
+                            <ul className="space-y-0.5 opacity-90">
+                              {card.mustCheck.map((mc, mi) => (
+                                <li key={mi} className="flex items-start gap-1.5">
+                                  <span className={`w-1 h-1 rounded-full mt-1.5 shrink-0 ${isDark ? "bg-emerald-400" : "bg-emerald-700"}`} />
+                                  <span>{mc}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
                         )}
                       </div>
                     </div>
