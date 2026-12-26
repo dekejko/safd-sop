@@ -212,10 +212,10 @@ export function FireSchematicSvg({ id }) {
             <clipPath id="clipPpeMain"><rect x="270" y="64" width="244" height="332" rx="12" /></clipPath>
             <clipPath id="clipPpeBoots"><rect x="634" y="252" width="132" height="142" rx="12" /></clipPath>
           </defs>
-          {/* Exact portrait ratio matching ppe-firefighter.jpg (1280x1739 -> 244x332) */}
+          {/* Exact portrait ratio matching ppe-firefighter-usa.jpg (1280x1739 -> 244x332) */}
           <g clipPath="url(#clipPpeMain)">
             <svg x="270" y="64" width="244" height="332" viewBox="0 0 1280 1739">
-              <image href="/guides/ppe-firefighter.jpg" x="0" y="0" width="1280" height="1739" />
+              <image href="/guides/ppe-firefighter-usa.jpg" x="0" y="0" width="1280" height="1739" />
               <circle cx="480" cy="265" r="24" fill="#ef4444" stroke="#fff" strokeWidth="7" />
               <circle cx="490" cy="555" r="24" fill="#38bdf8" stroke="#fff" strokeWidth="7" />
               <circle cx="385" cy="1020" r="24" fill="#a855f7" stroke="#fff" strokeWidth="7" />
