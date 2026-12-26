@@ -8,10 +8,10 @@ import {
 const ICON_MAP = { Shield, Flame, Radio, HeartPulse, Biohazard, Siren, Award };
 
 const MAIN_SHORTCUTS = [
-  { id: "reports", title: "Raporty", desc: "Archiwum i nowy", icon: FileText, color: "#e5c158" },
-  { id: "vehicles", title: "Pojazdy", desc: "Flota SAFD", icon: Truck, color: "#fb923c" },
-  { id: "audiobooks", title: "Audiobooki", desc: "23 nagrania PL", icon: Headphones, color: "#f472b6" },
-  { id: "academy", title: "Szkolenia", desc: "8 dywizji, kursy i test", icon: GraduationCap, color: "#34d399" },
+  { id: "reports", title: "Raporty", icon: FileText, color: "#e5c158" },
+  { id: "vehicles", title: "Pojazdy", icon: Truck, color: "#fb923c" },
+  { id: "audiobooks", title: "Audiobooki", icon: Headphones, color: "#f472b6" },
+  { id: "academy", title: "Szkolenia", icon: GraduationCap, color: "#34d399" },
 ];
 
 export default function DashboardView({
@@ -74,7 +74,6 @@ export default function DashboardView({
                 <div className={`text-sm font-black truncate ${isDark ? "text-white group-hover:text-[#e5c158]" : "text-slate-900"}`}>
                   {m.title}
                 </div>
-                <div className="text-[11px] opacity-65 truncate">{m.desc}</div>
               </div>
             </button>
           );
