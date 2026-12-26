@@ -1,5 +1,5 @@
 // 8 ponumerowanych ścieżek dywizyjnych i certyfikacyjnych SAFD Station 18
-// 6 ilustrowanych lekcji na dywizję (48 łącznie), słowniczek, meldunki radiowe, 7 pytań quizu (56 łącznie)
+// 6 ilustrowanych lekcji na dywizję (48 łącznie), rozbudowane wyjaśnienia od podstaw, słowniczki, meldunki radiowe, 7 pytań quizu (56 łącznie)
 // 100% IC, prosty obrazkowy styl nauki, zero długich myślników
 
 export const DIVISIONS_ACADEMY = [
@@ -24,6 +24,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Autopompa i ciśnienia w barach",
         photoId: "water_supply_pump",
         summary: "Operator (Engineer) pilnuje stabilnego ciśnienia dla roty na końcu linii. Zbyt wysokie ciśnienie wyrywa prądownicę z rąk i grozi pęknięciem węża, a nagłe zamknięcie powoduje uderzenie wodne (Water Hammer).",
+        explained: "Autopompa w wozie działa jak serce, które wypycha wodę pod zadanym ciśnieniem w barach do węży strażackich. Na podstawowej linii 1.75\" utrzymujesz 6-8 bar, ponieważ wtedy prądownica daje daleki strumień, ale dwóch strażaków bez trudu utrzymuje odrzut w rękach. Gdy strażacy w środku na chwilę zamkną prądownicę, stojąca w rozgrzanym korpusie pompy woda zaczyna się gotować, dlatego otwierasz mały zawór Pump Cooler odprowadzający nadmiar ciepła.",
+        terms: [
+          { term: "Bar (jednostka ciśnienia)", meaning: "Miara siły, z jaką pompa pcha wodę do węża (1 bar to w przybliżeniu 14,5 psi). Dla linii ataku 1.75\" norma wynosi 6-8 bar." },
+          { term: "Pump Cooler (obieg chłodzenia)", meaning: "Zawór na panelu pompy, który stale przepuszcza niewielką ilość chłodnej wody przez korpus pompy, aby nie przegrzać uszczelek przy zamkniętych wylotach." },
+          { term: "Water Hammer (uderzenie wodne)", meaning: "Gwałtowna fala ciśnienia powstająca wtedy, gdy rozpędzona woda w wężu zostanie zatrzymana ułamkiem sekundy zbyt szybko - potrafi rozerwać wąż lub zawór." },
+        ],
         doList: [
           "Utrzymuj 6-8 bar na podstawowej linii natarcia 1.75\".",
           "Otwieraj i zamykaj zawory wolno i płynnie.",
@@ -39,6 +45,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Dowóz wody: Hydrant i Tanker 88 (Water Shuttle)",
         photoId: "veh_water_tender",
         summary: "Własny zbiornik Engine 46 wystarcza tylko na pierwsze minuty natarcia. Poza miastem budujesz wahadłowy dowóz wody (Water Shuttle): Tanker 88 zrzuca wodę do zbiornika przenośnego (Dump Tank) i wraca do hydrantu.",
+        explained: "Wóz Engine 46 ma własny zbiornik wody, żeby zacząć gasić w pierwszych sekundach po dojeździe, ale przy pełnym strumieniu kończy się on po kilku minutach. W mieście podpinasz wąż 5\" LDH do najbliższego hydrantu (najpierw go krótko przepłukując z kamieni i rdzy, żeby nie zniszczyć wirnika pompy), a następnie otwierasz zasilanie zewnętrzne przed zamknięciem własnego zbiornika (przejście Tank -> Hydrant). W górach bez hydrantów cysterna Tanker 88 rozkłada składany basen Dump Tank obok wozu gaśniczego, opróżnia swój zbiornik w minutę i krąży tam i z powrotem po świeżą wodę.",
+        terms: [
+          { term: "5\" LDH (Large Diameter Hose)", meaning: "Gruby wąż o średnicy 5 cali o bardzo niskich oporach przepływu, łączący hydrant z pompą wozu Engine." },
+          { term: "Dump Tank", meaning: "Przenośny, składany zbiornik brezentowy rozstawiany na poboczu obok pompy, do którego cysterna zrzuca tysiące litrów wody." },
+          { term: "Water Shuttle", meaning: "Wahadłowe kursowanie cystern (Tanker 88) między odległym hydrantem lub jeziorem a miejscem pożaru w celu utrzymania ciągłego podawania wody." },
+        ],
         doList: [
           "Podłączaj linię zasilającą 5\" LDH jak najszybciej po starcie akcji.",
           "Płynnie przełącz zawór Tank -> Hydrant, nie tracąc wody na linii.",
@@ -54,6 +66,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Podpory i kąt drabiny Ladder 7",
         photoId: "div_aerial_ladder_ops",
         summary: "Zanim wysuniesz drabinę mechaniczną, w pełni rozstaw podpory stabilizacyjne na podkładach (cribbing pads). Sprawdź niebo nad wozem, czy nie przechodzą przewody energetyczne.",
+        explained: "Drabina mechaniczna wysunięta na kilkanaście metrów działa jak długie ramię dźwigni - ciężar samej konstrukcji i strażaków mógłby przewrócić nawet 25-tonowy wóz. Dlatego z boku pojazdu wysuwasz stalowe łapy stabilizacyjne i kładziesz pod każdą szerokie podkłady (cribbing pads), które rozkładają nacisk na miękki asfalt lub ziemię. Sam kąt podniesienia 70-75 stopni daje największą wytrzymałość przy zachowaniu wygody wchodzenia po szczeblach, a wysunięcie 3-5 szczebli ponad krawędź dachu pozwala pewnie chwycić poręcz przy schodzeniu na strop.",
+        terms: [
+          { term: "Cribbing Pads (podkłady pod podpory)", meaning: "Grube płyty z twardego tworzywa lub drewna wsuwane pod stalowe stopy wozu, aby nie zapadły się w rozgrzany asfalt ani pobocze." },
+          { term: "Kąt 70-75 stopni", meaning: "Optymalne nachylenie drabiny zapewniające maksymalną stabilność i wygodny krok ratownika podczas wspinania ze sprzętem." },
+          { term: "Przewody WN", meaning: "Napowietrzne linie wysokiego napięcia nad ulicą - kontakt metalowej drabiny z kablem grozi śmiertelnym porażeniem całej załogi przy wozie." },
+        ],
         doList: [
           "Rozstaw wszystkie podpory na równym, twardym podłożu.",
           "Zachowaj bezpieczny kąt pracy drabiny: ok. 70-75°.",
@@ -69,6 +87,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Działko z drabiny (Elevated Master Stream)",
         photoId: "div_aerial_water_stream",
         summary: "Gdy pożar jest zbyt duży lub dach grozi zawaleniem (tryb defensywny), nikt nie wchodzi do środka. Ladder 7 podaje wtedy potężny strumień wody z góry z działka na szczycie drabiny lub kosza, ograniczając rozprzestrzenianie ognia na sąsiednie budynki.",
+        explained: "Master Stream to ciężkie działko zamocowane na szczycie drabiny, zdolne wylać nawet kilka tysięcy litrów wody na minutę z dużej wysokości prosto w głąb płonącego dachu. Siła takiego strumienia potrafi przebić lekkie ściany działowe, przewrócić strażaka i wtłoczyć tysiące litrów wrzącej pary w głąb pomieszczeń, dlatego włączamy je wyłącznie w trybie obronnym po wycofaniu wszystkich ludzi (PAR). Ponieważ sama Ladder 7 nie ma dużego zbiornika, wodę do działka stale tłoczy sąsiedni Engine 46 grubym wężem 5\" LDH.",
+        terms: [
+          { term: "Elevated Master Stream", meaning: "Działko wodne o bardzo dużej wydajności umieszczone na końcu drabiny mechanicznej, służące do gaszenia z zewnątrz." },
+          { term: "Tryb defensywny (obronny)", meaning: "Taktyka walki z ogniem wyłącznie z zewnątrz budynku, bez wchodzenia rot do wnętrza z powodu ryzyka zawalenia lub zbyt dużego ognia." },
+          { term: "Exposures (obiekty zagrożone)", meaning: "Sąsiednie domy, garaże lub zbiorniki, które jeszcze się nie palą, ale mogą zająć się od żaru - działko z góry chroni je wodną kurtyną." },
+        ],
         doList: [
           "Zasilaj Ladder 7 grubą linią 5\" LDH z wozu Engine 46.",
           "Upewnij się, że nikt nie stoi wewnątrz budynku na linii strumienia.",
@@ -84,6 +108,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Węże amerykańskie i dobór linii",
         photoId: "fire_hose",
         summary: "Każda średnica węża ma swoje zadanie: 1\"/1.5\" do lasów i zarośli, 1.75\" jako główna linia ataku do domów i aut, 2.5\" do ciężkich pożarów magazynów, a 5\" LDH do zasilania pompy.",
+        explained: "W systemie amerykańskim średnice węży podaje się w calach (1 cal = 2,54 cm), ponieważ dokładnie tyle ma wewnętrzne światło przewodu decydujące o ilości wody. Wąski wąż 1\" i 1.5\" jest lekki jak lina i idealny do marszu po górskich szlakach przy pożarach traw, natomiast do pokoju lub samochodu zabierasz 1.75\" (Attack Line), bo daje wystarczającą moc chłodzenia i nadal pozwala na manewrowanie w korytarzach. Wąż 2.5\" wypełniony wodą waży tak dużo, że obsługują go dwie lub trzy osoby na dużych pożarach hal, a rozdzielacz Wye pozwala podzielić jedną grubszą linię na dwie cieńsze.",
+        terms: [
+          { term: "Attack Line 1.75\" (45 mm)", meaning: "Podstawowy wąż gaśniczy używany przy pożarach domów, mieszkań i samochodów - łączy wysoką wydajność z dobrą manewrowością." },
+          { term: "Heavy Attack 2.5\" (64 mm)", meaning: "Ciężki wąż o bardzo dużym przepływie przeznaczony do hal przemysłowych, magazynów oraz ochrony zagrożonych budynków sąsiednich." },
+          { term: "Rozdzielacz Wye (Y)", meaning: "Złącze w kształcie litery Y z osobnymi zaworami, umożliwiające rozdzielenie jednej linii (np. 2.5\") na dwie niezależne linie ataku 1.75\"." },
+        ],
         doList: [
           "Do małego pożaru w pokoju lub aucie zawsze wybieraj zwinną linię 1.75\".",
           "Układaj wąż szeroko (bez ostrych zagięć) przy wejściu do klatki.",
@@ -99,6 +129,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Jazda Kod 3, ustawienie wozu i cofanie (Spotter)",
         photoId: "highway_crash_blocking",
         summary: "Sygnały świetlne i dźwiękowe nie zwalniają z ostrożności na skrzyżowaniu. Przy cofaniu ciężkim wozem zawsze pomaga druga osoba z zewnątrz (Spotter) widoczna w lusterku kierowcy.",
+        explained: "Jazda alarmowa Kod 3 (światła + syrena) jedynie prosi innych kierowców o ustąpienie pierwszeństwa - nigdy nie wymusza przejazdu na ślepo przez czerwone światło. Na miejscu wypadku ustawiasz ciężki Engine pod kątem 20-30 stopni jeden pas szerzej przed wrakiem i skręcasz przednie koła na zewnątrz od miejsca pracy ratowników (fend-off blocking), aby w razie uderzenia innego auta wóz odbił się w bok, a nie na załogę. Przy budynku w ogniu pamiętasz też o strefie zawalenia (Collapse Zone) równej minimum półtorej wysokości ściany - jeśli ściana ma 10 m, wóz parkuje co najmniej 15 m dalej.",
+        terms: [
+          { term: "Fend-off Blocking (20-30 stopni)", meaning: "Ustawienie ciężkiego wozu przed miejscem wypadku pod skosem i ze skręconymi kołami tak, aby przyjął ewentualne uderzenie z pasa ruchu jako tarcza." },
+          { term: "Collapse Zone (strefa zawalenia)", meaning: "Obszar wokół niestabilnej ściany o szerokości co najmniej 1,5 x wysokość ściany, w którym nie wolno parkować wozów ani stawiać załóg." },
+          { term: "Spotter", meaning: "Strażak stojący poza wozem na wysokości tylnego narożnika w polu widzenia lusterka kierowcy, kierujący bezpiecznym cofaniem i parkowaniem." },
+        ],
         doList: [
           "Na każdym czerwonym świetle zwolnij i upewnij się, że ruch się zatrzymał.",
           "Na wypadku ustaw wóz pod kątem 20-30° i skręć koła poza strefę pracy.",
@@ -124,12 +160,18 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Gwałtowne zamknięcie prądownicy wywołuje uderzenie wodne (Water Hammer) - fala ciśnienia potrafi rozerwać wąż lub uszkodzić pompę.",
       glossary: [
-        { term: "LDH (5\")", desc: "Large Diameter Hose - gruby wąż zasilający pompę z hydrantu." },
-        { term: "Pump Cooler", desc: "Obieg chłodzący wodę w pompie, gdy prądownice są zamknięte." },
-        { term: "Water Hammer", desc: "Uderzenie wodne po zbyt szybkim zakręceniu prądownicy lub zaworu." },
-        { term: "Water Shuttle", desc: "Wahadłowy dowóz wody cysternami (Tanker 88) bez sieci hydrantów." },
-        { term: "Master Stream", desc: "Bardzo wydajne działko wodne na wozie lub drabinie (tryb defensywny)." },
-        { term: "Spotter", desc: "Strażak stojący z tyłu wozu i kierujący kierowcą podczas cofania." },
+        { term: "LDH (5\")", desc: "Large Diameter Hose - gruby wąż o średnicy 5 cali zasilający autopompę z hydrantu przy minimalnych stratach." },
+        { term: "Attack Line (1.75\")", desc: "Podstawowa linia gaśnicza używana do gaszenia mieszkań, domów i pojazdów (ciśnienie robocze 6-8 bar)." },
+        { term: "Rozdzielacz Wye", desc: "Złącze w kształcie litery Y z dwoma zaworami, dzielące grubszą linię zasilającą na dwie linie ataku 1.75\"." },
+        { term: "Pump Cooler", desc: "Obieg chłodzący wodę w korpusie autopompy, gdy prądownice są na chwilę zamknięte." },
+        { term: "Water Hammer", desc: "Uderzenie wodne po zbyt szybkim zakręceniu prądownicy lub zaworu - grozi rozerwaniem węża." },
+        { term: "Tank -> Hydrant", desc: "Płynne otwarcie wody z hydrantu przed zamknięciem własnego zbiornika wozu, bez przerwania podawania wody rocie." },
+        { term: "Dump Tank", desc: "Przenośny składany basen rozkładany przy drodze dla zrzutu wody przez Tanker 88 poza miastem." },
+        { term: "Water Shuttle", desc: "Wahadłowy dowóz wody cysternami (Tanker 88) z odległego punktu czerpania tam, gdzie brakuje hydrantów." },
+        { term: "Cribbing Pads", desc: "Szerokie podkłady stabilizacyjne kładzione pod wysuwane podpory Ladder 7, aby nie zapadły się w podłoże." },
+        { term: "Master Stream", desc: "Bardzo wydajne działko wodne na wozie lub drabinie, uruchamiane w trybie obronnym po wycofaniu ludzi." },
+        { term: "Fend-off Blocking", desc: "Ustawienie wozu osłonowego pod kątem 20-30 stopni ze skręconymi kołami jako tarcza na wypadku." },
+        { term: "Spotter", desc: "Strażak stojący z tyłu wozu w lusterku kierowcy i kierujący bezpiecznym cofaniem." },
       ],
       radioSamples: [
         { label: "Przejście na hydrant", text: "Atak od Engine 46: linia 1.75\" zasilona z hydrantu, stałe ciśnienie 7 bar, możecie bezpiecznie wchodzić." },
@@ -146,17 +188,17 @@ export const DIVISIONS_ACADEMY = [
       { q: "Jaka średnica węża służy głównie do zasilania autopompy z hydrantu?", options: ["1\"", "1.75\"", "5\" LDH", "0.5\""], correct: 2, explanation: "5\" LDH (Large Diameter Hose) dostarcza największy przepływ wody z minimalnymi stratami." },
     ],
     crewRoles: [
-      { role: "Operator pompy (Engineer)", task: "Utrzymuje stałe 6-8 bar na linii 1.75\", pilnuje manometrów i obiegu chłodzenia Pump Cooler.", gear: "Panel pompy, klucz hydrantowy, radiostacja" },
-      { role: "Operator drabiny (Ladder 7)", task: "Rozstawia podpory na podkładach, sprawdza przewody WN i prowadzi drabinę pod kątem 70-75°.", gear: "Panel podpór, podkłady, kamizelka ANSI" },
-      { role: "Pomocnik wodny (Hydrant Man)", task: "Płucze hydrant, rozwija 5\" LDH lub 2.5\" oraz nadzoruje pas zawracania dla Tanker 88.", gear: "Węże 5\" LDH, rozdzielacz Wye, klucz hydrantowy" },
-      { role: "Spotter cofania", task: "Stoi z tyłu wozu w lusterku kierowcy i wydaje jasne komendy przy manewrowaniu.", gear: "Kamizelka ANSI, latarka, radiostacja" },
+      { role: "Operator pompy (Engineer)", task: "Utrzymuje stałe 6-8 bar na linii 1.75\", pilnuje manometrów, przełącza Tank -> Hydrant i otwiera Pump Cooler.", gear: "Panel pompy, klucz hydrantowy, radiostacja" },
+      { role: "Operator drabiny (Ladder 7)", task: "Rozstawia podpory na podkładach cribbing pads, sprawdza przewody WN i prowadzi drabinę pod kątem 70-75°.", gear: "Panel podpór, podkłady, kamizelka ANSI" },
+      { role: "Pomocnik wodny (Hydrant Man)", task: "Płucze hydrant przed podpięciem, rozwija 5\" LDH lub 2.5\" z rozdzielaczem Wye oraz kieruje dojazdem Tanker 88.", gear: "Węże 5\" LDH, rozdzielacz Wye, klucz hydrantowy" },
+      { role: "Spotter cofania", task: "Stoi z tyłu wozu w lusterku kierowcy i zatrzymuje wóz natychmiast w razie przeszkody lub braku kontaktu wzrokowego.", gear: "Kamizelka ANSI, latarka, radiostacja" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Wyjazd i dobór ustawienia", action: "Dojazd Kod 3 do pożaru magazynu. Zatrzymujesz Engine 46 przy hydrancie poza strefą zawalenia (1,5x wysokość ściany).", radio: "Engine 46 na miejscu Kod 6 przy hydrancie. Przygotowuję zasilanie 5\" LDH." },
-      { step: 2, title: "Płukanie hydrantu i linia zasilająca", action: "Odkręcasz zaślepkę, krótko płuczesz hydrant, podłączasz 5\" LDH i płynnie przełączasz pompę ze zbiornika na sieć.", radio: "IC od Engine 46: hydrant podpięty, zasilanie stabilne, przechodzimy na sieć." },
-      { step: 3, title: "Stałe ciśnienie na liniach ataku", action: "Ustawiasz 6-8 bar dla linii 1.75\", otwierasz zawór powoli bez uderzenia wodnego i kontrolujesz zapas dla Tanker 88.", radio: "Atak od Engine 46: linia 1.75\" ma stałe 7 bar, woda gotowa." },
-      { step: 4, title: "Stabilizacja i praca Ladder 7", action: "Rozstawiasz podpory na podkładach, sprawdzasz brak przewodów WN i włączasz działko Master Stream dopiero po wycofaniu ludzi ze środka.", radio: "IC od Ladder 7: potwierdzam pusty budynek, uruchamiam Master Stream z góry." },
-      { step: 5, title: "Płynne zamknięcie i kontrola skrytek", action: "Zamykasz zawory powoli, opróżniasz i sprawdzasz węże, uzupełniasz zbiornik wody i wpisujesz raport ze zdjęciami.", radio: "Engine 46 melduje Kod 4, węże zwinięte, wracamy do Station 18 na uzupełnienie." },
+      { step: 1, title: "Wyjazd Kod 3 i bezpieczne parkowanie", action: "Dojazd Kod 3 (światła i syrena z kontrolą skrzyżowań). Zatrzymujesz Engine 46 przy hydrancie poza strefą zawalenia (1,5x wysokość ściany).", radio: "Engine 46 na miejscu Kod 6 przy hydrancie. Przygotowuję zasilanie 5\" LDH." },
+      { step: 2, title: "Płukanie hydrantu i przejście Tank -> Hydrant", action: "Odkręcasz zaślepkę, krótko płuczesz hydrant z rdzy i kamieni, podłączasz 5\" LDH i płynnie przełączasz pompę ze zbiornika na sieć bez przerywania wody.", radio: "IC od Engine 46: hydrant podpięty, zasilanie stabilne, przechodzimy na sieć." },
+      { step: 3, title: "Stałe ciśnienie 6-8 bar na liniach ataku", action: "Ustawiasz 6-8 bar dla linii 1.75\", otwierasz zawór powoli (bez Water Hammer) i kontrolujesz obieg Pump Cooler oraz pas zawracania dla Tanker 88.", radio: "Atak od Engine 46: linia 1.75\" ma stałe 7 bar, woda gotowa." },
+      { step: 4, title: "Stabilizacja na podkładach i praca Ladder 7", action: "Rozstawiasz podpory Ladder 7 na szerokich podkładach cribbing pads, sprawdzasz niebo pod kątem kabli WN i włączasz działko Master Stream dopiero po potwierdzeniu PAR pustego budynku.", radio: "IC od Ladder 7: potwierdzam pusty budynek, uruchamiam Master Stream z góry." },
+      { step: 5, title: "Płynne zamknięcie i kontrola skrytek", action: "Zamykasz zawory powoli, opróżniasz i sprawdzasz węże pod kątem przetarć, uzupełniasz zbiornik wody i wpisujesz raport ze zdjęciami.", radio: "Engine 46 melduje Kod 4, węże zwinięte, wracamy do Station 18 na uzupełnienie." },
     ],
     practicalChecklist: [
       "Kontrola wozu Engine 46 / Ladder 7 przed wyjazdem (woda, paliwo, światła, skrytki).",
@@ -189,6 +231,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Rola Rescue 1 i struktura wydziału SAR",
         photoId: "veh_heavy_rescue",
         summary: "Rescue 1 to mobilny warsztat ratowniczy na kołach: przewozi nożyce i rozpieraki hydrauliczne, trójnóg, liny, podpory i detektory gazów. Gotowość, sprzęt i szkolenia nadzoruje Lieutenant Of SAR, wspierając Engine 46 na najtrudniejszych zdarzeniach.",
+        explained: "Zwykły wóz gaśniczy (Engine) skupia się na wodzie i gaszeniu ognia, dlatego do skomplikowanego ratownictwa wysyłamy wyspecjalizowany ciężki wóz techniczny Rescue 1. Zamiast zbiornika na wodę jego skrytki mieszczą trójnogi nad studzienki, sprzęt hydrauliczny do cięcia ciężarówek, systemy linowe oraz mierniki gazowe. Praca w SAR zawsze odbywa się w parach i pod pełną kontrolą dowódcy (zero freelancingu, czyli samowolnego odłączania się bez wiedzy IC).",
+        terms: [
+          { term: "SAR / US&R", meaning: "Search and Rescue (poszukiwania i ratunek w terenie, górach i budynkach) oraz Urban Search and Rescue (ratownictwo po katastrofach budowlanych)." },
+          { term: "Freelancing", meaning: "Samowolne działanie bez przydziału i wiedzy dowódcy IC - jeden z najgroźniejszych błędów, przez który nikt nie wie, gdzie szukać zaginionego ratownika." },
+          { term: "Rescue 1", meaning: "Ciężki wóz techniczno-ratowniczy w Station 18 wyposażony w narzędzia hydrauliczne, liny, podpory i sprzęt do przestrzeni zamkniętych." },
+        ],
         doList: [
           "Działaj zawsze w minimum dwuosobowej parze.",
           "Dobieraj kask techniczny i rękawice do zadania.",
@@ -204,6 +252,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Ratownictwo linowe (system dwulinowy)",
         photoId: "div_sar_rope_gear",
         summary: "Każda praca na wysokości wymaga dwóch niezależnych lin: roboczej (na której wisisz) oraz asekuracyjnej (na wypadek błędu lub przetarcia). Zawsze sprawdza je partner (Buddy Check).",
+        explained: "Gdy zjeżdżasz po ścianie wieżowca lub do wąwozu, nigdy nie ufasz jednemu punktowi ani jednej linie. Pierwsza lina (robocza) utrzymuje ciężar ratownika i noszy, a druga (asekuracyjna) jest wpięta osobno na wypadek awarii przyrządu lub ostrej krawędzi betonu. Przed każdym przekroczeniem krawędzi drugi strażak robi Buddy Check - dotyka dłonią i sprawdza wzrokiem klamry uprzęży, węzeł ósemkę oraz zakręcone zamki karabinków, a w terenie skalistym budujecie układ bloczkowy 3:1, dzięki któremu wyciąganie pacjenta jest trzy razy lżejsze.",
+        terms: [
+          { term: "System dwulinowy", meaning: "Dwie w pełni niezależne liny przypięte do dwóch osobnych punktów kotwiczenia: lina robocza do pracy i lina asekuracyjna na wypadek awarii." },
+          { term: "Buddy Check", meaning: "Wzajemna kontrola uprzęży, zapiętych klamer, zawiązanego węzła ósemki i zakręconych karabinków przez drugiego ratownika tuż przed wejściem na krawędź." },
+          { term: "Układ bloczkowy 3:1", meaning: "Zestaw krążków na linie działający jak dźwignia - pozwala niewielkiej załodze wciągnąć nosze z pacjentem siłą 3 razy mniejszą niż ich realna waga." },
+        ],
         doList: [
           "Zbuduj system z dwóch niezależnych, pewnych punktów kotwiczenia.",
           "Zabezpiecz każdą ostrą krawędź matą lub rolką ochronną.",
@@ -219,6 +273,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Gruzowisko i komenda ALL QUIET",
         photoId: "div_sar_rubble_search",
         summary: "Pod zawalonym betonem poszkodowani często nie mają siły krzyczeć i mogą tylko cicho stukać lub szeptać. Na komendę ALL QUIET wszyscy na scenie wyłączają silniki, agregaty i radia na głośniku, aby przez 60 sekund uważnie nasłuchiwać dźwięków spod gruzu.",
+        explained: "Pracujący silnik wozu Engine, piła lub agregat prądotwórczy zagłuszają słabe wołanie zasypanego człowieka z odległości kilkunastu metrów. Dlatego na hasło ALL QUIET cała scena zamiera w bezruchu - gasną silniki i narzędzia, a wyznaczeni ratownicy rozstawiają się wokół ruin i nasłuchują pukania w rury albo beton. Jeśli usłyszą odzew, oznaczają kierunek dźwięku, stabilizują ruchome płyty betonowe podporami i dopiero wtedy wycinają przejście.",
+        terms: [
+          { term: "ALL QUIET", meaning: "Rozkaz bezwzględnej ciszy w całym terenie akcji na 60 sekund (wyłączenie silników, pił, agregatów i głośników radiowych) na czas nasłuchu zasypanych." },
+          { term: "Stabilizacja luźnych płyt", meaning: "Podparcie niestabilnego betonu lub ścian drewnianymi i mechanicznymi podporami, aby nie zawaliły się na ratowników w trakcie odgruzowywania." },
+        ],
         doList: [
           "Zatrzymaj silniki, radia na głośniku i ruch wokół gruzowiska.",
           "Oznacz podejrzany punkt i wejdź dopiero po stabilizacji luźnych płyt.",
@@ -234,6 +293,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Oznaczanie budynków FEMA US&R (Znak X)",
         photoId: "confined_space_rescue",
         summary: "Aby nie sprawdzać tego samego domu trzy razy i ostrzec inne zespoły przed gazem lub słabym stropem, na wejściu malujesz duży znak X: lewa = kto, góra = data, prawa = zagrożenia, dół = poszkodowani.",
+        explained: "Po trzęsieniu ziemi lub dużym zawaleniu na osiedlu pracuje jednocześnie kilkanaście zastępów z różnych jednostek. Najpierw malujesz pojedynczą ukośną linię (/) przed wejściem do budynku, co oznacza: zespół jest w środku. Po wyjściu dorysowujesz drugą linię (tworząc pełne X) i wpisujesz w czterech polach informacje dla kolejnych ekip: z lewej symbol jednostki i godzinę, u góry datę, z prawej wykryte zagrożenia (np. GAS, ELEC), a na dole dokładną liczbę żywych, zmarłych albo 0, gdy budynek jest pusty.",
+        terms: [
+          { term: "Pojedyncza linia (/)", meaning: "Sygnał na drzwiach domu, że drużyna ratownicza weszła do środka i przeszukanie właśnie trwa." },
+          { term: "Pełny Znak FEMA X", meaning: "Zakończone przeszukanie budynku z 4 polami: lewa = jednostka/godzina, góra = data, prawa = zagrożenia (GAS/ELEC/HAZMAT), dół = liczba poszkodowanych lub 0." },
+        ],
         doList: [
           "Wpisuj czytelne oznaczenia po każdym zakończeniu sprawdzenia obiektu.",
           "Zaznacz wyraźnie GAS, ELEC lub HAZMAT w prawej ćwiartce X.",
@@ -249,6 +313,13 @@ export const DIVISIONS_ACADEMY = [
         title: "Pomiar gazów na 3 poziomach i uraz wiszenia",
         photoId: "gas_detector",
         summary: "W studzienkach i zbiornikach różne gazy zbierają się na różnych wysokościach: metan u góry, tlenek węgla w środku, a ciężki siarkowodór (H2S) przy samym dnie. U poszkodowanego na linie grozi Suspension Trauma.",
+        explained: "Przestrzeń zamknięta (studzienka, silos, kanał) ma słabą wentylację, więc powietrze pod włazem może być zdatne do oddychania, podczas gdy dwa metry niżej jest już śmiertelnie trujące lub wybuchowe. Dlatego detektor opuszczasz stopniowo na linie na górę, środek i dno zanim zejdzie tam człowiek. Pamiętaj też o Suspension Trauma (urazie wiszenia): gdy ktoś wisi bez ruchu w uprzęży na wysokości, pasy udowe zaciskają żyły i zatrzymują odpływ krwi z nóg, co po 15-20 minutach prowadzi do omdlenia i zagrożenia życia - po opuszczeniu na ziemię sadzasz go w pozycji półsiedzącej i bacznie obserwujesz.",
+        terms: [
+          { term: "O2 (19,5% - 23,5%)", meaning: "Bezpieczny poziom tlenu w powietrzu. Poniżej 19,5% grozi szybka utrata przytomności i uduszenie (konieczny aparat SCBA)." },
+          { term: "LEL (alarm przy 10%)", meaning: "Dolna granica wybuchowości gazów palnych. Wskazanie 10% LEL oznacza ryzyko eksplozji od jednej iskry - nakazuje natychmiastowe wycofanie i wietrzenie." },
+          { term: "H2S i CO", meaning: "CO (tlenek węgla) jest bezwonny i unosi się w środku wysokości; ciężki H2S (siarkowodór) zalega przy samym dnie studzienek i paraliżuje węch w sekundę." },
+          { term: "Suspension Trauma (uraz wiszenia)", meaning: "Groźny zastój krwi w nogach wywołany długim uciskiem pasów uprzęży u osoby wiszącej bez ruchu - grozi zapaścią po ok. 15-20 min." },
+        ],
         doList: [
           "Sprawdź O2 (19,5-23,5%), LEL (<10%), CO i H2S na 3 poziomach.",
           "Wentyluj wnętrze i utrzymuj stałą rotę asekuracyjną na zewnątrz.",
@@ -264,6 +335,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Ciężkie uwalnianie MVC i Peel & Peek",
         photoId: "traffic_accident_extrication",
         summary: "W poważnych wypadkach nie zaczynasz od nożyc! Najpierw stabilizacja klinami i podporami, sprawdzenie klamek (Try before you pry), odłączenie akumulatora 12V i podgląd poduszek SRS pod plastikiem słupków.",
+        explained: "Praca w zakleszczonym pojeździe (MVC) idzie w ściśle ustalonej kolejności, żeby nie zranić pacjenta ani ratownika. Najpierw blokujesz koła i podkładasz podpory pod auto, aby nie bujało się na zawieszeniu podczas cięcia, a potem łapiesz za klamki (Try before you pry), bo często drzwi otwierają się bez narzędzi. Jeśli trzeba ciąć słupki A/B/C nożycami hydraulicznymi, zrywasz najpierw wewnętrzne plastiki (Peel & Peek), bo pod spodem chowają się stalowe naboje pirotechniczne niewystrzelonych kurtyn powietrznych SRS oraz grube pomarańczowe przewody wysokiego napięcia w autach elektrycznych.",
+        terms: [
+          { term: "Try before you pry", meaning: "Zasada: zawsze sprawdź klamki i wypróbuj proste otwarcie drzwi, zanim użyjesz głośnych i ciężkich narzędzi hydraulicznych." },
+          { term: "Peel & Peek (odchyl i zajrzyj)", meaning: "Zdjęcie plastikowej osłony ze słupka A, B lub C przed cięciem nożycami, aby zobaczyć i ominąć naboje poduszek powietrznych (SRS) lub wzmacniane strefy." },
+          { term: "Ładunki SRS / napinacze", meaning: "Cylindry pod wysokim ciśnieniem ukryte w słupkach auta; przecięcie ich nożycami grozi wystrzałem odłamków w stronę pacjenta i ratownika." },
+        ],
         doList: [
           "Osłoń poszkodowanego kocem ochronnym przed szkłem i odłamkami.",
           "Zdejmij plastiki ze słupków A/B/C (Peel & Peek) przed cięciem.",
@@ -288,12 +365,17 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Ponad połowa ofiar śmiertelnych w przestrzeniach zamkniętych to ratownicy, którzy ruszyli na ratunek koledze bez SCBA i detektora gazów!",
       glossary: [
-        { term: "ALL QUIET", desc: "Komenda natychmiastowej ciszy na gruzowisku w celu nasłuchu ofiar." },
-        { term: "Buddy Check", desc: "Obowiązkowe wzajemne sprawdzenie uprzęży, węzłów i karabinków przed zjazdem." },
-        { term: "Suspension Trauma", desc: "Uraz wiszenia - groźne zaburzenie krążenia u osoby wiszącej w uprzęży." },
-        { term: "Znak FEMA X", desc: "Standardowe oznaczenie przeszukanego budynku (kto, kiedy, ryzyko, ilu)." },
-        { term: "Peel & Peek", desc: "Zdjęcie plastiku ze słupka auta przed cięciem (lokalizacja ładunków SRS)." },
-        { term: "LEL", desc: "Dolna granica wybuchowości - alarm przy 10% wymaga wycofania i wentylacji." },
+        { term: "ALL QUIET", desc: "Komenda bezwzględnej ciszy na gruzowisku (wyłączenie silników i pił na 60 s) w celu nasłuchu zasypanych osób." },
+        { term: "Buddy Check", desc: "Obowiązkowe wzajemne sprawdzenie uprzęży, węzła ósemki i zakręconych karabinków przed wejściem na krawędź." },
+        { term: "Węzeł ósemka", desc: "Podstawowy, bardzo pewny węzeł ratowniczy tworzący pętlę do wpięcia karabinka na końcu liny." },
+        { term: "Układ 3:1", desc: "System bloczków na linie zmniejszający trzykrotnie siłę potrzebną do wyciągnięcia poszkodowanego lub noszy." },
+        { term: "Suspension Trauma", desc: "Uraz wiszenia - groźny zastój krwi w nogach u osoby wiszącej nieruchomo w uprzęży (krytyczne 15-20 min)." },
+        { term: "Znak FEMA X", desc: "Standardowe oznaczenie przeszukanego budynku: lewa = kto/godzina, góra = data, prawa = ryzyko, dół = poszkodowani." },
+        { term: "Try before you pry", desc: "Sprawdzenie klamek i zamków przed użyciem ciężkich rozpieraków lub nożyc hydraulicznych." },
+        { term: "Peel & Peek", desc: "Zdjęcie plastiku ze słupka A/B/C auta przed cięciem, aby ominąć ukryte naboje poduszek SRS i kable." },
+        { term: "LEL (10%)", desc: "Dolna granica wybuchowości gazu palnego w powietrzu - alarm 10% wymaga natychmiastowego odwrotu i wentylacji." },
+        { term: "O2 / CO / H2S", desc: "Czujniki gazu w detektorze: tlen (19,5-23,5%), bezwonny tlenek węgla (środek) i ciężki siarkowodór (dno)." },
+        { term: "Freelancing", desc: "Samowolne działanie pojedynczego strażaka bez zgody i wiedzy IC - surowo zabronione w SAFD." },
       ],
       radioSamples: [
         { label: "Komenda ALL QUIET", text: "Wszystkie jednostki na scenie, tu Rescue 1. Zarządzam ALL QUIET na 60 sekund, wyłączyć silniki, rozpoczynamy nasłuch." },
@@ -311,16 +393,16 @@ export const DIVISIONS_ACADEMY = [
     ],
     crewRoles: [
       { role: "Lider SAR (Lieutenant Of SAR)", task: "Ocena stabilności, kontakt z IC, zarządzenie ciszy ALL QUIET i ewidencja osób.", gear: "Radiostacja, lornetka, detektor wielogazowy" },
-      { role: "Ratownik główny (Entry)", task: "Wejście do studzienki, gruzowiska lub zjazd na linie roboczej po Buddy Check.", gear: "Uprząż, SCBA, kamera TIC, lina robocza" },
+      { role: "Ratownik główny (Entry)", task: "Wejście do studzienki, gruzowiska lub zjazd na linie roboczej po wykonaniu Buddy Check.", gear: "Uprząż, SCBA, kamera TIC, lina robocza" },
       { role: "Asekurant (Backup / RIT)", task: "Obsługuje niezależną linę asekuracyjną i czeka w gotowości z zapasową butlą SCBA.", gear: "Lina asekuracyjna, przyrząd zjazdowy, butla SCBA" },
-      { role: "Sprzęt / Stabilizacja", task: "Stawia trójnóg, klinuje wrak lub płyty, podaje hydraulikę i chroni krawędzie.", gear: "Trójnóg, podpory, kliny, rozpierak i nożyce" },
+      { role: "Sprzęt / Stabilizacja", task: "Stawia trójnóg, klinuje wrak lub płyty, podaje hydraulikę i chroni ostre krawędzie.", gear: "Trójnóg, podpory, kliny, rozpierak i nożyce" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Zabezpieczenie i ocena ryzyka", action: "Ustawiasz Rescue 1 pod kątem, wyłączasz media (prąd/gaz) i wyznaczasz strefę zagrożenia przed podejściem do gruzu lub włazu.", radio: "Rescue 1 na miejscu Kod 6. Zabezpieczamy teren i sprawdzamy stabilność konstrukcji." },
-      { step: 2, title: "Pomiar gazów lub ALL QUIET", action: "W studzience mierzysz O2, LEL, CO i H2S na 3 poziomach; na gruzowisku zarządzasz minutę ciszy do nasłuchu.", radio: "Wszystkie jednostki, tu Rescue 1: zarządzam ALL QUIET na 60 sekund, wyłączyć silniki." },
-      { step: 3, title: "Stabilizacja i system dwulinowy", action: "Rozstawiasz trójnóg lub podpory, budujesz dwie niezależne liny (roboczą i asekuracyjną), osłaniasz krawędzie i robisz Buddy Check.", radio: "IC od Rescue 1: system dwulinowy i asekuracja gotowe, ratownik wchodzi." },
-      { step: 4, title: "Wydobycie i ochrona poszkodowanego", action: "Uwalniasz osobę bez pośpiechu (Peel & Peek przy aucie, szybkie opuszczenie z uprzęży przy Suspension Trauma) i przekazujesz ją EMT.", radio: "IC od Rescue 1: poszkodowany wydobyty, przytomny, przekazany zespołowi EMT." },
-      { step: 5, title: "Znak FEMA X i przegląd lin", action: "Oznaczasz przeszukany budynek znakiem X, sprawdzasz liny po użyciu i spisujesz raport ze zdjęciami w zakładce Raporty.", radio: "Rescue 1: sektor przeszukany, znak X postawiony, brak innych poszkodowanych." },
+      { step: 1, title: "Zabezpieczenie i ocena ryzyka", action: "Ustawiasz Rescue 1 pod kątem (blocking), odcinasz media (akumulator 12V, prąd lub gaz) i wyznaczasz strefę zagrożenia przed podejściem do gruzu lub włazu.", radio: "Rescue 1 na miejscu Kod 6. Zabezpieczamy teren i sprawdzamy stabilność konstrukcji." },
+      { step: 2, title: "Pomiar gazów na 3 poziomach lub ALL QUIET", action: "W studzience opuszczasz detektor powoli na górę, środek i dno (O2, LEL, CO, H2S); na gruzowisku zarządzasz 60 s absolutnej ciszy ALL QUIET.", radio: "Wszystkie jednostki, tu Rescue 1: zarządzam ALL QUIET na 60 sekund, wyłączyć silniki." },
+      { step: 3, title: "Stabilizacja i system dwulinowy z Buddy Check", action: "Rozstawiasz trójnóg lub podpory, budujesz dwie niezależne liny (roboczą i asekuracyjną), osłaniasz krawędzie i robisz wzajemny Buddy Check.", radio: "IC od Rescue 1: system dwulinowy i asekuracja gotowe, ratownik wchodzi." },
+      { step: 4, title: "Wydobycie i ochrona poszkodowanego", action: "Uwalniasz osobę bez pośpiechu (Try before you pry oraz Peel & Peek przy aucie, szybkie opuszczenie przy Suspension Trauma) i przekazujesz ją EMT w formacie MIST.", radio: "IC od Rescue 1: poszkodowany wydobyty, przytomny, przekazany zespołowi EMT." },
+      { step: 5, title: "Znak FEMA X i przegląd lin", action: "Malujesz pełny znak X na przeszukanym budynku, dokładnie oglądasz liny pod kątem przetarć i spisujesz raport ze zdjęciami w zakładce Raporty.", radio: "Rescue 1: sektor przeszukany, znak X postawiony, brak innych poszkodowanych." },
     ],
     practicalChecklist: [
       "Wykonanie węzła ósemka i wzajemnego Buddy Check przed krawędzią.",
@@ -353,6 +435,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Podejście z dystansu: Pod wiatr i z góry",
         photoId: "hazmat_chemical_spill",
         summary: "Przy podejrzeniu wycieku chemii zatrzymujesz się daleko, pod wiatr (Upwind) i wyżej od źródła (Uphill). Większość groźnych oparów zbiera się nisko przy ziemi i płynie z wiatrem.",
+        explained: "Trujące gazy i opary bardzo często są cięższe od powietrza, więc spływają w zagłębienia terenu oraz wędrują dokładnie tam, gdzie wieje wiatr. Ustawiając wóz pod wiatr (wiatr wieje w Twoje plecy, a potem w stronę wycieku) i wyżej na wzniesieniu, masz pewność, że chmura nie otoczy załogi. Na początku stosujesz prostą zasadę kciuka (Rule of Thumb): wyciągasz wyprostowaną rękę i patrzysz na kciuk - jeśli cały teren wycieku nie chowa się za Twoim kciukiem, stoisz za blisko i musisz cofnąć pojazd.",
+        terms: [
+          { term: "Upwind / Uphill", meaning: "Pod wiatr (wiatr od Ciebie w stronę zdarzenia) oraz pod górkę (wyżej niż rozlana ciecz, aby nie spłynęła pod koła wozu)." },
+          { term: "Zasada kciuka (Rule of Thumb)", meaning: "Wyciągasz rękę z podniesionym kciukiem w stronę wycieku - jeśli kciuk nie zasłania całego obszaru zagrożenia, jesteś zbyt blisko." },
+          { term: "Awareness (Identify - Isolate - Notify)", meaning: "Podstawowy poziom każdego strażaka: rozpoznaj z daleka przez lornetkę, odizoluj strefę przed ludźmi i powiadom zespół Squad 8." },
+        ],
         doList: [
           "Użyj lornetki do odczytu numeru UN i tablic ostrzegawczych.",
           "Natychmiast zatrzymaj ruch pieszych i aut przed strefą zagrożenia.",
@@ -368,6 +456,12 @@ export const DIVISIONS_ACADEMY = [
         title: "9 klas DOT, romb NFPA 704 i poradnik ERG",
         photoId: "veh_hazmat_unit",
         summary: "Tablice pomarańczowe (UN) i romb NFPA 704 mówią Ci, z czym masz do czynienia bez zbliżania się. Niebieski = zdrowie, czerwony = palność, żółty = reaktywność, biały = zagrożenia specjalne (np. przekreślone W).",
+        explained: "Przez lornetkę czytasz 4-cyfrowy numer UN z tabliczki na cysternie albo romb NFPA 704 na ścianie magazynu (cyfry od 0 - brak zagrożenia do 4 - zagrożenie śmiertelne). Potem otwierasz żółtą książeczkę ERG podzieloną na kolory: w żółtej sekcji szukasz po numerze UN (w niebieskiej po nazwie), a odsyłacz kieruje Cię na strony pomarańczowe z instrukcją gaszenia lub na zielone z tabelą ewakuacji w metrach. Pamiętaj też o ryzyku BLEVE w klasie 2 (gazy): płonący zbiornik ciśnieniowy może nagle rozerwać się w gigantycznej kuli ognia, jeśli nie chłodzisz jego ścian wodą z dystansu.",
+        terms: [
+          { term: "Poradnik ERG (sekcje kolorystyczne)", meaning: "Emergency Response Guidebook: żółte strony (szukaj po numerze UN), niebieskie (po nazwie), pomarańczowe (plan ratowniczy), zielone (dystans ewakuacji)." },
+          { term: "NFPA 704 (Fire Diamond)", meaning: "Czterokolorowy romb na budynkach ze skalą 0-4: Niebieski (zdrowie), Czerwony (palność), Żółty (reaktywność), Biały (specjalne, np. przekreślone W = zakaz wody)." },
+          { term: "BLEVE", meaning: "Wybuch wrzącej cieczy i rozszerzających się par (np. rozgrzanej butli LPG lub cysterny z gazem) po przekroczeniu wytrzymałości zbiornika." },
+        ],
         doList: [
           "Zapamiętaj skalę ryzyka 0 (brak) do 4 (śmiertelne).",
           "Przy przekreślonym W absolutnie nie lej wody na substancję.",
@@ -383,6 +477,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Kombinezony ochronne Level A, B, C i D",
         photoId: "div_hazmat_levels_decon",
         summary: "Tylko przeszkoleni technicy Squad 8 dobierają poziom ochrony. Level A to pełny gazoszczelny skafander z SCBA w środku, Level B chroni przed rozpryskami cieczy żrących (z SCBA), Level C ma filtr powietrza (APR).",
+        explained: "Zwykłe ubranie bojowe do ognia przepuszcza gazy i chłonie ciecze chemiczne prosto do skóry, dlatego zespół HAZMAT dobiera jeden z 4 poziomów odzieży. Najwyższy Level A całkowicie zamyka strażaka razem z butlą SCBA w szczelnej powłoce przed trującymi oparami, Level B zakłada się przy rozpryskach znanych kwasów (butla na zewnątrz), a Level C ma jedynie maskę z filtrem APR - która NIE dostarcza tlenu, więc wolno jej użyć wyłącznie przy ponad 19,5% O2 i znanej substancji o niskim stężeniu. Level D to zwykły strój roboczy przeznaczony wyłącznie do bezpiecznej strefy dowodzenia (Cold Zone).",
+        terms: [
+          { term: "Level A (gazoszczelny)", meaning: "Pełny zamknięty kombinezon kapsułowy z aparatem SCBA wewnątrz - chroni jednocześnie płuca, oczy i każdy centymetr skóry przed gazami." },
+          { term: "Level B", meaning: "Kombinezon odporny na rozpryski cieczy żrących noszony z aparatem SCBA na plecach - używany w Hot/Warm Zone przy braku par przenikających przez skórę." },
+          { term: "Level C i filtr APR", meaning: "Lekki kombinezon z maską oczyszczającą powietrze z otoczenia (APR). Nie produkuje tlenu - zakaz użycia przy O2 poniżej 19,5% lub nieznanej chemii!" },
+        ],
         doList: [
           "Przed wejściem w Level A sprawdź szczelność zamka i rękawic.",
           "Zawsze wysyłaj parę techników + drugą parę Backup w gotowości.",
@@ -398,6 +498,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Korytarz dekontaminacji (Warm Zone)",
         photoId: "div_hazmat_decon_corridor",
         summary: "Każdy, kto wychodzi z Hot Zone, musi przejść przez Warm Zone (Decon), zanim wejdzie do czystej strefy Cold Zone. Rozbieranie kombinezonu odbywa się tak, by skażona powierzchnia nie dotknęła skóry.",
+        explained: "Dekontaminacja (Decon) polega na zmyciu lub usunięciu toksycznej substancji z kombinezonu, narzędzi i poszkodowanego, żeby trucizna nie przeniosła się dalej do wozów i szpitala. W nagłej sytuacji robisz Gross Decon - szybkie spłukanie dużą ilością wody z węża prosto na granicy skażenia, natomiast technicy Squad 8 przechodzą po pracy pełny Technical Decon w trzech krokach: wstępne płukanie, szorowanie roztworem myjącym na brodziku zbierającym ścieki oraz bezpieczne wyrolowanie z kombinezonu na zewnątrz przed zdjęciem maski SCBA.",
+        terms: [
+          { term: "Gross Decon (wstępny)", meaning: "Natychmiastowe, szybkie spłukanie osoby lub strażaka dużą ilością wody na granicy stref, aby usunąć większość chemii z odzieży." },
+          { term: "Technical Decon", meaning: "Wielostanowiskowe mycie szczotkami w namiocie i brodzikach (Warm Zone) połączone z kontrolowanym rozbieraniem skażonego sprzętu do worków na odpady." },
+          { term: "Warm Zone (Strefa Ciepła)", meaning: "Bufor pośredni między skażeniem (Hot) a wsparciem (Cold), w którym stoją wyłącznie ekipa myjąca i para ratunkowa Backup." },
+        ],
         doList: [
           "Zawsze przygotuj korytarz Decon PRZED wejściem techników do Hot Zone.",
           "Stosuj Gross Decon (szybkie spłukanie) przy nagłym skażeniu.",
@@ -413,6 +519,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Detekcja gazów i granice stref",
         photoId: "gas_detector",
         summary: "Poziom stężeń potrafi zmienić się razem z wiatrem. Technicy stale monitorują powietrze na granicy Warm/Cold Zone i w razie potrzeby natychmiast poszerzają taśmę bezpieczeństwa.",
+        explained: "Miejsce wycieku zawsze dzielimy taśmą na trzy pierścienie: czerwoną Strefę Gorącą (Hot Zone - samo miejsce awarii, wchodzą tylko technicy Squad 8), żółtą Strefę Ciepłą (Warm Zone - mycie Decon i asekuracja) oraz zieloną Strefę Zimną (Cold Zone - bezpieczne dowodzenie IC, karetki EMT i Staging). Jeśli w trakcie akcji wiatr zmieni kierunek albo detektor na granicy strefy zimnej wykaże obecność oparów, cały perymetr natychmiast przesuwamy dalej od chmury.",
+        terms: [
+          { term: "Hot Zone (Strefa Gorąca)", meaning: "Bezpośrednia strefa skażenia i wycieku (czerwona). Wstęp mają wyłącznie technicy HAZMAT w dobranym kombinezonie i z asekuracją." },
+          { term: "Cold Zone (Strefa Zimna)", meaning: "Bezpieczna strefa wsparcia (zielona) znajdująca się pod wiatr - stoi tu sztab IC, Staging Area, karetki EMT oraz niezaangażowane wozy." },
+        ],
         doList: [
           "Wyznacz 3 czytelne strefy: Hot (czerwona), Warm (żółta), Cold (zielona).",
           "Postaw sztab IC, Staging i ambulanse wyłącznie w Cold Zone.",
@@ -428,6 +539,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Limit czasu, Rehab i ochrona kanalizacji",
         photoId: "fire_station",
         summary: "Praca w gazoszczelnym kombinezonie to ekstremalny wysiłek cieplny - po ok. 20-30 min ratownik musi wyjść na odpoczynek (Rehab). Przy wyciekach cieczy natychmiast blokujesz kratki deszczowe (diking/damming).",
+        explained: "Gazoszczelny skafander Level A działa jak szczelna szklarnia, w której pot nie paruje i ciało szybko się przegrzewa, więc po 20-30 minutach technik musi wyjść na Rehab (cień, woda, pomiar tętna i temperatury). Równolegle na drodze poza strefą gorącą załoga broni rzek i kanalizacji burzowej technikami ograniczania wycieku: usypuje wały z piasku (Diking), stawia progi w rowach (Damming) albo przekierowuje strumień z dala od studzienek (Diverting).",
+        terms: [
+          { term: "Diking / Damming / Diverting", meaning: "Trzy bezpieczne sposoby zatrzymania rozlanej cieczy z zewnątrz: obwałowanie terenu (Diking), zatamowanie rowu (Damming) lub skierowanie w bok od studzienki (Diverting)." },
+          { term: "Rehab (Rehabilitacja załóg)", meaning: "Obowiązkowa strefa odpoczynku w Cold Zone z wodą, cieniem i badaniem parametrów po wyjściu z SCBA lub kombinezonu Level A." },
+        ],
         doList: [
           "Po wyjściu z Level A wyślij ratownika na wodę, pomiar tętna i cień (15-20 min).",
           "Zabezpiecz studzienki kanalizacyjne rękawami sorpcyjnymi lub piaskiem.",
@@ -453,15 +569,20 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Przekreślone „W” w białym polu rombu NFPA 704 oznacza ZAKAZ używania wody - grozi zapłonem, wybuchem lub powstaniem toksycznego gazu!",
       glossary: [
-        { term: "ERG", desc: "Emergency Response Guidebook - poradnik z dystansami izolacji wg numeru UN." },
-        { term: "Hot / Warm / Cold", desc: "Trzy strefy: skażenie / korytarz mycia / sztab IC i wsparcie." },
-        { term: "Diking / Damming", desc: "Budowa wałów z piasku lub sorbentu, aby zatrzymać rozlewanie się cieczy." },
-        { term: "Gross Decon", desc: "Szybkie wstępne spłukanie wodą przy nagłym skażeniu." },
-        { term: "Rehab", desc: "Strefa regeneracji w Cold Zone: woda, cień i kontrola tętna." },
-        { term: "Awareness", desc: "Podstawowy poziom każdego strażaka: nie wchodzić, odizolować, wezwać Squad 8." },
+        { term: "Upwind / Uphill", desc: "Ustawienie wozu pod wiatr i wyżej niż miejsce wycieku, aby chmura gazu i ciecz uciekały od załogi." },
+        { term: "Zasada kciuka", desc: "Prosty test odległości: wyciągnięty kciuk musi całkowicie zasłaniać miejsce wycieku z kabiny." },
+        { term: "ERG (4 kolory)", desc: "Poradnik ratowniczy: żółte (UN), niebieskie (nazwa), pomarańczowe (taktyka), zielone (metry ewakuacji)." },
+        { term: "NFPA 704", desc: "Romb zagrożeń ze skalą 0-4: Niebieski (zdrowie), Czerwony (palność), Żółty (reaktywność), Biały (specjalne)." },
+        { term: "BLEVE", desc: "Katastrofalny wybuch zbiornika lub cysterny z gazem pod wpływem długotrwałego ogrzewania ogniem." },
+        { term: "Hot / Warm / Cold", desc: "Trzy strefy: miejsce skażenia / korytarz dekontaminacji / czysty sztab IC i ambulanse." },
+        { term: "Level A / B / C / D", desc: "4 poziomy ochrony: gazoszczelny skafander (A), na ciecze z SCBA (B), z filtrem APR (C), zwykły mundur (D)." },
+        { term: "Gross / Technical Decon", desc: "Szybkie spłukanie wodą przy granicy stref vs pełne wieloetapowe mycie i rozbieranie w namiocie." },
+        { term: "Diking / Damming", desc: "Budowa wałów z piasku lub rękawów sorpcyjnych przed kratkami kanalizacyjnymi, by zatrzymać wyciek." },
+        { term: "Rehab", desc: "Strefa regeneracji w Cold Zone (woda, cień, pomiar tętna) po 20-30 minutach pracy w kombinezonie." },
+        { term: "Awareness", desc: "Podstawowy poziom każdego strażaka: nie wchodzić w chmurę, zabezpieczyć perymetr i wezwać Squad 8." },
       ],
       radioSamples: [
-        { label: "Wstępny meldunek wycieku", text: "Dispatch, tu Engine 46 przy La Puerta. Wyciek nieznanej cieczy z beczek, stoimy pod wiatr 50 m. Proszę o Squad 8 i Battalion 1." },
+        { label: "Wstępny meldunek wycieku", text: "Dispatch, tu Engine 46 na miejscu w La Puerta. Wyciek nieznanej cieczy z dwóch beczek, stoimy pod wiatr 50 m. Proszę o Squad 8 i Battalion 1." },
         { label: "Start pracy w Hot Zone", text: "IC od Squad 8: korytarz Decon gotowy, dwójka w Level A wchodzi do Hot Zone, czas wejścia 18:10, druga dwójka Backup." },
       ],
     },
@@ -476,16 +597,16 @@ export const DIVISIONS_ACADEMY = [
     ],
     crewRoles: [
       { role: "HAZMAT Lead / Safety", task: "Nadzoruje strefy Hot/Warm/Cold, kierunek wiatru, poradnik ERG i czas pracy butli.", gear: "Poradnik ERG, lornetka, radiostacja, taśma" },
-      { role: "Entry Team (2 techników)", task: "Wchodzi do Hot Zone, mierzy stężenia i zatrzymuje źródło wycieku.", gear: "Kombinezony Level A/B, SCBA, detektor gazów" },
+      { role: "Entry Team (2 techników)", task: "Wchodzi do Hot Zone, mierzy stężenia i zatrzymuje źródło wycieku w kombinezonie Level A/B.", gear: "Kombinezony Level A/B, SCBA, detektor gazów" },
       { role: "Backup Team (2 techników)", task: "Czeka w gotowości w Warm Zone na natychmiastową ewakuację pary Entry.", gear: "Kombinezony Level A/B, SCBA, nosze" },
-      { role: "Decon Officer", task: "Prowadzi korytarz dekontaminacji i pilnuje bezpiecznego zdejmowania kombinezonów.", gear: "Zestaw decon, prysznic wstępny, worki na odpady" },
+      { role: "Decon Officer", task: "Prowadzi korytarz dekontaminacji (spłukanie -> mycie -> zrzut) i pilnuje bezpiecznego zdejmowania kombinezonów.", gear: "Zestaw decon, prysznic wstępny, worki na odpady" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Podejście pod wiatr i z góry", action: "Zatrzymujesz wóz daleko od wycieku (Upwind / Uphill), używasz zasady kciuka i zabraniasz wjazdu w chmurę lub kałużę.", radio: "Engine 46 na miejscu Kod 6. Podchodzimy pod wiatr, prosimy o Squad 8 i Battalion 15." },
-      { step: 2, title: "Odczyt DOT/NFPA 704 i ERG", action: "Lornetką czytasz numer UN z tablicy i otwierasz żółte -> pomarańczowe strony poradnika ERG, ustalając dystans izolacji.", radio: "Squad 8: odczytano tablicę UN z dystansu, wdrażamy strefę izolacji według ERG." },
-      { step: 3, title: "Strefy Hot / Warm / Cold i Decon", action: "Rozciągasz taśmę trzech stref i uruchamiasz korytarz dekontaminacji w Warm Zone zanim ktokolwiek podejdzie do beczek.", radio: "IC od Squad 8: strefy Hot/Warm/Cold gotowe, korytarz dekontaminacji uruchomiony." },
-      { step: 4, title: "Wejście pary Entry i tamowanie wycieku", action: "Dwójka w Level A/B wchodzi na maks. 20-30 min, tamuje wyciek przed kratką ściekową i kontroluje LEL oraz O2.", radio: "IC od Squad 8: wyciek ograniczony przed kanalizacją, brak wzrostu LEL w Cold Zone." },
-      { step: 5, title: "Technical Decon i Rehab", action: "Dokładnie myjesz skażony zespół, pakujesz odpady do worków, kierujesz ratowników na odpoczynek z wodą i tworzysz raport.", radio: "Squad 8: zakończono dekontaminację załogi, zdarzenie stabilne, Kod 4." },
+      { step: 1, title: "Podejście pod wiatr i z góry (Zasada kciuka)", action: "Zatrzymujesz wóz daleko od wycieku (Upwind / Uphill), robisz test kciuka i bezwzględnie zabraniasz wjazdu w chmurę lub rozlaną ciecz.", radio: "Engine 46 na miejscu Kod 6. Podchodzimy pod wiatr, prosimy o Squad 8 i Battalion 15." },
+      { step: 2, title: "Odczyt DOT/NFPA 704 i poradnik ERG", action: "Lornetką czytasz numer UN z tablicy i sprawdzasz w żółtych lub niebieskich stronach ERG dystans ewakuacji oraz czy wolno używać wody.", radio: "Squad 8: odczytano tablicę UN z dystansu, wdrażamy strefę izolacji według ERG." },
+      { step: 3, title: "Strefy Hot / Warm / Cold i korytarz Decon", action: "Rozciągasz taśmę trzech stref (sztab IC zostaje w Cold Zone) i uruchamiasz 3-stanowiskowy korytarz mycia w Warm Zone zanim ktokolwiek wejdzie.", radio: "IC od Squad 8: strefy Hot/Warm/Cold gotowe, korytarz dekontaminacji uruchomiony." },
+      { step: 4, title: "Wejście pary Entry i ochrona studzienek", action: "Dwójka techników w Level A/B wchodzi na maks. 20-30 min, tamuje wyciek rękawami sorpcyjnymi przed kratką ściekową (Diking) i mierzy O2/LEL.", radio: "IC od Squad 8: wyciek ograniczony przed kanalizacją, brak wzrostu LEL w Cold Zone." },
+      { step: 5, title: "Technical Decon i obowiązkowy Rehab", action: "Myjesz skażony zespół w brodzikach, pakujesz odpady do worków, kierujesz ratowników na wodę i pomiar tętna (Rehab) oraz wpisujesz raport.", radio: "Squad 8: zakończono dekontaminację załogi, zdarzenie stabilne, Kod 4." },
     ],
     practicalChecklist: [
       "Bezpieczne zatrzymanie pod wiatr i z góry od wycieku.",
@@ -518,6 +639,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Role: EMT (BLS) vs Paramedic (ALS)",
         photoId: "div_ems_als_monitor",
         summary: "Firefighter/EMT zabezpiecza podstawowe funkcje życiowe (BLS). Certyfikowany Paramedic i Firefighter/Paramedic wykonują procedury zaawansowane (ALS), a całość koordynuje Paramedic In Charge.",
+        explained: "Nie każdy strażak ma te same uprawnienia medyczne, dlatego wyraźnie rozdzielamy poziom podstawowy BLS (Basic Life Support - każdy Firefighter/EMT) od zaawansowanego ALS (Advanced Life Support - Paramedic). Jako EMT ratujesz życie bez leków i igieł: tamujesz krwotoki stazą, udrażniasz drogi oddechowe, dajesz tlen, prowadzisz RKO z AED i unieruchamiasz urazy. Paramedic natomiast zakłada wkłucia do żyły (IV) lub kości (IO), wykonuje pełny zapis pracy serca (EKG 12-odprowadzeniowe) oraz podaje leki według procedur ACLS.",
+        terms: [
+          { term: "BLS (EMT - Basic Life Support)", meaning: "Podstawowe zabiegi ratownicze bez leków dożylnych i igieł: ocena pacjenta, tamowanie krwotoku, tlen, RKO, AED i stabilizacja urazów." },
+          { term: "ALS (Paramedic - Advanced Life Support)", meaning: "Zaawansowane medyczne czynności ratunkowe: wkłucia dożylne (IV) i doszpikowe (IO), pełne EKG 12-odprowadzeniowe, intubacja oraz podawanie leków ACLS." },
+          { term: "EKG 12-odprowadzeniowe", meaning: "Szczegółowy zapis elektrycznej pracy serca z 10 elektrod na klatce i kończynach, pozwalający Paramedicowi szybko wykryć ostry zawał serca." },
+        ],
         doList: [
           "Działaj wyłącznie w ramach swoich aktualnych uprawnień.",
           "Wcześnie wzywaj wsparcie ALS przy bólu w klatce lub duszności.",
@@ -533,6 +660,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Schemat 3S + XABCDE i tamowanie krwotoków",
         photoId: "medical_kit_ems",
         summary: "Zaczynasz od bezpieczeństwa (3S) i rękawiczek. Następnie natychmiast tamujesz masywny krwotok (X / c), sprawdzasz drogi oddechowe (A), oddech (B), krążenie (C), świadomość (D) i badanie urazów (E).",
+        explained: "Zanim dotkniesz pacjenta, wykonujesz 3S: Scene Safety (czy nie jedzie auto, brak prądu lub uzbrojonego napastnika - przy broni czekasz z LSPD w Stage Away), Scene Size-Up (ilu rannych) oraz Standard Precautions (rękawiczki nitrylowe). Kolejność XABCDE ma uratować najpilniejsze zagrożenie najpierw: z przeciętej tętnicy człowiek wykrwawia się w 2-3 minuty, więc X (staza wysoko na kończynie nad raną i zapisanie godziny!) wyprzedza nawet sprawdzanie dróg oddechowych.",
+        terms: [
+          { term: "3S (Scene Safety, Size-Up, Standard Precautions)", meaning: "Pierwsze 10 sekund przed podejściem: ocena bezpieczeństwa miejsca, policzenie poszkodowanych oraz założenie rękawiczek ochronnych." },
+          { term: "Stage Away", meaning: "Oczekiwanie załogi medycznej w bezpiecznej odległości do czasu potwierdzenia przez LSPD / LSSD, że miejsce z przemocą lub bronią jest czyste." },
+          { term: "XABCDE (lub c-ABCDE)", meaning: "Kolejność badania: X (masywny krwotok), A (drogi oddechowe), B (oddech), C (krążenie i wstrząs), D (przytomność i neurologia), E (odsłonięcie ran i ciepło)." },
+        ],
         doList: [
           "Załóż stazę wysoko i ciasno przy masywnym krwotoku tętniczym.",
           "Zapisz dokładną godzinę założenia stazy.",
@@ -548,6 +681,12 @@ export const DIVISIONS_ACADEMY = [
         title: "RKO i AED (standard AHA)",
         photoId: "cpr_aed_training",
         summary: "Brak reakcji i brak prawidłowego oddechu (również pojedyncze charczenie, czyli oddech agonalny) oznaczają nagłe zatrzymanie krążenia. Natychmiast rozpoczynasz mocne uciski klatki piersiowej i jak najszybciej podłączasz AED, które samo oceni rytm serca.",
+        explained: "Gdy serce przestaje pompować krew, mózg zaczyna obumierać już po ok. 4 minutach, więc liczy się każda sekunda bez przerw w uciskach (tempo 100-120 na minutę na głębokość 5-6 cm, zawsze puszczając klatkę całkowicie w górę po uciśnięciu, żeby serce napełniło się krwią). Częsty błąd początkujących to pomylenie tzw. oddechu agonalnego (nieregularne łapanie powietrza jak ryba bez tlenu) z normalnym oddychaniem - to objaw zatrzymania krążenia! Drugi ratownik natychmiast nakleja elektrody AED, które głosowo analizuje rytm i decyduje, czy podać impuls elektryczny.",
+        terms: [
+          { term: "NZK i RKO", meaning: "Nagłe Zatrzymanie Krążenia oraz Resuscytacja Krążeniowo-Oddechowa (mocne, rytmiczne uciski klatki + oddechy workiem BVM lub samo RKO)." },
+          { term: "Oddech agonalny", meaning: "Pojedyncze, płytkie chrapnięcia lub łapanie powietrza występujące u części osób po zatrzymaniu serca - traktujesz to jako BRAK oddechu i zaczynasz RKO." },
+          { term: "AED (Automatyczny Defibrylator)", meaning: "Przenośne urządzenie z dwiema elektrodami na klatkę piersiową, które samo analizuje rytm serca i poleca wyładowanie tylko wtedy, gdy jest potrzebne." },
+        ],
         doList: [
           "Uciskaj mocno i szybko: 100-120/min, głębokość 5-6 cm.",
           "Pozwól klatce piersiowej wrócić po każdym uciśnięciu.",
@@ -563,6 +702,13 @@ export const DIVISIONS_ACADEMY = [
         title: "Tlenoterapia i ocena nieprzytomnego",
         photoId: "div_ems_oxygen",
         summary: "U pacjentów z niską saturacją (SpO2 < 94%), dusznością lub ciężkim urazem podajesz tlen przez maskę z rezerwuarem (NRB 10-15 l/min). Monitoruj ciśnienie w zielonej butli.",
+        explained: "Saturacja (SpO2) mierzona klipsem pulsoksymetru na palcu pokazuje, ile tlenu krąży we krwi (norma to zwykle 95-99%). Gdy spada poniżej 94% lub pacjent ciężko łapie oddech, zakładasz maskę z przezroczystym workiem rezerwuarowym (NRB) i ustawiasz wysoki przepływ 10-15 l/min, żeby worek był cały czas nadmuchany czystym tlenem, a jeśli chory przestaje oddychać samodzielnie, wspierasz wdechy ręcznym workiem samorozprężalnym BVM (AMBU). Poziom przytomności oceniasz w 5 sekund skalą AVPU, a przytomność bez urazu kręgosłupa zabezpieczasz pozycją boczną bezpieczną.",
+        terms: [
+          { term: "SpO2 (saturacja)", meaning: "Procentowe wysycenie krwi tlenem mierzone pulsoksymetrem na palcu; wartość poniżej 94% wymaga podania tlenu." },
+          { term: "NRB (Maska z rezerwuarem)", meaning: "Non-Rebreather Mask - maska tlenowa z doczepionym workiem na czysty tlen; wymaga przepływu 10-15 l/min, aby worek nie opadał." },
+          { term: "BVM (Worek AMBU)", meaning: "Ręczny worek resuscytacyjny z maską przykładaną szczelnie do twarzy, pozwalający ratownikowi wtłaczać powietrze przy braku własnego oddechu pacjenta." },
+          { term: "Skala AVPU", meaning: "Prosty podział przytomności: Alert (czujny), Voice (reaguje na głos), Pain (reaguje na bodziec bólowy), Unresponsive (nieprzytomny)." },
+        ],
         doList: [
           "Sprawdź drożność ust i ułóż nieprzytomnego oddychającego w pozycji bezpiecznej.",
           "Utrzymuj stały przepływ 10-15 l/min w masce z rezerwuarem.",
@@ -578,6 +724,13 @@ export const DIVISIONS_ACADEMY = [
         title: "Stabilizacja kręgosłupa (SMR) i SAMPLE",
         photoId: "div_ems_trauma_care",
         summary: "Przy podejrzeniu urazu szyi lub kręgosłupa ograniczamy ruch (SMR: kołnierz, klocki, deska/nosze) zamiast pakować każdego na sztywną deskę. Równolegle zbieramy wywiad SAMPLE i oceniamy ból (OPQRST).",
+        explained: "Kiedyś każdego po stłuczce kładziono na twardą deskę, dziś standardem USA jest SMR - czyli ograniczenie ruchomości szyi i pleców tylko tam, gdzie mechanizm wypadku (np. dachowanie, upadek z wysokości) albo ból kręgosłupa naprawdę na to wskazują. Równocześnie jedna osoba rozmawia z chorym według prostych skrótów SAMPLE i OPQRST, co chroni przed przeoczeniem np. leków rozrzedzających krew albo alergii, a w teście udarowym FAST (opadanie twarzy, słaba ręka, bełkot) kluczowa jest dokładna godzina początku objawów.",
+        terms: [
+          { term: "SMR (Spinal Motion Restriction)", meaning: "Celowane ograniczenie ruchomości kręgosłupa (stabilizacja ręczna głowy, kołnierz szyjny i bezpieczne przełożenie na materac/nosze)." },
+          { term: "SAMPLE", meaning: "Wywiad medyczny: S (objawy), A (alergie), M (leki), P (przebyte choroby), L (ostatni posiłek), E (co się wydarzyło przed zdarzeniem)." },
+          { term: "OPQRST", meaning: "Ocena bólu: O (kiedy się zaczął), P (co go nasila/łagodzi), Q (jaki jest - piekący/kłujący), R (czy promieniuje), S (skala 0-10), T (jak długo trwa)." },
+          { term: "FAST (Udar mózgu)", meaning: "4-punktowy test: F (opadający kącik ust), A (opadająca jedna ręka), S (niewyraźna mowa), T (Time - dokładny czas pojawienia się objawów)." },
+        ],
         doList: [
           "Zawsze stabilizuj głowę rękami aż do założenia kołnierza.",
           "Zbierz SAMPLE (objawy, alergie, leki, choroby, posiłek, okoliczności).",
@@ -593,6 +746,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Segregacja START, nosze i przekazanie MIST",
         photoId: "eq_stretcher",
         summary: "W zdarzeniach masowych (MCI) stosujesz START: Zielony (chodzi), Żółty (stabilny), Czerwony (zagrożenie życia), Czarny (nie oddycha po udrożnieniu). Transport zawsze z zapiętymi pasami i raportem MIST.",
+        explained: "Gdy w karambolu jest kilkunastu poszkodowanych, nie spędzasz 20 minut przy jednej osobie - w mniej niż 30 sekund każdemu nadajesz kolor START metodą „30 - 2 - Can Do”: najpierw wołasz wszystkich mogących chodzić (Zielony), potem liczysz oddechy (powyżej 30/min = Czerwony), naciskasz paznokieć na 2 sekundy (nawrót koloru dłużej niż 2 s = Czerwony) i sprawdzasz wykonywanie prostych poleceń (nie spełnia = Czerwony). Po przewiezieniu do szpitala zdajesz zwięzły raport MIST i uzupełniasz dokumentację pacjenta (PCR).",
+        terms: [
+          { term: "START (30 - 2 - Can Do)", meaning: "Błyskawiczna segregacja wielu rannych (MCI) po liczbie oddechów (<=30/min), nawrocie kapilarnym (<=2 s) oraz spełnianiu prostych poleceń." },
+          { term: "Nawrót kapilarny (<=2 s)", meaning: "Ściśnięcie opuszki palca lub paznokcia do zblednięcia i puszczenie - u zdrowego krążenia różowy kolor wraca w maksymalnie 2 sekundy." },
+          { term: "MIST i PCR", meaning: "MIST to ustne przekazanie pacjenta (Mechanizm, Obrażenia, Parametry, Zabiegi), a PCR to pisemny raport medyczny (Patient Care Report) po akcji." },
+        ],
         doList: [
           "Stosuj prostą regułę: 30 (oddech) - 2 (nawrót kapilarny) - Can Do (polecenia).",
           "Zablokuj hamulce noszy i zapnij wszystkie pasy pacjenta.",
@@ -618,12 +777,17 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Badanie pacjenta urazowego ZAWSZE zaczynasz od masywnego krwotoku (X / c) - opanowanie go ratuje życie w pierwszych 60 sekundach.",
       glossary: [
-        { term: "BLS / ALS", desc: "Podstawowe (EMT) vs zaawansowane (Paramedic) zabiegi ratujące życie." },
-        { term: "AVPU", desc: "Szybka skala przytomności: przytomny / głos / ból / brak reakcji." },
-        { term: "FAST", desc: "Rozpoznanie udaru: Face (twarz), Arm (ręka), Speech (mowa), Time (czas)." },
-        { term: "SAMPLE", desc: "Wywiad: objawy, alergie, leki, choroby, ostatni posiłek, okoliczności." },
-        { term: "SMR", desc: "Spinal Motion Restriction - celowane ograniczenie ruchu kręgosłupa." },
-        { term: "MIST", desc: "Struktura przekazania pacjenta: mechanizm, obrażenia, parametry, zabiegi." },
+        { term: "BLS / ALS", desc: "Podstawowe zabiegi bez igieł i leków (EMT) vs zaawansowane wkłucia IV/IO, EKG 12 i leki ACLS (Paramedic)." },
+        { term: "3S i Stage Away", desc: "Bezpieczeństwo sceny, ocena liczby rannych i rękawiczki; przy broni czekasz z dala aż LSPD oczyści miejsce." },
+        { term: "XABCDE", desc: "Kolejność badania urazowego zaczynająca się od X (masywny krwotok) przed drogami oddechowymi (A)." },
+        { term: "Oddech agonalny", desc: "Pojedyncze charczenie przy zatrzymaniu krążenia - traktuj jak BRAK oddechu i od razu zaczynaj RKO." },
+        { term: "SpO2 / NRB / BVM", desc: "Saturacja krwi (<94% = podaj tlen), maska z workiem (10-15 l/min) oraz ręczny worek AMBU do wentylacji." },
+        { term: "AVPU", desc: "Szybka skala przytomności: Alert (czujny) / Voice (głos) / Pain (ból) / Unresponsive (brak reakcji)." },
+        { term: "FAST", desc: "Test udarowy: Face (twarz), Arm (ręka), Speech (mowa), Time (zapisz dokładną godzinę objawów)." },
+        { term: "SAMPLE / OPQRST", desc: "Krótki wywiad o alergiach, lekach i chorobach oraz 6 pytań oceniających charakter i nasilenie bólu." },
+        { term: "SMR", desc: "Spinal Motion Restriction - celowane ograniczenie ruchu kręgosłupa (kołnierz i stabilizacja) przy podejrzeniu urazu." },
+        { term: "START (30-2-Can Do)", desc: "Segregacja w zdarzeniach masowych (MCI) wg oddechu, nawrotu kapilarnego (ucisk paznokcia <=2 s) i poleceń." },
+        { term: "MIST i PCR", desc: "Ustne przekazanie pacjenta (Mechanizm, Obrażenia, Parametry, Zabiegi) oraz końcowa karta medyczna PCR." },
       ],
       radioSamples: [
         { label: "Wsparcie ALS (podejrzenie zawału)", text: "Dispatch od Engine 46: pacjent z uciskiem w klatce i zimnym potem, podajemy tlen, prosimy o pilne wsparcie ALS." },
@@ -641,16 +805,16 @@ export const DIVISIONS_ACADEMY = [
     ],
     crewRoles: [
       { role: "Lider medyczny (PIC / ALS)", task: "Ocena XABCDE, wywiad SAMPLE/OPQRST, EKG i decyzje kliniczne (wyłącznie Paramedic).", gear: "Monitor ALS, torba leków, staza taktyczna" },
-      { role: "Drogi oddechowe (Airway)", task: "Udrożnienie, tlenoterapia NRB, wentylacja workiem BVM i stabilizacja szyi SMR.", gear: "Tlen medyczny, maska NRB, worek BVM, kołnierz" },
+      { role: "Drogi oddechowe (Airway)", task: "Udrożnienie, tlenoterapia NRB, wentylacja workiem BVM (AMBU) i stabilizacja szyi SMR.", gear: "Tlen medyczny, maska NRB, worek BVM, kołnierz" },
       { role: "Uciski i AED (Chest)", task: "Prowadzi RKO 100-120/min (5-6 cm), podłącza AED i zmienia się co 2 minuty.", gear: "Defibrylator AED, rękawiczki jednorazowe" },
       { role: "Scriber / Transport", task: "Zapisuje godziny stazy i zabiegów, przygotowuje nosze i wpisuje raport PCR.", gear: "Nosze, koce termiczne, radiostacja" },
     ],
     scenarioSteps: [
-      { step: 1, title: "3S i bezpieczeństwo miejsca", action: "Oceniasz zagrożenia (ruch, agresja, Stage Away przy broni), zakładasz rękawiczki i oceniasz liczbę poszkodowanych.", radio: "Ambulance na miejscu Kod 6. Teren bezpieczny, 1 pacjent nieprzytomny, oceniamy stan." },
-      { step: 2, title: "c-ABCDE i tamowanie krwotoku", action: "Najpierw opanowujesz masywny krwotok stazą (zapisujesz godzinę), udrażniasz drogi oddechowe i oceniasz oddech 10 sekund.", radio: "Dispatch od Ambulance: brak oddechu, rozpoczynamy RKO i podłączamy AED." },
-      { step: 3, title: "RKO 100-120/min i AED lub tlen", action: "Przy NZK wykonujesz RKO i zmieniasz się co 2 minuty; przy przytomnym robisz SAMPLE/OPQRST, tlen lub pozycję boczną.", radio: "ALS na miejscu: pierwsze wyładowanie AED wykonane, kontynuujemy uciski." },
-      { step: 4, title: "Stabilizacja i załadunek na nosze", action: "Przy urazach stabilizujesz kręgosłup (SMR), okrywasz kocem przed hipotermią i bezpiecznie przypinasz pacjenta pasami.", radio: "IC od EMT: pacjent zabezpieczony na noszach, ruszamy Kod 3 do szpitala." },
-      { step: 5, title: "Przekazanie MIST i raport PCR", action: "Przekazujesz pacjenta w szpitalu krótkim raportem MIST, uzupełniasz tlen/opatrunki i wprowadzasz raport w systemie SOP.", radio: "Szpital od Ambulance: MIST przekazany, wracamy na gotowość po uzupełnieniu sprzętu." },
+      { step: 1, title: "3S i bezpieczeństwo miejsca", action: "Oceniasz zagrożenia (ruch, agresja, Stage Away przy broni), zakładasz rękawiczki nitrylowe i liczysz poszkodowanych.", radio: "Ambulance na miejscu Kod 6. Teren bezpieczny, 1 pacjent nieprzytomny, oceniamy stan." },
+      { step: 2, title: "XABCDE i tamowanie krwotoku", action: "Najpierw opanowujesz masywny krwotok stazą wysoko na kończynie (zapisujesz godzinę!), potem udrażniasz drogi oddechowe i oceniasz oddech 10 sekund.", radio: "Dispatch od Ambulance: brak oddechu, rozpoczynamy RKO i podłączamy AED." },
+      { step: 3, title: "RKO 100-120/min i AED lub tlen", action: "Przy braku prawidłowego oddechu (w tym oddechu agonalnym) wykonujesz RKO ze zmianą co 2 minuty; przy przytomnym robisz SAMPLE/OPQRST, mierzysz SpO2 i podajesz tlen NRB 10-15 l/min.", radio: "ALS na miejscu: pierwsze wyładowanie AED wykonane, kontynuujemy uciski." },
+      { step: 4, title: "Stabilizacja SMR i załadunek na nosze", action: "Przy urazach zakładasz kołnierz i ograniczasz ruch kręgosłupa (SMR), okrywasz kocem przed hipotermią i zapinasz wszystkie pasy noszy.", radio: "IC od EMT: pacjent zabezpieczony na noszach, ruszamy Kod 3 do szpitala." },
+      { step: 5, title: "Przekazanie MIST i raport PCR", action: "Przekazujesz pacjenta w szpitalu krótkim raportem MIST, uzupełniasz butlę tlenu/opatrunki i wprowadzasz raport PCR w systemie SOP.", radio: "Szpital od Ambulance: MIST przekazany, wracamy na gotowość po uzupełnieniu sprzętu." },
     ],
     practicalChecklist: [
       "Ocena 3S i pełne rękawiczki przed podejściem do pacjenta.",
@@ -683,6 +847,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Śmigłowiec Guardian i 4 misje Air Ops",
         photoId: "veh_air_guardian",
         summary: "Guardian pełni rolę oczu z powietrza dla dowódcy IC: pomaga ocenić kierunek ognia w trudnym terenie, realizuje zrzuty wody w górach, wspiera poszukiwania zaginionych SAR oraz zapewnia szybki transport MEDEVAC prosto do szpitala.",
+        explained: "W rozległych pożarach lasów i na krętych górskich szlakach dojazd ciężkiego Engine potrafi zająć kilkanaście minut, a dym zasłania widok dowódcy na ziemi. Śmigłowiec Guardian w jednym locie przekazuje z kamery termowizyjnej dokładną mapę ognia do IC, potrafi nabrać wodę w podwieszany zbiornik i zrzucić ją w miejsca niedostępne dla kół, a w razie ciężkiego wypadku zabiera pacjenta lotem MEDEVAC w kilka minut zamiast pół godziny krętą drogą.",
+        terms: [
+          { term: "Air Ops (Operacje Lotnicze)", meaning: "Wydział wykorzystujący śmigłowiec Guardian do rozpoznania z powietrza, gaszenia lasów, poszukiwań SAR oraz ewakuacji medycznej." },
+          { term: "MEDEVAC", meaning: "Pilny transport pacjenta w stanie krytycznym śmigłowcem bezpośrednio z miejsca wypadku lub szlaku do szpitalnego centrum urazowego." },
+        ],
         doList: [
           "Utrzymuj czystą, krótką łączność z załogą przed przylotem.",
           "Dobieraj strój Air Ops do misji lotniczych.",
@@ -698,6 +867,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Wyznaczanie lądowiska (LZ)",
         photoId: "div_air_ops_lz",
         summary: "Bezpieczne lądowisko musi być płaskie i twarde (nachylenie do ok. 8°), żeby śmigłowiec nie przechylił się po dotknięciu ziemi. Wymaga minimum 30 x 30 m w dzień i 45 x 45 m w nocy, z czystą strefą podejścia bez kabli i luźnych śmieci.",
+        explained: "Lądowisko polowe (LZ - Landing Zone) to wyznaczony fragment boiska, parkingu lub polany o twardym podłożu bez większej pochyłości (powyżej ok. 8 stopni jedna płoza dotyka gruntu dużo wcześniej i wirnik może uderzyć w ziemię albo maszynę przewrócić). Podmuch spod łopat (Rotor Wash) działa jak wichura - podrywa nieprzywiązane kaski, koce i pachołki wprost w obracające się łopaty, dlatego cały plac sprzątasz do czysta, a w nocy światła kładziesz nisko skierowane w ziemię, by nie oślepić pilota.",
+        terms: [
+          { term: "LZ (Landing Zone)", meaning: "Przygotowane i oczyszczone lądowisko polowe: minimum 30x30 m w dzień oraz 45x45 m w nocy, o nachyleniu poniżej 8 stopni." },
+          { term: "Rotor Wash", meaning: "Potężny strumień powietrza tłoczony w dół przez wirnik śmigłowca podczas zawisu i lądowania, zdolny porwać lekkie przedmioty i kamienie." },
+        ],
         doList: [
           "Oznacz 4 rogi placu (pachołki w dzień, światła w ziemię w nocy).",
           "Usuń lekkie kaski, koce, taśmy i kartony (rotor wash!).",
@@ -713,6 +887,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Briefing radiowy LZ dla pilota",
         photoId: "fire_dispatch",
         summary: "Pilot przed zniżaniem potrzebuje 4 konkretnych danych w jednym meldunku: nawierzchnia i wymiar, kierunek wiatru, wszystkie przeszkody pionowe oraz potwierdzenie czystej strefy.",
+        explained: "Z wysokości kabiny cienkie przewody między słupami i miękki grząski piasek wyglądają niemal tak samo jak bezpieczny plac. Dlatego wyznaczony na ziemi LZ Commander nadaje krótki, uporządkowany meldunek LZ Brief jeszcze zanim Guardian zejdzie poniżej koron drzew. Podajesz dokładnie rodzaj nawierzchni, wymiar w metrach, skąd wieje wiatr (ponieważ śmigłowiec podchodzi i startuje zawsze pod wiatr dla większej siły nośnej) oraz po której stronie placu stoją drzewa, lampy lub druty.",
+        terms: [
+          { term: "LZ Brief", meaning: "Krótki meldunek radiowy z ziemi dla pilota zawierający 4 informacje: wymiar i nawierzchnię placu, kierunek wiatru, przeszkody pionowe oraz potwierdzenie czystości strefy." },
+          { term: "LZ Commander", meaning: "Wyznaczony strażak na ziemi odpowiadający za przygotowanie lądowiska, odgonienie gapiów i prowadzenie jedynej łączności z pilotem." },
+        ],
         doList: [
           "Podaj rodzaj podłoża (asfalt, trawa, piasek) i rozmiar w metrach.",
           "Wskaż kierunek wiatru (śmigłowiec ląduje pod wiatr).",
@@ -728,6 +907,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Strefa wirnika (10-2) i pułapka zbocza",
         photoId: "mountain_sar_helicopter",
         summary: "Wirnik ogonowy kręci się tak szybko, że jest praktycznie niewidoczny i śmiertelnie niebezpieczny. Na pochyłym terenie dodatkowo grozi opadnięcie łopat głównego wirnika od wyższej strony zbocza (Uphill) prosto na wysokość głowy ratownika.",
+        explained: "Wyobraź sobie śmigłowiec jako tarczę zegara widzianą z góry: nos kabiny to godzina 12, a ogon to godzina 6. Zbliżasz się wyłącznie od przodu w sektorze między godziną 10 a 2, patrząc w oczy pilota i czekając na jego wyraźny gest ręką - z tyłu pracuje niewidoczny wirnik ogonowy, a z boków przy lądowaniu na zboczu główny wirnik od strony wyższej skarpy (Uphill) schodzi zaledwie kilkadziesiąt centymetrów nad ziemię. Dlatego na pochyłości zawsze podchodzisz lekko pochylony wyłącznie od niższej strony zbocza (Downhill).",
+        terms: [
+          { term: "Sektor godziny 10-2", meaning: "Przednia ćwiartka pola widzenia pilota po prawej i lewej stronie nosa kabiny (12 = przód) - jedyna bezpieczna droga dojścia do śmigłowca." },
+          { term: "Podejście Uphill vs Downhill", meaning: "Uphill to wyższa strona stoku (zakaz wejścia, bo łopaty opadają na wysokość głowy!), a Downhill to niższa strona zbocza, z której zawsze podchodzisz." },
+          { term: "Wirnik ogonowy", meaning: "Małe śmigło na końcu ogona (godzina 6) niewidoczne podczas obrotów - wymaga bezwzględnego zakazu przechodzenia za ogonem maszyny." },
+        ],
         doList: [
           "Podchodź wyłącznie z przodu (sektor godz. 10-2) na znak pilota.",
           "Na zboczu zawsze podchodź od NIŻSZEJ strony terenu.",
@@ -743,6 +928,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Wciągarka ratownicza (Hoist Rescue)",
         photoId: "div_air_ops_hoist",
         summary: "W górach, kanionach i na wodzie, gdzie nie ma jak wylądować, załoga podejmuje pacjenta z zawisu na linie wciągarki. Tarcie powietrza ładuje linę elektrycznością statyczną!",
+        explained: "Kiedy poszkodowany leży na wąskiej półce skalnej albo w kanionie bez płaskiego miejsca na lądowanie, Guardian utrzymuje zawis nad celem i opuszcza stalową linę wciągarki (Hoist) z ratownikiem lub noszami koszowymi. Obracające się łopaty w powietrzu wytwarzają na metalowym kadłubie ogromny ładunek elektrostatyczny - gdyby ratownik na ziemi złapał opuszczany hak w locie, prąd przeszedłby przez jego ciało prosto do gruntu. Zawsze pozwalasz najpierw hakowi albo końcowi liny dotknąć ziemi (rozładowanie) i nigdy nie przypinasz stalowej liny śmigłowca do skał lub drzew, bo maszyna musi móc swobodnie odlecieć w razie awarii silnika.",
+        terms: [
+          { term: "Wciągarka Hoist", meaning: "Elektryczne lub hydrauliczne ramię ze stalową liną pozwalające podjąć pacjenta z zawisu bez lądowania maszyny." },
+          { term: "Ładunek elektrostatyczny", meaning: "Napięcie gromadzące się na śmigłowcu od tarcia łopat o powietrze - rozładowuje się bezpiecznie w momencie pierwszego dotknięcia hakiem gruntu." },
+        ],
         doList: [
           "Pozwól hakowi lub koszowi NAJPIERW dotknąć ziemi (rozładowanie prądu).",
           "Przygotuj pacjenta i zabezpiecz luźne elementy odzieży.",
@@ -758,6 +948,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Zrzuty wody i retardantu (Bambi Bucket)",
         photoId: "wildland_air_drop",
         summary: "Zrzuty z powietrza skutecznie schładzają linię ognia w strefie WUI, gdzie wozy nie mogą dojechać. Jednak setki litrów wody spadające z wysokości mają ogromną siłę - łamią suche gałęzie i potrafią przewrócić strażaka, dlatego przed zrzutem opróżniasz strefę.",
+        explained: "Podwieszany pod brzuchem śmigłowca zbiornik Bambi Bucket nabiera wodę z jeziora lub zbiornika i otwiera dno dokładnie nad linią ognia, co daje ekipom na ziemi czas na wykopanie pasa mineralnego. Czasami zamiast samej wody zrzuca się czerwonawy retardant (środek opóźniający spalanie pokrywający roślinność przed frontem ognia). Masa kilkuset litrów spadająca z wysokości kilkunastu metrów łamie spróchniałe konary drzew, dlatego dowódca wycofuje wszystkie załogi poza strefę zrzutu zanim potwierdzi pilotowi zgodę na otwarcie zbiornika.",
+        terms: [
+          { term: "Bambi Bucket", meaning: "Podwieszany pod śmigłowcem elastyczny kosz nabierający wodę z akwenów i zrzucający ją punktowo na front pożaru lasu." },
+          { term: "Retardant", meaning: "Specjalna mieszanka opóźniająca zapłon (zwykle barwiona na czerwono dla widoczności z powietrza), nakładana przed linią ognia dla ochrony budynków i lasu." },
+        ],
         doList: [
           "Wycofaj załogi z wyznaczonej strefy zrzutu przed przelotem.",
           "Potwierdź przez radio: „strefa zrzutu czysta”.",
@@ -783,12 +978,16 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Nigdy nie łap liny wciągarki w powietrzu, zanim dotknie ziemi, i nigdy nie podchodź do śmigłowca od tyłu lub z wyższego zbocza!",
       glossary: [
-        { term: "LZ", desc: "Landing Zone - wyznaczone i oczyszczone lądowisko polowe." },
-        { term: "Rotor Wash", desc: "Bardzo silny podmuch powietrza pod łopatami unoszący pył i śmieci." },
-        { term: "Bambi Bucket", desc: "Podwieszany zbiornik zrzutowy do gaszenia pożarów lasów i traw." },
-        { term: "Hoist", desc: "Wciągarka ratownicza do podejmowania osób z zawisu." },
+        { term: "LZ (Landing Zone)", desc: "Wyznaczone, twarde i równe lądowisko polowe: 30x30 m w dzień, 45x45 m w nocy, nachylenie max 8 stopni." },
+        { term: "LZ Brief", desc: "Krótki meldunek dla pilota: wymiar, rodzaj podłoża, kierunek wiatru i wszystkie przeszkody pionowe." },
+        { term: "Rotor Wash", desc: "Bardzo silny podmuch powietrza pod łopatami unoszący pył, kamienie i niezabezpieczone rzeczy." },
+        { term: "Sektor 10-2", desc: "Jedyny bezpieczny sektor podejścia z przodu w polu widzenia pilota (gdzie nos maszyny to godzina 12)." },
+        { term: "Uphill / Downhill", desc: "Zakaz podchodzenia z wyższej strony stoku (Uphill), gdzie łopaty są nisko; podchodzisz zawsze z niższej (Downhill)." },
+        { term: "Wirnik ogonowy", desc: "Niewidoczne podczas obrotu śmigło na końcu ogona (godzina 6) - absolutny zakaz zbliżania się od tyłu." },
+        { term: "Bambi Bucket", desc: "Podwieszany zbiornik zrzutowy do gaszenia pożarów lasów i traw z powietrza." },
+        { term: "Retardant", desc: "Czerwona substancja zrzucana przed frontem pożaru w celu spowolnienia lub zatrzymania spalania roślinności." },
+        { term: "Hoist", desc: "Wciągarka ze stalową liną do podejmowania osób z zawisu (wymaga najpierw uziemienia haka na gruncie)." },
         { term: "MEDEVAC", desc: "Pilna ewakuacja medyczna drogą lotniczą do centrum urazowego." },
-        { term: "LZ Brief", desc: "Krótki meldunek dla pilota: wymiar, podłoże, wiatr i przeszkody." },
       ],
       radioSamples: [
         { label: "LZ Brief dla pilota", text: "Guardian od Engine 46: LZ 40x40 m na trawiastym boisku, wiatr ze wschodu, słupy od południa, strefa czysta." },
@@ -811,11 +1010,11 @@ export const DIVISIONS_ACADEMY = [
       { role: "Zespół podejścia (10-2)", task: "Wchodzi pod wirnik wyłącznie z przodu na znak pilota i przekazuje pacjenta.", gear: "Ochrona oczu, nosze, torba R1" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Wybór i sprawdzenie lądowiska LZ", action: "Na ziemi sprawdzasz plac 30x30 m (45x45 m w nocy), nachylenie max 8° oraz linie energetyczne i drzewa wokół (360°).", radio: "Guardian od Engine 46: szukamy lądowiska, teren otwarty bez przewodów nad placem." },
-      { step: 2, title: "Oczyszczenie strefy z luźnych rzeczy", action: "Zbierasz kaski, koce, taśmy i odsuwasz gapiów min. 50 m od krawędzi placu (współpraca z LSPD/SASPR).", radio: "LSPD zabezpiecza kordon 50 m wokół placu, brak luźnych przedmiotów." },
-      { step: 3, title: "Pełny LZ Brief dla pilota", action: "Przekazujesz rozmiar, nawierzchnię, kierunek wiatru i wszystkie przeszkody pionowe; nie świecisz latarką w kabinę.", radio: "Guardian od Engine 46: LZ 40x40 m trawa, wiatr wschodni, słupy od południa, strefa czysta." },
-      { step: 4, title: "Lądowanie lub zrzut Bambi Bucket", action: "Przy zrzucie wody najpierw wycofujesz wszystkich ludzi ze strefy; przy lądowaniu czekasz na wyraźny znak pilota.", radio: "Guardian: strefa zrzutu pusta, schodzę na podejście pod wiatr." },
-      { step: 5, title: "Załadunek z sektora 10-2 i odlot", action: "Podchodzisz pochylony wyłącznie z przodu (nigdy od ogona ani Uphill!), przekazujesz pacjenta i zabezpieczasz start.", radio: "Guardian w powietrzu, LZ zwolnione, wracamy na kanał operacyjny." },
+      { step: 1, title: "Wybór i sprawdzenie lądowiska LZ", action: "Na ziemi sprawdzasz plac 30x30 m (45x45 m w nocy), nachylenie max 8° oraz linie energetyczne, słupy i drzewa wokół (360°).", radio: "Guardian od Engine 46: szukamy lądowiska, teren otwarty bez przewodów nad placem." },
+      { step: 2, title: "Oczyszczenie strefy z luźnych rzeczy", action: "Zbierasz kaski, koce, taśmy i odsuwasz gapiów min. 50 m od krawędzi placu (współpraca z LSPD/SASPR), aby rotor wash nic nie poderwał.", radio: "LSPD zabezpiecza kordon 50 m wokół placu, brak luźnych przedmiotów." },
+      { step: 3, title: "Pełny LZ Brief dla pilota", action: "Przekazujesz rozmiar, nawierzchnię, kierunek wiatru i wszystkie przeszkody pionowe; w nocy światła kierujesz nisko w ziemię i nie świecisz latarką w kabinę.", radio: "Guardian od Engine 46: LZ 40x40 m trawa, wiatr wschodni, słupy od południa, strefa czysta." },
+      { step: 4, title: "Lądowanie lub zrzut Bambi Bucket", action: "Przy zrzucie wody najpierw wycofujesz wszystkich ludzi ze strefy zrzutu; przy lądowaniu czekasz w miejscu na wyraźny znak pilota.", radio: "Guardian: strefa zrzutu pusta, schodzę na podejście pod wiatr." },
+      { step: 5, title: "Załadunek z sektora 10-2 i odlot", action: "Podchodzisz pochylony wyłącznie z przodu (nigdy od ogona ani z wyższego zbocza Uphill!), przekazujesz pacjenta i zabezpieczasz start.", radio: "Guardian w powietrzu, LZ zwolnione, wracamy na kanał operacyjny." },
     ],
     practicalChecklist: [
       "Wybór równego placu LZ (30x30 dzień / 45x45 noc, nachylenie max 8°).",
@@ -848,6 +1047,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Zakaz wchodzenia do wody w bojówce!",
         photoId: "div_marine_swiftwater",
         summary: "Nasiąknięta kurtka bojowa i ciężkie buty działają w wodzie jak ołów i wciągają ratownika pod powierzchnię. Do pracy przy wodzie używasz WYŁĄCZNIE stroju Marine Unit: kamizelki PFD, kasku wodnego i skafandra.",
+        explained: "Wielowarstwowe ubranie bojowe (Turnout Gear) jest uszyte po to, by chłonąć wilgoć i izolować od żaru ognia - po wpadnięciu do kanału lub morza w kilka sekund wciąga kilkanaście kilogramów wody, a wysokie buty nabierają ją jak dwa wiadra i blokują ruch nóg. Dlatego tuż przy śliskim nabrzeżu, pomoście lub rzece zrzucasz bojówkę i zakładasz strój Marine Unit wraz z kamizelką PFD (utrzymuje na powierzchni nawet nieprzytomną osobę), lekkim kaskiem z otworami odpływowymi i gwizdkiem słyszalnym ponad szumem wody.",
+        terms: [
+          { term: "PFD (Personal Flotation Device)", meaning: "Specjalistyczna kamizelka wypornościowa dla ratownictwa wodnego - utrzymuje głowę ponad wodą i nie ogranicza ruchów ramion." },
+          { term: "Spotter w dół nurtu", meaning: "Strażak stojący kilkadziesiąt metrów niżej z rzutką w pogotowiu na wypadek porwania poszkodowanego lub ratownika przez prąd." },
+        ],
         doList: [
           "Załóż kamizelkę asekuracyjną PFD już na śliskim brzegu lub pomoście.",
           "Dobierz kask wodny, gwizdek i nóż ratowniczy.",
@@ -863,6 +1067,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Hierarchia: Reach - Throw - Row - Go",
         photoId: "equipment_inspection",
         summary: "Zawsze zaczynasz od najmniej ryzykownej metody z brzegu: podaj (Reach), rzuć (Throw), podpłyń (Row), a dopiero w ostateczności wejdź do wody jako wyszkolony technik (Go).",
+        explained: "Tonący człowiek w panice instynktownie chwyta i topi każdego, kto przypłynie bez zabezpieczenia - dlatego najlepsi ratownicy zaczynają od bezpiecznego brzegu. Gdy poszkodowany jest na wyciągnięcie ręki od pomostu, kładziesz się nisko na kolana (żeby nie dać się wciągnąć) i podajesz mu drążek albo wiosło (Reach). Kiedy jest dalej, rzucasz rzutkę z brzegu (Throw), dalej organizujesz wsparcie łodzią (Row), a wejście wpław (Go) dopuszczamy wyłącznie jako absolutną ostateczność dla przeszkolonego technika na linie.",
+        terms: [
+          { term: "Reach - Throw - Row - Go", meaning: "Cztery szczeble bezpieczeństwa nad wodą od najbezpieczniejszego: 1. Podaj z brzegu, 2. Rzuć rzutkę, 3. Podpłyń łodzią, 4. Wejdź do wody." },
+          { term: "Nisko na brzegu (obniżony środek ciężkości)", meaning: "Ugięcie kolan lub przyklęk podczas podawania przedmiotu osobie w wodzie, żeby szarpnięcie tonącego nie przewróciło Cię w przód." },
+        ],
         doList: [
           "Najpierw spróbuj sięgnąć kijem, wiosłem lub pasem (Reach).",
           "Jeśli za daleko, użyj rzutki z bezpiecznej, stabilnej pozycji.",
@@ -878,6 +1087,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Technika rzutu rzutką (Throw Bag)",
         photoId: "rope_rescue",
         summary: "Rzutka działa najlepiej, gdy dobrze trzymasz wolny koniec liny i celujesz nieco za poszkodowanego z nurtem. Dzięki wahadłu nurt sam spycha uratowanego do spokojnego brzegu.",
+        explained: "Throw Bag to jaskrawy worek wypełniony lekką, pływającą liną, która rozwija się w locie prosto z torby. Jeśli rzucisz dokładnie za ramię osoby lekko w dół nurtu (krzycząc głośno „LINA!”, żeby odwróciła głowę i sięgnęła), poszkodowany łapie napiętą linę obiema rękami przy piersi, a nurt sam odchyla go łukiem jak wahadło prosto pod spokojny brzeg - bez siłowego ciągnięcia pod prąd! Nigdy nie owijaj wolnego końca wokół nadgarstka: przy dużym naporze wody lina zaciśnie się jak pętla i wciągnie Cię w rzekę.",
+        terms: [
+          { term: "Throw Bag (rzutka ratownicza)", meaning: "Worek z lekką, pływającą liną (zwykle ok. 20 m), który rzucasz z brzegu jedną ręką, trzymając w drugiej wolny koniec liny." },
+          { term: "Wahadło nurtowe", meaning: "Naturalny łuk, po którym prąd rzeki sam spycha trzymającego napiętą linę poszkodowanego prosto do bezpiecznego brzegu." },
+        ],
         doList: [
           "Trzymaj wolny koniec liny w dłoni (nie puszczaj całej rzutki!).",
           "Krzyknij głośno „LINA!” i rzuć worek lekko przed osobę z nurtem.",
@@ -893,6 +1107,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Pozycja obronna (Defensive) vs aktywna 45°",
         photoId: "mountain_sar_helicopter",
         summary: "Jeśli znajdziesz się w rwącym nurcie, nigdy nie stawaj na dnie (ryzyko uwięzienia stopy!). W pozycji obronnej leżysz na plecach ze stopami uniesionymi w kierunku nurtu; aktywnie płyniesz pod kątem 45° do brzegu.",
+        explained: "W szybkim nurcie rzeki lub kanału burzowego woda niesie tak ogromną siłę, że próba stania na kamieniach kończy się zakleszczeniem buta między głazami (Foot Entrapment), po czym nurt łamie ratownika w dół pod powierzchnię. Dlatego płyniesz obronnie: na plecach jak w fotelu, nogami skierowanymi w dół rzeki tuż pod powierzchnią, żeby amortyzować kamienie i omijać zatopione gałęzie (Strainers) oraz wirujące progi (Low-Head Dam). Gdy zauważysz spokojny brzeg, obracasz się na brzuch i płyniesz agresywnie pod kątem 45 stopni w skos prądu.",
+        terms: [
+          { term: "Foot Entrapment", meaning: "Śmiertelne zakleszczenie stopy między kamieniami przy próbie stania pionowo w szybkim nurcie głębszym niż do kolan." },
+          { term: "Strainers (zatory) i Low-Head Dam (odwój)", meaning: "Gałęzie/kraty przepuszczające wodę, ale zatrzymujące człowieka pod nią (Strainers) oraz krążący wir pod progiem wodnym („pralka”)." },
+          { term: "Pozycja obronna vs aktywna 45 stopni", meaning: "Obronna (na plecach, stopy z przodu dla ochrony przed głazami) oraz aktywna (na brzuchu pod kątem 45 stopni w stronę brzegu, wykorzystując nurt)." },
+        ],
         doList: [
           "Po wpadnięciu natychmiast unieś stopy i nogi przed sobą (obrona).",
           "Przejdź w kąt 45° na brzuchu, aby przeciąć nurt i wyjść na brzeg.",
@@ -908,6 +1128,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Pożary nabrzeża i akcje portowe",
         photoId: "div_marine_port_boat",
         summary: "Przy pożarach marin i statków lądowe zastępy zabezpieczają zasilanie wodne z hydrantów, kontrolują strefę dymu i koordynują współpracę z działkami wodnymi jednostek pływających.",
+        explained: "Kadłuby jachtów i motorówek buduje się głównie z żywic i włókna szklanego, przez co paląc się wydzielają niezwykle gęsty, toksyczny dym wymagający pełnego SCBA nawet na otwartej przystani. Podczas gaszenia z kei zawsze stajesz pod wiatr, uważasz na nośność drewnianych pomostów i pamiętasz, żeby nie zalać wnętrza małej łodzi ogromną masą wody bez kontroli (nadmiar wody w kadłubie łatwo ją przewróci lub zatopi razem z paliwem).",
+        terms: [
+          { term: "Włókno szklane i toksyczność dymu", meaning: "Kadłuby łodzi z tworzyw sztucznych palą się z ekstremalną temperaturą i wydzielają ciężki, toksyczny dym (obowiązkowe SCBA na pomoście)." },
+          { term: "Stateczność zalewanego kadłuba", meaning: "Zbyt duża ilość wody wtłoczonej do wnętrza łodzi obniża jej pływalność i może doprowadzić do gwałtownego przewrócenia przy kei." },
+        ],
         doList: [
           "Wyznacz bezpieczną strefę poza krawędzią drewnianego pomostu.",
           "Sprawdź kierunek wiatru - dym z łodzi z włókna szklanego jest bardzo toksyczny.",
@@ -923,6 +1148,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Rozbudowa floty pływającej i koordynacja",
         photoId: "div_marine_rescue_boat",
         summary: "Dedykowane łodzie i skutery wodne są w fazie planowanej rozbudowy floty SAFD Station 18. Obecnie działania prowadzimy z brzegu oraz we współpracy ze wsparciem wodnym i lotniczym (Guardian).",
+        explained: "Gdy osoba odpływa daleko od falochronu poza zasięg rzutki, najważniejszym zadaniem strażaka na brzegu jest nie stracić jej z oczu (wskazywanie ręką bez odrywania wzroku, bo głowa w falach znika z pola widzenia w sekundę) oraz natychmiastowe naprowadzenie śmigłowca Guardian z wciągarką Hoist lub zewnętrznej łodzi ratunkowej. Po wydobyciu z wody nawet w ciepły dzień człowiek traci ciepło 25 razy szybciej niż w powietrzu (hipotermia), więc ostrożnie przenosisz go poziomo, zdejmujesz mokre ubrania i okrywasz kocem termicznym.",
+        terms: [
+          { term: "Hipotermia (wychłodzenie)", meaning: "Niebezpieczny spadek temperatury ciała w wodzie (nawet o temperaturze 18 stopni C) wymagający zdjęcia mokrej odzieży i delikatnego ogrzania przez EMT." },
+          { term: "Kontakt wzrokowy (Point Man)", meaning: "Wyznaczona osoba na brzegu stojąca nieruchomo z wyciągniętym palcem na pływaka, aż łódź lub Guardian potwierdzą przejęcie celu." },
+        ],
         doList: [
           "Śledź kierunek dryfu i wyznacz obserwatora w dół rzeki.",
           "Wcześnie wzywaj wsparcie łodzi oraz śmigłowca przy otwartej wodzie.",
@@ -948,12 +1178,16 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "ABSOLUTNY ZAKAZ wchodzenia do wody w ubraniu bojowym (Turnout Gear) - nasiąknięta bojówka i buty ciągną prosto na dno!",
       glossary: [
-        { term: "PFD", desc: "Personal Flotation Device - ratownicza kamizelka wypornościowa." },
-        { term: "Throw Bag", desc: "Rzutka ratownicza - worek z jaskrawą, pływającą liną." },
-        { term: "Strainers", desc: "Przeszkody przepuszczające wodę, ale dociskające człowieka pod wodę." },
-        { term: "Foot Entrapment", desc: "Zakleszczenie stopy między kamieniami przy próbie stania w nurcie." },
-        { term: "Defensive Swim", desc: "Pozycja obronna: na plecach z uniesionymi stopami z nurtem." },
-        { term: "Spotter", desc: "Obserwator stojący w dół nurtu i wskazujący pozycję osoby w wodzie." },
+        { term: "PFD", desc: "Personal Flotation Device - ratownicza kamizelka wypornościowa obowiązkowa na śliskim brzegu i pomoście." },
+        { term: "Reach - Throw - Row - Go", desc: "4 stopnie ratowania na wodzie od najbezpieczniejszego: podaj z brzegu, rzuć rzutkę, podpłyń łodzią, wejdź." },
+        { term: "Throw Bag", desc: "Rzutka ratownicza z pływającą liną - trzymasz wolny koniec, krzyczysz LINA! i rzucasz za osobę." },
+        { term: "Wahadło nurtowe", desc: "Prąd wody sam spycha osobę trzymającą napiętą linę rzutki po łuku do spokojnego brzegu." },
+        { term: "Strainers", desc: "Przeszkody z gałęzi lub krat przepuszczające wodę, ale dociskające człowieka pod powierzchnię." },
+        { term: "Low-Head Dam", desc: "Pionowy próg wodny tworzący u podnóża krążący wir (odwój), z którego niemal nie da się wypłynąć." },
+        { term: "Foot Entrapment", desc: "Zakleszczenie stopy między kamieniami przy próbie stania pionowo w szybkim nurcie." },
+        { term: "Defensive / 45°", desc: "Spływ obronny na plecach z nogami przed sobą lub aktywne przepłynięcie na brzuchu pod kątem 45 stopni." },
+        { term: "Spotter / Point Man", desc: "Obserwator stojący w dół nurtu z rzutką lub wskazujący palcem osobę w otwartej wodzie." },
+        { term: "Hipotermia", desc: "Szybkie wychłodzenie organizmu w wodzie; wymaga zdjęcia mokrego ubrania, koca i oceny EMT." },
       ],
       radioSamples: [
         { label: "Zgłoszenie osoby w nurcie", text: "Dispatch od Rescue 1: osoba w szybkim nurcie kanału Vespucci, załoga w PFD na brzegu. Spotter ustawiony w dół prądu." },
@@ -976,11 +1210,11 @@ export const DIVISIONS_ACADEMY = [
       { role: "Zabezpieczenie EMT na brzegu", task: "Ogrzewa poszkodowanego, zdejmuje mokrą odzież i monitoruje hipotermię.", gear: "Torba R1, koce termiczne, tlen, nosze" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Zrzucenie bojówki i założenie PFD", action: "Nikt nie zbliża się do brzegu w ciężkiej bojówce Turnout Gear. Zakładasz wyłącznie kamizelkę PFD i kask wodny.", radio: "Rescue 1 na miejscu Kod 6 nad kanałem. Zakładamy PFD, brak wejść w bojówce." },
-      { step: 2, title: "Ocena nurtu i ustawienie Spottera", action: "Wysyłasz obserwatora (Spotter) w dół prądu z rzutką i oceniasz przeszkody (zatory gałęzi, progi wodne).", radio: "IC od Rescue 1: Spotter ustawiony 100 m w dół nurtu, monitorujemy poszkodowanego." },
-      { step: 3, title: "Reach i Throw z brzegu", action: "Najpierw próbujesz podać kij lub pas; jeśli za daleko, krzyczysz LINA! i rzucasz rzutkę nieco za poszkodowanego.", radio: "Ratownik z brzegu: rzutka trafiona, osoba trzyma linę, ściągamy wahadłem." },
-      { step: 4, title: "Ewakuacja na bezpieczny brzeg", action: "Wyciągasz osobę z wody ostrożnie, sprawdzasz przytomność i oddech oraz unikasz gwałtownego ruchu przy wyziębieniu.", radio: "IC od Rescue 1: osoba na północnym brzegu, przytomna i mocno wychłodzona." },
-      { step: 5, title: "Profilaktyka hipotermii i raport", action: "Zdejmujesz mokre ubranie, okrywasz kocem termicznym, przekazujesz EMT i spisujesz raport ze zdjęciami.", radio: "Rescue 1 melduje Kod 4, poszkodowany przekazany EMT, suszymy sprzęt." },
+      { step: 1, title: "Zrzucenie bojówki i założenie PFD", action: "Nikt nie zbliża się do brzegu w ciężkiej bojówce Turnout Gear. Zakładasz wyłącznie kamizelkę wypornościową PFD i kask wodny.", radio: "Rescue 1 na miejscu Kod 6 nad kanałem. Zakładamy PFD, brak wejść w bojówce." },
+      { step: 2, title: "Ocena nurtu i ustawienie Spottera", action: "Wysyłasz obserwatora (Spotter) w dół prądu z rzutką i oceniasz przeszkody (zatory gałęzi Strainers, progi Low-Head Dam).", radio: "IC od Rescue 1: Spotter ustawiony 100 m w dół nurtu, monitorujemy poszkodowanego." },
+      { step: 3, title: "Reach i Throw z brzegu (wahadło)", action: "Najpierw próbujesz podać kij lub pas z przyklęku; jeśli za daleko, krzyczysz LINA! i rzucasz rzutkę nieco za poszkodowanego, nie owijając liny na ręce.", radio: "Ratownik z brzegu: rzutka trafiona, osoba trzyma linę, ściągamy wahadłem." },
+      { step: 4, title: "Ewakuacja na bezpieczny brzeg", action: "Wyciągasz osobę z wody ostrożnie po łuku, utrzymując ją poziomo przy podejrzeniu głębokiego wychłodzenia.", radio: "IC od Rescue 1: osoba na północnym brzegu, przytomna i mocno wychłodzona." },
+      { step: 5, title: "Profilaktyka hipotermii i raport", action: "Zdejmujesz mokre ubranie, okrywasz kocem termicznym, przekazujesz EMT i spisujesz raport ze zdjęciami w zakładce Raporty.", radio: "Rescue 1 melduje Kod 4, poszkodowany przekazany EMT, suszymy sprzęt." },
     ],
     practicalChecklist: [
       "Rezygnacja z bojówki przy wodzie - poprawne założenie PFD i kasku wodnego.",
@@ -1013,6 +1247,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Origin & Cause: Od najmniej do najbardziej spalonego",
         photoId: "div_fmo_arson_vpattern",
         summary: "Dochodzenie zawsze zaczyna się od zewnątrz (strony A-B-C-D), a w środku idzie od stref najmniej zniszczonych w stronę najbardziej zwęglonych. To prowadzi dokładnie do punktu startu ognia (Origin).",
+        explained: "Praca Fire Marshala dzieli się na dwa pytania: gdzie pożar się rozpoczął (Origin) oraz co dokładnie go wywołało (Cause - przypadek, awaria instalacji czy celowe podpalenie). Zaczynasz od zdjęć wszystkich 4 ścian zewnętrznych (A = front adresowy, B = lewa, C = tył, D = prawa), a potem idziesz od lekko zadymionych pokoi do pokoju spalonego najmocniej. Ponieważ gorący dym unosi się ku górze i rozszerza na boki, na ścianie nad miejscem startu ognia często zostaje wyraźny ciemny wzór przypominający literę V (dolny czubek wskazuje źródło), a na przewodach szukasz śladów stopienia izolacji przez łuk elektryczny (Arc Mapping).",
+        terms: [
+          { term: "Origin & Cause", meaning: "Ustalenie dwóch kluczowych faktów pożaru: dokładnego miejsca powstania (Origin) oraz fizycznej przyczyny zapłonu (Cause)." },
+          { term: "V-pattern i głębokość zwęglenia", meaning: "Wypalenie w kształcie litery V na ścianie zwężające się ku dołowi w stronę źródła ognia oraz stopień spalenia drewna w najdłużej palącym się punkcie." },
+          { term: "Arc Mapping", meaning: "Analiza śladów zwarć na stopionych kablach - pozwala ustalić, którędy ogień przemieszczał się przed odłączeniem zasilania." },
+        ],
         doList: [
           "Rób dużo zdjęć przed ruszeniem czegokolwiek.",
           "Szukaj wyraźnego wzoru V-pattern na ścianach.",
@@ -1028,6 +1268,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Czerwone flagi podpalenia i Chain of Custody",
         photoId: "hazmat_chemical_spill",
         summary: "Dwa lub więcej osobnych ognisk pożaru, zapach paliwa w nietypowym miejscu, zasłonięte szyby czy wyłamane zamki to wyraźne sygnały ostrzegawcze (Arson Red Flags). Każdy dowód trafia do łańcucha dowodowego.",
+        explained: "Zwykły wypadek zaczyna się z jednego punktu; jeśli w sypialni i równocześnie w piwnicy płoną dwa niepołączone ogniska, na podłodze widnieją wypalone kałuże po cieczach łatwopalnych (Pour Patterns), a szyby są zasłonięte przed wzrokiem przechodniów - wstrzymujesz dogaszanie (Overhaul) w tym miejscu i odgradzasz strefę taśmą. Każdego dowodu (np. kanistra lub resztek zapalnika) nie wolno podnosić bez sfotografowania w pierwotnym miejscu i wpisania w kartę Chain of Custody (ciągła lista osób, które miały dany przedmiot w ręku) dla detektywów LSPD lub LSSD.",
+        terms: [
+          { term: "Arson Red Flags", meaning: "Sygnały możliwego podpalenia (Arson): kilka oddzielnych ognisk, zapach akcelerantów (benzyna/rozpuszczalnik), brak mebli, zakryte okna lub wyłamane zamki." },
+          { term: "Pour Patterns", meaning: "Charakterystyczne nieregularne wypalenia na posadzce w kształcie rozlanej kałuży sugerujące celowe polanie cieczą palną." },
+          { term: "Chain of Custody (łańcuch dowodowy)", meaning: "Ścisła, podpisana ewidencja czasu i osób przekazujących zabezpieczony dowód - brak jednego podpisu podważa dowód w śledztwie." },
+        ],
         doList: [
           "Zatrzymaj rozbiórkę podejrzanego fragmentu podczas Overhaul.",
           "Odgrodź scenę taśmą i wpisz każdą osobę wchodzącą.",
@@ -1043,6 +1289,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Inspekcje ppoż. i przegląd gaśnic",
         photoId: "div_fmo_inspection",
         summary: "Prewencja ratuje życie zanim pojawi się płomień. Podczas kontroli lokali sprawdzasz, czy gaśnice są widoczne, sprawne i właściwego typu (klasa ABC na salach, klasa K w kuchniach restauracji).",
+        explained: "Inspektor ppoż. kontroluje firmy, warsztaty i restauracje zanim wybuchnie pożar. Sprawdzasz etykietę z ważnym przeglądem i zielone pole manometru na każdej gaśnicy: w sklepach i biurach wiszą uniwersalne gaśnice ABC, natomiast przy frytkownicach i grillach obowiązkowo wisi srebrna gaśnica klasy K do rozgrzanych olejów (woda wlana w płonący olej natychmiast paruje i wyrzuca kulę ognia!). Uwaga na podobieństwo nazw: w szkoleniu pracowników z obsługi gaśnicy stosuje się instrukcję PASS (Pull - wyciągnij zawleczkę, Aim - wyceluj w podstawę ognia, Squeeze - ściśnij dźwignię, Sweep - zamiataj strumieniem na boki), co jest zupełnie czymś innym niż alarm bezruchu PASS na Twoim aparacie SCBA!",
+        terms: [
+          { term: "Gaśnica klasy ABC vs klasy K", meaning: "Klasa ABC gasi drewno/ciecze/prąd w salach i biurach; klasa K służy wyłącznie do pożarów tłuszczów i olejów kuchennych." },
+          { term: "Obsługa gaśnicy: PASS", meaning: "Prosty schemat dla personelu: Pull (wyciągnij zawleczkę), Aim (celuj u podstawy ognia), Squeeze (ściśnij rączkę), Sweep (zamiataj z lewa na prawo)." },
+        ],
         doList: [
           "Sprawdź datę przeglądu i wskazówkę manometru (zielone pole!).",
           "Upewnij się, że gaśnica nie jest zasłonięta pudłami lub meblami.",
@@ -1058,6 +1309,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Drogi ewakuacyjne i oznakowanie EXIT",
         photoId: "div_fmo_safety_exit",
         summary: "W zadymionym lokalu ludzie uciekają tam, gdzie widzą znak EXIT. Drzwi ewakuacyjne muszą być zawsze odblokowane, otwierane od środka bez klucza i bez żadnego towaru na drodze.",
+        explained: "Kiedy gaśnie światło i korytarz wypełnia się czarnym dymem, goście szukają zielonych lub czerwonych świecących napisów EXIT. Podczas inspekcji osobiście naciskasz klamkę lub belkę antypaniczną każdych drzwi ewakuacyjnych: muszą otworzyć się lekko od wewnątrz jednym ruchem bez szukania kluczyka, nie mogą być spięte łańcuchem ani zastawione paletami towaru nawet „tylko na pięć minut”.",
+        terms: [
+          { term: "Droga ewakuacyjna (EXIT)", meaning: "Przejście do wyjścia na zewnątrz, które przez całą dobę musi pozostawać całkowicie drożne, oświetlone awaryjnie i otwieralne od środka bez klucza." },
+          { term: "Belka antypaniczna", meaning: "Szeroka pozioma listwa na drzwiach ewakuacyjnych otwierająca zamek po lekkim pchnięciu ciałem - w zadymionym tłumie zapobiega zablokowaniu przy klamce." },
+        ],
         doList: [
           "Przetestuj fizycznie, czy drzwi otwierają się jednym pchnięciem.",
           "Sprawdź podświetlenie i widoczność znaków EXIT z końca sali.",
@@ -1073,6 +1329,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Rozdzielnice, okapy kuchenne i tryskacze",
         photoId: "equipment_inspection",
         summary: "Inspektor kontroluje również strefy techniczne: wolną przestrzeń przed panelami elektrycznymi (min. ok. 1 m), czyste filtry okapów kuchennych bez tłuszczu oraz drożność głowic tryskaczy.",
+        explained: "Ogień często nie powstaje na sali dla gości, tylko w zapleczu technicznym. Przed szafą z bezpiecznikami (rozdzielnicą) musisz zostawić minimum 1 metr wolnej podłogi, żeby strażak w dymie mógł błyskawicznie odciąć prąd bez przestawiania ciężkich kartonów, a pod sufitem między towarem a głowicami automatycznych tryskaczy zostaje bezpieczny prześwit, by woda rozlała się parasolem po całym pomieszczeniu.",
+        terms: [
+          { term: "Prześwit przy rozdzielnicy (min. 1 m)", meaning: "Wolna przestrzeń przed głównymi wyłącznikami prądu umożliwiająca natychmiastowe odcięcie zasilania podczas awarii lub pożaru." },
+          { term: "Głowica tryskacza", meaning: "Element na suficie otwierający się automatycznie od wysokiej temperatury, aby zalać pożar w zarodku - nie wolno jej zamalowywać ani zastawiać pudełkami." },
+        ],
         doList: [
           "Sprawdź, czy wokół rozdzielni nie stoją palety ani paliwo.",
           "Skontroluj centralę alarmową (brak błędów i wyciszonych czujek).",
@@ -1088,6 +1349,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Współpraca z LSPD / LSSD i protokół",
         photoId: "multi_agency_scene",
         summary: "FMO łączy wiedzę pożarniczą z pracą dochodzeniową policji. Wszystkie ustalenia, zdjęcia i listę usterek z inspekcji zapisujesz rzeczowo w raporcie bez osobistych spekulacji.",
+        explained: "Fire Marshal odpowiada za techniczną przyczynę ognia lub niezgodności ppoż. lokalu, natomiast ściganie sprawcy podpalenia należy do policji (LSPD / LSSD). Dlatego w protokole zawsze oddzielasz to, co naocznie zobaczyłeś i sfotografowałeś („w pokoju B dwa osobne ogniska i kanister”), od niepotwierdzonych przypuszczeń, wyznaczasz jasny termin na poprawę usterek i rejestrujesz cały dokument ze zdjęciami w zakładce Raporty.",
+        terms: [
+          { term: "Fakt vs Hipoteza w raporcie", meaning: "Fakt to mierzalna obserwacja poparta zdjęciem (np. uszkodzony zamek, zablokowane wyjście), a hipoteza to teza wymagająca dalszego badania." },
+          { term: "Protokół pokontrolny", meaning: "Oficjalny dokument z inspekcji obiektu z listą wykrytych usterek ppoż., terminem poprawy oraz podpisem inspektora i właściciela." },
+        ],
         doList: [
           "Rozdzielaj w raporcie twarde fakty od hipotez do sprawdzenia.",
           "Określ jasny termin usunięcia usterek po inspekcji lokalu.",
@@ -1113,12 +1379,16 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Przy podejrzeniu podpalenia natychmiast wstrzymaj agresywny Overhaul w tym miejscu, zabezpiecz teren taśmą i wezwij detektywów LSPD / LSSD.",
       glossary: [
-        { term: "Origin & Cause", desc: "Ustalenie miejsca powstania (Origin) oraz przyczyny (Cause) pożaru." },
-        { term: "V-pattern", desc: "Ślad na ścianie w kształcie V rozszerzający się w górę od ogniska." },
-        { term: "Arc Mapping", desc: "Analiza śladów łuku elektrycznego na kablach dla odtworzenia biegu ognia." },
-        { term: "Chain of Custody", desc: "Pełna ewidencja, kto i kiedy posiadał dany dowód rzeczowy." },
-        { term: "Klasa K", desc: "Specjalna gaśnica kuchenna do pożarów olejów i tłuszczów spożywczych." },
-        { term: "Pour Patterns", desc: "Nieregularne ślady na podłodze sugerujące wylanie cieczy łatwopalnej." },
+        { term: "Origin & Cause", desc: "Ustalenie miejsca powstania ognia (Origin) oraz fizycznej przyczyny zapłonu (Cause)." },
+        { term: "Strony A-B-C-D", desc: "Oznaczenie ścian obiektu do zdjęć: Alpha (front), Bravo (lewa), Charlie (tył), Delta (prawa)." },
+        { term: "V-pattern", desc: "Ślad na ścianie w kształcie litery V rozszerzający się ku górze od punktu wyjścia ognia." },
+        { term: "Arc Mapping", desc: "Analiza śladów zwarć łukowych na przewodach w celu odtworzenia kierunku rozwoju pożaru." },
+        { term: "Arson Red Flags", desc: "Sygnały ostrzegawcze podpalenia: kilka niezależnych ognisk, zapach paliwa, zakryte okna lub wyłamane drzwi." },
+        { term: "Akcelerant", desc: "Substancja przyspieszająca rozprzestrzenianie ognia, np. benzyna, rozpuszczalnik lub alkohol." },
+        { term: "Pour Patterns", desc: "Nieregularne ślady na podłodze sugerujące wylanie cieczy łatwopalnej przed zapłonem." },
+        { term: "Chain of Custody", desc: "Pełna podpisana ewidencja pokazująca, kto i kiedy zabezpieczył oraz przejął dany dowód rzeczowy." },
+        { term: "Gaśnica ABC vs K", desc: "Uniwersalne gaśnice proszkowe ABC na salach vs specjalna gaśnica klasy K do olejów w kuchni." },
+        { term: "PASS (gaśnica)", desc: "4 kroki użycia gaśnicy: wyciągnij zawleczkę, wyceluj w podstawę ognia, ściśnij i zamiataj." },
       ],
       radioSamples: [
         { label: "Wstrzymanie Overhaul (Arson)", text: "IC od Engine 46: wykryto dwa oddzielne ogniska i zapach benzyny w sektorze C. Wstrzymujemy rozbiórkę, proszę o FMO i LSPD." },
@@ -1141,11 +1411,11 @@ export const DIVISIONS_ACADEMY = [
       { role: "Liaison z LSPD / LSSD", task: "Pilnuje kordonu zewnętrznego i koordynuje przekazanie sprawy przy podejrzeniu podpalenia.", gear: "Radiostacja, dokumentacja wspólna" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Wstrzymanie Overhaul i kordon", action: "Po wykryciu podejrzanych śladów (np. dwa ogniska, zapach paliwa) zatrzymujesz rozbieranie ścian i stawiasz taśmę z LSPD.", radio: "IC od Engine 46: podejrzane dwa ogniska w sektorze C, wstrzymujemy Overhaul, proszę o FMO." },
-      { step: 2, title: "Zdjęcia z zewnątrz (A-B-C-D)", action: "Dokumentujesz wszystkie strony budynku i drogi wejścia zanim ruszysz jakikolwiek element w środku.", radio: "FMO na miejscu Kod 6. Rozpoczynamy dokumentację zewnętrzną stron A-B-C-D." },
-      { step: 3, title: "Oględziny od najmniej spalonego", action: "Przechodzisz od czystych pokoi do największych zniszczeń, czytając V-pattern, zwęglenia i ślady na przewodach.", radio: "FMO: źródło ognia wstępnie zlokalizowane przy tylnej ścianie magazynu." },
-      { step: 4, title: "Wykluczenie wypadku i zabezpieczenie dowodu", action: "Sprawdzasz instalację elektryczną i urządzenia; podejrzany przedmiot fotografujesz na miejscu i wpisujesz w Chain of Custody.", radio: "FMO: wykluczono awarię rozdzielnicy, zabezpieczono kanister do przekazania LSPD." },
-      { step: 5, title: "Przekazanie sprawy i raport FMO", action: "Przekazujesz dowody detektywom LSPD za pokwitowaniem i wpisujesz pełną dokumentację zdjęciową do zakładki Raporty.", radio: "FMO kończy oględziny, scena przekazana LSPD, wracamy do Station 18." },
+      { step: 1, title: "Wstrzymanie Overhaul i kordon", action: "Po wykryciu podejrzanych śladów (np. dwa ogniska, zapach paliwa) natychmiast zatrzymujesz rozbieranie ścian w tym sektorze i stawiasz taśmę z LSPD.", radio: "IC od Engine 46: podejrzane dwa ogniska w sektorze C, wstrzymujemy Overhaul, proszę o FMO." },
+      { step: 2, title: "Zdjęcia z zewnątrz (strony A-B-C-D)", action: "Dokumentujesz wszystkie cztery elewacje budynku (od frontu A zgodnie z zegarem) oraz ślady włamania zanim ruszysz jakikolwiek element w środku.", radio: "FMO na miejscu Kod 6. Rozpoczynamy dokumentację zewnętrzną stron A-B-C-D." },
+      { step: 3, title: "Oględziny od najmniej spalonego", action: "Przechodzisz od czystych pomieszczeń do największych zniszczeń, odczytując kierunek V-pattern, głębokość zwęglenia i ślady Arc Mapping na kablach.", radio: "FMO: źródło ognia wstępnie zlokalizowane przy tylnej ścianie magazynu." },
+      { step: 4, title: "Wykluczenie wypadku i Chain of Custody", action: "Sprawdzasz instalację elektryczną i urządzenia; podejrzany przedmiot fotografujesz w miejscu znalezienia, pakujesz i wpisujesz w kartę Chain of Custody.", radio: "FMO: wykluczono awarię rozdzielnicy, zabezpieczono kanister do przekazania LSPD." },
+      { step: 5, title: "Przekazanie sprawy i raport FMO", action: "Przekazujesz dowody detektywom LSPD za podpisem i wpisujesz pełną dokumentację faktów i zdjęć do zakładki Raporty.", radio: "FMO kończy oględziny, scena przekazana LSPD, wracamy do Station 18." },
     ],
     practicalChecklist: [
       "Dokumentacja fotograficzna elewacji (strony A-B-C-D) przed wejściem.",
@@ -1178,6 +1448,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Rola instruktora w Station 18 i Stacja 69",
         photoId: "div_instructors_academy",
         summary: "Instruktor buduje nawyki, które później ratują życie w dymie. Zawsze daje wzór swoim zachowaniem: pełne PPE, spokojny ton głosu i brak tolerancji dla brawury.",
+        explained: "Nowy rekrut (Probationary Firefighter, czyli Probie) na pierwszym dyżurze często widzi aparat SCBA, węże czy rozpierak po raz pierwszy w życiu. Zadaniem instruktora jest przełożyć złożone procedury na spokojne, zrozumiałe działania i wyjaśnić przyczynę każdej reguły (np. dlaczego najpierw puszczasz klamkę przy wypadku albo dlaczego przed wejściem do budynku sprawdzasz manometr SCBA). Instruktor uczy przykładem - jeśli wymaga pełnego PPE i porządku w skrytkach, sam przestrzega ich w stu procentach.",
+        terms: [
+          { term: "Probie (Probationary Firefighter)", meaning: "Nowo przyjęty strażak w okresie próbnym, uczący się podstaw służby, sprzętu i bezpieczeństwa przed otrzymaniem pełnego stopnia Firefighter." },
+          { term: "PPE (ŚOI / Ubranie bojowe)", meaning: "Personal Protective Equipment - pełny zestaw ochronny (hełm, kominiarka, kurtka, spodnie, buty, rękawice i aparat SCBA)." },
+        ],
         doList: [
           "Przygotuj plac, sprzęt i cel ćwiczenia zanim przyjdą kadeci.",
           "Wyznacz Safety Officer z prawem natychmiastowego STOP.",
@@ -1193,6 +1468,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Metoda 4 kroków (NFPA 1041)",
         photoId: "fire_station",
         summary: "Każdy manewr (od SCBA po rzutkę) uczysz w 4 krokach: 1. Przygotuj (cel i bezpieczeństwo), 2. Pokaż i wyjaśnij, 3. Pozwól poćwiczyć pod nadzorem, 4. Sprawdź samodzielnie i oceń.",
+        explained: "Zamiast zasypywać nową osobę długim wykładem albo wrzucać ją od razu na test, amerykańska norma NFPA 1041 dzieli każde szkolenie na 4 etapy. Najpierw budujesz cel i przypominasz BHP (Preparation), następnie sam wykonujesz czynność powoli z komentarzem (Presentation), potem rekrut robi ją razem z Tobą z bieżącym korygowaniem błędów (Application), a dopiero kiedy ruchy stają się pewne - zdaje próbę samodzielnie (Evaluation).",
+        terms: [
+          { term: "NFPA 1041", meaning: "Amerykański standard kwalifikacji instruktora pożarnictwa oparty na czterech krokach: Przygotowanie -> Pokaz -> Ćwiczenie -> Ocena." },
+          { term: "Nauczanie w 4 krokach", meaning: "Preparation (cel i BHP), Presentation (pokaz instruktora), Application (trening kandydata z korektą), Evaluation (samodzielne zaliczenie)." },
+        ],
         doList: [
           "Rozbij trudną procedurę na małe, łatwe kroki.",
           "Koryguj błędy spokojnie w trakcie etapu ćwiczeń.",
@@ -1208,6 +1488,12 @@ export const DIVISIONS_ACADEMY = [
         title: "Bezpieczeństwo poligonu (Safety Officer i STOP)",
         photoId: "div_instructors_drill",
         summary: "Na poligonie ćwiczymy realistycznie, ale nikt nie może odnieść obrażeń. Każdy uczestnik ma prawo wypowiedzieć hasło STOP, gdy zauważy zagrożenie dla siebie lub kolegi.",
+        explained: "Intensywne ćwiczenia w pełnym umundurowaniu, jak test siły i wytrzymałości na Keiser Sled (ciężkiej stalowej belce przesuwanej młotem, która imituje otwieranie dachu lub drzwi w dymie), bardzo szybko podnoszą tętno i temperaturę ciała. Dlatego na placu zawsze stoi wyznaczony Safety Officer z wodą do picia i torbą medyczną R1, kontroluje przerwy między seriami oraz reaguje na uniwersalne hasło STOP - kiedy padnie z ust kogokolwiek (nawet rekruta), cała grupa natychmiast przerywa zadanie i sprawdza bezpieczeństwo.",
+        terms: [
+          { term: "Safety Officer", meaning: "Osoba na ćwiczeniach zajmująca się wyłącznie bezpieczeństwem ludzi, stanem PPE, nawodnieniem oraz przerwaniem próby w razie zagrożenia." },
+          { term: "Hasło STOP", meaning: "Uniwersalny sygnał przerwania ćwiczenia w tym samym momencie - ma prawo go użyć każdy obecny na placu bez żadnych konsekwencji." },
+          { term: "Keiser Sled", meaning: "Urządzenie treningowe z ciężką belką przesuwaną uderzeniami młota, sprawdzające kondycję i technikę pracy siłowej strażaka w pełnym PPE." },
+        ],
         doList: [
           "Przed startem sprawdź kompletność PPE, wodę do picia i apteczkę.",
           "Na ćwiczeniach wysiłkowych (np. Keiser Sled) zapewniaj przerwy.",
@@ -1223,6 +1509,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Obiektywna ocena na arkuszach FTD",
         photoId: "equipment_inspection",
         summary: "Wszystkie egzaminy praktyczne (Probie oraz certyfikaty 01-07) oceniasz na arkuszu FTD jako Pass (zaliczono) lub Retest (do poprawy) wyłącznie na podstawie jasnych kryteriów.",
+        explained: "Arkusz FTD (Field Training & Documentation) chroni przed niesprawiedliwością i „przepychaniem” nieprzygotowanych kandydatów, bo każdy manewr rozbija na mierzalne punkty (np. czy ciśnienie w butli wynosi >=90%, czy maska jest szczelna, czy padł meldunek). Zaliczenie (Pass) oznacza, że element wykonano bezpiecznie i świadomie; Retest nie jest karą, lecz jasnym sygnałem do powtórki konkretnego punktu, gdy np. rekrut wszedł w dym z niedokręconą butlą SCBA.",
+        terms: [
+          { term: "FTD (Field Training & Documentation)", meaning: "Standaryzowany arkusz z listą 5 modułów praktycznych, po których zaliczeniu instruktor oraz oficer dopuszczają Probie do stopnia Firefighter." },
+          { term: "Pass / Retest", meaning: "Dwa jedyne wyniki próby praktycznej: Pass (bezpieczne zaliczenie) lub Retest (wyjaśniona poprawka po uzupełnieniu braków)." },
+        ],
         doList: [
           "Omawiaj wynik od razu po próbie, gdy pamięć jest świeża.",
           "Przy błędzie krytycznym BHP (np. zakręcona butla SCBA) wpisz Retest.",
@@ -1238,6 +1529,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Odprawa po akcji (After-Action Review - AAR)",
         photoId: "fire_crew_briefing",
         summary: "Krótkie spotkanie zespołu po trudnym ćwiczeniu lub akcji, zanim emocje opadną. Zamiast szukać winnego, razem odpowiadacie na 4 proste pytania: co planowaliśmy, co się faktycznie stało, co poszło dobrze i co poprawimy następnym razem.",
+        explained: "W nowoczesnej straży pożarnej w USA po trudnym zdarzeniu nikt nie robi „sądu” przed wozem, ponieważ strach przed karą zamyka usta i ukrywa błędy. Zamiast tego w 5 minut prowadzisz AAR (After-Action Review), w którym nawet najmłodszy Probie może spokojnie powiedzieć, co zauważył (np. sytuację Near Miss, gdy spadła cegła tuż obok hełmu albo zabrakło komunikacji przy zmianie zaworu). Zapisujesz 1-2 konkretne wnioski i ćwiczycie je na kolejnym treningu w remizie.",
+        terms: [
+          { term: "AAR (After-Action Review)", meaning: "Krótka, rzeczowa odprawa bez szukania winnych oparta na 4 pytaniach: co planowaliśmy, co się stało, co wyszło dobrze i co zmienimy." },
+          { term: "Near Miss", meaning: "Zdarzenie prawie-wypadkowe (nikt nie ucierpiał tylko szczęśliwym zbiegiem okoliczności) - najcenniejsza lekcja dla całej zmiany." },
+        ],
         doList: [
           "Zapytaj: co planowaliśmy, co się stało, co poszło dobrze, co poprawimy?",
           "Wyciągaj wnioski z sytuacji prawie-wypadkowych (Near Miss).",
@@ -1253,6 +1549,11 @@ export const DIVISIONS_ACADEMY = [
         title: "Ścieżka rozwoju: Probie -> Certyfikaty 01-07",
         photoId: "multi_agency_scene",
         summary: "Nowy strażak najpierw kończy Akademię Probie i egzaminy ogólne (min. 80%). Potem rozwija się w wybranych certyfikatach: od Apparatus/Drabiny (01), przez SAR (02), HAZMAT (03), EMT Bureau (04), aż po Air Ops, Marine i FMO.",
+        explained: "Przygoda nowego członka SAFD zawsze idzie w dwóch wyraźnych etapach, żeby nikt nie dostał nadmiaru obowiązków na raz. Najpierw opanowujesz 8 modułów Probie, fiszki i zdajesz ogólny egzamin teoretyczny (minimum 80% poprawnych odpowiedzi) oraz 5 arkuszy FTD w obecności instruktora. Dopiero po awansie na Firefighter wybierasz dalsze ścieżki specjalizacji 01-07 i potwierdzasz je osobnym mini-quizem oraz praktyką.",
+        terms: [
+          { term: "Próg 80% (Egzamin ogólny)", meaning: "Wymagany wynik testu teoretycznego w Akademii Probie (minimum 24 na 30 poprawnych odpowiedzi), potwierdzający znajomość podstaw SOP." },
+          { term: "Certyfikaty dywizyjne (01-07)", meaning: "Specjalistyczne uprawnienia zdobywane dopiero po ukończeniu Akademii Probie: od operatora pomp i drabiny aż po SAR, HAZMAT, EMT, Air Ops, Marine i FMO." },
+        ],
         doList: [
           "Zachęcaj nowych do systematycznych powtórek z fiszek i mini-quizów.",
           "Dopasuj kolejne uprawnienia do potrzeb obsady Station 18 i Stacja 69.",
@@ -1278,12 +1579,16 @@ export const DIVISIONS_ACADEMY = [
       ],
       warning: "Na każdym poligonie i ćwiczeniu dowolna osoba ma prawo wypowiedzieć hasło STOP, jeżeli zauważy realne zagrożenie bezpieczeństwa!",
       glossary: [
-        { term: "NFPA 1041", desc: "Amerykański standard kwalifikacji instruktora pożarnictwa." },
-        { term: "FTD", desc: "Field Training / Evaluation Sheet - arkusz obiektywnej oceny praktycznej." },
-        { term: "Safety Officer", desc: "Osoba na poligonie odpowiedzialna wyłącznie za bezpieczeństwo." },
-        { term: "AAR", desc: "After-Action Review - krótka, bezobwiniająca odprawa po akcji." },
-        { term: "Near Miss", desc: "Zdarzenie prawie-wypadkowe, z którego zespół wyciąga wnioski." },
-        { term: "Pass / Retest", desc: "Dwa wyniki egzaminu praktycznego: zaliczony lub poprawka." },
+        { term: "Probie", desc: "Strażak w okresie próbnym przed zaliczeniem 5 arkuszy FTD i egzaminu ogólnego (min. 80%)." },
+        { term: "NFPA 1041", desc: "Amerykański standard kwalifikacji instruktora pożarnictwa (4 kroki: Przygotowanie, Pokaz, Ćwiczenie, Ocena)." },
+        { term: "FTD", desc: "Field Training / Evaluation Sheet - arkusz obiektywnej oceny praktycznej (Pass lub Retest)." },
+        { term: "Safety Officer", desc: "Osoba na poligonie odpowiedzialna wyłącznie za bezpieczeństwo, PPE, wodę i apteczkę." },
+        { term: "Hasło STOP", desc: "Natychmiastowe przerwanie ćwiczenia dostępne dla każdego obecnego na placu w razie zagrożenia." },
+        { term: "Keiser Sled", desc: "Stanowisko treningowe z belką przesuwaną młotem, mierzące kondycję i technikę pracy siłowej w PPE." },
+        { term: "AAR (4 pytania)", desc: "After-Action Review - krótka odprawa bez obwiniania (plan, przebieg, plusy, co poprawić)." },
+        { term: "Near Miss", desc: "Sytuacja prawie-wypadkowa bez obrażeń, omawiana na AAR dla poprawy bezpieczeństwa." },
+        { term: "Pass / Retest", desc: "Dwa wyniki próby praktycznej: zaliczony bezpiecznie lub spokojna poprawka po omówieniu błędu." },
+        { term: "Certyfikaty 01-07", desc: "Ścieżki specjalizacyjne otwierane po awansie na Firefighter (Drabina, SAR, HAZMAT, EMT, Air Ops, Marine, FMO)." },
       ],
       radioSamples: [
         { label: "Start ćwiczenia na poligonie", text: "Station 18 od Instruktor 1: rozpoczynamy ćwiczenie z linią 1.75\" na placu. Safety Officer wyznaczony, hasło STOP aktywne." },
@@ -1300,17 +1605,17 @@ export const DIVISIONS_ACADEMY = [
       { q: "Co powinno być pod ręką instruktora podczas ciężkich ćwiczeń (np. Keiser Sled)?", options: ["Tylko telefon", "Woda do picia, przerwy i zestaw medyczny / apteczka", "Tylko długopis", "Nic"], correct: 1, explanation: "Zapobiega odwodnieniu i przyspiesza pomoc w razie urazu." },
     ],
     crewRoles: [
-      { role: "Lead Instructor", task: "Prowadzi odprawę bezpieczeństwa, tłumaczy cel ćwiczenia i ocenia gotowość kandydata.", gear: "Tablica, gwizdek, arkusze ocen" },
-      { role: "Safety Officer ćwiczeń", task: "Pilnuje PPE, nawodnienia, przerw i ma prawo natychmiast zatrzymać ćwiczenie.", gear: "Torba R1, woda, radiostacja" },
+      { role: "Lead Instructor", task: "Prowadzi odprawę bezpieczeństwa, tłumaczy cel ćwiczenia metodą 4 kroków i ocenia gotowość kandydata.", gear: "Tablica, gwizdek, arkusze ocen" },
+      { role: "Safety Officer ćwiczeń", task: "Pilnuje PPE, nawodnienia, przerw przy Keiser Sled i ma prawo natychmiast zatrzymać ćwiczenie hasłem STOP.", gear: "Torba R1, woda, radiostacja" },
       { role: "Asystent sprzętu", task: "Przygotowuje węże, SCBA, drzwi ćwiczebne i sprawdza sprzęt po każdej rundzie.", gear: "Komplet SCBA, Halligan, pachołki" },
-      { role: "Egzaminator praktyczny", task: "Ocenia 5 arkuszy krok po kroku i daje konkretny, konstruktywny feedback.", gear: "Checklista praktyczna, stoper" },
+      { role: "Egzaminator praktyczny", task: "Ocenia 5 arkuszy FTD krok po kroku i daje konkretny, konstruktywny feedback (Pass / Retest).", gear: "Checklista praktyczna, stoper" },
     ],
     scenarioSteps: [
-      { step: 1, title: "Przygotowanie placu i bezpieczeństwa", action: "Sprawdzasz teren ćwiczeń, wodę do picia, apteczkę R1 oraz poprawność założenia PPE u każdego kadeta.", radio: "Instruktorzy: plac szkoleniowy gotowy, Safety wyznaczony, rozpoczynamy odprawę." },
-      { step: 2, title: "Krótki pokaz instruktorski (Demo)", action: "Pokazujesz prawidłowe wykonanie zadania (np. rozwinięcie 1.75\" lub założenie SCBA) wolno i z wyjaśnieniem dlaczego.", radio: "Probie w gotowości, prowadzimy pokaz praktyczny z rozwinięcia linii 1.75\"." },
-      { step: 3, title: "Ćwiczenie pod nadzorem", action: "Kadet wykonuje manewr w bezpiecznym tempie; korygujesz ułożenie rąk, komunikację radiową i ochronę krawędzi na bieżąco.", radio: "Ćwiczenie trwa, brak zagrożeń, kolejna para wchodzi na tor." },
-      { step: 4, title: "Egzamin praktyczny (Pass / Retest)", action: "Oceniasz obiektywnie według 5 punktów checklisty. Przy błędzie bezpieczeństwa robisz stop i spokojnie umawiasz poprawkę.", radio: "Egzamin praktyczny zakończony, przechodzimy do omówienia wyników." },
-      { step: 5, title: "Debrief i wpis w dokumentacji", action: "Najpierw chwalisz dobre elementy, potem wskazujesz 1-2 rzeczy do poprawy i zapisujesz wynik szkolenia w aktach jednostki.", radio: "Szkolenie zakończone Kod 4, sprzęt umyty i odstawiony do remizy." },
+      { step: 1, title: "Przygotowanie placu i bezpieczeństwa", action: "Sprawdzasz teren ćwiczeń, wodę do picia, apteczkę R1 oraz poprawność założenia PPE u każdego kadeta i przypominasz hasło STOP.", radio: "Instruktorzy: plac szkoleniowy gotowy, Safety wyznaczony, rozpoczynamy odprawę." },
+      { step: 2, title: "Krótki pokaz instruktorski (Presentation)", action: "Pokazujesz prawidłowe wykonanie zadania (np. rozwinięcie 1.75\" lub założenie SCBA) wolno i z wyjaśnieniem, dlaczego dany ruch wygląda właśnie tak.", radio: "Probie w gotowości, prowadzimy pokaz praktyczny z rozwinięcia linii 1.75\"." },
+      { step: 3, title: "Ćwiczenie pod nadzorem (Application)", action: "Kadet wykonuje manewr w bezpiecznym tempie; korygujesz ułożenie rąk, komunikację radiową i ochronę krawędzi na bieżąco przed podejściem do testu.", radio: "Ćwiczenie trwa, brak zagrożeń, kolejna para wchodzi na tor." },
+      { step: 4, title: "Egzamin praktyczny FTD (Pass / Retest)", action: "Oceniasz obiektywnie według 5 punktów checklisty. Przy błędzie BHP robisz spokojne zatrzymanie, tłumaczysz przyczynę i umawiasz Retest.", radio: "Egzamin praktyczny zakończony, przechodzimy do omówienia wyników." },
+      { step: 5, title: "Odprawa AAR (4 pytania) i wpis", action: "Prowadzisz 5-minutowe AAR (plan, przebieg, plusy, co poprawimy) i zapisujesz wynik szkolenia oraz certyfikaty w aktach jednostki.", radio: "Szkolenie zakończone Kod 4, sprzęt umyty i odstawiony do remizy." },
     ],
     practicalChecklist: [
       "Sprawdzenie terenu ćwiczeń, apteczki, wody i pełnego PPE kadetów.",

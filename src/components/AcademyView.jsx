@@ -660,6 +660,34 @@ export default function AcademyView({
                           {les.summary}
                         </p>
 
+                        {les.explained && (
+                          <div className={`p-3 rounded-xl border text-xs leading-relaxed space-y-1 ${
+                            isDark ? "bg-white/[0.04] border-white/10 text-gray-200" : "bg-slate-50 border-slate-200 text-slate-800"
+                          }`}>
+                            <div className="text-[10px] font-mono font-black uppercase tracking-wider text-sky-400">
+                              Jak to działa w praktyce
+                            </div>
+                            <p>{les.explained}</p>
+                          </div>
+                        )}
+
+                        {les.terms?.length > 0 && (
+                          <div className={`p-3 rounded-xl border space-y-1.5 ${
+                            isDark ? "bg-black/30 border-[#e5c158]/20 text-gray-200" : "bg-amber-50/50 border-amber-200 text-slate-800"
+                          }`}>
+                            <div className="text-[10px] font-mono font-black uppercase tracking-wider text-[#e5c158]">
+                              Pojęcia z tej lekcji
+                            </div>
+                            <div className="space-y-1 text-[11.5px] leading-snug">
+                              {les.terms.map((t, ti) => (
+                                <div key={ti}>
+                                  <strong className="font-mono text-[#e5c158]">{t.term}:</strong> {t.meaning}
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
                         <div className="grid grid-cols-1 gap-2 mt-auto pt-1">
                           <div className={`p-3 rounded-xl border text-xs space-y-1.5 ${
                             isDark ? "bg-emerald-950/35 border-emerald-500/30 text-emerald-50" : "bg-emerald-50 border-emerald-200 text-emerald-950"
@@ -1063,6 +1091,22 @@ export default function AcademyView({
                   </li>
                 ))}
               </ul>
+              {sec.terms?.length > 0 && (
+                <div className={`p-3 rounded-xl border space-y-1.5 text-xs ${
+                  isDark ? "bg-black/30 border-[#e5c158]/20 text-gray-200" : "bg-amber-50/50 border-amber-200 text-slate-800"
+                }`}>
+                  <div className="text-[10px] font-mono font-black uppercase tracking-wider text-[#e5c158]">
+                    Słowniczek modułu
+                  </div>
+                  <div className="space-y-1 leading-snug">
+                    {sec.terms.map((t, ti) => (
+                      <div key={ti}>
+                        <strong className="font-mono text-[#e5c158]">{t.term}:</strong> {t.meaning}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           ))}
           </div>
@@ -1224,9 +1268,18 @@ export default function AcademyView({
                     </span>
                   </div>
                   <p className="text-xs opacity-75">{cl.criteria}</p>
+                  {cl.guide && (
+                    <div className={`p-2.5 rounded-xl border text-[11.5px] leading-relaxed ${
+                      isDark ? "bg-white/[0.04] border-white/10 text-gray-200" : "bg-slate-50 border-slate-200 text-slate-800"
+                    }`}>
+                      {cl.guide}
+                    </div>
+                  )}
                   <div className="space-y-1.5">
                     {cl.items.map((it, ii) => {
                       const checked = Boolean(instChecks[`${i}-${ii}`]);
+                      const itemText = typeof it === "string" ? it : it.text;
+                      const itemHint = typeof it === "string" ? null : it.hint;
                       return (
                         <button
                           key={ii}
@@ -1243,7 +1296,14 @@ export default function AcademyView({
                           {checked
                             ? <CheckSquare className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                             : <Square className="w-4 h-4 text-[#e5c158]/80 shrink-0 mt-0.5" />}
-                          <span className={checked ? "line-through opacity-80" : ""}>{it}</span>
+                          <div className="min-w-0 flex-1">
+                            <span className={checked ? "line-through opacity-80" : ""}>{itemText}</span>
+                            {itemHint && (
+                              <span className="text-[11px] opacity-75 block mt-0.5 leading-snug">
+                                Na co zwracać uwagę: {itemHint}
+                              </span>
+                            )}
+                          </div>
                         </button>
                       );
                     })}

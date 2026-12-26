@@ -171,10 +171,10 @@ export const SEC6_CHAPTERS = [
         title: "Ścieżka od Probationary do pełnego strażaka (4 kroki)",
         type: "steps",
         steps: [
-          { title: "1. Poznanie stacji, wozów i mundurów", desc: "Zaczynasz od zapoznania się z Station 18 lub Stacja 69, łańcuchem dowodzenia oraz podstawowym przeglądem sprzętu (SCBA, PASS, radio, skrytki wozu)." },
-          { title: "2. Trening praktyczny z instruktorem", desc: "Ćwiczysz podstawy gaszenia, rozwijania linii 1.75\"/5\", łączności Clear Speech (Kody 1, 2, 3, 4, 6, 7), stabilizacji aut i pierwszej pomocy BLS pod okiem instruktora." },
-          { title: "3. Egzamin teoretyczny i 5 arkuszy FTD", desc: "Zdajesz test ogólny w zakładce Szkolenia (30 pytań, min. 80%) oraz zaliczasz praktycznie 5 arkuszy FTD (Pass / Retest)." },
-          { title: "4. Awans na Firefighter i wybór dywizji", desc: "Po pozytywnym odbiorze otrzymujesz stopień Firefighter i możesz robić dalsze certyfikaty specjalistyczne (01-08: drabina, SAR, HAZMAT, EMT Bureau, Air Ops, Marine, FMO)." },
+          { title: "1. Poznanie stacji, wozów i mundurów", desc: "Zaczynasz od zapoznania się z Station 18 lub Stacja 69, łańcuchem dowodzenia (Chain of Command), doborem stroju (Class A/B/C vs bojówka) oraz pełnym przeglądem sprzętu (SCBA >=90%, alarm bezruchu PASS, radio, latarka i zawartość skrytek wozu)." },
+          { title: "2. Trening praktyczny z instruktorem", desc: "Pod okiem instruktora (metoda 4 kroków NFPA 1041) ćwiczysz podstawy gaszenia, rozwijanie węży 1.75\" (linia ataku) i 5\" LDH (hydrant), łączność Clear Speech z kodami statusowymi (1, 2, 3, 4, 6, 7), stabilizację wraków i pierwszą pomoc BLS (3S + XABCDE)." },
+          { title: "3. Egzamin teoretyczny i 5 arkuszy FTD", desc: "Zdajesz test ogólny w zakładce Szkolenia (30 pytań, wymagane minimum 80% czyli 24/30) oraz zaliczasz na żywo 5 praktycznych arkuszy FTD (wynik Pass lub spokojna poprawka Retest)." },
+          { title: "4. Awans na Firefighter i wybór dywizji", desc: "Po pozytywnym odbiorze otrzymujesz pełny stopień Firefighter i możesz zdobywać specjalistyczne certyfikaty oraz wchodzić do dywizji (01-08: Apparatus & Drabina, SAR / US&R, HAZMAT, EMT Bureau, Air Ops, Marine Unit, Fire Marshals Office)." },
         ]
       },
       {
@@ -206,7 +206,7 @@ export const SEC6_CHAPTERS = [
         id: "ch-602-s1c",
         title: "Dalszy rozwój: 8 ścieżek dywizyjnych i certyfikatów",
         type: "table",
-        headers: ["Nr", "Ścieżka", "Od czego to jest (krótko)"],
+        headers: ["Nr", "Ścieżka", "Zakres obowiązków i uprawnień"],
         rows: [
           ["01", "Apparatus & Aerial Operations", "Obsługa autopompy w barach, dowóz wody Tanker 88 i drabina Ladder 7 (certyfikat)"],
           ["02", "Search & Rescue (SAR / US&R)", "Liny 2-linowe, gruzowisko ALL QUIET, przestrzenie zamknięte i ciężkie MVC"],
@@ -216,6 +216,21 @@ export const SEC6_CHAPTERS = [
           ["06", "Marine / Swiftwater Unit", "Ratownictwo wodne i portowe, zakaz bojówki w wodzie, rzutka Throw Bag"],
           ["07", "Fire Marshals Office (FMO)", "Dochodzenia popożarowe (V-pattern, Arson) oraz inspekcje ppoż. lokali"],
           ["08", "Training & Instructors Bureau", "Prowadzenie Akademii, metoda NFPA 1041, bezpieczeństwo poligonu i AAR"],
+        ]
+      },
+      {
+        id: "ch-602-s1d",
+        title: "Najważniejsze pojęcia i kody, które musisz znać na start",
+        type: "list",
+        items: [
+          { label: "Kody statusowe 1, 2, 3, 4, 6, 7", text: "Kod 1 = zwykła jazda bez sygnałów; Kod 2 = pilnie (same światła); Kod 3 = alarmowo (światła + syrena); Kod 4 = sytuacja opanowana / bezpiecznie; Kod 6 = przyjazd i działania na miejscu; Kod 7 = przerwa / poza służbą." },
+          { label: "Clear Speech (Plain Text) i PTT", text: "Przez radio mówisz prostym, jednoznacznym językiem zamiast kodów 10 (wszystkie służby muszą rozumieć to samo), wciskając przycisk PTT na sekundę przed pierwszym słowem." },
+          { label: "Size-Up 360° (strony A-B-C-D)", text: "Szybki obchód wokół budynku po przyjeździe: Alpha (front adresowy), dalej zgodnie z zegarem Bravo (lewa), Charlie (tył) i Delta (prawa)." },
+          { label: "Meldunek CAN i sprawdzenie PAR", text: "CAN = Warunki (Conditions), Działania (Actions), Potrzeby (Needs). PAR = radiowe potwierdzenie liczby i bezpieczeństwa strażaków w Twojej rocie." },
+          { label: "MAYDAY i LUNAR", text: "MAYDAY ogłasza się wyłącznie przy bezpośrednim zagrożeniu życia strażaka; podajesz kolejno Lokalizację, Jednostkę, Nazwisko, Zadanie/Powietrze i Zasoby (LUNAR), a reszta załóg milknie." },
+          { label: "Zasada OSHA 2-In / 2-Out i priorytety RECEO-VS", text: "Do dymu (IDLH) wchodzą minimum dwie osoby w SCBA, gdy dwie gotowe czekają na zewnątrz (RIT). Priorytety: Ratowanie życia (Rescue) -> Ochrona sąsiednich obiektów -> Odcięcie ognia -> Gaszenie -> Dogaszanie (Overhaul)." },
+          { label: "Podstawy medyczne (3S + XABCDE + MIST)", text: "Bezpieczeństwo sceny i rękawiczki (3S), najpierw masywny krwotok stazą (X) i oddech/RKO, a potem krótkie przekazanie pacjenta (Mechanizm, Obrażenia, Parametry, Zabiegi)." },
+          { label: "Arkusze FTD (Pass / Retest)", text: "Praktyczne karty oceny u instruktora (5 modułów Probie): Pass oznacza bezpieczne zaliczenie, a Retest wskazuje konkretny błąd do spokojnego przećwiczenia przed następną próbą." },
         ]
       },
       {
