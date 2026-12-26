@@ -12,6 +12,7 @@ import DiagramsView from "./components/DiagramsView";
 import GlossaryView from "./components/GlossaryView";
 import ChecklistsView from "./components/ChecklistsView";
 import AcademyView from "./components/AcademyView";
+import AudiobooksView from "./components/AudiobooksView";
 import QuickToolsModal from "./components/QuickToolsModal";
 import ToastNotification from "./components/ToastNotification";
 import BadgeLogo from "./components/BadgeLogo";
@@ -81,7 +82,7 @@ export default function App() {
       } else if (ALL_CHAPTERS.some((c) => c.id === hash)) {
         setActiveChapterId(hash);
         setActiveTab("sop");
-      } else if (["dashboard", "sop", "vehicles", "scenarios", "diagrams", "glossary", "checklists", "academy", "probie"].includes(hash)) {
+      } else if (["dashboard", "sop", "vehicles", "scenarios", "diagrams", "glossary", "checklists", "academy", "probie", "audiobooks"].includes(hash)) {
         setActiveTab(hash);
       }
     };
@@ -335,6 +336,15 @@ export default function App() {
                 onOpenLightbox={setLightboxItem}
                 onSelectChapter={handleSelectChapter}
                 onShowToast={showToast}
+                onOpenAudiobooks={() => handleTabChange("audiobooks")}
+              />
+            )}
+
+            {activeTab === "audiobooks" && (
+              <AudiobooksView
+                isDark={isDark}
+                onSelectChapter={handleSelectChapter}
+                onOpenDivision={() => handleTabChange("academy")}
               />
             )}
           </main>

@@ -28,6 +28,9 @@ import {
   Copy,
   Check,
   BookMarked,
+  Headphones,
+  Play,
+  Pause,
 } from "lucide-react";
 import {
   PROBIE_HANDBOOK,
@@ -36,7 +39,97 @@ import {
   INSTRUCTOR_CHECKLISTS,
 } from "../data/academyData";
 import { DIVISIONS_ACADEMY } from "../data/divisionsAcademyData";
+import { AUDIOBOOKS_BY_DIVISION } from "../data/audiobooksData";
 import { resolvePhoto } from "../data/photosRegistry";
+
+function DivisionInlineAudio({ episode, isDark }) {
+  const ref = React.useRef(null);
+  const [playing, setPlaying] = useState(false);
+  const [time, setTime] = useState(0);
+  const [dur, setDur] = useState(0);
+  const [rate, setRate] = useState(1);
+
+  useEffect(() => {
+    setPlaying(false);
+    setTime(0);
+    setDur(0);
+    if (ref.current) {
+      ref.current.pause();
+      ref.current.load();
+    }
+  }, [episode.id]);
+
+  useEffect(() => {
+    if (ref.current) ref.current.playbackRate = rate;
+  }, [rate]);
+
+  const toggle = () => {
+    const el = ref.current;
+    if (!el) return;
+    if (el.paused) el.play().then(() => setPlaying(true)).catch(() => {});
+    else { el.pause(); setPlaying(false); }
+  };
+
+  const fmt = (s) => {
+    if (!Number.isFinite(s) || s < 0) return "0:00";
+    return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  };
+
+  return (
+    <div className={`rounded-2xl border p-3 flex items-center gap-3 ${isDark ? "bg-black/35 border-[#e5c158]/30" : "bg-amber-50/70 border-amber-200"}`}>
+      <audio
+        ref={ref}
+        src={`/audio/${episode.file}`}
+        preload="metadata"
+        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+        onLoadedMetadata={(e) => {
+          setDur(e.currentTarget.duration || 0);
+          e.currentTarget.playbackRate = rate;
+        }}
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+        onEnded={() => setPlaying(false)}
+      />
+      <button
+        type="button"
+        onClick={toggle}
+        aria-label={playing ? "Pauza audio" : "Odtwórz streszczenie audio"}
+        className="w-10 h-10 rounded-full bg-red-700 hover:bg-red-600 text-white flex items-center justify-center shrink-0 cursor-pointer transition-colors"
+      >
+        {playing ? <Pause className="w-4 h-4 fill-current" /> : <Play className="w-4 h-4 fill-current ml-0.5" />}
+      </button>
+      <div className="min-w-0 flex-1 space-y-1">
+        <div className="flex items-center justify-between gap-2 text-[11px]">
+          <span className="font-bold text-[#e5c158] flex items-center gap-1 truncate">
+            <Headphones className="w-3.5 h-3.5 shrink-0" /> Posłuchaj streszczenia tej dywizji
+          </span>
+          <span className="font-mono opacity-70 shrink-0">{fmt(time)} / {dur > 0 ? fmt(dur) : episode.durationHint}</span>
+        </div>
+        <input
+          type="range"
+          min={0}
+          max={dur || 100}
+          step={0.1}
+          value={time}
+          onChange={(e) => {
+            const v = Number(e.target.value);
+            if (ref.current) { ref.current.currentTime = v; setTime(v); }
+          }}
+          className="w-full accent-[#e5c158] cursor-pointer h-1"
+          aria-label="Przewiń streszczenie audio"
+        />
+      </div>
+      <button
+        type="button"
+        onClick={() => setRate((r) => (r === 1 ? 1.25 : r === 1.25 ? 1.5 : 1))}
+        className="safd-glass-icon-btn px-2 py-1 rounded-full text-[10.5px] font-mono font-bold shrink-0 cursor-pointer"
+        title="Zmień prędkość"
+      >
+        {rate}x
+      </button>
+    </div>
+  );
+}
 
 const KNOWN_KEY = "safd_academy_known_cards";
 const DIV_QUIZ_KEY = "safd_div_quiz_v1";
@@ -58,6 +151,7 @@ export default function AcademyView({
   onOpenLightbox,
   onSelectChapter,
   onShowToast,
+  onOpenAudiobooks,
 }) {
   const [tab, setTab] = useState(initialTab);
   const [divFilter, setDivFilter] = useState("all");
@@ -235,6 +329,16 @@ export default function AcademyView({
               </button>
             );
           })}
+          {onOpenAudiobooks && (
+            <button
+              type="button"
+              onClick={onOpenAudiobooks}
+              className="px-3.5 py-2 rounded-xl sm:rounded-full text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all text-[#e5c158] hover:bg-white/[0.06]"
+            >
+              <Headphones className="w-3.5 h-3.5 shrink-0" />
+              <span>Audiobooki (14)</span>
+            </button>
+          )}
         </div>
       </div>
 
@@ -470,6 +574,13 @@ export default function AcademyView({
                       <div className="font-bold mt-0.5 truncate">{selectedDiv.standard}</div>
                     </div>
                   </div>
+
+                  {AUDIOBOOKS_BY_DIVISION[selectedDiv.id] && (
+                    <DivisionInlineAudio
+                      episode={AUDIOBOOKS_BY_DIVISION[selectedDiv.id]}
+                      isDark={isDark}
+                    />
+                  )}
 
                   {selectedDiv.sopChapterId && onSelectChapter && (
                     <div className="flex flex-wrap items-center gap-2 pt-1">

@@ -17,6 +17,7 @@ import {
   BookMarked,
   CheckSquare,
   HelpCircle,
+  Headphones,
 } from "lucide-react";
 
 const PRIMARY_TABS = [
@@ -28,6 +29,7 @@ const PRIMARY_TABS = [
 ];
 
 const SECONDARY_TABS = [
+  { id: "audiobooks", label: "Audiobooki", desc: "14 nagrań głosowych SOP i dywizji", icon: Headphones, accent: "#e5c158", accentRgb: "229, 193, 88" },
   { id: "checklists", label: "Checklisty", desc: "Służba, pojazd, SCBA, dowódcy", icon: CheckSquare, accent: "#38bdf8", accentRgb: "56, 189, 248" },
   { id: "glossary", label: "Słownik & FAQ", desc: "Pojęcia, skróty USA i pytania", icon: BookMarked, accent: "#a78bfa", accentRgb: "167, 139, 250" },
   { id: "probie", label: "Dla nowych", desc: "Podręcznik Probie Firefighter", icon: Brain, accent: "#facc15", accentRgb: "250, 204, 21" },
