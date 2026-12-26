@@ -34,7 +34,7 @@ const INCIDENT_CATEGORIES = [
   "Ratownictwo specjalistyczne",
   "Inne",
 ];
-const AGENCY_OPTIONS = ["LSPD", "LSSD", "SAHP", "SASPR", "EMS", "CAL FIRE", "Dispatch"];
+const AGENCY_OPTIONS = ["LSPD", "LSSD", "SAHP", "SASPR", "EMT", "CAL FIRE", "Dispatch"];
 
 const INITIAL_REPORT = {
   incidentNumber: "",
@@ -868,7 +868,7 @@ export default function QuickToolsModal({ isOpen, onClose, initialTab = "report"
                   ["ic", "Dowódca (IC)", "np. Battalion 18 / Capt. Kowalski"],
                   ["author", "Sporządzający (stopień, callsign)", "np. Firefighter J. Nowak [E-18]"],
                   ["units", "Jednostki", "np. Engine 18, Truck 18, RA 18"],
-                  ["patients", "Poszkodowani", "np. 1 osoba przekazana do EMS"],
+                  ["patients", "Poszkodowani", "np. 1 osoba przekazana do EMT"],
                   ["equipmentUsed", "Użyty sprzęt / środki", 'np. SCBA, linia 1.75", sprzęt hydrauliczny, AED'],
                 ].map(([k, label, ph]) => (
                   <label key={k} className="block space-y-1">

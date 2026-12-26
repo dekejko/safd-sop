@@ -27,7 +27,7 @@ export const PROBIE_HANDBOOK = [
     points: [
       "Engine (Pumper): serce gaszenia - zbiornik wody, autopompa, linie szybkiego natarcia (crosslays) i węże zasilające.",
       "Truck / Ladder: drabina mechaniczna, wentylacja (PPV, piły), wejście siłowe (Irons), drabiny przenośne i przeszukanie.",
-      "Rescue / Squad: ciężki sprzęt techniczny (nożyce, rozpieraki, poduszki pneumatyczne), wsparcie HazMat i zaawansowany EMS.",
+      "Rescue / Squad: ciężki sprzęt techniczny (nożyce, rozpieraki, poduszki pneumatyczne), wsparcie HazMat i zaawansowany EMT.",
       "Brush & Tender: Brush operuje w terenie i w strefie WUI (pump-and-roll), a Tender (Tanker) dostarcza wodę tam, gdzie brakuje hydrantów.",
     ],
   },
@@ -62,7 +62,7 @@ export const PROBIE_HANDBOOK = [
     ],
   },
   {
-    title: "Podstawy EMS, MVC, EV oraz HazMat",
+    title: "Podstawy EMT, MVC, EV oraz HazMat",
     desc: "W nowoczesnym SAFD większość wyjazdów to interwencje medyczne i drogowe, a pojazdy elektryczne i materiały niebezpieczne wymagają chłodnej głowy.",
     points: [
       "Badanie pacjenta rozpoczynaj od XABCDE (najpierw tamowanie masywnego krwotoku!) oraz zbierania wywiadu SAMPLE i przekazywania MIST.",
@@ -78,7 +78,7 @@ export const PROBIE_HANDBOOK = [
       "Stawiaj na dokładność, komunikację z rotą oraz poszanowanie procedur bezpieczeństwa w warunkach ograniczonej widoczności i zmęczenia.",
       "Unikaj „one-man army” - jeden strażak nie przeniesie sam ciężkiej linii, nie rozetnie auta i nie przeprowadzi pełnego przeszukania.",
       "Regularnie powtarzaj fiszki oraz podejdź do egzaminu końcowego (wymagane minimum 80% poprawnych odpowiedzi).",
-      "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter (dalsze uprawnienia: Szkolenie z użycia drabiny, Search & Rescue, HAZMAT lub EMS).",
+      "Zdobądź wszystkie 5 podpisów na arkuszach instruktorskich, aby ukończyć okres próbny i otrzymać pełny status Firefighter (dalsze uprawnienia: Szkolenie z użycia drabiny, Search & Rescue, HAZMAT lub EMT Bureau).",
     ],
   },
 ];
@@ -109,7 +109,7 @@ export const FLASHCARDS_DATA = [
   { id: "fc-20", category: "Łączność", q: "Co powinno nastąpić natychmiast po usłyszeniu hasła MAYDAY na kanale?", a: "Bezwzględne wyciszenie zbędnej komunikacji (Clear the Channel), zebranie danych LUNAR, uruchomienie RIT/RIC oraz przeprowadzenie PAR pozostałych sił." },
 
   { id: "fc-21", category: "ICS / NIMS", q: "Jaka jest optymalna rozpiętość kierowania (Span of Control) w ICS?", a: "Od 3 do 7 podwładnych na jednego dowódcę (wartość optymalna: 5)." },
-  { id: "fc-22", category: "ICS / NIMS", q: "Czym jest Unified Command (UC)?", a: "Wspólnym dowodzeniem przez oficerów różnych służb (np. SAFD, LSPD, EMS), którzy razem uzgadniają jeden plan działań (IAP), zachowując władzę nad własnym personelem." },
+  { id: "fc-22", category: "ICS / NIMS", q: "Czym jest Unified Command (UC)?", a: "Wspólnym dowodzeniem przez oficerów różnych służb (np. SAFD, LSPD, EMT), którzy razem uzgadniają jeden plan działań (IAP), zachowując władzę nad własnym personelem." },
   { id: "fc-23", category: "ICS / NIMS", q: "Co musi zawierać formalny Transfer of Command?", a: "Przekazanie aktualnej sytuacji, strategii, zadań jednostek, zagrożeń, tablicy Accountability oraz jasne ogłoszenie zmiany dowódcy na kanale radiowym." },
   { id: "fc-24", category: "ICS / NIMS", q: "Czym jest Staging Area?", a: "Wyznaczonym bezpiecznym obszarem poza strefą bezpośredniej akcji, w którym przybywające posiłki oczekują w gotowości na konkretne zadanie od IC." },
 
@@ -124,11 +124,11 @@ export const FLASHCARDS_DATA = [
   { id: "fc-32", category: "EV / MVC", q: "Czym jest Thermal Runaway w baterii litowo-jonowej?", a: "Samonapędzającą się reakcją egzotermiczną ogniw powodującą emisję toksycznych gazów, ekstremalne ciepło i ryzyko ponownego zapłonu po wielu godzinach." },
   { id: "fc-33", category: "EV / MVC", q: "Co oznacza zasada „Try before you pry”?", a: "Zawsze najpierw sprawdź, czy drzwi pojazdu lub budynku nie są po prostu otwarte, zanim użyjesz ciężkich narzędzi do wyważania lub cięcia." },
 
-  { id: "fc-34", category: "EMS", q: "Od czego zaczyna się badanie pacjenta urazowego w schemacie XABCDE?", a: "X - eXsanguinating hemorrhage: natychmiastowe opanowanie masywnego, zagrażającego życiu krwotoku (np. opaska uciskowa / tamponada)." },
-  { id: "fc-35", category: "EMS", q: "Co oznaczają kolory w segregacji masowej START?", a: "Czarny (zmarły/brak oddechu po udrożnieniu), Czerwony (natychmiastowy - zagrożenie życia), Żółty (opóźniony), Zielony (lekko ranny - „chodzący”)." },
-  { id: "fc-36", category: "EMS", q: "Rozwiń akronim SAMPLE.", a: "Signs/Symptoms (objawy), Allergies (alergie), Medications (leki), Past medical history (choroby), Last oral intake (ostatni posiłek), Events (okoliczności)." },
-  { id: "fc-37", category: "EMS", q: "Czym jest schemat MIST?", a: "Struktura szybkiego przekazania pacjenta urazowego: Mechanism (mechanizm urazu), Injuries (obrażenia), Signs (parametry/objawy), Treatments (wykonane procedury)." },
-  { id: "fc-38", category: "EMS", q: "Czym jest SMR w porównaniu do starej rutynowej deski ortopedycznej?", a: "Spinal Motion Restriction - ograniczenie ruchomości kręgosłupa u pacjentów ze wskazaniami klinicznymi (np. kołnierz, stabilizacja) zamiast rutynowego unieruchamiania wszystkich na twardej desce." },
+  { id: "fc-34", category: "EMT", q: "Od czego zaczyna się badanie pacjenta urazowego w schemacie XABCDE?", a: "X - eXsanguinating hemorrhage: natychmiastowe opanowanie masywnego, zagrażającego życiu krwotoku (np. opaska uciskowa / tamponada)." },
+  { id: "fc-35", category: "EMT", q: "Co oznaczają kolory w segregacji masowej START?", a: "Czarny (zmarły/brak oddechu po udrożnieniu), Czerwony (natychmiastowy - zagrożenie życia), Żółty (opóźniony), Zielony (lekko ranny - „chodzący”)." },
+  { id: "fc-36", category: "EMT", q: "Rozwiń akronim SAMPLE.", a: "Signs/Symptoms (objawy), Allergies (alergie), Medications (leki), Past medical history (choroby), Last oral intake (ostatni posiłek), Events (okoliczności)." },
+  { id: "fc-37", category: "EMT", q: "Czym jest schemat MIST?", a: "Struktura szybkiego przekazania pacjenta urazowego: Mechanism (mechanizm urazu), Injuries (obrażenia), Signs (parametry/objawy), Treatments (wykonane procedury)." },
+  { id: "fc-38", category: "EMT", q: "Czym jest SMR w porównaniu do starej rutynowej deski ortopedycznej?", a: "Spinal Motion Restriction - ograniczenie ruchomości kręgosłupa u pacjentów ze wskazaniami klinicznymi (np. kołnierz, stabilizacja) zamiast rutynowego unieruchamiania wszystkich na twardej desce." },
 
   { id: "fc-39", category: "Lasy / WUI & LCES", q: "Rozwiń akronim LCES stosowany w pożarach lasów.", a: "Lookouts (Obserwatorzy), Communications (Łączność), Escape Routes (Drogi ewakuacji), Safety Zones (Strefy bezpieczne)." },
   { id: "fc-40", category: "Lasy / WUI & LCES", q: "Czym jest Anchor Point (punkt zakotwiczenia)?", a: "Bezpieczny punkt na granicy pożaru (np. droga lub wypalona ziemia), od którego zaczyna się budować linię obrony, aby ogień nie zaszedł strażaków od tyłu." },
@@ -137,7 +137,7 @@ export const FLASHCARDS_DATA = [
 
   { id: "fc-43", category: "HazMat / NFPA 704", q: "Co oznaczają kolory na rombie NFPA 704?", a: "Niebieski = zagrożenie zdrowia, Czerwony = palność, Żółty = reaktywność/niestabilność, Biały = zagrożenia specjalne (np. W przekreślone = nie używać wody, OX = utleniacz)." },
   { id: "fc-44", category: "HazMat / NFPA 704", q: "Jaka jest skala liczbowego ryzyka w rombie NFPA 704?", a: "Od 0 (brak lub minimalne zagrożenie) do 4 (ekstremalne/śmiertelne zagrożenie)." },
-  { id: "fc-45", category: "HazMat / NFPA 704", q: "Jakie są 3 strefy kontroli miejsca zdarzenia HazMat?", a: "Hot Zone (bezpośrednie zagrożenie, pełne PPE), Warm Zone (korytarz dekontaminacji) oraz Cold Zone (sztab IC, Staging, EMS i wsparcie)." },
+  { id: "fc-45", category: "HazMat / NFPA 704", q: "Jakie są 3 strefy kontroli miejsca zdarzenia HazMat?", a: "Hot Zone (bezpośrednie zagrożenie, pełne PPE), Warm Zone (korytarz dekontaminacji) oraz Cold Zone (sztab IC, Staging, EMT i wsparcie)." },
 ];
 
 export const EXAM_QUESTIONS = [
@@ -227,7 +227,7 @@ export const EXAM_QUESTIONS = [
     question: "Kiedy uruchamia się Unified Command (Dowództwo Zunifikowane)?",
     options: ["Tylko podczas ćwiczeń w remizie", "Gdy w działaniach bierze udział wiele służb/jurysdykcji wymagających wspólnego planu (IAP)", "Wyłącznie przy pożarze śmietnika", "Gdy żaden oficer nie jest obecny na służbie"],
     correct: 1,
-    explanation: "Unified Command pozwala dowódcom np. SAFD, LSPD i EMS wspólnie zarządzać incydentem bez utraty odpowiedzialności za własne siły.",
+    explanation: "Unified Command pozwala dowódcom np. SAFD, LSPD i EMT wspólnie zarządzać incydentem bez utraty odpowiedzialności za własne siły.",
   },
   {
     id: "eq-12",
@@ -303,7 +303,7 @@ export const EXAM_QUESTIONS = [
   },
   {
     id: "eq-21",
-    category: "EMS",
+    category: "EMT",
     question: "Od której czynności rozpoczyna się badanie pacjenta urazowego w schemacie XABCDE?",
     options: ["Badania temperatury ciała", "Sprawdzenia dokumentu tożsamości", "Natychmiastowego opanowania masywnego krwotoku zagrażającego życiu (X)", "Wywiadu o ostatnim posiłku"],
     correct: 2,
@@ -311,7 +311,7 @@ export const EXAM_QUESTIONS = [
   },
   {
     id: "eq-22",
-    category: "EMS",
+    category: "EMT",
     question: "Jaki kolor opaski segregacyjnej w systemie START oznacza pacjenta „natychmiastowego” (ciężkiego, z szansą na przeżycie przy szybkiej pomocy)?",
     options: ["Zielony", "Żółty", "Czerwony", "Czarny"],
     correct: 2,
@@ -319,7 +319,7 @@ export const EXAM_QUESTIONS = [
   },
   {
     id: "eq-23",
-    category: "EMS",
+    category: "EMT",
     question: "Czym różni się zakres kompetencji Paramedic (ALS) od EMT (BLS)?",
     options: ["Paramedic może m.in. podawać leki dożylnie, intubować i interpretować EKG", "Nie różni się niczym", "EMT prowadzi operacje chirurgiczne w ambulansie", "Paramedic nie może używać AED"],
     correct: 0,
@@ -360,10 +360,10 @@ export const EXAM_QUESTIONS = [
   {
     id: "eq-28",
     category: "HazMat / NFPA 704",
-    question: "W której strefie HazMat znajduje się stanowisko dowodzenia (IC), Staging Area i zespoły EMS?",
+    question: "W której strefie HazMat znajduje się stanowisko dowodzenia (IC), Staging Area i zespoły EMT?",
     options: ["Hot Zone (Exclusion)", "Warm Zone (Decon)", "Cold Zone (Support)", "Wewnątrz obłoku oparów"],
     correct: 2,
-    explanation: "Sztab IC, Staging i zwykłe zespoły EMS zawsze pozostają w strefie czystej - Cold Zone.",
+    explanation: "Sztab IC, Staging i zwykłe zespoły EMT zawsze pozostają w strefie czystej - Cold Zone.",
   },
   {
     id: "eq-29",
@@ -417,7 +417,7 @@ export const INSTRUCTOR_CHECKLISTS = [
       "Złożenie zwięzłego raportu CAN (Conditions, Actions, Needs) z odcinka bojowego.",
       "Poprawna odpowiedź na żądanie PAR z zachowaniem systemu Accountability.",
       "Wykonanie symulowanego zgłoszenia MAYDAY ze wszystkimi elementami schematu LUNAR.",
-      "Omówienie zasad Transfer of Command, Staging Area oraz Unified Command (współpraca z LSPD/BCSO/EMS).",
+      "Omówienie zasad Transfer of Command, Staging Area oraz Unified Command (współpraca z LSPD/BCSO/EMT).",
     ],
   },
   {

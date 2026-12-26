@@ -11,10 +11,10 @@ export const SOP_GROUPS = [
   { id: "admin", code: "100", title: "Administracja i Organizacja", shortTitle: "Organizacja", icon: "Shield", accent: "#ef4444", description: "Stopnie, zasady służby, mundury, wyposażenie PPE/SCBA i flota pojazdów." },
   { id: "comms", code: "200", title: "Łączność i Dowodzenie", shortTitle: "Radio i ICS", icon: "Radio", accent: "#38bdf8", description: "Znaki wywoławcze, Clear Speech + Kody 1, 2, 3, 4, 6, 7, ICS i współpraca służb." },
   { id: "fire", code: "300", title: "Procedury Gaśnicze", shortTitle: "Gaśnictwo", icon: "Flame", accent: "#f97316", description: "Fizyka pożaru, budynki, pojazdy w tym EV oraz pożary lasów (LCES)." },
-  { id: "ems", code: "400", title: "Ratownictwo Medyczne (EMS)", shortTitle: "EMS", icon: "HeartPulse", accent: "#fb7185", description: "Schemat 3S + c-ABCDE, RKO/AED (AHA), EMT vs Paramedic, START i MIST." },
+  { id: "ems", code: "400", title: "Ratownictwo Medyczne (EMT)", shortTitle: "EMT", icon: "HeartPulse", accent: "#fb7185", description: "Schemat 3S + c-ABCDE, RKO/AED (AHA), EMT vs Paramedic, START i MIST." },
   { id: "rescue", code: "500", title: "Ratownictwo i HazMat", shortTitle: "Ratownictwo", icon: "Biohazard", accent: "#a855f7", description: "Wypadki drogowe, sprzęt hydrauliczny, NFPA 704, ERG i ratownictwo specjalne." },
   { id: "ops", code: "600", title: "Wezwania i Szkolenia", shortTitle: "Wezwania", icon: "Siren", accent: "#e5c158", description: "16 praktycznych kart wezwań alarmowych i program Akademii Probie." },
-  { id: "divisions", code: "700", title: "Dywizje i Wydziały", shortTitle: "Dywizje", icon: "Award", accent: "#10b981", description: "Wydziały operacyjne SAFD: SAR, HAZMAT, EMS Bureau, Air Ops, Marine Unit i Fire Marshals Office." },
+  { id: "divisions", code: "700", title: "Dywizje i Wydziały", shortTitle: "Dywizje", icon: "Award", accent: "#10b981", description: "Wydziały operacyjne SAFD: SAR, HAZMAT, EMT Bureau, Air Ops, Marine Unit i Fire Marshals Office." },
 ];
 
 export const ALL_CHAPTERS = [

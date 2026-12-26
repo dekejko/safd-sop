@@ -16,7 +16,7 @@ export const SEC1_CHAPTERS = [
         title: "Czym jest SAFD - Station 18 i Stacja 69",
         type: "text",
         content: [
-          "San Andreas Fire Department (SAFD) odpowiada za gaszenie pożarów, ratownictwo medyczne (EMS), ratownictwo techniczne, chemiczne (HAZMAT) oraz akcje poszukiwawczo-ratownicze (Search & Rescue) na terenie stanu San Andreas.",
+          "San Andreas Fire Department (SAFD) odpowiada za gaszenie pożarów, ratownictwo medyczne (EMT - Emergency Medical Technician), ratownictwo techniczne, chemiczne (HAZMAT) oraz akcje poszukiwawczo-ratownicze (Search & Rescue) na terenie stanu San Andreas.",
           "Jednostka operuje ze stacji Station 18 (główna baza podręcznika, maskotka: Beavers) oraz Stacja 69. Obie obsługują wezwania miejskie, autostradowe oraz pożary terenów zielonych (WUI)."
         ]
       },
@@ -37,7 +37,7 @@ export const SEC1_CHAPTERS = [
         steps: [
           { title: "Wejście na służbę i przydział", desc: "Wchodzisz do remizy, meldujesz gotowość na radiu i w systemie CAD, zakładasz mundur stacyjny (Class B/C lub roboczy) i sprawdzasz, do jakiego wozu zostałeś przydzielony (np. Engine 46, Ladder 7, Rescue 1).", photoId: "fire_station" },
           { title: "Szybki przegląd wozu i SCBA", desc: "Sprawdzasz ciśnienie w butli SCBA (min. 90%), czy alarm bezruchu PASS działa, czy radio i latarka są naładowane oraz czy na wozie jest woda, węże i apteczka. Sprzęt sprawdzasz zawsze przed wyjazdem, nigdy dopiero na miejscu pożaru.", photoId: "equipment_inspection" },
-          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch spokojnie i szybko dobierasz ubranie do rodzaju zdarzenia (pełna bojówka z SCBA do ognia/dymu, bojówka bez SCBA do wypadku drogowego, mundur stacyjny na EMS), wsiadasz i zapinasz pasy bezpieczeństwa.", photoId: "alarm_turnout" },
+          { title: "Wyjazd na alarm", desc: "Po sygnale od Dispatch spokojnie i szybko dobierasz ubranie do rodzaju zdarzenia (pełna bojówka z SCBA do ognia/dymu, bojówka bez SCBA do wypadku drogowego, mundur stacyjny na EMT), wsiadasz i zapinasz pasy bezpieczeństwa.", photoId: "alarm_turnout" },
           { title: "Powrót, sprzątanie i raport", desc: "Po powrocie tankujesz wóz, uzupełniasz wodę, wymieniasz puste butle SCBA, suszysz węże i spłukujesz sadzę ze stroju. Po każdej akcji pożarniczej sporządzasz raport wraz ze zdjęciami w naszym systemie raportów (zakładka Raporty w SOP).", photoId: "fire_crew_briefing" },
         ]
       },
@@ -58,15 +58,14 @@ export const SEC1_CHAPTERS = [
         rows: [
           ["Command", "Fire Chief", "Szef departamentu, polityka, awanse, decyzje końcowe"],
           ["Command", "Chief Deputy", "Główny zastępca Fire Chief, nadzór nad pracą całego departamentu"],
-          ["Command", "Deputy Chief", "Zastępca szefa, nadzór nad operacjami i pionami specjalistycznymi"],
           ["Command", "Assistant Chief", "Asystent szefa, koordynacja działań operacyjnych i administracyjnych"],
           ["Command", "Battalion Chief", "Dowódca batalionu, przejmuje IC na dużych zdarzeniach"],
           ["Oficerowie stacji / sekcji", "Captain", "Dowódca stacji lub zmiany, nadzór nad wozami i załogą na akcji"],
           ["Oficerowie stacji / sekcji", "Lieutenant", "Zastępca dowódcy stacji, szkolenia, wsparcie IC"],
           ["Oficerowie stacji / sekcji", "Lieutenant Of SAR", "Dowódca sekcji Search & Rescue, koordynacja poszukiwań i ratownictwa"],
           ["Oficerowie stacji / sekcji", "Lieutenant Of HAZMAT", "Dowódca sekcji HAZMAT, nadzór nad akcjami chemicznymi i strefami"],
-          ["Pion medyczny (EMS)", "Paramedic In Charge", "Dowódca medyczny akcji, nadzór nad zespołami EMS"],
-          ["Pion medyczny (EMS)", "Certyfikowany Paramedic", "Ratownik medyczny z uprawnieniami ALS (EKG, leki, zaawansowane drogi)"],
+          ["Pion medyczny (EMT)", "Paramedic In Charge", "Dowódca medyczny akcji, nadzór nad zespołami EMT"],
+          ["Pion medyczny (EMT)", "Certyfikowany Paramedic", "Ratownik medyczny z uprawnieniami ALS (EKG, leki, zaawansowane drogi)"],
           ["Kadra operacyjna", "Engineer", "Kierowca-operator pompy, drabiny i sprzętu na pojeździe"],
           ["Kadra operacyjna", "Firefighter/Paramedic", "Strażak z uprawnieniami Paramedic (działania gaśnicze i ALS)"],
           ["Kadra operacyjna", "Firefighter", "Pełnoprawny strażak - działania gaśnicze, techniczne i BLS"],
@@ -82,7 +81,7 @@ export const SEC1_CHAPTERS = [
         items: [
           { title: "Search & Rescue", badge: "SAR", desc: "Poszukiwania zaginionych, ratownictwo wysokościowe, wodne i górskie. Sekcją kieruje Lieutenant Of SAR." },
           { title: "HAZMAT", badge: "Chemiczne", desc: "Substancje niebezpieczne, wycieki, detekcja, strefy Hot/Warm/Cold i dekontaminacja. Nadzór: Lieutenant Of HAZMAT." },
-          { title: "Emergency Medical Services", badge: "EMS", desc: "Zespoły medyczne BLS/ALS: Paramedic In Charge, Certyfikowany Paramedic oraz Firefighter/Paramedic." },
+          { title: "EMT (Emergency Medical Technician)", badge: "EMT", desc: "Zespoły medyczne BLS/ALS: Paramedic In Charge, Certyfikowany Paramedic oraz Firefighter/Paramedic." },
           { title: "Szkolenie z użycia drabiny", badge: "Certyfikat", desc: "Dodatkowe uprawnienie wymagane do bezpiecznej obsługi drabiny mechanicznej (Truck / Ladder Company)." },
           { title: "Station 18 i Stacja 69", badge: "Stacje", desc: "Przydziały stacyjne SAFD określają przypisanie do remizy, pełnione dyżury oraz dostęp do stref operacyjnych." },
           { title: "Pracownik cywilny", badge: "Wsparcie", desc: "Zaplecze logistyczne, administracyjne i techniczne wspierające pracę obu stacji." },
@@ -145,7 +144,7 @@ export const SEC1_CHAPTERS = [
         headers: ["Wariant", "Kiedy używasz", "Uwagi i przykład"],
         rows: [
           ["Class A", "Uroczystości, awanse, wizyty oficjalne", "Pełny mundur galowy - nie wyjeżdżasz w nim na pożar"],
-          ["Class B / C", "Dyżur w remizie, wyjazdy EMS, przeglądy i patrole", "Wygodna koszula / polo stacyjne; brak ochrony przed ogniem i szkłem"],
+          ["Class B / C", "Dyżur w remizie, wyjazdy EMT, przeglądy i patrole", "Wygodna koszula / polo stacyjne; brak ochrony przed ogniem i szkłem"],
           ["Bojówka BEZ SCBA", "Wypadki drogowe, zabezpieczenie drogi, cięcie blachy bez dymu", "Chroni przed szkłem, ostrym metalem i chłodem, nie krępuje ruchów"],
           ["Bojówka Z SCBA", "Pożary budynków, aut, garaży, gęsty dym, wycieki gazu", "Maska + butla obowiązkowe przed wejściem w każdy dym i atmosferę IDLH"],
         ]
@@ -157,10 +156,10 @@ export const SEC1_CHAPTERS = [
         intro: "Podział zestawów umundurowania dostępnych w szatni SAFD dla poszczególnych stopni, sekcji i załóg.",
         headers: ["Kategoria", "Dostępne stroje w szafce", "Przeznaczenie / warianty"],
         rows: [
-          ["Dowództwo (Command / Oficerowie)", "Fire Chief, Deputy Chief, Ass. Chief, Captain, Lieutenant", "Warianty Class A/B/C oraz bojówka (z SCBA lub bez)"],
+          ["Dowództwo (Command / Oficerowie)", "Fire Chief, Chief Deputy, Ass. Chief, Captain, Lieutenant", "Warianty Class A/B/C oraz bojówka (z SCBA lub bez)"],
           ["SPEC", "Hazmat", "Działania chemiczne i strefa skażona"],
           ["UNIT - Podstawowe wozy", "Engine, Ladder, Rescue Squad, Tanker", "Strój przypisany do załogi konkretnego typu wozu (z SCBA lub bez)"],
-          ["UNIT - Medyczne i operacyjne", "Paramedic, Engineer, Probationary, General Purpose", "Zespół EMS, kierowca-operator, kadet na okresie próbnym, strój ogólny"],
+          ["UNIT - Medyczne i operacyjne", "Paramedic, Engineer, Probationary, General Purpose", "Zespół EMT, kierowca-operator, kadet na okresie próbnym, strój ogólny"],
           ["UNIT - Jednostki specjalne i szkolenie", "Marine Unit, Air Ops, Fire Marshals Off., Instructors", "Ratownictwo wodne, operacje lotnicze, dochodzenia pożarowe, instruktorzy"],
         ]
       },
@@ -221,7 +220,7 @@ export const SEC1_CHAPTERS = [
         rows: [
           ["Czarny / Żółty", "Firefighter / Probationary Firefighter", "Załoga bojowa, strażacy operacyjni oraz kadeci na okresie próbnym"],
           ["Czerwony / Pomarańczowy", "Captain / Lieutenant", "Oficerowie stacji, dowódcy zastępów i sekcji (w tym SAR / HAZMAT)"],
-          ["Biały", "Chief / Command", "Dowództwo departamentu (Fire Chief, Chief Deputy, Deputy Chief, Assistant Chief, Battalion Chief)"],
+          ["Biały", "Chief / Command", "Dowództwo departamentu (Fire Chief, Chief Deputy, Assistant Chief, Battalion Chief)"],
         ]
       },
       {
@@ -245,8 +244,8 @@ export const SEC1_CHAPTERS = [
           { id: "eq-stabilizer", title: "Stabilizator pojazdu (Podpora)", badge: "Stabilizacja", photoId: "vehicle_stabilization", desc: "Teleskopowa podpora z pasem zapadkowym do zabezpieczenia rozbitego lub leżącego na boku auta przed cięciem." },
           { id: "eq-ppv", title: "Wentylator oddymiający (PPV)", badge: "Wentylacja", photoId: "eq_ppv_fan", desc: "Ustawiany przed wejściem do budynku, aby szybko wypchnąć dym po opanowaniu ognia (tylko na rozkaz dowódcy)." },
           { id: "eq-pump", title: "Motopompa przenośna", badge: "Woda", photoId: "eq_portable_pump", desc: "Przenośna pompa spalinowa do poboru wody ze zbiorników, stawów lub pompowania wody z zalanych pomieszczeń." },
-          { id: "eq-stretcher", title: "Nosze ratownicze (EMS)", badge: "EMS", photoId: "eq_stretcher", desc: "Nosze na kółkach z blokadą do bezpiecznego transportu poszkodowanego do ambulansu." },
-          { id: "eq-ems", title: "Torba medyczna R1 / EMS / AED", badge: "Medyczne", photoId: "medical_kit_ems", desc: "Zestaw R1 / BLS: opatrunki, staza taktyczna, kołnierz, worek AMBU (BVM), tlen i defibrylator AED." },
+          { id: "eq-stretcher", title: "Nosze ratownicze (EMT)", badge: "EMT", photoId: "eq_stretcher", desc: "Nosze na kółkach z blokadą do bezpiecznego transportu poszkodowanego do ambulansu." },
+          { id: "eq-ems", title: "Torba medyczna R1 / EMT / AED", badge: "Medyczne", photoId: "medical_kit_ems", desc: "Zestaw R1 / BLS: opatrunki, staza taktyczna, kołnierz, worek AMBU (BVM), tlen i defibrylator AED." },
         ]
       },
       {
@@ -267,8 +266,8 @@ export const SEC1_CHAPTERS = [
     groupId: "admin",
     title: "Flota Pojazdów SAFD",
     shortTitle: "Flota Pojazdów",
-    badge: "9 wozów + EMS",
-    summary: "Aktualna flota pojazdów SAFD: 9 jednostek gaśniczych, ratowniczych, dowódczych i lotniczych oraz planowane karetki EMS (wkrótce).",
+    badge: "9 wozów + EMT",
+    summary: "Aktualna flota pojazdów SAFD: 9 jednostek gaśniczych, ratowniczych, dowódczych i lotniczych oraz planowane karetki EMT (wkrótce).",
     tags: ["pojazdy", "flota", "engine", "engine 46", "ladder", "ladder 7", "tanker", "tanker 88", "rescue", "rescue 1", "squad 8", "command post", "ofc", "st18", "battalion", "battalion 15", "guardian", "air ops", "smiglowiec", "karetka", "ambulans", "ems", "hazmat"],
     sourceIds: ["nfpa_1901", "nfpa_1710", "lafd", "lacofd", "calfire"],
     sections: [
@@ -281,11 +280,11 @@ export const SEC1_CHAPTERS = [
       },
       {
         id: "ch-104-s1b",
-        title: "Karetki EMS w drodze",
+        title: "Karetki EMT w drodze",
         type: "alert",
         level: "info",
         alertTitle: "Aktualizacja floty",
-        content: "Karetki EMS (BLS / ALS) dojdą do floty SAFD w ramach kolejnej dostawy pojazdów transportowych."
+        content: "Karetki EMT (BLS / ALS) dojdą do floty SAFD w ramach kolejnej dostawy pojazdów transportowych."
       },
       {
         id: "ch-104-s2",
@@ -302,7 +301,7 @@ export const SEC1_CHAPTERS = [
           ["Office of the Fire Chief (OFC ST18)", "OFC ST18", "1-2 osoby", "Pojazd dowódczy Office of the Fire Chief (nadzór i koordynacja Command)"],
           ["Battalion Chief (Battalion 15)", "BATTALION 15", "1-2 osoby", "Szybki dojazd, rozpoznanie i przejęcie roli Incident Commander (IC)"],
           ["Air Ops Helicopter (Guardian)", "GUARDIAN / AIR OPS", "2-3 osoby", "Poszukiwania górskie (SAR), rozpoznanie pożarów lasów i wsparcie z powietrza"],
-          ["Ambulance / Karetka EMS (wkrótce)", "EMS (wkrótce)", "2 ratowników", "Zabezpieczenie medyczne i transport poszkodowanych (BLS / ALS)"],
+          ["Ambulance / Karetka EMT (wkrótce)", "EMT (wkrótce)", "2 ratowników", "Zabezpieczenie medyczne i transport poszkodowanych (BLS / ALS)"],
         ]
       },
       {
@@ -323,7 +322,7 @@ export const SEC1_CHAPTERS = [
               "Klucz hydrantowy oraz gaśnica przenośna",
               "Aparaty SCBA z maskami, zapasowe butle oraz system PASS",
               "Halligan + topór (Irons), kamera termowizyjna (TIC) i detektor wielogazowy",
-              "Torba medyczna R1 / EMS, staza taktyczna, worek AMBU (BVM), tlen i AED",
+              "Torba medyczna R1 / EMT, staza taktyczna, worek AMBU (BVM), tlen i AED",
               "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
             ],
             mustCheck: [
@@ -345,7 +344,7 @@ export const SEC1_CHAPTERS = [
               "Halligan + topór (Irons), piła ratownicza (tarczowa) i wentylator oddymiający (PPV)",
               "Aparaty SCBA z zapasowymi butlami, system PASS i kamera termowizyjna (TIC)",
               "Liny robocze i asekuracyjne oraz uprzęże do podstawowej asekuracji",
-              "Torba medyczna R1 / EMS, staza taktyczna, AED i gaśnica przenośna",
+              "Torba medyczna R1 / EMT, staza taktyczna, AED i gaśnica przenośna",
               "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
             ],
             mustCheck: [
@@ -368,7 +367,7 @@ export const SEC1_CHAPTERS = [
               "Motopompa przenośna do poboru wody ze zbiorników otwartych",
               "Narzędzia leśne (Pulaski, McLeod) i gaśnica przenośna",
               "Aparat SCBA, pachołki drogowe, kamizelki ANSI, radiostacja i latarka",
-              "Podstawowa torba medyczna R1 / EMS"
+              "Podstawowa torba medyczna R1 / EMT"
             ],
             mustCheck: [
               "Pełne napełnienie zbiornika wody oraz szczelność zaworu zrzutowego",
@@ -390,7 +389,7 @@ export const SEC1_CHAPTERS = [
               "Piła ratownicza (tarczowa), Halligan + topór (Irons) i wentylator PPV",
               "Liny robocze i asekuracyjne, uprzęże, trójnóg ratowniczy i ochrona krawędzi",
               "Aparaty SCBA, zapasowe butle, kamera TIC i detektor wielogazowy",
-              "Torba medyczna R1 / EMS, kołnierz, deska, nosze, staza, tlen i AED",
+              "Torba medyczna R1 / EMT, kołnierz, deska, nosze, staza, tlen i AED",
               "Pachołki drogowe, kamizelki ANSI, radiostacje i latarki"
             ],
             mustCheck: [
@@ -413,7 +412,7 @@ export const SEC1_CHAPTERS = [
               "Poradnik ERG, lornetka do odczytu tablic DOT / NFPA 704 i taśma strefowa",
               "Zestaw dekontaminacyjny (baseny, prysznic wstępny, worki na skażony sprzęt)",
               "Aparaty SCBA z zapasowymi butlami, system PASS oraz Halligan + topór (Irons)",
-              "Torba medyczna R1 / EMS, tlen medyczny, pachołki drogowe i kamizelki ANSI"
+              "Torba medyczna R1 / EMT, tlen medyczny, pachołki drogowe i kamizelki ANSI"
             ],
             mustCheck: [
               "Szczelność i kompletność kombinezonów Level A / B (brak rozdarć, sprawne zamki)",
@@ -434,7 +433,7 @@ export const SEC1_CHAPTERS = [
               "Kamizelki funkcyjne IC i Safety Officer",
               "Radiostacje taktyczne (zapasowe baterie) i lornetka",
               "Poradnik ERG oraz mapy sektorów i dokumentacja raportowa",
-              "Gaśnica przenośna, torba medyczna R1 / EMS i AED",
+              "Gaśnica przenośna, torba medyczna R1 / EMT i AED",
               "Pachołki drogowe, kamizelki ANSI i latarki"
             ],
             mustCheck: [
@@ -456,7 +455,7 @@ export const SEC1_CHAPTERS = [
               "Radiostacje taktyczne i lornetka do zdalnego rozpoznania",
               "Poradnik ERG i dokumentacja operacyjna",
               "Aparat SCBA, bojówka dowódcza z białym hełmem",
-              "Torba medyczna R1 / EMS, staza taktyczna, AED i gaśnica przenośna",
+              "Torba medyczna R1 / EMT, staza taktyczna, AED i gaśnica przenośna",
               "Kamizelki odblaskowe ANSI, pachołki drogowe i latarka"
             ],
             mustCheck: [
@@ -477,7 +476,7 @@ export const SEC1_CHAPTERS = [
               "Kamera termowizyjna (TIC), detektor wielogazowy i lornetka",
               "Poradnik ERG oraz radiostacje taktyczne",
               "Pełna bojówka, biały hełm, aparat SCBA z zapasową butlą i PASS",
-              "Torba medyczna R1 / EMS, staza taktyczna, tlen, AED i gaśnica przenośna",
+              "Torba medyczna R1 / EMT, staza taktyczna, tlen, AED i gaśnica przenośna",
               "Pachołki drogowe, taśma strefowa, kamizelki ANSI i latarka"
             ],
             mustCheck: [
@@ -498,7 +497,7 @@ export const SEC1_CHAPTERS = [
               "Radiostacje lotnicze / taktyczne oraz lornetka do rozpoznania",
               "Kamera termowizyjna (TIC) do poszukiwań osób i wykrywania zarzewi",
               "Liny ratownicze, uprzęże oraz podstawowy zestaw do ewakuacji SAR",
-              "Torba medyczna R1 / EMS, staza taktyczna, tlen medyczny i AED",
+              "Torba medyczna R1 / EMT, staza taktyczna, tlen medyczny i AED",
               "Kamizelki PFD (przy lotach nad wodą) i gaśnica przenośna",
               "Latarki i elementy oznaczenia punktu lądowiska LZ"
             ],
@@ -511,14 +510,14 @@ export const SEC1_CHAPTERS = [
           },
           {
             id: "veh-ambulance",
-            title: "Ambulance / Karetka EMS (wkrótce)",
-            badge: "EMS (wkrótce)",
+            title: "Ambulance / Karetka EMT (wkrótce)",
+            badge: "EMT (wkrótce)",
             meta: "Obsada: 2 ratowników",
             photoId: "veh_ambulance",
             desc: "Karetki pogotowia (BLS / ALS) do zabezpieczenia i transportu poszkodowanych - w planach wdrożenia do floty SAFD.",
             equipment: [
-              "Nosze ratownicze (EMS), deska ortopedyczna i kołnierze szyjne",
-              "Torba medyczna R1 / EMS, staza taktyczna, opatrunki i worek AMBU (BVM)",
+              "Nosze ratownicze (EMT), deska ortopedyczna i kołnierze szyjne",
+              "Torba medyczna R1 / EMT, staza taktyczna, opatrunki i worek AMBU (BVM)",
               "Tlen medyczny (butle główna i przenośna) oraz defibrylator AED",
               "Monitor / defibrylator ALS i torba leków (WYŁĄCZNIE dla Paramedic)",
               "Radiostacje, latarki, kamizelki ANSI i gaśnica przenośna"

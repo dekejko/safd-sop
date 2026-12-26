@@ -91,7 +91,7 @@ export const SEC5_CHAPTERS = [
           { title: "Wyłącz prąd i sprawdź zagrożenia", desc: "Wyciek paliwa, pożar, typ napędu (benzyna/LPG/EV). Odłącz najpierw czarny minus (-) na akumulatorze 12V.", photoId: "car_battery_12v" },
           { title: "Uwolnienie hydrauliczne (Peel & Peek)", desc: "Najpierw sprawdź klamki (Try before you pry), potem zdejmij plastik ze słupków A/B/C i użyj nożyc/rozpieraka.", photoId: "traffic_accident_extrication" },
           { title: "Ochrona pacjenta podczas cięcia", desc: "Jeden ratownik cały czas przy osobie w środku: rozmowa, stabilizacja szyi i koc chroniący przed szkłem.", photoId: "patient_protection_extrication" },
-          { title: "Ewakuacja i przekazanie EMS", desc: "Delikatne wysunięcie na deskę/nosze, przekazanie MIST załodze ambulansu i sprzątnięcie jezdni.", photoId: "eq_stretcher" },
+          { title: "Ewakuacja i przekazanie EMT", desc: "Delikatne wysunięcie na deskę/nosze, przekazanie MIST załodze ambulansu i sprzątnięcie jezdni.", photoId: "eq_stretcher" },
         ]
       },
       {

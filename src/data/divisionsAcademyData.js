@@ -282,7 +282,7 @@ export const DIVISIONS_ACADEMY = [
         ["Liny / Wysokość", "2 niezależne liny + Buddy Check", "Uprząż, 2 liny, kask, ochrona krawędzi"],
         ["Przestrzeń zamknięta", "Pomiar na 3 poziomach + wentylacja", "Detektor 4-gazowy, trójnóg, SCBA"],
         ["Gruzowisko (US&R)", "ALL QUIET + znak FEMA X", "Nasłuch, latarka, kask, podpory"],
-        ["Uraz wiszenia", "Szybka ewakuacja (15-20 min)", "System wyciągowy, wsparcie EMS"],
+        ["Uraz wiszenia", "Szybka ewakuacja (15-20 min)", "System wyciągowy, wsparcie EMT"],
         ["Ciężkie MVC", "Try before you pry + Peel & Peek", "Kliny, podpory, nożyce, rozpierak, koc"],
         ["Gazy (normy)", "O2: 19,5-23,5% / LEL < 10%", "Monitorowanie ciągłe podczas pracy"],
       ],
@@ -319,7 +319,7 @@ export const DIVISIONS_ACADEMY = [
       { step: 1, title: "Zabezpieczenie i ocena ryzyka", action: "Ustawiasz Rescue 1 pod kątem, wyłączasz media (prąd/gaz) i wyznaczasz strefę zagrożenia przed podejściem do gruzu lub włazu.", radio: "Rescue 1 na miejscu Kod 6. Zabezpieczamy teren i sprawdzamy stabilność konstrukcji." },
       { step: 2, title: "Pomiar gazów lub ALL QUIET", action: "W studzience mierzysz O2, LEL, CO i H2S na 3 poziomach; na gruzowisku zarządzasz minutę ciszy do nasłuchu.", radio: "Wszystkie jednostki, tu Rescue 1: zarządzam ALL QUIET na 60 sekund, wyłączyć silniki." },
       { step: 3, title: "Stabilizacja i system dwulinowy", action: "Rozstawiasz trójnóg lub podpory, budujesz dwie niezależne liny (roboczą i asekuracyjną), osłaniasz krawędzie i robisz Buddy Check.", radio: "IC od Rescue 1: system dwulinowy i asekuracja gotowe, ratownik wchodzi." },
-      { step: 4, title: "Wydobycie i ochrona poszkodowanego", action: "Uwalniasz osobę bez pośpiechu (Peel & Peek przy aucie, szybkie opuszczenie z uprzęży przy Suspension Trauma) i przekazujesz ją EMS.", radio: "IC od Rescue 1: poszkodowany wydobyty, przytomny, przekazany zespołowi EMS." },
+      { step: 4, title: "Wydobycie i ochrona poszkodowanego", action: "Uwalniasz osobę bez pośpiechu (Peel & Peek przy aucie, szybkie opuszczenie z uprzęży przy Suspension Trauma) i przekazujesz ją EMT.", radio: "IC od Rescue 1: poszkodowany wydobyty, przytomny, przekazany zespołowi EMT." },
       { step: 5, title: "Znak FEMA X i przegląd lin", action: "Oznaczasz przeszukany budynek znakiem X, sprawdzasz liny po użyciu i spisujesz raport ze zdjęciami w zakładce Raporty.", radio: "Rescue 1: sektor przeszukany, znak X postawiony, brak innych poszkodowanych." },
     ],
     practicalChecklist: [
@@ -329,7 +329,7 @@ export const DIVISIONS_ACADEMY = [
       "Prawidłowe zarządzenie ALL QUIET i nasłuch na gruzowisku.",
       "Poprawne rozpisanie wszystkich 4 ćwiartek znaku FEMA X.",
       "Stabilizacja wraku klinami/podporami i sprawdzenie Peel & Peek.",
-      "Sprawne przekazanie uwolnionego poszkodowanego zespołowi EMS (MIST).",
+      "Sprawne przekazanie uwolnionego poszkodowanego zespołowi EMT (MIST).",
     ],
   },
   {
@@ -500,8 +500,8 @@ export const DIVISIONS_ACADEMY = [
   {
     id: "ems-bureau",
     number: "04",
-    title: "EMS Bureau",
-    subtitle: "Opieka BLS vs ALS, XABCDE, stany nagłe, START i PCR",
+    title: "EMT Bureau",
+    subtitle: "Emergency Medical Technician - BLS vs ALS, XABCDE, START i PCR",
     kind: "division",
     kindLabel: "Wydział SOP + Certyfikat",
     accent: "#fb7185",
@@ -509,7 +509,7 @@ export const DIVISIONS_ACADEMY = [
     standard: "NHTSA / AHA",
     supervisor: "Paramedic In Charge",
     fleet: "Ambulans / Rescue 1 / Engine 46",
-    uniform: "EMS / Class B",
+    uniform: "EMT / Class B",
     sopChapterId: "ch-703",
     heroPhotoId: "div_ems_als_monitor",
     shortDesc: "Kompletny zestaw wiedzy ratowniczej: uprawnienia EMT vs Paramedic, schemat XABCDE, stany nagłe (FAST, zawał, wstrząs), RKO/AED, SMR i segregacja START.",
@@ -649,7 +649,7 @@ export const DIVISIONS_ACADEMY = [
       { step: 1, title: "3S i bezpieczeństwo miejsca", action: "Oceniasz zagrożenia (ruch, agresja, Stage Away przy broni), zakładasz rękawiczki i oceniasz liczbę poszkodowanych.", radio: "Ambulance na miejscu Kod 6. Teren bezpieczny, 1 pacjent nieprzytomny, oceniamy stan." },
       { step: 2, title: "c-ABCDE i tamowanie krwotoku", action: "Najpierw opanowujesz masywny krwotok stazą (zapisujesz godzinę), udrażniasz drogi oddechowe i oceniasz oddech 10 sekund.", radio: "Dispatch od Ambulance: brak oddechu, rozpoczynamy RKO i podłączamy AED." },
       { step: 3, title: "RKO 100-120/min i AED lub tlen", action: "Przy NZK wykonujesz RKO i zmieniasz się co 2 minuty; przy przytomnym robisz SAMPLE/OPQRST, tlen lub pozycję boczną.", radio: "ALS na miejscu: pierwsze wyładowanie AED wykonane, kontynuujemy uciski." },
-      { step: 4, title: "Stabilizacja i załadunek na nosze", action: "Przy urazach stabilizujesz kręgosłup (SMR), okrywasz kocem przed hipotermią i bezpiecznie przypinasz pacjenta pasami.", radio: "IC od EMS: pacjent zabezpieczony na noszach, ruszamy Kod 3 do szpitala." },
+      { step: 4, title: "Stabilizacja i załadunek na nosze", action: "Przy urazach stabilizujesz kręgosłup (SMR), okrywasz kocem przed hipotermią i bezpiecznie przypinasz pacjenta pasami.", radio: "IC od EMT: pacjent zabezpieczony na noszach, ruszamy Kod 3 do szpitala." },
       { step: 5, title: "Przekazanie MIST i raport PCR", action: "Przekazujesz pacjenta w szpitalu krótkim raportem MIST, uzupełniasz tlen/opatrunki i wprowadzasz raport w systemie SOP.", radio: "Szpital od Ambulance: MIST przekazany, wracamy na gotowość po uzupełnieniu sprzętu." },
     ],
     practicalChecklist: [
@@ -926,7 +926,7 @@ export const DIVISIONS_ACADEMY = [
         doList: [
           "Śledź kierunek dryfu i wyznacz obserwatora w dół rzeki.",
           "Wcześnie wzywaj wsparcie łodzi oraz śmigłowca przy otwartej wodzie.",
-          "Zabezpiecz miejsce dla EMS do ogrzania poszkodowanego.",
+          "Zabezpiecz miejsce dla EMT do ogrzania poszkodowanego.",
         ],
         dontList: [
           "Nie trać kontaktu wzrokowego z osobą w wodzie (wskazuj ją ręką!).",
@@ -957,7 +957,7 @@ export const DIVISIONS_ACADEMY = [
       ],
       radioSamples: [
         { label: "Zgłoszenie osoby w nurcie", text: "Dispatch od Rescue 1: osoba w szybkim nurcie kanału Vespucci, załoga w PFD na brzegu. Spotter ustawiony w dół prądu." },
-        { label: "Zakończenie akcji rzutką", text: "IC od Rescue 1: poszkodowany wyciągnięty na brzeg rzutką, przytomny z wychłodzeniem, przekazany do EMS." },
+        { label: "Zakończenie akcji rzutką", text: "IC od Rescue 1: poszkodowany wyciągnięty na brzeg rzutką, przytomny z wychłodzeniem, przekazany do EMT." },
       ],
     },
     quiz: [
@@ -973,14 +973,14 @@ export const DIVISIONS_ACADEMY = [
       { role: "Dowódca odcinka wodnego", task: "Ocenia prędkość nurtu, zatory Strainers i wybiera kolejność Reach-Throw-Row-Go.", gear: "Kamizelka PFD, kask wodny, radiostacja" },
       { role: "Ratownik rzutki (Throw Bag)", task: "Rzuca worek za osobę z okrzykiem LINA! i ściąga wahadłem na spokojny brzeg.", gear: "Rzutka ratownicza, PFD, gwizdek" },
       { role: "Downstream Spotter", task: "Stoi w dół rzeki jako asekuracja gotowa przechwycić osobę, którą porwie nurt.", gear: "PFD, rzutka zapasowa, radiostacja" },
-      { role: "Zabezpieczenie EMS na brzegu", task: "Ogrzewa poszkodowanego, zdejmuje mokrą odzież i monitoruje hipotermię.", gear: "Torba R1, koce termiczne, tlen, nosze" },
+      { role: "Zabezpieczenie EMT na brzegu", task: "Ogrzewa poszkodowanego, zdejmuje mokrą odzież i monitoruje hipotermię.", gear: "Torba R1, koce termiczne, tlen, nosze" },
     ],
     scenarioSteps: [
       { step: 1, title: "Zrzucenie bojówki i założenie PFD", action: "Nikt nie zbliża się do brzegu w ciężkiej bojówce Turnout Gear. Zakładasz wyłącznie kamizelkę PFD i kask wodny.", radio: "Rescue 1 na miejscu Kod 6 nad kanałem. Zakładamy PFD, brak wejść w bojówce." },
       { step: 2, title: "Ocena nurtu i ustawienie Spottera", action: "Wysyłasz obserwatora (Spotter) w dół prądu z rzutką i oceniasz przeszkody (zatory gałęzi, progi wodne).", radio: "IC od Rescue 1: Spotter ustawiony 100 m w dół nurtu, monitorujemy poszkodowanego." },
       { step: 3, title: "Reach i Throw z brzegu", action: "Najpierw próbujesz podać kij lub pas; jeśli za daleko, krzyczysz LINA! i rzucasz rzutkę nieco za poszkodowanego.", radio: "Ratownik z brzegu: rzutka trafiona, osoba trzyma linę, ściągamy wahadłem." },
       { step: 4, title: "Ewakuacja na bezpieczny brzeg", action: "Wyciągasz osobę z wody ostrożnie, sprawdzasz przytomność i oddech oraz unikasz gwałtownego ruchu przy wyziębieniu.", radio: "IC od Rescue 1: osoba na północnym brzegu, przytomna i mocno wychłodzona." },
-      { step: 5, title: "Profilaktyka hipotermii i raport", action: "Zdejmujesz mokre ubranie, okrywasz kocem termicznym, przekazujesz EMS i spisujesz raport ze zdjęciami.", radio: "Rescue 1 melduje Kod 4, poszkodowany przekazany EMS, suszymy sprzęt." },
+      { step: 5, title: "Profilaktyka hipotermii i raport", action: "Zdejmujesz mokre ubranie, okrywasz kocem termicznym, przekazujesz EMT i spisujesz raport ze zdjęciami.", radio: "Rescue 1 melduje Kod 4, poszkodowany przekazany EMT, suszymy sprzęt." },
     ],
     practicalChecklist: [
       "Rezygnacja z bojówki przy wodzie - poprawne założenie PFD i kasku wodnego.",
@@ -1252,7 +1252,7 @@ export const DIVISIONS_ACADEMY = [
       {
         title: "Ścieżka rozwoju: Probie -> Certyfikaty 01-07",
         photoId: "multi_agency_scene",
-        summary: "Nowy strażak najpierw kończy Akademię Probie i egzaminy ogólne (min. 80%). Potem rozwija się w wybranych certyfikatach: od Apparatus/Drabiny (01), przez SAR (02), HAZMAT (03), EMS (04), aż po Air Ops, Marine i FMO.",
+        summary: "Nowy strażak najpierw kończy Akademię Probie i egzaminy ogólne (min. 80%). Potem rozwija się w wybranych certyfikatach: od Apparatus/Drabiny (01), przez SAR (02), HAZMAT (03), EMT Bureau (04), aż po Air Ops, Marine i FMO.",
         doList: [
           "Zachęcaj nowych do systematycznych powtórek z fiszek i mini-quizów.",
           "Dopasuj kolejne uprawnienia do potrzeb obsady Station 18 i Stacja 69.",

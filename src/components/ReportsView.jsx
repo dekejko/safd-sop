@@ -38,7 +38,7 @@ const INCIDENT_CATEGORIES = [
   "Ratownictwo specjalistyczne",
   "Inne",
 ];
-const AGENCY_OPTIONS = ["LSPD", "LSSD", "SAHP", "SASPR", "EMS", "CAL FIRE", "Dispatch"];
+const AGENCY_OPTIONS = ["LSPD", "LSSD", "SAHP", "SASPR", "EMT", "CAL FIRE", "Dispatch"];
 const MAX_PHOTOS = 10;
 
 const EMPTY_FORM = {
@@ -845,7 +845,7 @@ export default function ReportsView({ isDark, initialReportId = "", onSelectRepo
                 </label>
                 <label className="space-y-1 text-xs font-bold block">
                   <span className="opacity-80">Poszkodowani</span>
-                  <input value={form.patients} onChange={(e) => setForm({ ...form, patients: e.target.value })} className={inputCls} placeholder="np. 1 osoba przekazana EMS" />
+                  <input value={form.patients} onChange={(e) => setForm({ ...form, patients: e.target.value })} className={inputCls} placeholder="np. 1 osoba przekazana EMT" />
                 </label>
                 <label className="space-y-1 text-xs font-bold block sm:col-span-2">
                   <span className="opacity-80">Użyty sprzęt / środki</span>

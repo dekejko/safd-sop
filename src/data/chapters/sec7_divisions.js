@@ -121,8 +121,8 @@ export const SEC7_CHAPTERS = [
             photoId: "vehicle_stabilization",
           },
           {
-            title: "Uwolnij pacjenta i przekaż EMS (MIST)",
-            desc: "Stosuj narzędzia hydrauliczne płynnie, chroniąc pacjenta przed szkłem i hałasem. Po ewakuacji przekaż go w formacie MIST zespołowi medycznemu.",
+            title: "Uwolnij pacjenta i przekaż EMT (MIST)",
+            desc: "Stosuj narzędzia hydrauliczne płynnie, chroniąc pacjenta przed szkłem i hałasem. Po ewakuacji przekaż go w formacie MIST zespołowi medycznemu (EMT).",
             photoId: "hydraulic_rescue_tool",
           },
         ],
@@ -324,28 +324,28 @@ export const SEC7_CHAPTERS = [
     id: "ch-703",
     groupId: "divisions",
     code: "703",
-    title: "EMS Bureau (Biuro Ratownictwa Medycznego)",
-    shortTitle: "EMS Bureau",
+    title: "EMT Bureau (Emergency Medical Technician)",
+    shortTitle: "EMT Bureau",
     badge: "NHTSA / AHA",
-    summary: "Wydział ratownictwa medycznego SAFD: podział BLS vs ALS, ocena pacjenta XABCDE + SAMPLE/OPQRST, stany nagłe, segregacja START i raporty PCR.",
+    summary: "Wydział ratownictwa medycznego SAFD (Emergency Medical Technician): podział BLS vs ALS, ocena pacjenta XABCDE + SAMPLE/OPQRST, stany nagłe, segregacja START i raporty PCR.",
     heroPhotoId: "div_ems_als_monitor",
-    tags: ["EMS", "BLS", "ALS", "Paramedic In Charge", "Certyfikowany Paramedic", "EMT", "START", "MIST", "PCR", "OPQRST", "FAST", "SMR"],
+    tags: ["EMT", "EMT Bureau", "Emergency Medical Technician", "BLS", "ALS", "Paramedic In Charge", "Certyfikowany Paramedic", "START", "MIST", "PCR", "OPQRST", "FAST", "SMR"],
     sections: [
       {
         id: "s703-roles",
-        title: "Podział ról w EMS Bureau (BLS vs ALS)",
+        title: "Podział ról w EMT Bureau (BLS vs ALS)",
         type: "table",
         headers: ["Stopień / Rola", "Poziom", "Uprawnienia i zadania", "Ograniczenie"],
         rows: [
-          ["Firefighter / EMT", "BLS (Podstawowy)", "3S, XABCDE, RKO, AED, staza taktyczna, opatrunki, tlenoterapia, stabilizacja SMR", "Brak wkłuć IV/IO, brak leków dożylnych, brak intubacji"],
+          ["Firefighter / EMT", "BLS (Emergency Medical Technician)", "3S, XABCDE, RKO, AED, staza taktyczna, opatrunki, tlenoterapia, stabilizacja SMR", "Brak wkłuć IV/IO, brak leków dożylnych, brak intubacji"],
           ["Firefighter/Paramedic", "ALS (Zaawansowany)", "Wszystko z BLS + EKG 12-odprowadzeniowe, wkłucia IV/IO, leki ACLS, zaawansowane drogi oddechowe", "Stosuje procedury wyłącznie zgodnie z protokołami"],
           ["Certyfikowany Paramedic", "ALS + Nadzór", "Prowadzenie najcięższych przypadków urazowych i kardiologicznych, weryfikacja PCR", "Odpowiada za poprawność terapii na scenie"],
-          ["Paramedic In Charge", "Kierownictwo EMS", "Rola Medical Group Supervisor przy zdarzeniach masowych, szkolenia i odbiory medyczne", "Koordynuje segregację i kierunek transportu do szpitali"],
+          ["Paramedic In Charge", "Kierownictwo EMT Bureau", "Rola Medical Group Supervisor przy zdarzeniach masowych, szkolenia i odbiory medyczne", "Koordynuje segregację i kierunek transportu do szpitali"],
         ],
       },
       {
         id: "s703-visuals",
-        title: "Wyposażenie i kluczowe procedury EMS (obrazkowo)",
+        title: "Wyposażenie i kluczowe procedury EMT (obrazkowo)",
         type: "cards",
         cols: 3,
         items: [
@@ -415,7 +415,7 @@ export const SEC7_CHAPTERS = [
       },
       {
         id: "s703-crew-roles",
-        title: "Podział ról w zespole EMS (Ambulance / Engine)",
+        title: "Podział ról w zespole EMT (Ambulance / Engine)",
         type: "table",
         headers: ["Rola", "Główne zadanie przy pacjencie", "Wyposażenie ze skrytek"],
         rows: [
@@ -435,7 +435,7 @@ export const SEC7_CHAPTERS = [
       },
       {
         id: "s703-radio",
-        title: "Przykładowe meldunki radiowe EMS",
+        title: "Przykładowe meldunki radiowe EMT",
         type: "radio",
         items: [
           {
@@ -661,7 +661,7 @@ export const SEC7_CHAPTERS = [
           ["Dowódca odcinka wodnego", "Ocena nurtu, przeszkód (Strainers / odwoje) i wybór metody Reach-Throw-Row-Go", "Radiostacja, kamizelka PFD, kask wodny"],
           ["Ratownik rzutki (Throw Bag)", "Celny rzut za poszkodowanego z okrzykiem LINA! i ściągnięcie wahadłem", "Rzutka ratownicza, kamizelka PFD, gwizdek"],
           ["Obserwator (Downstream Spotter)", "Stoi w dół nurtu z rzutką gotową na wypadek, gdyby ktoś się ześlizgnął", "Kamizelka PFD, rzutka, radiostacja"],
-          ["Zabezpieczenie EMS (brzeg)", "Przejęcie wyziębionego poszkodowanego i profilaktyka hipotermii", "Torba R1, koce termiczne, tlen, nosze"],
+          ["Zabezpieczenie EMT (brzeg)", "Przejęcie wyziębionego poszkodowanego i profilaktyka hipotermii", "Torba R1, koce termiczne, tlen, nosze"],
         ],
       },
       {
@@ -690,7 +690,7 @@ export const SEC7_CHAPTERS = [
           },
           {
             label: "Wyciągnięcie poszkodowanego",
-            text: "IC od Rescue 1: poszkodowany wydobyty rzutką na północnym brzegu, przytomny i wyziębiony. Przekazujemy zespołowi EMS do ogrzania i oceny.",
+            text: "IC od Rescue 1: poszkodowany wydobyty rzutką na północnym brzegu, przytomny i wyziębiony. Przekazujemy zespołowi EMT do ogrzania i oceny.",
             note: "Zawsze uwzględnij ryzyko hipotermii i zachłyśnięcia.",
           },
         ],

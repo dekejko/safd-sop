@@ -83,7 +83,7 @@ export const SEC6_CHAPTERS = [
       },
       {
         id: "ch-601-s2",
-        title: "Karty wezwań - wypadki, EMS i ratownictwo",
+        title: "Karty wezwań - wypadki, EMT i ratownictwo",
         type: "callout_grid",
         items: [
           {
@@ -91,7 +91,7 @@ export const SEC6_CHAPTERS = [
             title: "Wypadek drogowy / dachowanie",
             dispatch: "Auto na dachu w Banham Canyon, kierowca uwięziony w środku.",
             units: ["E18", "R18", "RA18", "LSSD"],
-            steps: ["Zabezpiecz drogę i załóż kamizelkę ANSI", "Stabilizuj auto podporami (struts) i klinami", "Zabezpiecz szybę i pasażera, odłącz aku", "Wykonaj dostęp hydrauliczny i przekaż pacjenta EMS"],
+            steps: ["Zabezpiecz drogę i załóż kamizelkę ANSI", "Stabilizuj auto podporami (struts) i klinami", "Zabezpiecz szybę i pasażera, odłącz aku", "Wykonaj dostęp hydrauliczny i przekaż pacjenta EMT"],
             radio: "E18: pojazd stabilizowany, 1 osoba uwięziona, przytomna. R18 wykonuje dostęp przez tylne drzwi."
           },
           {
@@ -103,7 +103,7 @@ export const SEC6_CHAPTERS = [
             radio: "Senora IC: 5 pojazdów, 6 poszkodowanych (2 czerwonych). Proszę o zamknięcie pasa północnego przez SAHP."
           },
           {
-            id: "call-cpr", category: "EMS", priority: "Krytyczny", photoId: "cpr_aed_training",
+            id: "call-cpr", category: "EMT", priority: "Krytyczny", photoId: "cpr_aed_training",
             title: "Nagłe zatrzymanie krążenia (RKO)",
             dispatch: "Mężczyzna ok. 55 lat upadł w Rockford Plaza, brak oddechu.",
             units: ["E18", "RA18 / M18"],
@@ -111,7 +111,7 @@ export const SEC6_CHAPTERS = [
             radio: "E18 na miejscu. Pacjent nieprzytomny bez oddechu, rozpoczęto RKO i podłączono AED."
           },
           {
-            id: "call-unresp", category: "EMS", priority: "Alarmowy", photoId: "ems_unconscious_care",
+            id: "call-unresp", category: "EMT", priority: "Alarmowy", photoId: "ems_unconscious_care",
             title: "Osoba nieprzytomna / duszność",
             dispatch: "Zgłoszenie o silnej duszności lub nieprzytomnej osobie przy Legion Square.",
             units: ["RA18", "E18"],
@@ -131,8 +131,8 @@ export const SEC6_CHAPTERS = [
             title: "Osoba na wysokości",
             dispatch: "Pracownik wisi w uprzęży na konstrukcji budowlanej na ok. 30 m.",
             units: ["R18", "HR18", "T18", "RA18"],
-            steps: ["Zabezpiecz teren pod obiektem", "Zadzwoń po zespół Rope Rescue / US&R", "Wdróż system dwulinowy (robocza + asekuracyjna)", "Po zdjęciu ocena EMS (ryzyko urazu wiszenia)"],
-            radio: "HR18: system linowy rozstawiony, ratownik schodzi do poszkodowanego. EMS w gotowości na dole."
+            steps: ["Zabezpiecz teren pod obiektem", "Zadzwoń po zespół Rope Rescue / US&R", "Wdróż system dwulinowy (robocza + asekuracyjna)", "Po zdjęciu ocena EMT (ryzyko urazu wiszenia)"],
+            radio: "HR18: system linowy rozstawiony, ratownik schodzi do poszkodowanego. EMT w gotowości na dole."
           },
           {
             id: "call-sar", category: "SAR", priority: "Priorytet", photoId: "mountain_sar_helicopter",
@@ -174,7 +174,7 @@ export const SEC6_CHAPTERS = [
           { title: "1. Poznanie stacji, wozów i mundurów", desc: "Zaczynasz od zapoznania się z Station 18 lub Stacja 69, łańcuchem dowodzenia oraz podstawowym przeglądem sprzętu (SCBA, PASS, radio, skrytki wozu)." },
           { title: "2. Trening praktyczny z instruktorem", desc: "Ćwiczysz podstawy gaszenia, rozwijania linii 1.75\"/5\", łączności Clear Speech (Kody 1, 2, 3, 4, 6, 7), stabilizacji aut i pierwszej pomocy BLS pod okiem instruktora." },
           { title: "3. Egzamin teoretyczny i 5 arkuszy FTD", desc: "Zdajesz test ogólny w zakładce Szkolenia (30 pytań, min. 80%) oraz zaliczasz praktycznie 5 arkuszy FTD (Pass / Retest)." },
-          { title: "4. Awans na Firefighter i wybór dywizji", desc: "Po pozytywnym odbiorze otrzymujesz stopień Firefighter i możesz robić dalsze certyfikaty specjalistyczne (01-08: drabina, SAR, HAZMAT, EMS, Air Ops, Marine, FMO)." },
+          { title: "4. Awans na Firefighter i wybór dywizji", desc: "Po pozytywnym odbiorze otrzymujesz stopień Firefighter i możesz robić dalsze certyfikaty specjalistyczne (01-08: drabina, SAR, HAZMAT, EMT Bureau, Air Ops, Marine, FMO)." },
         ]
       },
       {
@@ -189,7 +189,7 @@ export const SEC6_CHAPTERS = [
           ["Gaśnictwo", "Klasy pożarów, hydrant 5\", linia 1.75\", ciśnienie 6-8 bar, zasada 2-In/2-Out", "Symulacja pożaru domu"],
           ["Wypadki drogowe", "Blocking 20-30°, stabilizacja pojazdu, odpinanie minusa (-) i zasady EV", "Symulacja MVC"],
           ["Podstawy medyczne BLS", "3S + c-ABCDE, staza, RKO 100-120/min, AED, SAMPLE i przekazanie MIST", "Scenariusz medyczny"],
-          ["Dalsze specjalizacje (po awansie)", "Osobne certyfikaty: Drabina, SAR / US&R, HAZMAT, EMS, Air Ops, Marine, FMO", "Egzamin dywizyjny"],
+          ["Dalsze specjalizacje (po awansie)", "Osobne certyfikaty: Drabina, SAR / US&R, HAZMAT, EMT Bureau, Air Ops, Marine, FMO", "Egzamin dywizyjny"],
         ]
       },
       {
@@ -211,7 +211,7 @@ export const SEC6_CHAPTERS = [
           ["01", "Apparatus & Aerial Operations", "Obsługa autopompy w barach, dowóz wody Tanker 88 i drabina Ladder 7 (certyfikat)"],
           ["02", "Search & Rescue (SAR / US&R)", "Liny 2-linowe, gruzowisko ALL QUIET, przestrzenie zamknięte i ciężkie MVC"],
           ["03", "HAZMAT Division", "Wycieki chemii, NFPA 704, ERG, strefy Hot/Warm/Cold, Level A/B/C i Decon"],
-          ["04", "EMS Bureau", "BLS vs ALS, stany nagłe, segregacja START, tlenoterapia i raporty PCR"],
+          ["04", "EMT Bureau", "BLS vs ALS (Emergency Medical Technician), stany nagłe, segregacja START, tlenoterapia i raporty PCR"],
           ["05", "Air Operations", "Śmigłowiec Guardian, lądowiska LZ, wciągarka Hoist i zrzuty Bambi Bucket"],
           ["06", "Marine / Swiftwater Unit", "Ratownictwo wodne i portowe, zakaz bojówki w wodzie, rzutka Throw Bag"],
           ["07", "Fire Marshals Office (FMO)", "Dochodzenia popożarowe (V-pattern, Arson) oraz inspekcje ppoż. lokali"],

@@ -279,7 +279,7 @@ export const SEC3_CHAPTERS = [
         type: "list",
         items: [
           { label: "Kiedy idziesz na Rehab", text: "Po zużyciu 1-2 butli SCBA albo po ciężkim natarciu i wentylacji obowiązkowo schodzisz do strefy odpoczynku (Rehab) przed kolejnym wejściem." },
-          { label: "Co robisz w Rehab", text: "Zdejmujesz hełm i rozpinasz kurtkę bojową (lub ściągasz w cieniu), pijesz wodę lub elektrolity i dajesz zespołowi EMS zmierzyć tętno oraz temperaturę." },
+          { label: "Co robisz w Rehab", text: "Zdejmujesz hełm i rozpinasz kurtkę bojową (lub ściągasz w cieniu), pijesz wodę lub elektrolity i dajesz zespołowi EMT zmierzyć tętno oraz temperaturę." },
           { label: "Gross Decon i Clean Cab", text: "Zanim wsiądziesz z powrotem do kabiny wozu, spłukujesz z bojówki i butów sadzę strumieniem wody i pakujesz brudny sprzęt poza czystą kabinę załogi." },
           { label: "Wymiana butli i test SCBA", text: "W zużytym aparacie wymieniasz butlę na pełną (min. 90%), wycierasz maskę i na sucho sprawdzasz szczelność oraz alarm PASS." },
         ]

@@ -115,7 +115,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Dowództwo Zunifikowane",
     en: "Unified Command (UC)",
-    def: "Element systemu ICS, w którym dowódcy różnych służb (np. SAFD, LSPD/BCSO, EMS, HazMat, CAL FIRE) wspólnie ustalają cele i jeden plan działań (IAP) bez utraty odpowiedzialności służbowej za własne siły.",
+    def: "Element systemu ICS, w którym dowódcy różnych służb (np. SAFD, LSPD/BCSO, EMT, HazMat, CAL FIRE) wspólnie ustalają cele i jeden plan działań (IAP) bez utraty odpowiedzialności służbowej za własne siły.",
   },
   {
     term: "Przekazanie dowodzenia",
@@ -125,7 +125,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Strefa Gorąca / Ciepła / Zimna",
     en: "Hot / Warm / Cold Zone",
-    def: "Trójstrefowy podział miejsca zdarzenia (głównie HazMat i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) - IC, Staging i EMS.",
+    def: "Trójstrefowy podział miejsca zdarzenia (głównie HazMat i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) - IC, Staging i EMT.",
   },
   {
     term: "Dekontaminacja wstępna",
@@ -165,7 +165,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Ograniczenie ruchomości kręgosłupa",
     en: "Spinal Motion Restriction (SMR)",
-    def: "Współczesny standard EMS zastępujący sztywną, rutynową immobilizację na desce ortopedycznej. Polega na ograniczeniu ruchów szyi/tułowia (kołnierz, stabilizacja ręczna, nosze próżniowe lub nosze ambulansu) u pacjentów ze wskazaniami klinicznymi.",
+    def: "Współczesny standard EMT zastępujący sztywną, rutynową immobilizację na desce ortopedycznej. Polega na ograniczeniu ruchów szyi/tułowia (kołnierz, stabilizacja ręczna, nosze próżniowe lub nosze ambulansu) u pacjentów ze wskazaniami klinicznymi.",
   },
   {
     term: "Strefa zawalenia",
@@ -252,7 +252,7 @@ export const US_ACRONYMS = [
   { code: "XABCDE", full: "eXsanguinating hemorrhage + ABCDE", pl: "Urazowy schemat badania rozpoczynający się od natychmiastowego tamowania masywnych krwotoków" },
   { code: "START", full: "Simple Triage and Rapid Treatment", pl: "Protokół szybkiej segregacji medycznej (Czarny/Czerwony/Żółty/Zielony) w zdarzeniach masowych" },
   { code: "MCI", full: "Mass Casualty Incident", pl: "Zdarzenie masowe, w którym liczba poszkodowanych przekracza bieżące możliwości sił na miejscu" },
-  { code: "MIST", full: "Mechanism, Injuries, Signs/Symptoms, Treatments", pl: "Zwięzły schemat przekazania pacjenta urazowego do zespołu EMS/szpitala" },
+  { code: "MIST", full: "Mechanism, Injuries, Signs/Symptoms, Treatments", pl: "Zwięzły schemat przekazania pacjenta urazowego do zespołu EMT/szpitala" },
   { code: "SAMPLE", full: "Signs/Symptoms, Allergies, Medications, Past history, Last oral intake, Events", pl: "Standardowy wywiad medyczny zbierany od pacjenta lub świadków" },
   { code: "PCR", full: "Patient Care Report", pl: "Karta medyczna / raport z opieki nad pacjentem (dokumentacja prawna i kliniczna zdarzenia)" },
   { code: "NFPA", full: "National Fire Protection Association", pl: "Amerykańska organizacja tworząca normy pożarnicze i bezpieczeństwa (np. NFPA 704, 1500, 1971)" },
@@ -288,11 +288,11 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Jaka jest rola SAFD Station 18 oraz Stacja 69 i jakie pojazdy tam stacjonują?",
-    a: "Station 18 i Stacja 69 to remizy operacyjne SAFD obejmujące interwencje miejskie, techniczne, medyczne i podmiejskie/WUI. Typowy podział ról obejmuje: Engine (linia gaśnicza, pompa, zbiornik wody), Truck/Ladder (drabina - wymagane Szkolenie z użycia drabiny, wentylacja, forcible entry), Rescue/Squad (ratownictwo techniczne, MVC, Search & Rescue), Brush (tereny leśne i WUI), Tender (dowóz wody) oraz Ambulance/Rescue Ambulance (EMS).",
+    a: "Station 18 i Stacja 69 to remizy operacyjne SAFD obejmujące interwencje miejskie, techniczne, medyczne i podmiejskie/WUI. Typowy podział ról obejmuje: Engine (linia gaśnicza, pompa, zbiornik wody), Truck/Ladder (drabina - wymagane Szkolenie z użycia drabiny, wentylacja, forcible entry), Rescue/Squad (ratownictwo techniczne, MVC, Search & Rescue), Brush (tereny leśne i WUI), Tender (dowóz wody) oraz Ambulance/Rescue Ambulance (EMT - Emergency Medical Technician).",
   },
   {
     q: "Jak zgłaszać błędy w SOP lub propozycje aktualizacji procedur?",
-    a: "Każdą nieścisłość lub propozycję aktualizacji procedury zgłaszaj bezpośrednio do Command (Fire Chief / Chief Deputy / Deputy Chief / Assistant Chief / Battalion Chief) lub oficera stacji (Captain / Lieutenant) drogą służbową. Podaj numer rozdziału, opis sytuacji oraz odniesienie do właściwego standardu (NFPA, NWCG, AHA).",
+    a: "Każdą nieścisłość lub propozycję aktualizacji procedury zgłaszaj bezpośrednio do Command (Fire Chief / Chief Deputy / Assistant Chief / Battalion Chief) lub oficera stacji (Captain / Lieutenant) drogą służbową. Podaj numer rozdziału, opis sytuacji oraz odniesienie do właściwego standardu (NFPA, NWCG, AHA).",
   },
   {
     q: "Jakie szkolenia musi przejść nowy rekrut (Probationary Firefighter)?",
@@ -336,7 +336,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Jak wygląda współpraca SAFD z LSPD/BCSO na miejscu wypadku drogowego (MVC)?",
-    a: "Policja zabezpiecza zewnętrzny ruch drogowy, kieruje objazdami i prowadzi dochodzenie, natomiast SAFD odpowiada za bezpieczeństwo bezpośredniej strefy roboczej (blocking apparatus pod kątem, stabilizacja pojazdów, odłączenie akumulatora, gaszenie, extrication i opieka EMS). Obaj dowódcy szybko ustalają wspólny punkt kontaktu i kolejność ewakuacji.",
+    a: "Policja zabezpiecza zewnętrzny ruch drogowy, kieruje objazdami i prowadzi dochodzenie, natomiast SAFD odpowiada za bezpieczeństwo bezpośredniej strefy roboczej (blocking apparatus pod kątem, stabilizacja pojazdów, odłączenie akumulatora, gaszenie, extrication i opieka EMT). Obaj dowódcy szybko ustalają wspólny punkt kontaktu i kolejność ewakuacji.",
   },
   {
     q: "Jak długo trwa standardowa faza Probie i jak awansować na pełnego strażaka?",

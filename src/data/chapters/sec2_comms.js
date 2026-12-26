@@ -39,7 +39,7 @@ export const SEC2_CHAPTERS = [
           ["Ladder 7 (L7)", "Wóz drabiniasty (st.18)", "OFC ST18", "Office of the Fire Chief"],
           ["Tanker 88 (T88)", "Cysterna wodna (Tanker)", "Command ST18", "Mobilne centrum dowodzenia"],
           ["Rescue 1 (R1)", "Ciężki wóz ratowniczy", "Guardian", "Śmigłowiec Air Ops / SAR"],
-          ["Squad 8 (SQ8)", "Wóz HazMat / Rescue Squad", "RA / Medic", "Karetka EMS (wkrótce)"],
+          ["Squad 8 (SQ8)", "Wóz HazMat / Rescue Squad", "RA / Medic", "Karetka EMT (wkrótce)"],
         ]
       },
       {
@@ -137,7 +137,7 @@ export const SEC2_CHAPTERS = [
           { label: "Safety Officer", text: "Strażak lub oficer patrzący wyłącznie na bezpieczeństwo ludzi (strop, prąd, dym, zmęczenie). Ma pełne prawo zatrzymać niebezpieczny manewr niezależnie od stopnia innych." },
           { label: "Staging Area", text: "Wyznaczone bezpieczne miejsce postoju (np. ulica obok lub parking), gdzie kolejne jadące wozy czekają na zadanie. Dzięki temu pod palącym się budynkiem nie tworzy się korek i zawsze jest miejsce dla ambulansu." },
           { label: "Accountability i meldunek PAR", text: "Dowódca zapisuje na tablicy, ile osób weszło do budynku i z jakiego wozu. Na hasło PAR (np. po wybuchu, zawaleniu lub MAYDAY) każda rota melduje krótko: ilu Was jest, czy wszyscy są cali i gdzie stoicie." },
-          { label: "Span of Control (3 do 7)", text: "Jeden dowódca nie może ogarniać naraz 15 osób. Bezpieczny limit to 3-7 jednostek (najlepiej 5); gdy akcji przybywa, dowódca dzieli ją na sektory (np. strona A, dach, EMS)." },
+          { label: "Span of Control (3 do 7)", text: "Jeden dowódca nie może ogarniać naraz 15 osób. Bezpieczny limit to 3-7 jednostek (najlepiej 5); gdy akcji przybywa, dowódca dzieli ją na sektory (np. strona A, dach, EMT)." },
         ]
       },
       {
@@ -178,7 +178,7 @@ export const SEC2_CHAPTERS = [
         headers: ["Służba", "Główna odpowiedzialność na wspólnym zdarzeniu"],
         rows: [
           ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, HazMat, ocena zagrożeń i dowodzenie ogniowe"],
-          ["SAFD EMS / Ambulance", "Opieka medyczna nad pacjentami, segregacja START, punkt CCP i transport do szpitala"],
+          ["SAFD EMT / Ambulance", "Opieka medyczna nad pacjentami, segregacja START, punkt CCP i transport do szpitala"],
           ["LSPD / LSSD", "Blokada dróg w mieście/hrabstwie, kontrola tłumu, ewakuacja, ochrona ratowników i dochodzenie"],
           ["SAHP", "Zamknięcie i kierowanie ruchem na autostradach, pasy awaryjne oraz eskorty karetek"],
           ["SASPR", "Wsparcie na terenach parków stanowych, rezerwatów, szlaków górskich i przy pożarach lasu"],
@@ -193,7 +193,7 @@ export const SEC2_CHAPTERS = [
         headers: ["Strefa", "Kto zarządza", "Co się w niej dzieje"],
         rows: [
           ["Strefa wewnętrzna (zagrożenia)", "SAFD (IC / Operations)", "Gaszenie pożaru, cięcie pojazdu, stabilizacja, pomiary gazowe, Hot/Warm Zone HazMat. Policja wchodzi tylko w wyjątkowym razie na zgodę IC."],
-          ["Korytarz medyczny i CCP", "SAFD EMS / Paramedic In Charge", "Punkt Zbiórki Poszkodowanych (Casualty Collection Point), triage START, zabezpieczenie do transportu. Zawsze drożny pas wyjazdu dla karetki!"],
+          ["Korytarz medyczny i CCP", "SAFD EMT / Paramedic In Charge", "Punkt Zbiórki Poszkodowanych (Casualty Collection Point), triage START, zabezpieczenie do transportu. Zawsze drożny pas wyjazdu dla karetki!"],
           ["Strefa zewnętrzna i kordon", "LSPD / LSSD / SAHP / SASPR", "Zamknięcie pasów ruchu, objazdy, odsunięcie gapiów, zabezpieczenie miejsca dla mediów i ochrony dowodów oraz doprowadzenie posiłków."],
         ]
       },
@@ -201,10 +201,10 @@ export const SEC2_CHAPTERS = [
         id: "ch-202-s6",
         title: "5 konkretnych wspólnych scenariuszy (Unified Command)",
         type: "table",
-        headers: ["Zdarzenie", "Rola SAFD", "Rola Policji / Rangers / EMS", "Kluczowy punkt styku"],
+        headers: ["Zdarzenie", "Rola SAFD", "Rola Policji / Rangers / EMT", "Kluczowy punkt styku"],
         rows: [
           ["Pożar budynku w mieście", "Size-Up 360, linie gaśnicze, przeszukanie, wentylacja i Overhaul (Engine 46, Ladder 7).", "LSPD blokuje ulicę dla węży 5\" LDH i odsuwa gapie; Ambulance zabezpiecza lokatorów.", "Ochrona linii zasilającej przed przejechaniem aut i drożny wjazd dla kolejnych wozów."],
-          ["Karambol na autostradzie", "Wóz blokujący pod kątem, stabilizacja wraków, odłączanie akumulatora i cięcie (Rescue 1).", "SAHP zamyka pasy przed miejscem zdarzenia i kieruje ruchem; EMS przejmuje rannych (MIST).", "Przekazanie bezpiecznego pasa ruchu po zakończeniu akcji i uprzątnięciu jezdni."],
+          ["Karambol na autostradzie", "Wóz blokujący pod kątem, stabilizacja wraków, odłączanie akumulatora i cięcie (Rescue 1).", "SAHP zamyka pasy przed miejscem zdarzenia i kieruje ruchem; EMT przejmuje rannych (MIST).", "Przekazanie bezpiecznego pasa ruchu po zakończeniu akcji i uprzątnięciu jezdni."],
           ["Poszukiwania / wypadek w górach", "Koordynacja SAR z ziemi (Rescue 1) oraz zwiad / ewakuacja z powietrza (Guardian).", "SASPR zna szlaki i blokuje wejścia turystów; LSSD wspiera patrole lądowe i kontakt z rodziną.", "Wspólne ustalenie LKP (ostatniego znanego miejsca) i lądowiska LZ 30x30 m."],
           ["Podejrzenie podpalenia / ofiara śmiertelna", "Gaszenie bez zacierania śladów (ostrożny Overhaul) i wezwanie FMO na oględziny.", "LSPD/LSSD zabezpiecza cały budynek taśmą, spisuje świadków i przejmuje dochodzenie karne.", "FMO + detektywi razem ustalają punkt wyjścia ognia i łańcuch dowodowy."],
           ["Zdarzenie masowe (MCI) / HazMat", "Squad 8 stawia strefy Hot/Warm/Cold i decon; Battalion 15 obejmuje IC.", "LSPD/LSSD tworzy duży kordon pod wiatr; Ambulance prowadzi segregację START i wywóz Czerwonych.", "Jedna osoba wyznaczona do kontaktu z Dispatch i wspólny punkt CCP poza chmurą."],

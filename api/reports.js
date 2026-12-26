@@ -27,6 +27,59 @@ function isSafeHttpUrl(url) {
   }
 }
 
+async function notifyDiscordReport(record) {
+  const webhookUrl = process.env.DISCORD_REPORTS_WEBHOOK_URL;
+  if (!webhookUrl) return false;
+
+  const baseUrl = (process.env.PUBLIC_SITE_URL || "https://safd-sop.vercel.app").replace(/\/+$/, "");
+  const reportUrl = `${baseUrl}/#reports/${record.id}`;
+  const isMist = record.type === "mist";
+  const prefix = isMist ? "Nowy raport medyczny (MIST)" : "Nowy raport ze zdarzenia";
+  const title = record.incidentNumber ? `${prefix} - ${record.incidentNumber}` : prefix;
+  const summaryLine = record.incidentType || record.category || record.m || "Nowy wpis w systemie raportów SAFD";
+
+  const fields = [];
+  if (record.location) fields.push({ name: "Lokalizacja", value: record.location, inline: true });
+  if (record.author) fields.push({ name: "Autor", value: record.author, inline: true });
+  if (record.units) fields.push({ name: "Jednostki", value: record.units, inline: true });
+  if (record.photos?.length > 0) fields.push({ name: "Zdjęcia", value: `${record.photos.length} szt.`, inline: true });
+
+  const embed = {
+    title: title.slice(0, 256),
+    url: reportUrl,
+    color: isMist ? 0xe11d48 : 0xdc2626,
+    description: `${cleanText(summaryLine, 220)}\n\n[Otwórz raport na stronie SAFD](${reportUrl})`,
+    fields: fields.slice(0, 4),
+    footer: { text: "SAFD Station 18 • System Raportów SOP" },
+    timestamp: record.createdAt,
+  };
+
+  if (record.photos?.[0]?.url && isSafeHttpUrl(record.photos[0].url)) {
+    embed.thumbnail = { url: record.photos[0].url };
+  }
+
+  try {
+    const res = await fetch(webhookUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        username: "SAFD Station 18 - Raporty",
+        avatar_url: `${baseUrl}/logo.png`,
+        embeds: [embed],
+      }),
+      signal: AbortSignal.timeout(4500),
+    });
+    if (!res.ok) {
+      console.error("[api/reports] Discord webhook HTTP", res.status);
+      return false;
+    }
+    return true;
+  } catch (err) {
+    console.error("[api/reports] Discord webhook error:", err);
+    return false;
+  }
+}
+
 export async function GET(request) {
   if (!process.env.BLOB_READ_WRITE_TOKEN) {
     return jsonResponse({ error: "storage_unconfigured" }, 503);
@@ -155,7 +208,9 @@ export async function POST(request) {
       addRandomSuffix: false,
     });
 
-    return jsonResponse({ report: record, storage: "cloud" }, 201);
+    const discordNotified = await notifyDiscordReport(record);
+
+    return jsonResponse({ report: record, storage: "cloud", discordNotified }, 201);
   } catch (err) {
     console.error("[api/reports] POST error:", err);
     return jsonResponse({ error: "create_failed" }, 500);

@@ -8,19 +8,19 @@ export const SCHEMATICS_CATALOG = [
   { id: "ppe_diagram", title: "Wyposażenie osobiste strażaka (PPE / Turnout Gear)", category: "Wyposażenie", desc: "Kompletny zestaw ochrony indywidualnej zgodny z koncepcją NFPA 1971 / 1970." },
   { id: "hazmat_zones", title: "Podział miejsca zdarzenia i strefy HazMat", category: "HazMat", desc: "Strefa gorąca (wykluczenia), ciepła (dekontaminacji) i zimna (wsparcia) z uwzględnieniem wiatru." },
   { id: "nfpa_704", title: "System NFPA 704 (Fire Diamond)", category: "HazMat", desc: "Znaczenie pól kolorystycznych, skali 0-4 oraz symboli specjalnych." },
-  { id: "apparatus_types", title: "Rodzaje i zadania pojazdów SAFD", category: "Flota", desc: "Podział ról: Engine, Truck/Ladder, Rescue, Wildland, EMS, Command i HazMat." },
+  { id: "apparatus_types", title: "Rodzaje i zadania pojazdów SAFD", category: "Flota", desc: "Podział ról: Engine, Truck/Ladder, Rescue, Wildland, EMT, Command i HazMat." },
   { id: "incident_flow", title: "Schemat organizacji interwencji", category: "Operacje", desc: "Pełny cykl działań SAFD od zgłoszenia 911 do raportu końcowego." },
   { id: "transfer_command", title: "Przekazywanie dowodzenia (Transfer of Command)", category: "Dowodzenie", desc: "Bezpieczne przejęcie funkcji IC od pierwszej jednostki przez Battalion Chief." },
   { id: "size_up_receo", title: "Ocena miejsca zdarzenia (Size-Up 360° & RECEO-VS)", category: "Taktyka", desc: "Kolejność priorytetów taktycznych przy pożarach budynków." },
   { id: "radio_comm", title: "Schemat komunikacji radiowej (Zamknięta pętla / CAN)", category: "Łączność", desc: "Model wywołania, potwierdzenia, meldunku CAN i procedury MAYDAY LUNAR." },
-  { id: "mvc_scene", title: "Organizacja zabezpieczenia wypadku drogowego", category: "Ratownictwo", desc: "Ustawienie wozu blokującego (blocking), strefy pracy, stabilizacja i ścieżka EMS." },
+  { id: "mvc_scene", title: "Organizacja zabezpieczenia wypadku drogowego", category: "Ratownictwo", desc: "Ustawienie wozu blokującego (blocking), strefy pracy, stabilizacja i ścieżka EMT." },
   { id: "lces_wildland", title: "System bezpieczeństwa LCES & Współpraca służb", category: "Wildland / ICS", desc: "Zasady LCES (CAL FIRE / NWCG) oraz Unified Command dla wielu agencji." },
   { id: "car_anatomy_extrication", title: "Słupki samochodu (A-B-C-D), poduszki i gdzie ciąć", category: "Wypadki drogowe", desc: "Prosty schemat boczny auta: słupki A, B, C, D, strefy poduszek SRS i zasada Peel & Peek." },
   { id: "car_battery_disconnect", title: "Akumulatory (12V i EV) - gdzie są i jak odłączyć", category: "Wypadki / EV", desc: "4 typowe miejsca akumulatora 12V, bateria HV w EV oraz kolejność odpinania minus-plus." },
   { id: "fire_hoses_types", title: 'Amerykańskie węże pożarnicze (1" / 1.75" / 2.5" / 5" LDH)', category: "Gaśnictwo", desc: 'Standard NFPA 1961: porównanie średnic w calach (1", 1.75", 2.5", 5" LDH) oraz przepływ wody.' },
   { id: "hydrant_pass_guide", title: "Hydranty w San Andreas i gaśnica P.A.S.S.", category: "Gaśnictwo", desc: "Zasady podłączania hydrantu w stanie San Andreas oraz 4 obrazkowe kroki użycia gaśnicy." },
   { id: "building_sides_abcd", title: "Strony budynku A-B-C-D i strefa zawalenia", category: "Pożary budynków", desc: "Jak nazywamy ściany budynku w meldunku radiowym oraz gdzie ustawić Engine i Truck." },
-  { id: "cpr_quick_visual", title: "Prosta ściąga: RKO, AED i Staza", category: "EMS / Pierwsza pomoc", desc: "Parametry ucisków RKO, miejsca naklejenia elektrod AED oraz zasady zakładania stazy." },
+  { id: "cpr_quick_visual", title: "Prosta ściąga: RKO, AED i Staza", category: "EMT / Pierwsza pomoc", desc: "Parametry ucisków RKO, miejsca naklejenia elektrod AED oraz zasady zakładania stazy." },
 ];
 
 function SvgFrame({ title, subtitle, children }) {
@@ -126,7 +126,7 @@ export function FireSchematicSvg({ id }) {
           {[
             { x: 30, t: "OPERATIONS", s: "Działania taktyczne\n(Division / Group)", c: "#ef4444" },
             { x: 225, t: "PLANNING", s: "Plan akcji (IAP),\nzasoby i sytuacja", c: "#3b82f6" },
-            { x: 420, t: "LOGISTICS", s: "Łączność, sprzęt,\nwoda, Rehab, EMS", c: "#f59e0b" },
+            { x: 420, t: "LOGISTICS", s: "Łączność, sprzęt,\nwoda, Rehab, EMT", c: "#f59e0b" },
             { x: 615, t: "FINANCE / ADMIN", s: "Koszty, czas pracy,\ndokumentacja", c: "#10b981" },
           ].map((b) => (
             <g key={b.t}>
@@ -289,7 +289,7 @@ export function FireSchematicSvg({ id }) {
           <text x="385" y="155" textAnchor="middle" fill="#fde68a" fontSize="12" fontWeight="800">STREFA CIEPŁA (Warm Zone)</text>
           <text x="385" y="170" textAnchor="middle" fill="#fef3c7" fontSize="10">Dekontaminacja (Decon Corridor)</text>
           <text x="385" y="106" textAnchor="middle" fill="#bae6fd" fontSize="12" fontWeight="800">STREFA ZIMNA (Cold Zone - Wsparcie)</text>
-          <text x="385" y="121" textAnchor="middle" fill="#e0f2fe" fontSize="10">Dowództwo ICS • Staging • EMS • Media</text>
+          <text x="385" y="121" textAnchor="middle" fill="#e0f2fe" fontSize="10">Dowództwo ICS • Staging • EMT • Media</text>
           <rect x="65" y="198" width="108" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" strokeWidth="1.5" />
           <text x="119" y="218" textAnchor="middle" fill="#bae6fd" fontSize="10" fontWeight="800">KORYTARZ</text>
           <text x="119" y="232" textAnchor="middle" fill="#e0f2fe" fontSize="9.5">DEKONTAMINACJI</text>
@@ -337,7 +337,7 @@ export function FireSchematicSvg({ id }) {
             { x: 290, y: 78, t: "TRUCK / LADDER", s: "Drabina, wentylacja, wyważanie drzwi, SAR", c: "#ea580c" },
             { x: 550, y: 78, t: "RESCUE / HEAVY RESCUE", s: "Sprzęt hydrauliczny, stabilizacja, techniczne", c: "#f59e0b" },
             { x: 30, y: 185, t: "WILDLAND / BRUSH", s: "Terenowy dojazd, ochrona WUI, pożary roślinności", c: "#22c55e" },
-            { x: 290, y: 185, t: "AMBULANCE / PARAMEDIC", s: "EMS: transport BLS i zaawansowana pomoc ALS", c: "#fb7185" },
+            { x: 290, y: 185, t: "AMBULANCE / PARAMEDIC", s: "EMT: transport BLS i zaawansowana pomoc ALS", c: "#fb7185" },
             { x: 550, y: 185, t: "BATTALION / COMMAND", s: "Dowódca ICS, łączność, planowanie taktyczne", c: "#e5c158" },
             { x: 160, y: 292, t: "HAZMAT UNIT", s: "Detekcja, kombinezony, uszczelnianie, dekontaminacja", c: "#a855f7" },
             { x: 420, y: 292, t: "AIR & LIGHT / TENDER / SUPPORT", s: "Butle SCBA, oświetlenie, dowóz wody, Rehab", c: "#38bdf8" },
@@ -453,7 +453,7 @@ export function FireSchematicSvg({ id }) {
           <text x="55" y="248" fill="#bae6fd" fontSize="12" fontWeight="900">MELDUNEK CAN</text>
           <text x="55" y="274" fill="#fff" fontSize="11">• C - Conditions (Warunki: dym, ogień, konstrukcja)</text>
           <text x="55" y="298" fill="#fff" fontSize="11">• A - Actions (Działania: linia gaśnicza, przeszukanie)</text>
-          <text x="55" y="322" fill="#fff" fontSize="11">• N - Needs (Potrzeby: dodatkowa rota, woda, EMS)</text>
+          <text x="55" y="322" fill="#fff" fontSize="11">• N - Needs (Potrzeby: dodatkowa rota, woda, EMT)</text>
           <rect x="420" y="220" width="365" height="150" rx="12" fill="#310d12" stroke="#ef4444" strokeWidth="2" />
           <text x="440" y="248" fill="#fca5a5" fontSize="12" fontWeight="900">ALARM MAYDAY - SCHEMAT LUNAR</text>
           <text x="440" y="272" fill="#fff" fontSize="10.8">• L - Location (Gdzie jesteś?)</text>
@@ -490,7 +490,7 @@ export function FireSchematicSvg({ id }) {
           <rect x="330" y="318" width="210" height="42" rx="8" fill="#1c1114" stroke="#38bdf8" strokeWidth="1.5" />
           <text x="435" y="344" textAnchor="middle" fill="#bae6fd" fontSize="10.5" fontWeight="800">PŁACHTA SPRZĘTU (TOOL STAGING)</text>
           <text x="200" y="344" textAnchor="middle" fill="#fca5a5" fontSize="10.5" fontWeight="700">Tarcza blokująca (bufor)</text>
-          <text x="651" y="344" textAnchor="middle" fill="#86efac" fontSize="10.5" fontWeight="700">Szybki wyjazd EMS do szpitala</text>
+          <text x="651" y="344" textAnchor="middle" fill="#86efac" fontSize="10.5" fontWeight="700">Szybki wyjazd EMT do szpitala</text>
         </SvgFrame>
       );
 
@@ -513,7 +513,7 @@ export function FireSchematicSvg({ id }) {
           ))}
           <rect x="35" y="298" width="750" height="82" rx="12" fill="#1a1214" stroke="#e5c158" strokeWidth="1.5" />
           <text x="410" y="324" textAnchor="middle" fill="#e5c158" fontSize="12" fontWeight="900">UNIFIED COMMAND (WSPÓLNE DOWODZENIE)</text>
-          <text x="410" y="346" textAnchor="middle" fill="#f3f4f6" fontSize="11">SAFD (Gaszenie / WUI) • LSSD / SAHP / LSPD (Ewakuacja i blokady dróg) • SASPR (Tereny parkowe) • EMS (Triage)</text>
+          <text x="410" y="346" textAnchor="middle" fill="#f3f4f6" fontSize="11">SAFD (Gaszenie / WUI) • LSSD / SAHP / LSPD (Ewakuacja i blokady dróg) • SASPR (Tereny parkowe) • EMT (Triage)</text>
           <text x="410" y="366" textAnchor="middle" fill="#9ca3af" fontSize="9.8">Zawsze ustanów LCES przed wejściem na linię pożaru.</text>
         </SvgFrame>
       );
