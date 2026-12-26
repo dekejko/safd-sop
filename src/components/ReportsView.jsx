@@ -34,7 +34,7 @@ const INCIDENT_CATEGORIES = [
   "Pożar lasu",
   "Wypadek drogowy",
   "Ratownictwo medyczne",
-  "HazMat",
+  "HAZMAT",
   "Ratownictwo specjalistyczne",
   "Inne",
 ];

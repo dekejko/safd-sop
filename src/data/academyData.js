@@ -27,7 +27,7 @@ export const PROBIE_HANDBOOK = [
     points: [
       "Engine (Pumper): serce gaszenia - zbiornik wody, autopompa, linie szybkiego natarcia (crosslays) i węże zasilające.",
       "Truck / Ladder: drabina mechaniczna, wentylacja (PPV, piły), wejście siłowe (Irons), drabiny przenośne i przeszukanie.",
-      "Rescue / Squad: ciężki sprzęt techniczny (nożyce, rozpieraki, poduszki pneumatyczne), wsparcie HazMat i zaawansowany EMT.",
+      "Rescue / Squad: ciężki sprzęt techniczny (nożyce, rozpieraki, poduszki pneumatyczne), wsparcie HAZMAT i zaawansowany EMT.",
       "Brush & Tender: Brush operuje w terenie i w strefie WUI (pump-and-roll), a Tender (Tanker) dostarcza wodę tam, gdzie brakuje hydrantów.",
     ],
   },
@@ -62,13 +62,13 @@ export const PROBIE_HANDBOOK = [
     ],
   },
   {
-    title: "Podstawy EMT, MVC, EV oraz HazMat",
+    title: "Podstawy EMT, MVC, EV oraz HAZMAT",
     desc: "W nowoczesnym SAFD większość wyjazdów to interwencje medyczne i drogowe, a pojazdy elektryczne i materiały niebezpieczne wymagają chłodnej głowy.",
     points: [
       "Badanie pacjenta rozpoczynaj od XABCDE (najpierw tamowanie masywnego krwotoku!) oraz zbierania wywiadu SAMPLE i przekazywania MIST.",
       "Przy MVC najpierw zabezpiecz ruch (blocking apparatus pod kątem) i ustabilizuj pojazd, zanim ktokolwiek zbliży się do poszkodowanego.",
       "W pojazdach EV chroń się przed elementami HV i pamiętaj, że uszkodzona bateria może ulec thermal runaway i zapalić się ponownie.",
-      "Przy podejrzeniu HazMat obowiązuje zasada: Identify - Isolate - Notify (podejdź z wiatrem i pod górkę, odczytaj UN przez lornetkę, otwórz ERG).",
+      "Przy podejrzeniu HAZMAT obowiązuje zasada: Identify - Isolate - Notify (podejdź z wiatrem i pod górkę, odczytaj UN przez lornetkę, otwórz ERG).",
     ],
   },
   {
@@ -135,9 +135,9 @@ export const FLASHCARDS_DATA = [
   { id: "fc-41", category: "Lasy / WUI & LCES", q: "Co oznacza Red Flag Warning?", a: "Alert pogodowy ostrzegający przed ekstremalnym zagrożeniem pożarowym (niska wilgotność, silny wiatr, sucha roślinność)." },
   { id: "fc-42", category: "Lasy / WUI & LCES", q: "Czym różni się Mop-Up od Cold Trailing?", a: "Mop-Up to aktywne przekopywanie i dogaszanie żaru wodą/narzędziami, a Cold Trailing to ostrożna kontrola dłonią granicy pożaru, by wykryć ukryte ciepłe miejsca." },
 
-  { id: "fc-43", category: "HazMat / NFPA 704", q: "Co oznaczają kolory na rombie NFPA 704?", a: "Niebieski = zagrożenie zdrowia, Czerwony = palność, Żółty = reaktywność/niestabilność, Biały = zagrożenia specjalne (np. W przekreślone = nie używać wody, OX = utleniacz)." },
-  { id: "fc-44", category: "HazMat / NFPA 704", q: "Jaka jest skala liczbowego ryzyka w rombie NFPA 704?", a: "Od 0 (brak lub minimalne zagrożenie) do 4 (ekstremalne/śmiertelne zagrożenie)." },
-  { id: "fc-45", category: "HazMat / NFPA 704", q: "Jakie są 3 strefy kontroli miejsca zdarzenia HazMat?", a: "Hot Zone (bezpośrednie zagrożenie, pełne PPE), Warm Zone (korytarz dekontaminacji) oraz Cold Zone (sztab IC, Staging, EMT i wsparcie)." },
+  { id: "fc-43", category: "HAZMAT / NFPA 704", q: "Co oznaczają kolory na rombie NFPA 704?", a: "Niebieski = zagrożenie zdrowia, Czerwony = palność, Żółty = reaktywność/niestabilność, Biały = zagrożenia specjalne (np. W przekreślone = nie używać wody, OX = utleniacz)." },
+  { id: "fc-44", category: "HAZMAT / NFPA 704", q: "Jaka jest skala liczbowego ryzyka w rombie NFPA 704?", a: "Od 0 (brak lub minimalne zagrożenie) do 4 (ekstremalne/śmiertelne zagrożenie)." },
+  { id: "fc-45", category: "HAZMAT / NFPA 704", q: "Jakie są 3 strefy kontroli miejsca zdarzenia HAZMAT?", a: "Hot Zone (bezpośrednie zagrożenie, pełne PPE), Warm Zone (korytarz dekontaminacji) oraz Cold Zone (sztab IC, Staging, EMT i wsparcie)." },
 ];
 
 export const EXAM_QUESTIONS = [
@@ -351,7 +351,7 @@ export const EXAM_QUESTIONS = [
   },
   {
     id: "eq-27",
-    category: "HazMat / NFPA 704",
+    category: "HAZMAT / NFPA 704",
     question: "Który kolor na rombie NFPA 704 oznacza zagrożenie palnością (Flammability)?",
     options: ["Niebieski", "Żółty", "Biały", "Czerwony"],
     correct: 3,
@@ -359,19 +359,19 @@ export const EXAM_QUESTIONS = [
   },
   {
     id: "eq-28",
-    category: "HazMat / NFPA 704",
-    question: "W której strefie HazMat znajduje się stanowisko dowodzenia (IC), Staging Area i zespoły EMT?",
+    category: "HAZMAT / NFPA 704",
+    question: "W której strefie HAZMAT znajduje się stanowisko dowodzenia (IC), Staging Area i zespoły EMT?",
     options: ["Hot Zone (Exclusion)", "Warm Zone (Decon)", "Cold Zone (Support)", "Wewnątrz obłoku oparów"],
     correct: 2,
     explanation: "Sztab IC, Staging i zwykłe zespoły EMT zawsze pozostają w strefie czystej - Cold Zone.",
   },
   {
     id: "eq-29",
-    category: "HazMat / NFPA 704",
+    category: "HAZMAT / NFPA 704",
     question: "Jaka jest właściwa kolejność pierwszej reakcji na nieznany wyciek chemiczny?",
     options: ["Wejdź, Powąchaj, Spróbuj zebrać", "Identify - Isolate - Notify (Rozpoznaj z bezpiecznej odległości, Odizoluj, Powiadom)", "Polej obficie wodą niezależnie od etykiety", "Otwórz wszystkie okna budynku"],
     correct: 1,
-    explanation: "Nigdy nie zbliżaj się w zwykłym ubraniu bojowym - podejdź z wiatrem, odczytaj UN/placard z dystansu, sprawdź ERG i wezwij HazMat.",
+    explanation: "Nigdy nie zbliżaj się w zwykłym ubraniu bojowym - podejdź z wiatrem, odczytaj UN/placard z dystansu, sprawdź ERG i wezwij HAZMAT.",
   },
   {
     id: "eq-30",
@@ -438,7 +438,7 @@ export const INSTRUCTOR_CHECKLISTS = [
     items: [
       "Zdany egzamin teoretyczny Akademii SAFD Station 18 z wynikiem minimum 80%.",
       "Zaliczone arkusze praktyczne: Basic Recruit, SCBA/PPE, Radio & ICS oraz Extrication/MVC.",
-      "Poprawne rozpoznanie zagrożeń HazMat (NFPA 704, strefy Hot/Warm/Cold, ERG) i podstaw WUI/LCES.",
+      "Poprawne rozpoznanie zagrożeń HAZMAT (NFPA 704, strefy Hot/Warm/Cold, ERG) i podstaw WUI/LCES.",
       "Samodzielne i bezpieczne działanie jako członek roty podczas pełnego scenariusza pożaru budynku lub dużego MVC.",
       "Brak poważnych naruszeń dyscypliny i regulaminu BHP w trakcie okresu próbnego.",
       "Finalny podpis Instruktora Prowadzącego oraz Oficera Dowodzącego (Captain / Lieutenant) Station 18 lub Stacja 69 (awans na Firefighter).",

@@ -170,7 +170,7 @@ export const SOURCES_REGISTRY = {
   dot_erg: {
     id: "dot_erg",
     institution: "U.S. DOT / PHMSA",
-    title: "Emergency Response Guidebook (ERG) - Initial HazMat Transportation Response",
+    title: "Emergency Response Guidebook (ERG) - Initial HAZMAT Transportation Response",
     url: "https://www.phmsa.dot.gov/training/hazmat/erg/emergency-response-guidebook-erg",
     published: "Edycja 2024",
     verifiedDate: "2026-12-23",

@@ -10,7 +10,7 @@
  *   shortTitle: string,           // krótki tytuł do menu bocznego
  *   badge: string,                // np. "Ochrona Osobista • NFPA 1971"
  *   standardType: "real" | "rp" | "hybrid", // real = standard IRL, rp = uproszczenie RP, hybrid = oba
- *   trainingRequired?: string,    // opcjonalnie np. "Wymagane szkolenie HazMat Technician"
+ *   trainingRequired?: string,    // opcjonalnie np. "Wymagane szkolenie HAZMAT Technician"
  *   emsScope?: "EMT" | "Paramedic" | "FirstResponder" | "Mixed", // opcjonalnie dla Kat. 10
  *   tags: string[],               // słowa kluczowe i skróty do wyszukiwarki
  *   summary: string,              // krótkie wyjaśnienie (2-3 zdania)
@@ -90,7 +90,7 @@ export const CATEGORY_DEFINITIONS = [
   { id: "cat-09", number: "09", title: "Wypadki drogowe", shortTitle: "Wypadki", icon: "AlertTriangle", accent: "#f59e0b", description: "Zabezpieczenie drogi, stabilizacja, ratownictwo techniczne, sprzęt hydrauliczny, dostęp i ewakuacja." },
   { id: "cat-10", number: "10", title: "Ratownictwo medyczne (EMT)", shortTitle: "Medyczne", icon: "HeartPulse", accent: "#fb7185", description: "Wyraźny podział Firefighter/EMT (Emergency Medical Technician) vs Paramedic, ABCDE, RKO/AED (AHA), urazy, segregacja START i dokumentacja." },
   { id: "cat-11", number: "11", title: "Pożary lasów (Wildland)", shortTitle: "Lasy", icon: "Trees", accent: "#22c55e", description: "Realia południowej Kalifornii / San Andreas, pogoda, wiatr, system LCES, CAL FIRE, WUI i ochrona zabudowań." },
-  { id: "cat-12", number: "12", title: "HazMat (Materiały niebezpieczne)", shortTitle: "HazMat", icon: "Biohazard", accent: "#a855f7", description: "System NFPA 704, tablice DOT/ERG, strefa gorąca/ciepła/zimna, dekontaminacja i zasady bezpieczeństwa." },
+  { id: "cat-12", number: "12", title: "HAZMAT (Materiały niebezpieczne)", shortTitle: "HAZMAT", icon: "Biohazard", accent: "#a855f7", description: "System NFPA 704, tablice DOT/ERG, strefa gorąca/ciepła/zimna, dekontaminacja i zasady bezpieczeństwa." },
   { id: "cat-13", number: "13", title: "Ratownictwo specjalistyczne", shortTitle: "Specjalistyczne", icon: "Compass", accent: "#06b6d4", description: "Wysokościowe, wodne, powodziowe, górskie, przestrzenie zamknięte, gruzowiskowe i katastrofy budowlane." },
   { id: "cat-14", number: "14", title: "Współpraca ze służbami", shortTitle: "Współpraca", icon: "Handshake", accent: "#60a5fa", description: "Unified Command i podział ról z LSPD, LSSD, SAHP, SASPR, EMT i Dispatch na zdarzeniach prostych i masowych." },
   { id: "cat-15", number: "15", title: "Wezwania alarmowe", shortTitle: "Wezwania", icon: "Clapperboard", accent: "#fbbf24", description: "Praktyczne karty najczęstszych wezwań alarmowych z pełnym przebiegiem, radiem i podziałem sił." },

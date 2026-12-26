@@ -112,8 +112,8 @@ export const SEC5_CHAPTERS = [
     id: "ch-502",
     code: "502",
     groupId: "rescue",
-    title: "HazMat - Materiały Niebezpieczne",
-    shortTitle: "HazMat i NFPA 704",
+    title: "HAZMAT - Materiały Niebezpieczne",
+    shortTitle: "HAZMAT i NFPA 704",
     badge: "Chemiczne",
     summary: "Zasada podejścia pod wiatr, diament NFPA 704, tablice DOT i przewodnik ERG, strefy Hot/Warm/Cold oraz granice uprawnień.",
     heroPhotoId: "hazmat_suits",
@@ -148,7 +148,7 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-502-s2",
-        title: "Strefy bezpieczeństwa HazMat",
+        title: "Strefy bezpieczeństwa HAZMAT",
         type: "schematic",
         schematicId: "hazmat_zones",
         caption: "Zawsze podchodź z wiatrem (upwind) i z góry (uphill)"
@@ -185,7 +185,7 @@ export const SEC5_CHAPTERS = [
       },
       {
         id: "ch-502-s4b",
-        title: "Zwykły wóz (Engine 46) vs zespół HazMat (Squad 8)",
+        title: "Zwykły wóz (Engine 46) vs zespół HAZMAT (Squad 8)",
         type: "list",
         items: [
           { label: "Engine 46 (poziom Awareness)", text: "Zatrzymuje się pod wiatr i z góry, odczytuje tablicę lornetką, nie wchodzi w chmurę ani kałużę, zamyka drogę z policją i wzywa Squad 8." },
@@ -197,7 +197,7 @@ export const SEC5_CHAPTERS = [
         title: "Wymóg szkolenia - strefa gorąca",
         type: "alert",
         level: "danger",
-        alertTitle: "Nie wchodź do Hot Zone bez przeszkolenia HazMat Technician",
+        alertTitle: "Nie wchodź do Hot Zone bez przeszkolenia HAZMAT Technician",
         content: "Zwykły strażak (Awareness / Operations) rozpoznaje zagrożenie z daleka, zabezpiecza strefę, ewakuuje ludzi i wzywa sekcję HAZMAT (nadzór: Lieutenant Of HAZMAT). Do strefy gorącej wchodzi wyłącznie wyspecjalizowany zespół w odpowiednim kombinezonie (Level A/B)."
       }
     ]

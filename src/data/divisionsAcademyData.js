@@ -344,7 +344,7 @@ export const DIVISIONS_ACADEMY = [
     standard: "NFPA 1072 / OSHA",
     supervisor: "Lieutenant Of HAZMAT",
     fleet: "Squad 8",
-    uniform: "Hazmat",
+    uniform: "HAZMAT",
     sopChapterId: "ch-702",
     heroPhotoId: "div_hazmat_levels_decon",
     shortDesc: "Wszystko o podejściu pod wiatr, 9 klasach DOT, rombie NFPA 704, kombinezonach Level A/B/C, strefach Hot/Warm/Cold i dekontaminacji.",
@@ -475,7 +475,7 @@ export const DIVISIONS_ACADEMY = [
       { q: "Do czego służy technika Diking / Damming?", options: ["Do otwierania drzwi", "Do zatrzymania cieczy i ochrony kanalizacji", "Do gaszenia lasów", "Do pomiaru tętna"], correct: 1, explanation: "Zapobiega spłynięciu toksycznej chemii do rzek i sieci burzowej." },
     ],
     crewRoles: [
-      { role: "HazMat Lead / Safety", task: "Nadzoruje strefy Hot/Warm/Cold, kierunek wiatru, poradnik ERG i czas pracy butli.", gear: "Poradnik ERG, lornetka, radiostacja, taśma" },
+      { role: "HAZMAT Lead / Safety", task: "Nadzoruje strefy Hot/Warm/Cold, kierunek wiatru, poradnik ERG i czas pracy butli.", gear: "Poradnik ERG, lornetka, radiostacja, taśma" },
       { role: "Entry Team (2 techników)", task: "Wchodzi do Hot Zone, mierzy stężenia i zatrzymuje źródło wycieku.", gear: "Kombinezony Level A/B, SCBA, detektor gazów" },
       { role: "Backup Team (2 techników)", task: "Czeka w gotowości w Warm Zone na natychmiastową ewakuację pary Entry.", gear: "Kombinezony Level A/B, SCBA, nosze" },
       { role: "Decon Officer", task: "Prowadzi korytarz dekontaminacji i pilnuje bezpiecznego zdejmowania kombinezonów.", gear: "Zestaw decon, prysznic wstępny, worki na odpady" },

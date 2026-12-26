@@ -151,7 +151,7 @@ export const AUDIOBOOKS_DATA = [
     file: "sop-502-hazmat-erg.mp3",
     category: "sop",
     badge: "SOP 502",
-    title: "HazMat, Diament NFPA 704, Klasy DOT i ERG",
+    title: "HAZMAT, Diament NFPA 704, Klasy DOT i ERG",
     shortDesc: "Zasada kciuka, podejście pod wiatr i z góry, cztery kolory stron przewodnika ERG, dziewięć klas oraz granice dla pierwszego wozu.",
     durationHint: "~2 min",
     photoId: "hazmat_suits",
@@ -240,7 +240,7 @@ export const AUDIOBOOKS_DATA = [
     photoId: "div_hazmat_levels_decon",
     sopChapterId: "ch-702",
     script:
-      "Dywizja trzecia: ratownictwo chemiczne i środowiskowe na wozie Squad osiem pod dowództwem porucznika HazMat. Najważniejsza prawda w tej dywizji jest prosta: zwykłe ubranie bojowe do ognia nie zatrzymuje oparów toksycznych ani żrących kwasów. Zawsze zatrzymujesz się daleko pod wiatr oraz wyżej na wzniesieniu, odczytujesz tablice ostrzegawcze lornetką i sprawdzasz dokładny dystans izolacji w poradniku ratowniczym. W zespole dzielimy role na lidera bezpieczeństwa, dwójkę techników wchodzących do strefy skażonej, drugą dwójkę czekającą w pełnej gotowości ratunkowej w strefie ciepłej oraz oficera dekontaminacji. Do strefy gorącej wchodzi się wyłącznie parami w dobranym sprzęcie: kombinezon poziomu A jest całkowicie gazoszczelny z aparatem powietrznym w środku na nieznane i trujące gazy, poziom B chroni przed rozpryskami znanych cieczy żrących, poziom C to lekki kombinezon z filtrem w strefie mycia, a poziom D to zwykły strój wsparcia w bezpiecznej strefie zimnej ze sztabem i karetkami. Korytarz dekontaminacji ze stanowiskami płukania i workami na odpady musi być w pełni uruchomiony zanim pierwszy ratownik dotknie beczki. W pierwszej kolejności wałami z piasku lub rękawami sorpcyjnymi blokujemy kratki kanalizacyjne przed spłynięciem chemii. Po dwudziestu do trzydziestu minutach pracy w kombinezonie zespół przechodzi pełne mycie i trafia na obowiązkowy odpoczynek.",
+      "Dywizja trzecia: ratownictwo chemiczne i środowiskowe na wozie Squad osiem pod dowództwem porucznika HAZMAT. Najważniejsza prawda w tej dywizji jest prosta: zwykłe ubranie bojowe do ognia nie zatrzymuje oparów toksycznych ani żrących kwasów. Zawsze zatrzymujesz się daleko pod wiatr oraz wyżej na wzniesieniu, odczytujesz tablice ostrzegawcze lornetką i sprawdzasz dokładny dystans izolacji w poradniku ratowniczym. W zespole dzielimy role na lidera bezpieczeństwa, dwójkę techników wchodzących do strefy skażonej, drugą dwójkę czekającą w pełnej gotowości ratunkowej w strefie ciepłej oraz oficera dekontaminacji. Do strefy gorącej wchodzi się wyłącznie parami w dobranym sprzęcie: kombinezon poziomu A jest całkowicie gazoszczelny z aparatem powietrznym w środku na nieznane i trujące gazy, poziom B chroni przed rozpryskami znanych cieczy żrących, poziom C to lekki kombinezon z filtrem w strefie mycia, a poziom D to zwykły strój wsparcia w bezpiecznej strefie zimnej ze sztabem i karetkami. Korytarz dekontaminacji ze stanowiskami płukania i workami na odpady musi być w pełni uruchomiony zanim pierwszy ratownik dotknie beczki. W pierwszej kolejności wałami z piasku lub rękawami sorpcyjnymi blokujemy kratki kanalizacyjne przed spłynięciem chemii. Po dwudziestu do trzydziestu minutach pracy w kombinezonie zespół przechodzi pełne mycie i trafia na obowiązkowy odpoczynek.",
   },
   {
     id: "div-04-ems",

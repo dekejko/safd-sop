@@ -211,7 +211,7 @@ export const SEC7_CHAPTERS = [
         items: [
           "Podjeżdżaj zawsze POD WIATR (Upwind) i Z GÓRY (Uphill) - opary często są cięższe od powietrza.",
           "Tablice DOT i romb NFPA 704 odczytuj lornetką i sprawdzaj numer UN w poradniku ERG.",
-          "Główny wóz: Squad 8. Strój specjalny: Hazmat. Limit pracy w kombinezonie z SCBA: zwykle 20-30 min, potem obowiązkowy odpoczynek (Rehab).",
+          "Główny wóz: Squad 8. Strój specjalny: HAZMAT. Limit pracy w kombinezonie z SCBA: zwykle 20-30 min, potem obowiązkowy odpoczynek (Rehab).",
         ],
       },
       {
@@ -279,7 +279,7 @@ export const SEC7_CHAPTERS = [
         type: "table",
         headers: ["Rola", "Główne zadanie na akcji", "Wyposażenie ze skrytek"],
         rows: [
-          ["HazMat Lead / Safety", "Koordynacja z IC, odczyt ERG, kontrola czasu pracy butli i kierunku wiatru", "Poradnik ERG, lornetka, radiostacja, taśma strefowa"],
+          ["HAZMAT Lead / Safety", "Koordynacja z IC, odczyt ERG, kontrola czasu pracy butli i kierunku wiatru", "Poradnik ERG, lornetka, radiostacja, taśma strefowa"],
           ["Entry Team (2 techników)", "Wejście do Hot Zone, identyfikacja wycieku, pomiary i uszczelnienie", "Kombinezony Level A/B, SCBA, detektor wielogazowy, kamera TIC"],
           ["Backup Team (2 techników)", "Gotowość w Warm Zone do natychmiastowego ratunku pary z Hot Zone", "Kombinezony Level A/B, SCBA, lina/nosze do ewakuacji"],
           ["Decon Officer", "Uruchomienie 3 stanowisk mycia (wstępne spłukanie -> szczotki -> zrzut odzieży)", "Zestaw dekontaminacyjny, prysznic wstępny, worki na skażony sprzęt"],

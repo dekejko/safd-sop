@@ -12,7 +12,7 @@ export const SEC6_CHAPTERS = [
     sections: [
       {
         id: "ch-601-s1",
-        title: "Karty wezwań - pożary i HazMat",
+        title: "Karty wezwań - pożary i HAZMAT",
         type: "callout_grid",
         items: [
           {
@@ -64,7 +64,7 @@ export const SEC6_CHAPTERS = [
             radio: "BP18: front kieruje się na wschód pod wiatr. LCES ustawione, proszę o Water Tender i zrzut z powietrza."
           },
           {
-            id: "call-gas", category: "HazMat", priority: "Priorytet", photoId: "gas_detector",
+            id: "call-gas", category: "HAZMAT", priority: "Priorytet", photoId: "gas_detector",
             title: "Wyciek gazu / alarm czujnika CO",
             dispatch: "Zapach gazu lub piszczący czujnik CO w budynku mieszkalnym w Paleto Bay.",
             units: ["E18", "RA18", "Utility"],
@@ -72,11 +72,11 @@ export const SEC6_CHAPTERS = [
             radio: "E18: wykryto podwyższone CO, budynek ewakuowany. Trwa przewietrzanie, czekamy na technika gazowego."
           },
           {
-            id: "call-haz", category: "HazMat", priority: "Krytyczny", photoId: "hazmat_chemical_spill",
+            id: "call-haz", category: "HAZMAT", priority: "Krytyczny", photoId: "hazmat_chemical_spill",
             title: "Wyciek substancji chemicznej",
             dispatch: "Rozlana nieznana substancja z beczek przy zakładzie w La Puerta.",
             units: ["E18", "HM18", "B18", "RA18", "LSPD"],
-            steps: ["Zatrzymaj się pod wiatr i z góry", "Odczytaj tablice DOT/NFPA 704 lornetką i sprawdź ERG", "Wyznacz strefy Hot / Warm / Cold", "Nie wchodź do Hot Zone - poczekaj na HazMat Team"],
+            steps: ["Zatrzymaj się pod wiatr i z góry", "Odczytaj tablice DOT/NFPA 704 lornetką i sprawdź ERG", "Wyznacz strefy Hot / Warm / Cold", "Nie wchodź do Hot Zone - poczekaj na HAZMAT Team"],
             radio: "HM18: ustanowiono strefy bezpieczeństwa pod wiatr. Trwa dekontaminacja wstępna, brak wejść do Hot Zone."
           },
         ]

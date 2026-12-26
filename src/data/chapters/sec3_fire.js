@@ -176,7 +176,7 @@ export const SEC3_CHAPTERS = [
           ["Wieżowiec (High-Rise)", "Logistyka, czas dotarcia, efekt kominowy", "Lobby Command, winda strażacka, piętro zbiórki poniżej pożaru"],
           ["Magazyn", "Duża powierzchnia, regały, lekkie wiązary dachowe", "Wczesna decyzja o obronie z zewnątrz (defensive) i strefa zawalenia"],
           ["Garaż", "Paliwa, opony, butle gazowe, ładowarki EV", "Ochrona sąsiedniej ściany mieszkalnej, chłodzenie butli z dystansu"],
-          ["Obiekt przemysłowy", "Chemikalia, maszyny, napięcie, ryzyko wybuchu", "Sprawdź tablice NFPA 704, wsparcie HazMat i wyłączenie mediów"],
+          ["Obiekt przemysłowy", "Chemikalia, maszyny, napięcie, ryzyko wybuchu", "Sprawdź tablice NFPA 704, wsparcie HAZMAT i wyłączenie mediów"],
         ]
       },
       {
@@ -342,7 +342,7 @@ export const SEC3_CHAPTERS = [
           { label: "1. Czy ktoś jest w środku?", text: "Ratowanie życia ma pierwszeństwo przed gaszeniem blachy - szukasz osób w kabinie i przy drodze." },
           { label: "2. Jaki to napęd?", text: "Szukasz oznaczeń EV / Hybrid / LPG / CNG, rury wydechowej, butli w bagażniku lub pomarańczowych przewodów." },
           { label: "3. Czy wycieka paliwo po spadku?", text: "Sprawdzasz kałuże pod autem i kierunek spływu w stronę kratek kanalizacyjnych lub sąsiednich aut." },
-          { label: "4. Czy to ciężarówka / dostawczak?", text: "Sprawdzasz obecność pomarańczowych tablic DOT / diamentu HazMat oraz przewożonego ładunku." },
+          { label: "4. Czy to ciężarówka / dostawczak?", text: "Sprawdzasz obecność pomarańczowych tablic DOT / diamentu HAZMAT oraz przewożonego ładunku." },
           { label: "5. Co wisi nad ogniem?", text: "Patrzysz w górę na linie energetyczne, wiaty stacji benzynowych, elewacje domów lub suche zarośla przy poboczu." },
         ]
       },
@@ -355,7 +355,7 @@ export const SEC3_CHAPTERS = [
           nodes: [
             { id: "v1", type: "start", label: "Zabezpieczenie pasa ruchu (woz blokujący pod kątem)" },
             { id: "v2", type: "process", label: "Ocena osób w środku, wycieków, paliwa i typu napędu (EV/LPG/DOT)" },
-            { id: "v3", type: "decision", label: "Czy to pojazd EV lub z tablicą HazMat/cysterna?", yesTo: "Duży dystans, ciągłe chłodzenie / ERG", noTo: "Standardowy atak 45 stopni w SCBA" },
+            { id: "v3", type: "decision", label: "Czy to pojazd EV lub z tablicą HAZMAT/cysterna?", yesTo: "Duży dystans, ciągłe chłodzenie / ERG", noTo: "Standardowy atak 45 stopni w SCBA" },
             { id: "v4", type: "process", label: "Dogaszenie silnika/wnętrza, kontrola kamerą TIC" },
             { id: "v5", type: "end", label: "Przekazanie pomocy drogowej / strefa izolacji dla EV" },
           ]

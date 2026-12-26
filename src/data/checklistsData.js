@@ -83,7 +83,7 @@ export const COMMANDER_CARDS = [
       "Oceń typ konstrukcji, liczbę kondygnacji, wielkość obiektu i obecność zagrożeń (piwnica, lekka więźba truss, garaż, fotowoltaika).",
       "Opisz warunki dymu i ognia (kolor, gęstość, prędkość, ciśnienie) - wskaż zagrożone obiekty sąsiednie (Exposures).",
       "Zadeklaruj strategię: OFENSYWNA (ratunek/natarcie wewnętrzne) lub DEFENSYWNA (ochrona z zewnątrz).",
-      "Określ pierwsze zadanie roty i potrzebę dodatkowych zasobów (Second Alarm, Water Tender, HazMat, EMT).",
+      "Określ pierwsze zadanie roty i potrzebę dodatkowych zasobów (Second Alarm, Water Tender, HAZMAT, EMT).",
     ],
   },
   {
@@ -172,7 +172,7 @@ export const INCIDENT_MATRIX = [
     priority: "P1/P2 - Wysoki",
     units: "2× Engine (zapas wody) lub Engine + Tender, 1× Rescue/EMT",
     hazards: "Thermal runaway, ponowny zapłon po wielu godzinach, HF i toksyczne opary, wysokie napięcie (HV)",
-    support: "LSPD/SAHP, specjalistyczne holowanie (kwarantanna na otwartym placu), HazMat (odciek wody)",
+    support: "LSPD/SAHP, specjalistyczne holowanie (kwarantanna na otwartym placu), HAZMAT (odciek wody)",
   },
   {
     type: "Pożar lasu / traw / strefa WUI",
@@ -189,11 +189,11 @@ export const INCIDENT_MATRIX = [
     support: "LSPD/SAHP (zamknięcie drogi), Air Ambulance (LZ przy ciężkich urazach), laweta",
   },
   {
-    type: "Zdarzenie HazMat / wyciek substancji niebezpiecznej",
+    type: "Zdarzenie HAZMAT / wyciek substancji niebezpiecznej",
     priority: "P1 - Krytyczny",
-    units: "1× Engine, 1× HazMat Unit/Squad, 1× EMT (ALS), 1× BC",
+    units: "1× Engine, 1× HAZMAT Unit/Squad, 1× EMT (ALS), 1× BC",
     hazards: "Zatrucie, oparzenia chemiczne, wybuch/zapłon, skażenie środowiska i wtórne skażenie ratowników",
-    support: "Unified Command, Specjalistyczny zespół HazMat, EPA/służby środowiskowe, LSPD (ewakuacja)",
+    support: "Unified Command, Specjalistyczny zespół HAZMAT, EPA/służby środowiskowe, LSPD (ewakuacja)",
   },
   {
     type: "Alarm pożarowy / dochodzenie dymu (Smoke Investigation)",

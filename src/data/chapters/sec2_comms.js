@@ -39,7 +39,7 @@ export const SEC2_CHAPTERS = [
           ["Ladder 7 (L7)", "Wóz drabiniasty (st.18)", "OFC ST18", "Office of the Fire Chief"],
           ["Tanker 88 (T88)", "Cysterna wodna (Tanker)", "Command ST18", "Mobilne centrum dowodzenia"],
           ["Rescue 1 (R1)", "Ciężki wóz ratowniczy", "Guardian", "Śmigłowiec Air Ops / SAR"],
-          ["Squad 8 (SQ8)", "Wóz HazMat / Rescue Squad", "RA / Medic", "Karetka EMT (wkrótce)"],
+          ["Squad 8 (SQ8)", "Wóz HAZMAT / Rescue Squad", "RA / Medic", "Karetka EMT (wkrótce)"],
         ]
       },
       {
@@ -177,7 +177,7 @@ export const SEC2_CHAPTERS = [
         intro: "Na dużym zdarzeniu każda służba ma własny zakres pracy. Dowódca SAFD (Battalion 15 / Command Post ST18) stoi ramię w ramię z dowódcą policji, aby decyzje nie kolidowały ze sobą.",
         headers: ["Służba", "Główna odpowiedzialność na wspólnym zdarzeniu"],
         rows: [
-          ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, HazMat, ocena zagrożeń i dowodzenie ogniowe"],
+          ["SAFD", "Gaszenie, ratownictwo techniczne, poszukiwania, HAZMAT, ocena zagrożeń i dowodzenie ogniowe"],
           ["SAFD EMT / Ambulance", "Opieka medyczna nad pacjentami, segregacja START, punkt CCP i transport do szpitala"],
           ["LSPD / LSSD", "Blokada dróg w mieście/hrabstwie, kontrola tłumu, ewakuacja, ochrona ratowników i dochodzenie"],
           ["SAHP", "Zamknięcie i kierowanie ruchem na autostradach, pasy awaryjne oraz eskorty karetek"],
@@ -192,7 +192,7 @@ export const SEC2_CHAPTERS = [
         intro: "Aby służby nie wchodziły sobie w drogę, teren dzielimy na trzy logiczne kręgi:",
         headers: ["Strefa", "Kto zarządza", "Co się w niej dzieje"],
         rows: [
-          ["Strefa wewnętrzna (zagrożenia)", "SAFD (IC / Operations)", "Gaszenie pożaru, cięcie pojazdu, stabilizacja, pomiary gazowe, Hot/Warm Zone HazMat. Policja wchodzi tylko w wyjątkowym razie na zgodę IC."],
+          ["Strefa wewnętrzna (zagrożenia)", "SAFD (IC / Operations)", "Gaszenie pożaru, cięcie pojazdu, stabilizacja, pomiary gazowe, Hot/Warm Zone HAZMAT. Policja wchodzi tylko w wyjątkowym razie na zgodę IC."],
           ["Korytarz medyczny i CCP", "SAFD EMT / Paramedic In Charge", "Punkt Zbiórki Poszkodowanych (Casualty Collection Point), triage START, zabezpieczenie do transportu. Zawsze drożny pas wyjazdu dla karetki!"],
           ["Strefa zewnętrzna i kordon", "LSPD / LSSD / SAHP / SASPR", "Zamknięcie pasów ruchu, objazdy, odsunięcie gapiów, zabezpieczenie miejsca dla mediów i ochrony dowodów oraz doprowadzenie posiłków."],
         ]
@@ -207,7 +207,7 @@ export const SEC2_CHAPTERS = [
           ["Karambol na autostradzie", "Wóz blokujący pod kątem, stabilizacja wraków, odłączanie akumulatora i cięcie (Rescue 1).", "SAHP zamyka pasy przed miejscem zdarzenia i kieruje ruchem; EMT przejmuje rannych (MIST).", "Przekazanie bezpiecznego pasa ruchu po zakończeniu akcji i uprzątnięciu jezdni."],
           ["Poszukiwania / wypadek w górach", "Koordynacja SAR z ziemi (Rescue 1) oraz zwiad / ewakuacja z powietrza (Guardian).", "SASPR zna szlaki i blokuje wejścia turystów; LSSD wspiera patrole lądowe i kontakt z rodziną.", "Wspólne ustalenie LKP (ostatniego znanego miejsca) i lądowiska LZ 30x30 m."],
           ["Podejrzenie podpalenia / ofiara śmiertelna", "Gaszenie bez zacierania śladów (ostrożny Overhaul) i wezwanie FMO na oględziny.", "LSPD/LSSD zabezpiecza cały budynek taśmą, spisuje świadków i przejmuje dochodzenie karne.", "FMO + detektywi razem ustalają punkt wyjścia ognia i łańcuch dowodowy."],
-          ["Zdarzenie masowe (MCI) / HazMat", "Squad 8 stawia strefy Hot/Warm/Cold i decon; Battalion 15 obejmuje IC.", "LSPD/LSSD tworzy duży kordon pod wiatr; Ambulance prowadzi segregację START i wywóz Czerwonych.", "Jedna osoba wyznaczona do kontaktu z Dispatch i wspólny punkt CCP poza chmurą."],
+          ["Zdarzenie masowe (MCI) / HAZMAT", "Squad 8 stawia strefy Hot/Warm/Cold i decon; Battalion 15 obejmuje IC.", "LSPD/LSSD tworzy duży kordon pod wiatr; Ambulance prowadzi segregację START i wywóz Czerwonych.", "Jedna osoba wyznaczona do kontaktu z Dispatch i wspólny punkt CCP poza chmurą."],
         ]
       },
       {

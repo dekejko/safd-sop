@@ -115,7 +115,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Dowództwo Zunifikowane",
     en: "Unified Command (UC)",
-    def: "Element systemu ICS, w którym dowódcy różnych służb (np. SAFD, LSPD/BCSO, EMT, HazMat, CAL FIRE) wspólnie ustalają cele i jeden plan działań (IAP) bez utraty odpowiedzialności służbowej za własne siły.",
+    def: "Element systemu ICS, w którym dowódcy różnych służb (np. SAFD, LSPD/BCSO, EMT, HAZMAT, CAL FIRE) wspólnie ustalają cele i jeden plan działań (IAP) bez utraty odpowiedzialności służbowej za własne siły.",
   },
   {
     term: "Przekazanie dowodzenia",
@@ -125,7 +125,7 @@ export const GLOSSARY_TERMS = [
   {
     term: "Strefa Gorąca / Ciepła / Zimna",
     en: "Hot / Warm / Cold Zone",
-    def: "Trójstrefowy podział miejsca zdarzenia (głównie HazMat i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) - IC, Staging i EMT.",
+    def: "Trójstrefowy podział miejsca zdarzenia (głównie HAZMAT i ratownictwo specjalistyczne). Hot Zone (Exclusion) to strefa bezpośredniego zagrożenia (pełne PPE/SCBA), Warm Zone (Contamination Reduction) mieści korytarz dekontaminacji, a Cold Zone (Support) - IC, Staging i EMT.",
   },
   {
     term: "Dekontaminacja wstępna",
@@ -262,9 +262,9 @@ export const US_ACRONYMS = [
   { code: "NIOSH", full: "National Institute for Occupational Safety and Health", pl: "Instytut badający wypadki śmiertelne strażaków (LODD) i certyfikujący aparaty SCBA" },
   { code: "CAL FIRE", full: "California Department of Forestry and Fire Protection", pl: "Kalifornijska służba ochrony lasów i przeciwpożarowej - wzorzec dla taktyki WUI w USA" },
   { code: "NWCG", full: "National Wildfire Coordinating Group", pl: "Krajowa grupa koordynująca standardy szkolenia i taktyki pożarów lasów (np. LCES)" },
-  { code: "ERG", full: "Emergency Response Guidebook", pl: "Podręcznik reagowania na zdarzenia HazMat (strefy ewakuacji i izolacji na podstawie numeru UN)" },
-  { code: "DOT", full: "Department of Transportation", pl: "Departament Transportu USA - system tabliczek ostrzegawczych HazMat na pojazdach" },
-  { code: "HAZWOPER", full: "Hazardous Waste Operations and Emergency Response", pl: "Standard OSHA (29 CFR 1910.120) określający poziomy wyszkolenia w zdarzeniach HazMat" },
+  { code: "ERG", full: "Emergency Response Guidebook", pl: "Podręcznik reagowania na zdarzenia HAZMAT (strefy ewakuacji i izolacji na podstawie numeru UN)" },
+  { code: "DOT", full: "Department of Transportation", pl: "Departament Transportu USA - system tabliczek ostrzegawczych HAZMAT na pojazdach" },
+  { code: "HAZWOPER", full: "Hazardous Waste Operations and Emergency Response", pl: "Standard OSHA (29 CFR 1910.120) określający poziomy wyszkolenia w zdarzeniach HAZMAT" },
   { code: "US&R", full: "Urban Search and Rescue", pl: "Grupa miejskiego poszukiwania i ratownictwa w gruzowiskach i zawalonych budynkach" },
   { code: "MVC", full: "Motor Vehicle Collision", pl: "Wypadek lub kolizja pojazdu mechanicznego (dawniej często nazywana MVA)" },
   { code: "EV", full: "Electric Vehicle", pl: "Pojazd elektryczny z akumulatorem wysokiego napięcia (HV) i ryzykiem thermal runaway" },
@@ -300,11 +300,11 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Kiedy na miejscu akcji uruchamia się Unified Command (Dowództwo Zunifikowane)?",
-    a: "Zawsze wtedy, gdy zdarzenie wymaga skoordynowanych działań wielu służb lub jurysdykcji - np. duży wypadek drogowy z zablokowaną autostradą (SAFD + LSPD/SAHP), zdarzenie masowe (MCI), pożar WUI na granicy powiatów czy wyciek HazMat. Dowódcy służb pracują razem w jednym punkcie Command Post nad wspólnym planem działań.",
+    a: "Zawsze wtedy, gdy zdarzenie wymaga skoordynowanych działań wielu służb lub jurysdykcji - np. duży wypadek drogowy z zablokowaną autostradą (SAFD + LSPD/SAHP), zdarzenie masowe (MCI), pożar WUI na granicy powiatów czy wyciek HAZMAT. Dowódcy służb pracują razem w jednym punkcie Command Post nad wspólnym planem działań.",
   },
   {
     q: "Kiedy musimy bezwzględnie zakładać aparat SCBA?",
-    a: "Przy każdym wejściu do zadymionego budynku, podczas pożarów pojazdów (szczególnie EV i wnętrza), w pobliżu nieznanych gazów/dymów (HazMat) oraz podczas fazy overhaul, gdy nadal występują toksyczne opary CO i cyjanowodoru. Zasada: „Jeśli czujesz dym lub nie wiesz, czym oddychasz - zakładasz maskę”.",
+    a: "Przy każdym wejściu do zadymionego budynku, podczas pożarów pojazdów (szczególnie EV i wnętrza), w pobliżu nieznanych gazów/dymów (HAZMAT) oraz podczas fazy overhaul, gdy nadal występują toksyczne opary CO i cyjanowodoru. Zasada: „Jeśli czujesz dym lub nie wiesz, czym oddychasz - zakładasz maskę”.",
   },
   {
     q: "Jak postępujemy przy pożarze pojazdu elektrycznego (EV)?",
@@ -323,8 +323,8 @@ export const FAQ_ITEMS = [
     a: "MAYDAY ogłasza każdy strażak (lub jego partner), który znalazł się w nagłym zagrożeniu: brak lub krytycznie niski poziom powietrza, uwięzienie, upadek przez strop, dezorientacja lub nagłe pogorszenie stanu zdrowia. Pozostali utrzymują bezwzględną ciszę radiową na kanale taktycznym, kontynuują swoje zadania i czekają na rozkazy IC - wyłącznie dowódca i RIT przejmują akcję ratunkową.",
   },
   {
-    q: "Co zrobić, gdy na miejscu akcji wykryjemy substancję niebezpieczną (HazMat) i nie mamy pełnego zespołu HazMat?",
-    a: "Stosujemy zasadę „Rozpoznaj, Odizoluj, Powiadom” (Identify - Isolate - Notify): zatrzymujemy pojazd pod wiatr i wyżej niż wyciek, używamy lornetki do odczytania tabliczek DOT/numeru UN, sprawdzamy dystans izolacji w podręczniku ERG, wyznaczamy strefy (Hot/Warm/Cold) i wzywamy specjalistyczną jednostkę HazMat. Nie wchodzimy w obłok ani rozlewisko w zwykłym ubraniu bojowym.",
+    q: "Co zrobić, gdy na miejscu akcji wykryjemy substancję niebezpieczną (HAZMAT) i nie mamy pełnego zespołu HAZMAT?",
+    a: "Stosujemy zasadę „Rozpoznaj, Odizoluj, Powiadom” (Identify - Isolate - Notify): zatrzymujemy pojazd pod wiatr i wyżej niż wyciek, używamy lornetki do odczytania tabliczek DOT/numeru UN, sprawdzamy dystans izolacji w podręczniku ERG, wyznaczamy strefy (Hot/Warm/Cold) i wzywamy specjalistyczną jednostkę HAZMAT. Nie wchodzimy w obłok ani rozlewisko w zwykłym ubraniu bojowym.",
   },
   {
     q: "Czym różni się Overhaul od Mop-Up?",

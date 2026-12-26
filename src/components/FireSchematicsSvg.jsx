@@ -6,9 +6,9 @@ export const SCHEMATICS_CATALOG = [
   { id: "ics_structure", title: "Struktura Incident Command System (ICS / NIMS)", category: "Dowodzenie", desc: "Standardowa architektura FEMA NIMS: IC, Command Staff i 4 sekcje General Staff." },
   { id: "scba_diagram", title: "Budowa aparatu SCBA i systemu PASS", category: "Wyposażenie", desc: "Główne podzespoły aparatu ochrony dróg oddechowych i alarmu bezruchu." },
   { id: "ppe_diagram", title: "Wyposażenie osobiste strażaka (PPE / Turnout Gear)", category: "Wyposażenie", desc: "Kompletny zestaw ochrony indywidualnej zgodny z koncepcją NFPA 1971 / 1970." },
-  { id: "hazmat_zones", title: "Podział miejsca zdarzenia i strefy HazMat", category: "HazMat", desc: "Strefa gorąca (wykluczenia), ciepła (dekontaminacji) i zimna (wsparcia) z uwzględnieniem wiatru." },
-  { id: "nfpa_704", title: "System NFPA 704 (Fire Diamond)", category: "HazMat", desc: "Znaczenie pól kolorystycznych, skali 0-4 oraz symboli specjalnych." },
-  { id: "apparatus_types", title: "Rodzaje i zadania pojazdów SAFD", category: "Flota", desc: "Podział ról: Engine, Truck/Ladder, Rescue, Wildland, EMT, Command i HazMat." },
+  { id: "hazmat_zones", title: "Podział miejsca zdarzenia i strefy HAZMAT", category: "HAZMAT", desc: "Strefa gorąca (wykluczenia), ciepła (dekontaminacji) i zimna (wsparcia) z uwzględnieniem wiatru." },
+  { id: "nfpa_704", title: "System NFPA 704 (Fire Diamond)", category: "HAZMAT", desc: "Znaczenie pól kolorystycznych, skali 0-4 oraz symboli specjalnych." },
+  { id: "apparatus_types", title: "Rodzaje i zadania pojazdów SAFD", category: "Flota", desc: "Podział ról: Engine, Truck/Ladder, Rescue, Wildland, EMT, Command i HAZMAT." },
   { id: "incident_flow", title: "Schemat organizacji interwencji", category: "Operacje", desc: "Pełny cykl działań SAFD od zgłoszenia 911 do raportu końcowego." },
   { id: "transfer_command", title: "Przekazywanie dowodzenia (Transfer of Command)", category: "Dowodzenie", desc: "Bezpieczne przejęcie funkcji IC od pierwszej jednostki przez Battalion Chief." },
   { id: "size_up_receo", title: "Ocena miejsca zdarzenia (Size-Up 360° & RECEO-VS)", category: "Taktyka", desc: "Kolejność priorytetów taktycznych przy pożarach budynków." },
@@ -289,7 +289,7 @@ export function FireSchematicSvg({ id }) {
           <ellipse cx="385" cy="238" rx="108" ry="56" fill="rgba(220,38,38,0.28)" stroke="#ef4444" strokeWidth="3" />
           <text x="385" y="233" textAnchor="middle" fill="#fecaca" fontSize="13" fontWeight="900">STREFA GORĄCA</text>
           <text x="385" y="250" textAnchor="middle" fill="#fee2e2" fontSize="10">Hot Zone (Wykluczenia)</text>
-          <text x="385" y="264" textAnchor="middle" fill="#fde68a" fontSize="9.5">Tylko HazMat Tech + pełne PPE</text>
+          <text x="385" y="264" textAnchor="middle" fill="#fde68a" fontSize="9.5">Tylko HAZMAT Tech + pełne PPE</text>
           <text x="385" y="155" textAnchor="middle" fill="#fde68a" fontSize="12" fontWeight="800">STREFA CIEPŁA (Warm Zone)</text>
           <text x="385" y="170" textAnchor="middle" fill="#fef3c7" fontSize="10">Dekontaminacja (Decon Corridor)</text>
           <text x="385" y="106" textAnchor="middle" fill="#bae6fd" fontSize="12" fontWeight="800">STREFA ZIMNA (Cold Zone - Wsparcie)</text>
