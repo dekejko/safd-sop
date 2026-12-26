@@ -36,14 +36,14 @@ export const PHOTOS_REGISTRY = {
   },
   "honor_guard_ceremony": {
     "id": "honor_guard_ceremony",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/FireStat_LA_%2823345805010%29.jpg/1280px-FireStat_LA_%2823345805010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FireStat_LA_(23345805010).jpg",
-    "alt": "Strażacy podczas uroczystości / służby",
-    "caption": "Strażacy podczas uroczystości / służby",
+    "url": "/guides/uniform-class-abc.jpg",
+    "sourceUrl": "",
+    "alt": "Mundur galowy Class A oraz stacyjny Class B straży pożarnej",
+    "caption": "Mundur galowy Class A oraz stacyjny Class B straży pożarnej",
     "author": "",
     "license": "",
     "provider": "SAFD Archive",
-    "verifiedDate": "2026-12-23"
+    "verifiedDate": "2026-12-26"
   },
   "structure_fire_flames": {
     "id": "structure_fire_flames",
