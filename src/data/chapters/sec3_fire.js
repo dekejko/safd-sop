@@ -103,6 +103,42 @@ export const SEC3_CHAPTERS = [
           { title: "Gaśnica przenośna (P.A.S.S.)", photoId: "fire_extinguisher", badge: "Mały ogień", desc: "Wyciągnij zawleczkę -> Celuj w podstawę ognia -> Naciśnij dźwignię -> Zamiataj z boku na bok." },
           { title: "Rozgorzenie / trening ogniowy", photoId: "fire_flashover_training", badge: "Zagrożenie", desc: "Ogień i dym potrafią gwałtownie przyspieszyć. Dlatego do wnętrza wchodzisz zawsze w pełnym PPE i SCBA." },
         ]
+      },
+      {
+        id: "ch-301-s5",
+        title: "Czytanie dymu przed wejściem (Reading Smoke)",
+        type: "table",
+        intro: "Dym to niespalone paliwo pod ciśnieniem. Zanim wejdziesz do środka, przez 5 sekund obserwuj cztery cechy dymu (objętość, prędkość, gęstość, kolor):",
+        headers: ["Wygląd dymu", "Co się dzieje w środku", "Jak się zachować"],
+        rows: [
+          ["Jasny biały, lekki, wolny", "Początek pożaru albo odparowanie wody po skutecznym laniu", "Sprawdź źródło z kamerą TIC, przygotuj standardową linię 1.75\""],
+          ["Ciemnoszary, gęstnieje", "Palą się tworzywa i meble, rośnie temperatura pod sufitem", "Pełne SCBA, sprawdź temperaturę drzwi przed otwarciem, krótkie strzały w dym"],
+          ["Czarny, bardzo szybki, turbulentny", "Skrajnie gorący dym gotowy do nagłego zapłonu (ryzyko Flashover)", "NIE stój wyprostowany, natychmiast chłódź sufit krótkimi strzałami albo pracuj z progu"],
+          ["Żółto-brązowy, pulsuje ze szczelin", "Brakuje tlenu i tli się żar - groźba wybuchu po otwarciu (Backdraft)", "NIE otwieraj drzwi na oścież! Najpierw wentylacja od góry lub kontrola dopływu powietrza"],
+        ]
+      },
+      {
+        id: "ch-301-s6",
+        title: "Jak zachowywać się na każdym pożarze - 6 żelaznych nawyków",
+        type: "steps",
+        steps: [
+          { title: "Zawsze pracuj w parze (nigdy sam)", desc: "W dymie i ogniu wchodzisz minimum we dwóch, utrzymując kontakt wzrokowy, głosowy lub dotykowy. Samotne oddalenie się od roty (freelancing) to najczęstsza przyczyna wezwania MAYDAY." },
+          { title: "Trzymaj się nisko przy podłodze", desc: "Najwyższa temperatura i najbardziej gęsty dym zbierają się pod sufitem. Przy podłodze jest znacznie chłodniej, bezpieczniej dla maski i masz dużo lepszą widoczność." },
+          { title: "Sprawdzaj drzwi przed otwarciem", desc: "Zanim otworzysz zamknięte drzwi, sprawdź temperaturę grzbietem dłoni w rękawicy lub kamerą TIC. Stań z boku za ścianą (nie na wprost otworu!), lekko uchyl, oceń dym i natychmiast schłódź sufit wodą." },
+          { title: "Kontroluj drzwi (Door Control)", desc: "Każde otwarte drzwi bez wody dostarczają świeży tlen i przyspieszają pożar. Zamykaj lub przymykaj za sobą drzwi do pomieszczeń bez natarcia, aby odciąć ciąg powietrza." },
+          { title: "Pamiętaj o orientacji po wężu", desc: "W całkowitym zadymieniu wąż 1.75\" zawsze wskazuje drogę powrotną do wyjścia. Męskie/żeńskie złączki pomagają wyczuć kierunek po ciemku (zawsze sprawdzaj wyjście do tyłu)." },
+          { title: "Pilnuj manometru SCBA i wyjścia", desc: "Regularnie patrz na ciśnienie w butli lub wskazanie na masce HUD. Gdy włącza się alarm rezerwy przy 33%, bez dyskusji wycofujesz się razem z partnerem na świeże powietrze." },
+        ]
+      },
+      {
+        id: "ch-301-s7",
+        title: "Współpraca roty na linii gaśniczej (Przodownik vs Pomocnik)",
+        type: "table",
+        headers: ["Rola na wężu", "Co robi w trakcie natarcia", "Najczęstszy błąd do uniknięcia"],
+        rows: [
+          ["Przodownik (Nozzleman)", "Trzyma prądownicę, sprawdza drzwi, podaje krótkie pulsy wody w gorący dym pod sufitem i gasi źródło ognia.", "Ciągłe lanie szerokim strumieniem bez przerwy (tworzy parzącą parę i zalewa budynek)."],
+          ["Pomocnik (Backup)", "Podciąga zapas węża za zakrętami, pilnuje sufitu za plecami przodownika kamerą TIC oraz kontroluje zapas powietrza pary.", "Puszczanie węża na zakręcie drzwi lub wyprzedzanie przodownika w ciasnym korytarzu."],
+        ]
       }
     ]
   },
@@ -222,6 +258,31 @@ export const SEC3_CHAPTERS = [
         level: "danger",
         alertTitle: "Niebezpieczeństwo śmiertelne",
         content: "Działania wewnętrzne wymagają pełnego PPE, SCBA i przeszkolenia. Zgodnie z OSHA 29 CFR 1910.134 w strefie dymu pracują minimum 2 osoby, podczas gdy 2 kolejne zabezpieczają je na zewnątrz (ekipa RIT)."
+      },
+      {
+        id: "ch-302-s6",
+        title: "Sygnały ostrzegawcze zawalenia i natychmiastowego odwrotu",
+        type: "table",
+        intro: "Gdy pojawi się którykolwiek z poniższych objawów w budynku, przerywasz pracę, wychodzisz z rotą na zewnątrz i natychmiast informujesz dowódcę IC:",
+        headers: ["Sygnał ostrzegawczy", "Co oznacza", "Natychmiastowa reakcja"],
+        rows: [
+          ["Trzaski, strzały belek lub betonu", "Konstrukcja traci nośność pod wpływem żaru", "Wycofanie roty do bezpiecznego wyjścia i meldunek IC"],
+          ["Miękka, uginająca się podłoga lub schody", "Spalona konstrukcja pod stopami może się zarwać", "Rozłóż ciężar, wróć po wężu, nie skacz i ostrzeż inne roty"],
+          ["Wybrzuszone lub pękające ściany nośne", "Ryzyko zawalenia ściany na zewnątrz (strefa 1,5x wysokości)", "Opuść budynek i odsuń ludzi oraz wozy poza strefę zawalenia"],
+          ["Nagły spływ wody lub tynku przez sufit", "Poddasze/piętro wyżej gromadzi ciężką wodę nad głową", "Przerwij wejście pod ten strop - przejdź na obronę z zewnątrz"],
+          ["Gwałtowny wzrost żaru lub wsysanie dymu", "Zbliża się Flashover albo Backdraft", "Opuść pokój, zamknij drzwi i meldunek alarmowy do IC"],
+        ]
+      },
+      {
+        id: "ch-302-s7",
+        title: "Odpoczynek po akcji (Rehab), wymiana butli i Gross Decon",
+        type: "list",
+        items: [
+          { label: "Kiedy idziesz na Rehab", text: "Po zużyciu 1-2 butli SCBA albo po ciężkim natarciu i wentylacji obowiązkowo schodzisz do strefy odpoczynku (Rehab) przed kolejnym wejściem." },
+          { label: "Co robisz w Rehab", text: "Zdejmujesz hełm i rozpinasz kurtkę bojową (lub ściągasz w cieniu), pijesz wodę lub elektrolity i dajesz zespołowi EMS zmierzyć tętno oraz temperaturę." },
+          { label: "Gross Decon i Clean Cab", text: "Zanim wsiądziesz z powrotem do kabiny wozu, spłukujesz z bojówki i butów sadzę strumieniem wody i pakujesz brudny sprzęt poza czystą kabinę załogi." },
+          { label: "Wymiana butli i test SCBA", text: "W zużytym aparacie wymieniasz butlę na pełną (min. 90%), wycierasz maskę i na sucho sprawdzasz szczelność oraz alarm PASS." },
+        ]
       }
     ]
   },
@@ -263,6 +324,29 @@ export const SEC3_CHAPTERS = [
         ]
       },
       {
+        id: "ch-303-s1b",
+        title: "Ustawienie Engine 46 i strefy bezpieczeństwa wokół pojazdu",
+        type: "list",
+        items: [
+          { label: "Ustawienie pod wiatr (Upwind) i pod górę (Uphill)", text: "Parkujesz wóz 15-30 metrów przed płonącym pojazdem, zawsze od strony nawietrznej (dym nie leci na załogę ani pompę) oraz wyżej na wzniesieniu, żeby płonące paliwo nie spłynęło pod opony Engine 46." },
+          { label: "Blokowanie pasa ruchu (Blocking 20-30°)", text: "Ustawiasz ciężki wóz pod lekkim skosem przed miejscem akcji i skręcasz przednie koła w bok od ratowników, osłaniając pracującą załogę przed nadjeżdżającymi autami." },
+          { label: "Strefy zakazane z przodu i z tyłu (strefa 45°)", text: "Nigdy nie stawaj wprost przed maską ani prosto za zderzakiem tylnym - rozgrzane siłowniki gazowe i zderzaki wystrzeliwują jak pociski na kilkanaście metrów. Podchodzisz wyłącznie z rogu pod kątem ok. 45 stopni." },
+          { label: "Kliny pod koła płonącego pojazdu", text: "Gdy ogień przepali linkę hamulca ręcznego lub przewody hamulcowe na pochyłej drodze, auto potrafi nagle stoczyć się prosto na ratowników. Podłóż kliny pod koła jak najszybciej z bezpiecznego boku." },
+        ]
+      },
+      {
+        id: "ch-303-s1c",
+        title: "Szybkie rozpoznanie przed podaniem wody (5 pytań w 10 sekund)",
+        type: "list",
+        items: [
+          { label: "1. Czy ktoś jest w środku?", text: "Ratowanie życia ma pierwszeństwo przed gaszeniem blachy - szukasz osób w kabinie i przy drodze." },
+          { label: "2. Jaki to napęd?", text: "Szukasz oznaczeń EV / Hybrid / LPG / CNG, rury wydechowej, butli w bagażniku lub pomarańczowych przewodów." },
+          { label: "3. Czy wycieka paliwo po spadku?", text: "Sprawdzasz kałuże pod autem i kierunek spływu w stronę kratek kanalizacyjnych lub sąsiednich aut." },
+          { label: "4. Czy to ciężarówka / dostawczak?", text: "Sprawdzasz obecność pomarańczowych tablic DOT / diamentu HazMat oraz przewożonego ładunku." },
+          { label: "5. Co wisi nad ogniem?", text: "Patrzysz w górę na linie energetyczne, wiaty stacji benzynowych, elewacje domów lub suche zarośla przy poboczu." },
+        ]
+      },
+      {
         id: "ch-303-s2",
         title: "Schemat akcji przy pożarze pojazdu",
         type: "flowchart",
@@ -279,13 +363,57 @@ export const SEC3_CHAPTERS = [
       },
       {
         id: "ch-303-s2b",
-        title: "Etapy gaszenia samochodu i otwieranie zablokowanej maski",
+        title: "Etapy gaszenia samochodu i otwieranie zablokowanej maski (6 kroków)",
         type: "steps",
         steps: [
-          { title: "Natarcie pod kątem 45 stopni i schłodzenie opon", desc: "Podejdź z rogu pojazdu (45°), podaj wodę w kierunku komory silnika oraz podwozia. Schłodź opony i przestrzeń pod autem, uważając na pękające felgi/amortyzatory i spływające paliwo." },
-          { title: "Otwieranie zablokowanej maski (Halligan + szczelina)", desc: "Gdy linka maski stopi się w ogniu, nie szarp jej gołymi rękami. Podważ róg maski lub atrapę chłodnicy Halliganem i w szczelinę podawaj krótkie strzały wody z linii 1.75\", aby zbić płomień zanim w pełni uniesiesz maskę." },
-          { title: "Zbicie ognia w kabinie i bagażniku", desc: "Otwieraj drzwi powoli, osłaniając twarz za krawędzią dachu. Ugaś tapicerkę i sprawdź bagażnik (często jest tam butla LPG lub kanister paliwa)." },
-          { title: "Kontrola zbiornika paliwa i TIC", desc: "Zbadaj spód auta oraz okolice korka wlewu kamerą termowizyjną TIC, zabezpiecz rozlany olej/paliwo przed spływem do kanalizacji i odłącz czarny minus (-) na akumulatorze 12V." },
+          { title: "1. Zabezpiecz drogę, podejście pod wiatr i kliny", desc: "Ustaw wóz osłonowy pod kątem 20-30° pod wiatr i z góry, załóż kamizelkę ANSI przy ruchu drogowym i podłóż kliny pod koła płonącego auta." },
+          { title: "2. Pełne PPE + SCBA i linia 1.75\" (7-8 bar)", desc: "Dym z palącego się auta zawiera silnie toksyczne spaliny plastików, gumy i pianek tapicerki. Każdy ratownik przy linii ma zapiętą bojówkę i maskę SCBA." },
+          { title: "3. Natarcie 45° - najpierw opony, podwozie i kabina", desc: "Zbliżasz się z rogu (45°), zbijasz główny ogień z zewnątrz oraz chłodzisz rozgrzane opony i spód auta. Uwaga na nagłe pęknięcie przegrzanej opony i pryskający olej/paliwo." },
+          { title: "4. Komora silnika i otwieranie zablokowanej maski", desc: "Gdy linka maski stopiła się w ogniu, podważ róg maski lub szczelinę przy reflektorze Halliganem i podaj w środek krótkie strzały wody zanim całkowicie podniesiesz pokrywę. Jeśli w silniku błyszczy biały ogień magnezu i iskry - lej dużo wody z lekkiego dystansu." },
+          { title: "5. Kabina i kontrola bagażnika", desc: "Otwieraj drzwi powoli z boku za krawędzią słupka, dogaś fotele i podsufitkę. Zawsze otwórz i sprawdź bagażnik pod kątem butli LPG, kanistrów z paliwem oraz akumulatora 12V." },
+          { title: "6. Dogaszanie TIC, odłączenie 12V i ochrona kratek", desc: "Sprawdź komorę, nadkola i okolice zbiornika paliwa kamerą TIC, odepnij czarny minus (-) na akumulatorze 12V i zabezpiecz kratki deszczowe przed spływem paliwa." },
+        ]
+      },
+      {
+        id: "ch-303-s2c",
+        title: "Pożary pojazdów elektrycznych (EV) i hybrydowych - pełny protokół",
+        type: "table",
+        headers: ["Etap / objaw EV", "Na czym polega zagrożenie", "Prawidłowe działanie SAFD"],
+        rows: [
+          ["Rozpoznanie EV", "Brak wydechu, gniazdo ładowania, oznaczenia Hybrid/EV, brak hałasu silnika", "Załóż wysokie napięcie od pierwszej sekundy; odsuń kluczyk bezprzewodowy min. 5 m"],
+          ["Thermal Runaway baterii", "Syczenie spod podłogi, gęsty biały/toksyczny dym (HF), strzały pojedynczych ogniw", "Nie podchodź blisko bez SCBA; nie gasisz baterii jednym szybkim strzałem"],
+          ["Chłodzenie pakietu HV", "Ogniwa pod podłogą nagrzewają się ponownie mimo zgaszenia karoserii", "Zapewnij ciągłą wodę z hydrantu lub Tanker 88 i podawaj dużo wody pod podwozie na obudowę baterii"],
+          ["Po zgaszeniu i izolacja", "Ryzyko wtórnego samozapłonu nawet po kilkudziesięciu minutach", "Obserwuj pakiet kamerą TIC przez 15-30 min; laweta ustawia auto w strefie izolacji min. 15 m od budynków i innych aut"],
+        ]
+      },
+      {
+        id: "ch-303-s2d",
+        title: "Auta LPG/CNG, ciężarówki, autobusy i cysterny - kluczowe różnice",
+        type: "list",
+        items: [
+          { label: "Zawór bezpieczeństwa PRD (LPG / CNG)", text: "Gdy słyszysz głośny świst lub widzisz ostry język ognia wychodzący spod bagażnika albo z dachu autobusu gazowego, działa zawór bezpieczeństwa upuszczający ciśnienie. Chłodź zbiornik dużą ilością wody z osłoniętej pozycji i NIE zdmuchuj samego płomienia z zaworu przed odcięciem gazu." },
+          { label: "Ciężarówki i ciągniki siodłowe", text: "Posiadają po obu stronach ramy potężne zbiorniki oleju napędowego i bardzo duże opony o wysokim ciśnieniu - wybuch opony ciężarowej może poważnie zranić ratownika. Zawsze sprawdź manifest ładunku i tablice DOT." },
+          { label: "Autobusy pasażerskie", text: "Priorytetem absolutnym jest szybka ewakuacja wszystkich pasażerów przez drzwi i wyjścia awaryjne oraz rozliczenie liczby osób przed wejściem z linią gaśniczą do tylnej komory silnika." },
+          { label: "Cysterny paliwowe (BLEVE)", text: "Jeśli ogień obejmuje główny zbiornik paliwa lub gazu, wyznacz szeroki kordon ewakuacji według poradnika ERG, chroń sąsiednie obiekty z dystansu i wycofaj załogę przy gwałtownym wzroście dźwięku zaworu bezpieczeństwa." },
+        ]
+      },
+      {
+        id: "ch-303-s2e",
+        title: "Gotowe meldunki radiowe dla pożaru pojazdu",
+        type: "radio",
+        items: [
+          {
+            label: "Dojazd na pożar samochodu",
+            text: "Dispatch, tu Engine 46 na miejscu Kod 6 przy drodze stanowej. Samochód osobowy całkowicie objęty ogniem na poboczu, brak osób w środku. Blokujemy prawy pas pod kątem i podajemy linię 1.75\" w SCBA."
+          },
+          {
+            label: "Rozpoznanie EV i prośba o wodę",
+            text: "Dispatch od Engine 46: potwierdzono pożar baterii w pojeździe elektrycznym, ciągły dym spod podwozia. Prosimy o Tanker 88 lub wsparcie do ciągłego chłodzenia pakietu oraz policję do zamknięcia obu pasów."
+          },
+          {
+            label: "Zakończenie akcji (Kod 4)",
+            text: "Dispatch od Engine 46: pożar pojazdu ugaszony, akumulator 12V odpięty, brak gorących punktów na kamerze TIC. Sytuacja opanowana Kod 4, wracamy po sprzątnięciu jezdni i spisaniu raportu."
+          }
         ]
       },
       {
@@ -370,6 +498,26 @@ export const SEC3_CHAPTERS = [
         content: [
           "Mop-Up to aktywne przekopywanie i obfite przelewanie wodą tlących się pni, korzeni i popiołu przy granicy pogorzeliska, żeby wiatr za godzinę nie rozdmuchał pożaru na nowo.",
           "Cold Trailing to ostrożne sprawdzenie granicy ognia gołą dłonią (zawsze bez pośpiechu nad ziemią) lub kamerą termowizyjną TIC, aby wykryć ukryte ciepłe miejsca pod popiołem."
+        ]
+      },
+      {
+        id: "ch-304-s5",
+        title: "Atak bezpośredni (Direct) vs Pośredni (Indirect) w terenie",
+        type: "table",
+        headers: ["Metoda", "Kiedy stosujesz", "Na czym polega w praktyce"],
+        rows: [
+          ["Atak bezpośredni (Direct Attack)", "Płomienie niskie (poniżej ok. 1,2 m), słaby wiatr, bezpieczna strefa spalonej ziemi z boku", "Gaszenie krawędzi ognia bezpośrednio wodą z linii 1\" lub wykopywanie pasa mineralnego tuż przy linii spalania"],
+          ["Atak pośredni (Indirect Attack)", "Wysokie płomienie, silny wiatr, strome kaniony lub ogień wchodzący w korony drzew", "Wycofanie ludzi na drogę lub szeroki grzbiet z przodu ognia i budowa szerokiego pasa mineralnego z bezpiecznym zapasem czasu"],
+        ]
+      },
+      {
+        id: "ch-304-s6",
+        title: "Zasady zachowania strażaka na linii pożaru lasu",
+        type: "list",
+        items: [
+          { label: "Nigdy nie trać łączności z Lookouts", text: "Strażak w wąwozie lub za grzbietem nie widzi zmiany wiatru za plecami - musisz słyszeć komunikaty obserwatora i mieć ustaloną ścieżkę do Safety Zone." },
+          { label: "Uważaj na drzewa (Widowmakers) i staczające się pnie", text: "Wypalone od dołu pnie i gałęzie potrafią runąć bez ostrzeżenia. Jeśli pracujesz na zboczu, pilnuj kamieni i kłód mogących zjechać z góry." },
+          { label: "Nawodnienie i ochrona przed udarem cieplnym", text: "Praca w terenie trwa długo i szybko odwadnia. Regularnie pij wodę, kontroluj partnera pod kątem zawrotów głowy i rób krótkie zmiany przy obronie domów WUI." },
         ]
       }
     ]
